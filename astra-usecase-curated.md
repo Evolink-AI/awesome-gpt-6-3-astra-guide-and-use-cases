@@ -2,6 +2,15 @@
 
 | Case | Title | Source |
 |---|---|---|
+| 127 | [Four models animate the Alpine Gold flight](README.md#case-127) | [@EnvolDev](https://x.com/EnvolDev/status/2124238419140444661) |
+| 128 | [Four Eiffel Tower scenes built in Three.js](README.md#case-128) | [@Bhavani_00007](https://x.com/Bhavani_00007/status/2124203254011854973) |
+| 129 | [Polishing and animating Blender village assets](README.md#case-129) | [@TokenGremlin](https://x.com/TokenGremlin/status/2124186601118990667) |
+| 130 | [Two volcanic coasts from the same brief](README.md#case-130) | [@EnvolDev](https://x.com/EnvolDev/status/2124178021154431319) |
+| 131 | [Visualizing tanker slosh under braking](README.md#case-131) | [@TokenGremlin](https://x.com/TokenGremlin/status/2124171631320875451) |
+| 132 | [Little explorers in a Python-driven Blender short](README.md#case-132) | [@dingchilling](https://x.com/dingchilling/status/2124166516476461488) |
+| 133 | [Exploring a cargo ship in an ocean storm](README.md#case-133) | [@TokenGremlin](https://x.com/TokenGremlin/status/2124154102661722370) |
+| 134 | [A Spotify-themed motion graphics demo](README.md#case-134) | [@DesignSorceress](https://x.com/DesignSorceress/status/2124139597986677083) |
+| 135 | [A code-rendered wildfire along a mountain ridge](README.md#case-135) | [@diegocabezas01](https://x.com/diegocabezas01/status/2124125928640885180) |
 | 75 | [A moonlit village reflected in still water](README.md#case-75) | [@vib3coded](https://x.com/vib3coded/status/2123907432334217548) |
 | 76 | [Four seaplane landings over Bora Bora](README.md#case-76) | [@eliadele](https://x.com/eliadele/status/2123878763624857693) |
 | 77 | [Two robot arms clear objects from a box](README.md#case-77) | [@ArtificialAnlys](https://x.com/ArtificialAnlys/status/2123866468156854664) |
@@ -41,7 +50,7 @@
 | 111 | [Recreating a drone-racing template in OpenMotion](README.md#case-111) | [@Leviwoyun](https://x.com/Leviwoyun/status/2123622476160868724) |
 | 112 | [A plum-blossom vignette planned with Astra](README.md#case-112) | [@superfang119](https://x.com/superfang119/status/2123608080781099337) |
 | 113 | [A kitten explores a code-rendered room](README.md#case-113) | [@rockeymen](https://x.com/rockeymen/status/2123605250825486383) |
-| 114 | [An open-world driving prototype refined across models](README.md#case-114) | [@rubenssoto_ai](https://x.com/rubenssoto_ai/status/2123604745571164180) |
+| 114 | [An open-world driving prototype refined across models](README.md#case-114) | [@rubenssoto_ai](https://x.com/rubenssoto_ai/status/2123604745571164180) · [Play the released browser build](https://horizon-run.rubenssoto2005.chatgpt.site/) |
 | 115 | [Animated characters added to a live-action video](README.md#case-115) | [@samyamiam](https://x.com/samyamiam/status/2123593275844293039) |
 | 116 | [Three.js scenes compared with Seedance video](README.md#case-116) | [@ArtificialAnlys](https://x.com/ArtificialAnlys/status/2123581865965855205) |
 | 117 | [Astra renders a Blender dragon on a rented GPU](README.md#case-117) | [@TokenGremlin](https://x.com/TokenGremlin/status/2123572605516964080) |

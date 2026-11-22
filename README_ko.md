@@ -30,7 +30,7 @@
 <a id="overview"></a>
 ## 📊 개요
 
-사례 126개 · 데모 시각 자료 195개 · 작업 유형 4개. 검토한 자료 중 조건을 충족하는 데모를 모두 수록했으며, 같은 작품의 재게시물은 하나로 묶었습니다. 완전한 프롬프트 공개는 수록의 필수 조건이 아닙니다.
+사례 135개 · 데모 시각 자료 208개 · 작업 유형 4개. 검토한 자료 중 조건을 충족하는 데모를 모두 수록했으며, 같은 작품의 재게시물은 하나로 묶었습니다. 완전한 프롬프트 공개는 수록의 필수 조건이 아닙니다.
 
 > [!NOTE]
 > 모델 표기, 소요 시간, 비교 관찰은 링크된 크리에이터의 설명을 따릅니다.
@@ -49,6 +49,15 @@
 
 | 사례 | 분류 | 보여 주는 내용 | 유형 |
 |---|---|---|---|
+| [127. 네 모델의 Alpine Gold 비행 애니메이션](#case-127) | 3D 및 애니메이션 | 모델 이름이 있는 네 산속 호수 비행 | 평가 |
+| [128. Three.js로 만든 네 에펠탑 장면](#case-128) | 3D 및 애니메이션 | 같은 랜드마크의 네 렌더링 | 평가 |
+| [129. Blender 마을 에셋을 다듬고 애니메이션 만들기](#case-129) | 3D 및 애니메이션 | Blender 에셋 시트와 마을 애니메이션 | 데모 |
+| [130. 같은 과제의 두 화산 해안](#case-130) | 3D 및 애니메이션 | 모델 이름이 있는 두 용암 흐르는 화산 풍경 | 평가 |
+| [131. 제동 중 탱크로리 액체 출렁임 시각화](#case-131) | 3D 및 애니메이션 | 가속도 표시가 있는 액체 탱크로리 시뮬레이션 | 데모 |
+| [132. Python으로 제어한 Blender 단편의 작은 탐험가](#case-132) | 3D 및 애니메이션 | 숲속의 스타일화된 캐릭터들 | 데모 |
+| [133. 폭풍 치는 바다의 화물선 탐험](#case-133) | 게임 및 장면 | 파도와 조명을 바꾸는 3인칭 선박 게임 | 데모 |
+| [134. Spotify 테마 모션 그래픽 데모](#case-134) | 프런트엔드 및 모션 | 움직이는 앨범 카드와 음악 발견 마무리 화면 | 데모 |
+| [135. 코드로 렌더링한 산등성이 산불](#case-135) | 3D 및 애니메이션 | 연기와 빛을 받은 지형이 있는 야경 | 데모 |
 | [75. 잔잔한 물에 비친 달빛 마을](#case-75) | 3D 및 애니메이션 | 큰 달 아래 수면 위에 자리한 마을 | 데모 |
 | [76. 보라보라의 네 가지 수상비행기 착수](#case-76) | 3D 및 애니메이션 | 하나의 수상비행기 과제에서 나온 네 출력 | 평가 |
 | [77. 두 로봇 팔로 상자 안 물건 정리](#case-77) | 3D 및 애니메이션 | 모델 이름이 있는 두 실제 로봇 실행 | 평가 |
@@ -179,6 +188,131 @@
 [개요](#overview) · [빠른 시작](#quick-start) · [관련 저장소](#related-repositories) · [감사의 말](#acknowledge)
 
 ## 🎬 커뮤니티 데모
+
+<a id="case-127"></a>
+### 사례 127: [네 모델의 Alpine Gold 비행 애니메이션](https://x.com/EnvolDev/status/2124238419140444661) (제작자 [@EnvolDev](https://x.com/EnvolDev))
+
+**같은 Alpine Gold 과제가 네 실행에서 물과 지형, 카메라 움직임으로 어떻게 표현되는지 비교하세요.**
+
+제작자는 같은 과제로 GPT-6.2 Astra와 Fable 5.2를 Gemini 4 Neon, Argon 4와 비교합니다. Astra와 Fable 실행은 이전 비교에도 등장했습니다. 보고된 시간과 비용은 각 개별 실행에 관한 값입니다.
+
+[제작자의 이전 Alpine Gold 비교](https://x.com/EnvolDev/status/2122803967272866254).
+
+[![네 모델의 Alpine Gold 비행 애니메이션](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-poster-7b7e9c3c0400.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-c98130ae5151.mp4)
+
+Type: Evaluation | Date: 2026-11-21
+
+---
+
+<a id="case-128"></a>
+### 사례 128: [Three.js로 만든 네 에펠탑 장면](https://x.com/Bhavani_00007/status/2124203254011854973) (제작자 [@Bhavani_00007](https://x.com/Bhavani_00007))
+
+**네 Three.js 표현의 탑 윤곽과 격자 구조, 주변 환경을 비교하세요.**
+
+제작자는 Gemini 4 Neon, GPT-6.2 Astra, GPT-6.2 Sol, Opus 5.5에 Three.js로 에펠탑을 만들도록 요청했습니다. 한 영상이 결과를 함께 보여 줍니다.
+
+[![Three.js로 만든 네 에펠탑 장면](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-poster-8c3d0b97c961.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-ee11cc01b612.mp4)
+
+Type: Evaluation | Date: 2026-11-21
+
+---
+
+<a id="case-129"></a>
+### 사례 129: [Blender 마을 에셋을 다듬고 애니메이션 만들기](https://x.com/TokenGremlin/status/2124186601118990667) (제작자 [@TokenGremlin](https://x.com/TokenGremlin))
+
+**에셋 시트와 동작 영상을 통해 모델링에서 세부 개선과 애니메이션으로의 인계를 살펴보세요.**
+
+제작자는 Ultra 모드의 GPT-6.2 Sol이 Blender에서 에셋을 모델링하고 GPT-6.2 Astra가 세부를 다듬고 애니메이션을 맡았다고 설명합니다. 흐름에는 SVG & 3D Design 플러그인, 시각 참고 자료와 여러 차례 피드백이 사용되었습니다.
+
+[SVG & 3D Design 플러그인](https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1).
+
+<table><thead><tr><th>마을 애니메이션 장면</th><th>Blender 에셋 시트</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-7487fe42afa1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-poster-79bed0296846.jpg" alt="마을 애니메이션 장면" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg" alt="Blender 에셋 시트" width="360"></a></td></tr></tbody></table>
+
+Type: Demo | Date: 2026-11-21
+
+---
+
+<a id="case-130"></a>
+### 사례 130: [같은 과제의 두 화산 해안](https://x.com/EnvolDev/status/2124178021154431319) (제작자 [@EnvolDev](https://x.com/EnvolDev))
+
+**같은 해안 요구 아래 두 실행이 용암 움직임과 지형, 빛을 어떻게 다루는지 비교하세요.**
+
+글은 같은 Black Coast Burns 프롬프트의 GPT-6.2 Astra와 Fable 5.2 출력을 보여 줍니다. 제작자는 이번 비교에서 Astra가 43m 54s와 $10.19, Fable이 2h 42m 27s와 $41.11이었다고 보고합니다.
+
+[![같은 과제의 두 화산 해안](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-poster-ddeb65d9c07a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-313a31b0e561.mp4)
+
+Type: Evaluation | Date: 2026-11-21
+
+---
+
+<a id="case-131"></a>
+### 사례 131: [제동 중 탱크로리 액체 출렁임 시각화](https://x.com/TokenGremlin/status/2124171631320875451) (제작자 [@TokenGremlin](https://x.com/TokenGremlin))
+
+**액체를 바꾸고 모의 차량이 회전하고 제동할 때 파동이 어떻게 달라지는지 비교하세요.**
+
+제작자는 Ultra 모드의 GPT-6.2 Astra와 참고 자료, Blender, Three.js, HTML을 사용했습니다. 데모는 물과 기름, 글리세린의 다른 감쇠와 가속도 표시를 보여 줍니다. 제작자는 1.39 MB 오프라인 HTML 파일을 내장 Intel UHD 그래픽에서 실행했다고 보고합니다.
+
+<table><thead><tr><th>탱크로리 액체 출렁임 시뮬레이션</th><th>관련 탱크로리 이미지</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-b78b7ec6e596.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-poster-3c7a43ed6234.jpg" alt="탱크로리 액체 출렁임 시뮬레이션" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg" alt="관련 탱크로리 이미지" width="360"></a></td></tr></tbody></table>
+
+Type: Demo | Date: 2026-11-21
+
+---
+
+<a id="case-132"></a>
+### 사례 132: [Python으로 제어한 Blender 단편의 작은 탐험가](https://x.com/dingchilling/status/2124166516476461488) (제작자 [@dingchilling](https://x.com/dingchilling))
+
+**한 숲 장면에 여러 애니메이션 캐릭터를 어떻게 배치하는지 살펴보세요.**
+
+제작자는 T3 Code의 Python 기반 Blender 흐름을 설명하며 Neon을 조율자로, Claude Opus 5.5 Medium과 GPT-6.2 Astra Medium을 함께 언급합니다. 글은 이들을 같은 단편의 참여자로 소개합니다.
+
+[![Python으로 제어한 Blender 단편의 작은 탐험가](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-poster-1b6a17ed62f9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-e3201c1daeaf.mp4)
+
+Type: Demo | Date: 2026-11-21
+
+---
+
+<a id="case-133"></a>
+### 사례 133: [폭풍 치는 바다의 화물선 탐험](https://x.com/TokenGremlin/status/2124154102661722370) (제작자 [@TokenGremlin](https://x.com/TokenGremlin))
+
+**공개 빌드에서 파도나 조명을 조절하며 3인칭으로 화물선을 탐험하세요.**
+
+제작자는 플레이 가능한 장면을 GPT-6.2 Astra의 작업으로 소개하고 Blender 에셋을 Three.js로 옮겨 HTML 파일 하나로 묶었다고 설명합니다. 녹화는 게임 안의 갑판과 선교를 보여 주며 글은 브라우저 빌드를 연결합니다.
+
+[브라우저 빌드 플레이하기](https://galewatch-atlantico.tokengremlin.chatgpt.site).
+
+<table><thead><tr><th>화물 갑판과 파도</th><th>선교 시점</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-d37219a56375.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-poster-893f2a9d3cea.jpg" alt="화물 갑판과 파도" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-80621e706dc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-poster-655d619b1a0c.jpg" alt="선교 시점" width="360"></a></td></tr></tbody></table>
+
+<table><thead><tr><th>바다와 조명 조작</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-9abee7b31b59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-poster-19b50942461b.jpg" alt="바다와 조명 조작" width="360"></a></td></tr></tbody></table>
+
+Type: Demo | Date: 2026-11-21
+
+---
+
+<a id="case-134"></a>
+### 사례 134: [Spotify 테마 모션 그래픽 데모](https://x.com/DesignSorceress/status/2124139597986677083) (제작자 [@DesignSorceress](https://x.com/DesignSorceress))
+
+**앨범 카드 움직임과 색 조합 변화가 짧은 음악 발견 장면을 어떻게 이어 가는지 살펴보세요.**
+
+제작자는 모션 디자인 영상을 GPT-6.2 Astra의 결과로 소개합니다. 영상은 음악 플레이어 화면과 움직이는 앨범 표지, Spotify 마무리 화면 사이를 전환합니다.
+
+[![Spotify 테마 모션 그래픽 데모](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-poster-2706797ab9f0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-b85393f7f08e.mp4)
+
+Type: Demo | Date: 2026-11-21
+
+---
+
+<a id="case-135"></a>
+### 사례 135: [코드로 렌더링한 산등성이 산불](https://x.com/diegocabezas01/status/2124125928640885180) (제작자 [@diegocabezas01](https://x.com/diegocabezas01))
+
+**빛과 연기, 움직임이 산등성이의 규모를 어떻게 전하는지 살펴보세요.**
+
+제작자는 장면을 GPT-6.2 Astra Ultra로 표시합니다. 공개 요구는 이미지나 3D 모델을 내려받지 않고 코드로 독립적인 HTML 장면을 생성하며 마우스와 터치 카메라 조작을 제공하는 것입니다. 영상은 그 결과인 야경을 보여 줍니다.
+
+[![코드로 렌더링한 산등성이 산불](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-poster-48891251cf6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-bd319cbb9284.mp4)
+
+Type: Demo | Date: 2026-11-21
+
+---
 
 <a id="case-75"></a>
 ### 사례 75: [잔잔한 물에 비친 달빛 마을](https://x.com/vib3coded/status/2123907432334217548) (제작자 [@vib3coded](https://x.com/vib3coded))
@@ -721,6 +855,8 @@ Type: Demo | Date: 2026-11-20
 **플레이 가능한 자동차 게임에서 그래픽 개선으로 이어지는 모델 인계를 살펴보세요.**
 
 제작자는 GPT-6.2 Astra로 오픈 월드 자동차 게임을 시작한 뒤 Claude Opus 5.5에 그래픽 개선을 요청했습니다. 작업은 진행 중이며 최소 열 개의 프롬프트를 썼다고 보고합니다.
+
+[공개된 브라우저 버전 플레이하기](https://horizon-run.rubenssoto2005.chatgpt.site/).
 
 [![모델을 바꿔 개선한 오픈 월드 운전 프로토타입](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-poster-9552d8380ec0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-19d42737e58f.mp4)
 
@@ -1963,6 +2099,6 @@ Type: Demo | Date: 2026-11-09
 <a id="acknowledge"></a>
 ## 🙏 감사의 말
 
-[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
+[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
 
 이 데모를 만들고 공유한 크리에이터들에게 감사합니다. 제3자 미디어의 원래 권리는 유지됩니다. 출처 표기 수정이나 삭제를 요청하려면 관련 출처 링크와 함께 issue를 등록해 주세요.

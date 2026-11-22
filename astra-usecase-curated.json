@@ -1,6 +1,213 @@
 {
   "cases": [
     {
+      "number": 127,
+      "anchor": "case-127",
+      "title": "Four models animate the Alpine Gold flight",
+      "category": "3D & animation",
+      "takeaway": "Compare how the same Alpine Gold brief translates into water, terrain and camera motion across four runs.",
+      "notes": "The creator compares GPT-6.2 Astra and Fable 5.2 with Gemini 4 Neon and Argon 4 on the same brief. The Astra and Fable runs also appeared in the author's earlier comparison. The reported times and costs refer to these individual runs.",
+      "type": "Evaluation",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/EnvolDev/status/2124238419140444661",
+      "author": "EnvolDev",
+      "author_url": "https://x.com/EnvolDev",
+      "what_it_shows": "Four labeled flights through a mountain lake scene",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-c98130ae5151.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-poster-7b7e9c3c0400.jpg"
+        }
+      ]
+    },
+    {
+      "number": 128,
+      "anchor": "case-128",
+      "title": "Four Eiffel Tower scenes built in Three.js",
+      "category": "3D & animation",
+      "takeaway": "Compare the tower's silhouette, lattice and surroundings across four Three.js interpretations.",
+      "notes": "The creator asked Gemini 4 Neon, GPT-6.2 Astra, GPT-6.2 Sol and Opus 5.5 to build the Eiffel Tower in Three.js. One clip presents their results together.",
+      "type": "Evaluation",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/Bhavani_00007/status/2124203254011854973",
+      "author": "Bhavani_00007",
+      "author_url": "https://x.com/Bhavani_00007",
+      "what_it_shows": "Four labeled renders of the same landmark",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-ee11cc01b612.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-poster-8c3d0b97c961.jpg"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "anchor": "case-129",
+      "title": "Polishing and animating Blender village assets",
+      "category": "3D & animation",
+      "takeaway": "Use the asset sheet and motion clip to study the handoff from modeling to refinement and animation.",
+      "notes": "The creator says GPT-6.2 Sol in Ultra mode modeled the assets in Blender and GPT-6.2 Astra refined their details and handled animation. The workflow used the SVG & 3D Design plugin, visual references and several rounds of feedback.",
+      "type": "Demo",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/TokenGremlin/status/2124186601118990667",
+      "author": "TokenGremlin",
+      "author_url": "https://x.com/TokenGremlin",
+      "what_it_shows": "A Blender asset sheet and animated village scene",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-7487fe42afa1.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-poster-79bed0296846.jpg"
+        },
+        {
+          "kind": "image",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg"
+        }
+      ]
+    },
+    {
+      "number": 130,
+      "anchor": "case-130",
+      "title": "Two volcanic coasts from the same brief",
+      "category": "3D & animation",
+      "takeaway": "Compare how two runs handle lava movement, terrain and light against the same coastal brief.",
+      "notes": "The post shows GPT-6.2 Astra and Fable 5.2 outputs for the same Black Coast Burns prompt. The creator reports 43m 54s and $10.19 for Astra and 2h 42m 27s and $41.11 for Fable on this comparison.",
+      "type": "Evaluation",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/EnvolDev/status/2124178021154431319",
+      "author": "EnvolDev",
+      "author_url": "https://x.com/EnvolDev",
+      "what_it_shows": "Two labeled volcanic landscapes with flowing lava",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-313a31b0e561.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-poster-ddeb65d9c07a.jpg"
+        }
+      ]
+    },
+    {
+      "number": 131,
+      "anchor": "case-131",
+      "title": "Visualizing tanker slosh under braking",
+      "category": "3D & animation",
+      "takeaway": "Switch fluids and compare how their wave motion changes as the simulated tanker turns and brakes.",
+      "notes": "The creator used GPT-6.2 Astra in Ultra mode with a reference, Blender, Three.js and HTML. The demo shows water, oil and glycerin with different damping and acceleration readouts. The creator reports a 1.39 MB offline HTML file and a run on integrated Intel UHD graphics.",
+      "type": "Demo",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/TokenGremlin/status/2124171631320875451",
+      "author": "TokenGremlin",
+      "author_url": "https://x.com/TokenGremlin",
+      "what_it_shows": "A liquid tanker simulation with acceleration telemetry",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-b78b7ec6e596.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-poster-3c7a43ed6234.jpg"
+        },
+        {
+          "kind": "image",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg"
+        }
+      ]
+    },
+    {
+      "number": 132,
+      "anchor": "case-132",
+      "title": "Little explorers in a Python-driven Blender short",
+      "category": "3D & animation",
+      "takeaway": "Study how the sequence stages multiple animated characters in one forest scene.",
+      "notes": "The creator credits a Python-driven Blender workflow in T3 Code and lists Neon as orchestrator, alongside Claude Opus 5.5 Medium and GPT-6.2 Astra Medium. The post presents them as contributors to the same short.",
+      "type": "Demo",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/dingchilling/status/2124166516476461488",
+      "author": "dingchilling",
+      "author_url": "https://x.com/dingchilling",
+      "what_it_shows": "A cast of stylized characters in a forest",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-e3201c1daeaf.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-poster-1b6a17ed62f9.jpg"
+        }
+      ]
+    },
+    {
+      "number": 133,
+      "anchor": "case-133",
+      "title": "Exploring a cargo ship in an ocean storm",
+      "category": "Games & scenes",
+      "takeaway": "Try the playable build and change wave or lighting settings while exploring the cargo ship in third person.",
+      "notes": "The creator credits GPT-6.2 Astra for the playable scene and says the Blender assets were brought into Three.js and packed into one HTML file. The recordings show the deck and bridge from gameplay, and the post links the browser build.",
+      "type": "Demo",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/TokenGremlin/status/2124154102661722370",
+      "author": "TokenGremlin",
+      "author_url": "https://x.com/TokenGremlin",
+      "what_it_shows": "A third-person ship game with adjustable sea and lighting",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-d37219a56375.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-poster-893f2a9d3cea.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-80621e706dc2.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-poster-655d619b1a0c.jpg"
+        },
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-9abee7b31b59.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-poster-19b50942461b.jpg"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "anchor": "case-134",
+      "title": "A Spotify-themed motion graphics demo",
+      "category": "Front-end & motion",
+      "takeaway": "Study how moving album cards and palette changes carry a short music-discovery sequence.",
+      "notes": "The creator attributes the motion-design clip to GPT-6.2 Astra. The video moves between a music-player view, animated album covers and a Spotify end card.",
+      "type": "Demo",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/DesignSorceress/status/2124139597986677083",
+      "author": "DesignSorceress",
+      "author_url": "https://x.com/DesignSorceress",
+      "what_it_shows": "Animated album cards and a music discovery end card",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-b85393f7f08e.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-poster-2706797ab9f0.jpg"
+        }
+      ]
+    },
+    {
+      "number": 135,
+      "anchor": "case-135",
+      "title": "A code-rendered wildfire along a mountain ridge",
+      "category": "3D & animation",
+      "takeaway": "Inspect how the lighting, smoke and movement convey the scale of the ridge.",
+      "notes": "The creator labels the scene GPT-6.2 Astra Ultra. Their published brief asks for a self-contained HTML scene generated through code, with no downloaded images or 3D models and camera controls for mouse and touch. The video shows the resulting night scene.",
+      "type": "Demo",
+      "date": "2026-11-21",
+      "source_url": "https://x.com/diegocabezas01/status/2124125928640885180",
+      "author": "diegocabezas01",
+      "author_url": "https://x.com/diegocabezas01",
+      "what_it_shows": "A night scene with smoke and illuminated terrain",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-bd319cbb9284.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-poster-48891251cf6f.jpg"
+        }
+      ]
+    },
+    {
       "number": 75,
       "anchor": "case-75",
       "title": "A moonlit village reflected in still water",
@@ -936,6 +1143,13 @@
           "kind": "video",
           "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-19d42737e58f.mp4",
           "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-poster-9552d8380ec0.jpg"
+        }
+      ],
+      "context": [
+        {
+          "label": "Play the released browser build",
+          "url": "https://horizon-run.rubenssoto2005.chatgpt.site/",
+          "source_url": "https://x.com/rubenssoto_ai/status/2124188565093650549"
         }
       ]
     },
