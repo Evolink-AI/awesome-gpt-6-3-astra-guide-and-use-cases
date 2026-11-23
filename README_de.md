@@ -30,7 +30,7 @@ Eine Sammlung von Demos und Anwendungsbeispielen für GPT-6.2 Astra aus der Crea
 <a id="overview"></a>
 ## 📊 Überblick
 
-135 Beispiele · 208 Demo-Visualisierungen · 4 Aufgabenbereiche. Enthalten sind alle Demonstrationen der geprüften Sammlung, die die Auswahlkriterien erfüllen; erneute Veröffentlichungen derselben Arbeit sind zusammengefasst. Vollständige Prompts sind optional.
+141 Beispiele · 214 Demo-Visualisierungen · 4 Aufgabenbereiche. Enthalten sind alle Demonstrationen der geprüften Sammlung, die die Auswahlkriterien erfüllen; erneute Veröffentlichungen derselben Arbeit sind zusammengefasst. Vollständige Prompts sind optional.
 
 > [!NOTE]
 > Modellbezeichnungen, Zeitangaben und Beobachtungen zu Vergleichen entsprechen den Angaben der verlinkten Urheber.
@@ -49,6 +49,12 @@ Eine Sammlung von Demos und Anwendungsbeispielen für GPT-6.2 Astra aus der Crea
 
 | Fall | Kategorie | Was gezeigt wird | Typ |
 |---|---|---|---|
+| [136. Zwei animierte Koi-Teiche mit unterschiedlichen Laufkosten](#case-136) | 3D und Animation | Zwei beschriftete Teiche mit Fischen und bewegtem Wasser | Bewertung |
+| [137. Drei Modelle animieren die Space-Train-Aufgabe](#case-137) | 3D und Animation | Drei beschriftete Varianten eines futuristischen Zugs | Bewertung |
+| [138. Ein gemusterter Fischschwarm als Gemälde](#case-138) | Illustration | Standbild mit überlappenden Fischen und wirbelndem Wasser | Demo |
+| [139. Zwei Eiffelturm-Überflüge mit Extra High](#case-139) | 3D und Animation | Zwei beschriftete Luftansichten derselben Sehenswürdigkeit | Bewertung |
+| [140. Zwei Pixelart-Padelplätze auf schwebenden Inseln](#case-140) | 3D und Animation | Zwei beschriftete Varianten eines schwebenden Padelplatzes | Bewertung |
+| [141. Neon gewinnt eine Schachpartie mit High-Aufwand](#case-141) | Spiele und Szenen | Aufgezeichnete Partie mit Astra als Weiß | Bewertung |
 | [127. Vier Modelle animieren den Alpine-Gold-Flug](#case-127) | 3D und Animation | Vier beschriftete Flüge durch eine Bergseeszene | Bewertung |
 | [128. Vier Eiffelturm-Szenen in Three.js](#case-128) | 3D und Animation | Vier beschriftete Renderings derselben Sehenswürdigkeit | Bewertung |
 | [129. Blender-Dorfobjekte verfeinern und animieren](#case-129) | 3D und Animation | Blender-Objektübersicht und animierte Dorfszene | Demo |
@@ -188,6 +194,84 @@ Eine Sammlung von Demos und Anwendungsbeispielen für GPT-6.2 Astra aus der Crea
 [Überblick](#overview) · [Schnellstart](#quick-start) · [Verwandte Repositories](#related-repositories) · [Danksagung](#acknowledge)
 
 ## 🎬 Demos aus der Community
+
+<a id="case-136"></a>
+### Fall 136: [Zwei animierte Koi-Teiche mit unterschiedlichen Laufkosten](https://x.com/vib3coded/status/2124612292490752267) (von [@vib3coded](https://x.com/vib3coded))
+
+**Vergleiche, wie Wassertextur, Pflanzen und Fischbewegungen den kleinen Teich beleben.**
+
+Der Ersteller vergleicht ChatGPT-6.2 Astra und Claude Fable 5.2. Der Beitrag nennt 28 Minuten und $8.71 für Astra sowie 16 Minuten und $12.44 für Fable.
+
+[![Zwei animierte Koi-Teiche mit unterschiedlichen Laufkosten](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-poster-15373fbc4243.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-e2a396f1cd1f.mp4)
+
+Type: Evaluation | Date: 2026-11-22
+
+---
+
+<a id="case-137"></a>
+### Fall 137: [Drei Modelle animieren die Space-Train-Aufgabe](https://x.com/EnvolDev/status/2124600807123288538) (von [@EnvolDev](https://x.com/EnvolDev))
+
+**Vergleiche Zuggestaltung, Landschaft und Kamerabewegung in drei Läufen derselben Aufgabe.**
+
+Der Ersteller nutzte nach eigener Aussage denselben Space-Train-Prompt mit GPT-6.2 Astra, Fable 5.2 und Opus 5.5. Gemeldet werden jeweils 37m 19s und $6.74, 1h 50m 58s und $72.12 sowie 1h 52m 56s und $23.46.
+
+[![Drei Modelle animieren die Space-Train-Aufgabe](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-poster-8c34e61385c9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-2513333f389a.mp4)
+
+Type: Evaluation | Date: 2026-11-22
+
+---
+
+<a id="case-138"></a>
+### Fall 138: [Ein gemusterter Fischschwarm als Gemälde](https://x.com/DeryaTR_/status/2124573385485152312) (von [@DeryaTR_](https://x.com/DeryaTR_))
+
+**Untersuche, wie wiederholte Formen und Farbwechsel dem Fischschwarm Bewegung verleihen.**
+
+Der Ersteller veröffentlicht eine fertige Illustration und nennt dafür “6.2 Astra Image 2.6”; die Produktionsrollen bleiben unbestimmt.
+
+[![Ein gemusterter Fischschwarm als Gemälde](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)
+
+Type: Demo | Date: 2026-11-22
+
+---
+
+<a id="case-139"></a>
+### Fall 139: [Zwei Eiffelturm-Überflüge mit Extra High](https://x.com/EnvolDev/status/2124540409242071503) (von [@EnvolDev](https://x.com/EnvolDev))
+
+**Vergleiche das Verhältnis zwischen Turmstrukturdetails und umgebender Stadt bei beiden Überflügen.**
+
+Der Ersteller nutzte denselben Eiffelturm-Prompt für GPT-6.2 Astra und Fable 5.2 mit Extra High Effort. Genannt werden $7.73 und 38m 59s für Astra sowie $59.97 und 1h 25m 43s für Fable.
+
+[![Zwei Eiffelturm-Überflüge mit Extra High](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-poster-0f5ba8179812.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-fbf9b6cf8ee9.mp4)
+
+Type: Evaluation | Date: 2026-11-22
+
+---
+
+<a id="case-140"></a>
+### Fall 140: [Zwei Pixelart-Padelplätze auf schwebenden Inseln](https://x.com/vib3coded/status/2124529713125187838) (von [@vib3coded](https://x.com/vib3coded))
+
+**Vergleiche Farbpaletten und Aufbau der beiden kleinen schwebenden Inselszenen.**
+
+Der Ersteller vergleicht Claude Sonnet 5.5 und GPT-6.2 Astra. Die Quelle nennt 27 Minuten und $17.34 für Sonnet sowie 56 Minuten und $14.68 für Astra.
+
+[![Zwei Pixelart-Padelplätze auf schwebenden Inseln](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-poster-b828361165ef.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-f3d6ad1d026f.mp4)
+
+Type: Evaluation | Date: 2026-11-22
+
+---
+
+<a id="case-141"></a>
+### Fall 141: [Neon gewinnt eine Schachpartie mit High-Aufwand](https://x.com/kamkmgamer/status/2124507083165073805) (von [@kamkmgamer](https://x.com/kamkmgamer))
+
+**Spiele das aufgezeichnete Brett nach, um die entscheidenden Züge dieser Partie zu prüfen.**
+
+Die Aufnahme beschriftet GPT-6.2 Astra mit Weiß und Gemini 4 Neon mit Schwarz, beide mit High-Aufwand. Der Ersteller berichtet von einem Neon-Sieg in dieser Partie.
+
+[![Neon gewinnt eine Schachpartie mit High-Aufwand](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-poster-d68988a67a00.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-31a255573965.mp4)
+
+Type: Evaluation | Date: 2026-11-22
+
+---
 
 <a id="case-127"></a>
 ### Fall 127: [Vier Modelle animieren den Alpine-Gold-Flug](https://x.com/EnvolDev/status/2124238419140444661) (von [@EnvolDev](https://x.com/EnvolDev))
@@ -2099,6 +2183,6 @@ Type: Demo | Date: 2026-11-09
 <a id="acknowledge"></a>
 ## 🙏 Danksagung
 
-[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
+[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
 
 Danke an die Urheber und alle, die diese Demonstrationen geteilt haben. Medien Dritter behalten ihre ursprünglichen Rechte. Für eine Korrektur der Urheberangabe oder eine Bitte um Entfernung öffne ein Issue mit dem entsprechenden Quellenlink.

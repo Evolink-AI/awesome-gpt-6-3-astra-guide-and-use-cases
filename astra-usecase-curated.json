@@ -1,6 +1,131 @@
 {
   "cases": [
     {
+      "number": 136,
+      "anchor": "case-136",
+      "title": "Two animated koi ponds with different run costs",
+      "category": "3D & animation",
+      "takeaway": "Compare how the two scenes use water texture, plants and fish movement to make a small pond feel alive.",
+      "notes": "The creator compares ChatGPT-6.2 Astra and Claude Fable 5.2. The post reports 28 minutes and $8.71 for Astra, and 16 minutes and $12.44 for Fable.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "source_url": "https://x.com/vib3coded/status/2124612292490752267",
+      "author": "vib3coded",
+      "author_url": "https://x.com/vib3coded",
+      "what_it_shows": "Two labeled ponds with fish and moving water",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-e2a396f1cd1f.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-poster-15373fbc4243.jpg"
+        }
+      ]
+    },
+    {
+      "number": 137,
+      "anchor": "case-137",
+      "title": "Three models animate the Space Train brief",
+      "category": "3D & animation",
+      "takeaway": "Compare train design, the surrounding landscape and camera movement across three runs of the same brief.",
+      "notes": "The creator reports using the same Space Train prompt with GPT-6.2 Astra, Fable 5.2 and Opus 5.5. The reported runs were 37m 19s and $6.74, 1h 50m 58s and $72.12, and 1h 52m 56s and $23.46 respectively.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "source_url": "https://x.com/EnvolDev/status/2124600807123288538",
+      "author": "EnvolDev",
+      "author_url": "https://x.com/EnvolDev",
+      "what_it_shows": "Three labeled versions of a futuristic train",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-2513333f389a.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-poster-8c34e61385c9.jpg"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "anchor": "case-138",
+      "title": "A patterned painting of a school of fish",
+      "category": "Illustration",
+      "takeaway": "Study how repeated forms and color variation give the school of fish a sense of movement.",
+      "notes": "The creator posts one finished illustration and credits it as “6.2 Astra Image 2.6,” with the production roles unspecified.",
+      "type": "Demo",
+      "date": "2026-11-22",
+      "source_url": "https://x.com/DeryaTR_/status/2124573385485152312",
+      "author": "DeryaTR_",
+      "author_url": "https://x.com/DeryaTR_",
+      "what_it_shows": "A still illustration with overlapping fish and swirling water",
+      "media": [
+        {
+          "kind": "image",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg"
+        }
+      ]
+    },
+    {
+      "number": 139,
+      "anchor": "case-139",
+      "title": "Two Eiffel Tower flyovers at Extra High effort",
+      "category": "3D & animation",
+      "takeaway": "Compare how each flyover balances the tower’s structural detail with the surrounding city.",
+      "notes": "The creator used the same Eiffel Tower prompt for GPT-6.2 Astra and Fable 5.2 at Extra High Effort. The reported runs were $7.73 and 38m 59s for Astra, and $59.97 and 1h 25m 43s for Fable.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "source_url": "https://x.com/EnvolDev/status/2124540409242071503",
+      "author": "EnvolDev",
+      "author_url": "https://x.com/EnvolDev",
+      "what_it_shows": "Two labeled aerial views of the same landmark",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-fbf9b6cf8ee9.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-poster-0f5ba8179812.jpg"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "anchor": "case-140",
+      "title": "Two pixel-art padel courts on floating islands",
+      "category": "3D & animation",
+      "takeaway": "Compare the palettes and layouts of the two small floating-island scenes.",
+      "notes": "The creator compares Claude Sonnet 5.5 and GPT-6.2 Astra. The source reports 27 minutes and $17.34 for Sonnet, and 56 minutes and $14.68 for Astra.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "source_url": "https://x.com/vib3coded/status/2124529713125187838",
+      "author": "vib3coded",
+      "author_url": "https://x.com/vib3coded",
+      "what_it_shows": "Two labeled treatments of a floating padel court",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-f3d6ad1d026f.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-poster-b828361165ef.jpg"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "anchor": "case-141",
+      "title": "High-effort chess match ends in a Neon win",
+      "category": "Games & scenes",
+      "takeaway": "Replay the recorded board to inspect the moves that shaped the result in one match.",
+      "notes": "The recording labels GPT-6.2 Astra as White and Gemini 4 Neon as Black, both at High effort. The creator reports a win for Neon in this game.",
+      "type": "Evaluation",
+      "date": "2026-11-22",
+      "source_url": "https://x.com/kamkmgamer/status/2124507083165073805",
+      "author": "kamkmgamer",
+      "author_url": "https://x.com/kamkmgamer",
+      "what_it_shows": "A recorded match with Astra as White",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-31a255573965.mp4",
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-poster-d68988a67a00.jpg"
+        }
+      ]
+    },
+    {
       "number": 127,
       "anchor": "case-127",
       "title": "Four models animate the Alpine Gold flight",

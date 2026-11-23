@@ -2,6 +2,12 @@
 
 | Case | Title | Source |
 |---|---|---|
+| 136 | [Two animated koi ponds with different run costs](README.md#case-136) | [@vib3coded](https://x.com/vib3coded/status/2124612292490752267) |
+| 137 | [Three models animate the Space Train brief](README.md#case-137) | [@EnvolDev](https://x.com/EnvolDev/status/2124600807123288538) |
+| 138 | [A patterned painting of a school of fish](README.md#case-138) | [@DeryaTR_](https://x.com/DeryaTR_/status/2124573385485152312) |
+| 139 | [Two Eiffel Tower flyovers at Extra High effort](README.md#case-139) | [@EnvolDev](https://x.com/EnvolDev/status/2124540409242071503) |
+| 140 | [Two pixel-art padel courts on floating islands](README.md#case-140) | [@vib3coded](https://x.com/vib3coded/status/2124529713125187838) |
+| 141 | [High-effort chess match ends in a Neon win](README.md#case-141) | [@kamkmgamer](https://x.com/kamkmgamer/status/2124507083165073805) |
 | 127 | [Four models animate the Alpine Gold flight](README.md#case-127) | [@EnvolDev](https://x.com/EnvolDev/status/2124238419140444661) |
 | 128 | [Four Eiffel Tower scenes built in Three.js](README.md#case-128) | [@Bhavani_00007](https://x.com/Bhavani_00007/status/2124203254011854973) |
 | 129 | [Polishing and animating Blender village assets](README.md#case-129) | [@TokenGremlin](https://x.com/TokenGremlin/status/2124186601118990667) |

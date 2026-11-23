@@ -1,5 +1,9 @@
 # Case updates
 
+## 2026-11-23
+
+Added 6 source-linked cases with 6 visual previews. The collection now has 141 cases and 214 visual previews in all eleven README editions.
+
 ## 2026-11-22
 
 Added 9 source-linked cases with 13 visual previews. The collection now has 135 cases and 208 visual previews in all eleven README editions. Added the released browser build to Case 114.
