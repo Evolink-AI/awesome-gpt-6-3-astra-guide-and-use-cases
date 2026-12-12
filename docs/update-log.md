@@ -1,5 +1,11 @@
 # Case updates
 
+## 2026-12-12
+
+Added 238 GPT-6.3 Astra examples with 283 media items. All 379 cases now have detail pages in eleven languages. Video cards open the page with the full recording. Cases 1–141 keep their GPT-6.2 Astra numbers.
+
+Case 45 uses a timing-corrected copy preserving all 422 frames. Case 50 links to the archived entry because its X post is unavailable. Cases 12 and 13 credit Nelia through the original thread.
+
 ## 2026-11-23
 
 Added 6 source-linked cases with 6 visual previews. The collection now has 141 cases and 214 visual previews in all eleven README editions.

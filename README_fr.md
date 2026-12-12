@@ -1,11 +1,11 @@
 <div align="center">
 
-<h1>GPT-6.2 Astra · Démonstrations et cas d’usage</h1>
+<h1>GPT-6.3 Astra · Démonstrations et cas d’usage</h1>
 
-<a href="https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=banner&utm_campaign=gpt-6-2-astra-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/banner-d7e110b5529b.png" alt="GPT-6.2 Astra — Démonstrations et cas d’usage" width="760"></a>
+<a href="https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=banner&utm_campaign=gpt-6-3-astra-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/banner-245003fb5448945961.png" alt="GPT-6.3 Astra — Démonstrations et cas d’usage" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-[![Explorer EvoLink](https://img.shields.io/badge/Explore-EvoLink-111111)](https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=badge&utm_campaign=gpt-6-2-astra-usecases&utm_content=model_try)
+[![Explorer EvoLink](https://img.shields.io/badge/Explore-EvoLink-111111)](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=landing_overview)
 
 [![English](https://img.shields.io/badge/English-2563eb)](README.md)
 [![Español](https://img.shields.io/badge/Espa%C3%B1ol-2563eb)](README_es.md)
@@ -23,14 +23,12 @@
 
 ## 🍌 Introduction
 
-Une collection de démonstrations et de cas d’usage de GPT-6.2 Astra issus de la communauté des créateurs.
-
-**Explorez des résultats réels en scènes 3D, animation, conception visuelle et jeux.** Chaque cas renvoie à son créateur d’origine et associe une piste pratique à la démonstration publiée.
+Découvrez GPT-6.3 Astra à travers des jeux, des courts métrages et des essais techniques. Les exemples de GPT-6.2 Astra suivent plus bas.
 
 <a id="overview"></a>
 ## 📊 Vue d’ensemble
 
-141 cas · 214 visuels de démonstration · 4 familles de tâches. Toutes les démonstrations de la collection examinée qui répondent aux critères sont incluses ; les republications d’un même travail sont regroupées. Les prompts complets sont facultatifs.
+- **379 cas · 497 visuels de démonstration · 11 familles de tâches**
 
 > [!NOTE]
 > Les noms des modèles, les durées et les observations comparatives reprennent les indications des créateurs cités dans les liens.
@@ -38,2142 +36,755 @@ Une collection de démonstrations et de cas d’usage de GPT-6.2 Astra issus de 
 <a id="quick-start"></a>
 ## ⚡ Démarrage rapide
 
-1. Choisissez une tâche dans le sommaire.
-2. Cliquez sur un aperçu pour regarder la démonstration, puis ouvrez le titre du cas pour retrouver son contexte d’origine.
-3. Suivez les consignes publiques lorsqu’elles sont disponibles, ou adaptez l’idée à une tâche personnelle.
-
-[Explorer EvoLink](https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=quickstart&utm_campaign=gpt-6-2-astra-usecases&utm_content=browser_try)
+1. Choisissez une catégorie dans le [menu](#menu).
+2. Ouvrez l’aperçu pour les notes et les médias complets. Le titre mène à la publication d’origine.
 
 <a id="menu"></a>
 ## 📑 Sommaire
 
-| Cas | Catégorie | Ce qui est montré | Type |
-|---|---|---|---|
-| [136. Deux bassins de carpes koï animés aux coûts différents](#case-136) | 3D et animation | Deux bassins étiquetés avec poissons et eau en mouvement | Évaluation |
-| [137. Trois modèles animent la consigne Space Train](#case-137) | 3D et animation | Trois versions étiquetées d’un train futuriste | Évaluation |
-| [138. Une peinture de banc de poissons aux motifs répétés](#case-138) | Illustration | Illustration fixe avec poissons superposés et eau tourbillonnante | Démonstration |
-| [139. Deux survols de la tour Eiffel en Extra High](#case-139) | 3D et animation | Deux vues aériennes étiquetées du même monument | Évaluation |
-| [140. Deux terrains de padel sur des îles flottantes pixelisées](#case-140) | 3D et animation | Deux versions étiquetées d’un terrain de padel flottant | Évaluation |
-| [141. Neon gagne une partie d’échecs en High](#case-141) | Jeux et scènes | Partie enregistrée avec Astra jouant les blancs | Évaluation |
-| [127. Quatre modèles animent le vol Alpine Gold](#case-127) | 3D et animation | Quatre vols étiquetés dans une scène de lac montagnard | Évaluation |
-| [128. Quatre tours Eiffel construites en Three.js](#case-128) | 3D et animation | Quatre rendus étiquetés du même monument | Évaluation |
-| [129. Affiner et animer des ressources de village Blender](#case-129) | 3D et animation | Planche de ressources Blender et village animé | Démonstration |
-| [130. Deux côtes volcaniques issues de la même consigne](#case-130) | 3D et animation | Deux paysages volcaniques étiquetés avec lave en mouvement | Évaluation |
-| [131. Visualiser le ballottement d’une citerne au freinage](#case-131) | 3D et animation | Simulation de citerne liquide avec télémétrie d’accélération | Démonstration |
-| [132. Petits explorateurs dans un court Blender avec Python](#case-132) | 3D et animation | Personnages stylisés réunis dans une forêt | Démonstration |
-| [133. Explorer un cargo dans une tempête en mer](#case-133) | Jeux et scènes | Jeu naval à la troisième personne avec mer et lumière réglables | Démonstration |
-| [134. Une démo d’habillage animé sur le thème Spotify](#case-134) | Interfaces web et mouvement | Cartes d’albums animées et carton de découverte musicale | Démonstration |
-| [135. Un feu de forêt sur une crête rendu par code](#case-135) | 3D et animation | Scène nocturne avec fumée et relief éclairé | Démonstration |
-| [75. Un village au clair de lune dans l’eau calme](#case-75) | 3D et animation | Un village au-dessus de l’eau sous une grande lune | Démonstration |
-| [76. Quatre amerrissages à Bora Bora](#case-76) | 3D et animation | Quatre résultats pour une même consigne d’hydravion | Évaluation |
-| [77. Deux bras robotiques vident une boîte](#case-77) | 3D et animation | Deux exécutions de robots physiques étiquetées | Évaluation |
-| [78. Un jeu à travers plusieurs décors de cinéma](#case-78) | Jeux et scènes | Jeu de personnages dans plusieurs univers de cinéma | Démonstration |
-| [79. Une introduction animée pour une conférence Nerdearla](#case-79) | Interfaces web et mouvement | Ouverture de conférence avec le titre Codexmaxxing | Démonstration |
-| [80. Un diorama flottant de New York par couches](#case-80) | 3D et animation | Rues en sprites empilés et coupe du sous-sol | Démonstration |
-| [81. Un hydravion pilotable dans les montagnes d’Alaska](#case-81) | Jeux et scènes | Simulateur d’hydravion dans un décor de lac | Démonstration |
-| [82. Deux châteaux hivernaux issus d’un même prompt](#case-82) | 3D et animation | Deux châteaux étiquetés avec tours et intérieurs | Évaluation |
-| [83. Calibrer une chute de Jenga dans MuJoCo](#case-83) | 3D et animation | Vidéo de studio auprès de deux tours simulées | Évaluation |
-| [84. Le mont Fuji et quatre montagnes en code](#case-84) | Illustration | Cinq compositions de montagnes et traitements lumineux | Démonstration |
-| [85. D’une référence océanique à une scène Three.js](#case-85) | 3D et animation | Océan animé et référence associée | Démonstration |
-| [86. Coins de rue dessinés et explorables avec Pocket City](#case-86) | Jeux et scènes | Ville miniature en rotation et détails du lieu | Démonstration |
-| [87. Trois modèles créent une scène de rallye](#case-87) | Jeux et scènes | Trois scènes de conduite étiquetées et leurs routes | Évaluation |
-| [88. Tachyon Sprint dans Chrome avec WebGPU](#case-88) | Jeux et scènes | Jeu de course WebGPU et version publique | Démonstration |
-| [89. Une bataille spatiale au départ d’un hangar](#case-89) | Jeux et scènes | Vaisseau, hangar et interface de combat | Démonstration |
-| [90. Une peinture devient un niveau Godot jouable](#case-90) | Jeux et scènes | Tutoriel d’environnement 2.5D avec prompts | Tutoriel |
-| [91. Deux jeux de blocs au raisonnement maximal](#case-91) | Jeux et scènes | Deux jeux de blocs étiquetés issus d’un prompt | Évaluation |
-| [92. Un observatoire enneigé dans Blender et Three.js](#case-92) | 3D et animation | Observatoire et routes de montagne vus du dessus | Démonstration |
-| [93. Une partie entre Astra et Gemini Neon](#case-93) | Jeux et scènes | Partie enregistrée entre Astra et Neon | Évaluation |
-| [94. Trois ruelles pluvieuses de Kyoto dans Blender](#case-94) | 3D et animation | Trois rendus nocturnes de ruelles étiquetés | Évaluation |
-| [95. Quatre vaisseaux sur la même orbite terrestre](#case-95) | 3D et animation | Quatre scènes étiquetées de cockpit et d’orbite | Évaluation |
-| [96. Une vue d’araignée manque la perspective demandée](#case-96) | Interfaces web et mouvement | Scène d’araignée au ras du sol et décalage signalé | Limite |
-| [97. Un niveau personnalisé dans Sonic Unleashed](#case-97) | Jeux et scènes | Niveau personnalisé et test de l’auteur | Évaluation |
-| [98. Deux transformations de loup en léopard](#case-98) | Interfaces web et mouvement | Deux transformations animales étiquetées | Évaluation |
-| [99. Deux personnages 3D à partir des mêmes références](#case-99) | 3D et animation | Deux modèles de personnages en pied | Évaluation |
-| [100. Une référence de robot devient modèle de navigateur](#case-100) | 3D et animation | Robot texturé et sa planche de design | Démonstration |
-| [101. Astra conseille l’animation d’un jeu](#case-101) | Jeux et scènes | Test d’animation en première personne dans un jeu | Démonstration |
-| [102. Trois illustrations d’un compartiment ferroviaire](#case-102) | Illustration | Trois versions d’un même intérieur de train ensoleillé | Évaluation |
-| [103. Deux missions d’avion réalisées en un essai](#case-103) | Jeux et scènes | Deux scènes de mission d’avion étiquetées | Évaluation |
-| [104. Deux courses de rue avec les mêmes ressources Meshy](#case-104) | Jeux et scènes | Deux courses Three.js avec 19 ressources communes | Évaluation |
-| [105. Un assemblage de PC éclaté dans Blender](#case-105) | 3D et animation | Ordinateur et puce se démontent et se réassemblent | Démonstration |
-| [106. Un collage de papier animé inspiré du dadaïsme](#case-106) | Interfaces web et mouvement | Graphismes découpés et éléments musicaux animés | Démonstration |
-| [107. Une photo de cascade devient scène Vision Pro](#case-107) | 3D et animation | Porte de réalité mixte vers une image de cascade | Démonstration |
-| [108. Des nénuphars réinterprétés en études façon Monet](#case-108) | Illustration | Douze variantes peintes d’un même sujet de nénuphars | Démonstration |
-| [109. Sept illustrations en code sous une arche commune](#case-109) | Illustration | Sept palettes et scènes encadrées par une arche | Démonstration |
-| [110. Deux promenades à l’aube dans Kyoto en Three.js](#case-110) | 3D et animation | Deux chemins de Kyoto rendus après la pluie | Évaluation |
-| [111. Recréer un modèle de course de drones dans OpenMotion](#case-111) | Interfaces web et mouvement | Modèle source et séquence animée recréée | Démonstration |
-| [112. Une vignette de fleur de prunier conçue avec Astra](#case-112) | Interfaces web et mouvement | Image fixe et vignette de personnage de 15 secondes | Démonstration |
-| [113. Un chaton explore une pièce rendue en code](#case-113) | 3D et animation | Pièce rendue et courte aventure d’un chaton | Démonstration |
-| [114. Un prototype de conduite affiné entre modèles](#case-114) | Jeux et scènes | Prototype de conduite avec retouche graphique d’un second modèle | Démonstration |
-| [115. Des personnages animés ajoutés à une vidéo réelle](#case-115) | Interfaces web et mouvement | Vidéo de bureau avec personnages miniatures animés | Démonstration |
-| [116. Scènes Three.js comparées à une vidéo Seedance](#case-116) | 3D et animation | Parcours de caméra Three.js face à des images générées | Évaluation |
-| [117. Astra rend un dragon Blender sur GPU loué](#case-117) | 3D et animation | Cinématique de dragon et processus de rendu GPU | Démonstration |
-| [118. Un grand papillon de nuit animé en gros plan](#case-118) | 3D et animation | Étude du mouvement d’un papillon de nuit en gros plan | Démonstration |
-| [119. Une animation de lancement fictif en Three.js](#case-119) | 3D et animation | Base miniature et lancement animé | Démonstration |
-| [120. Un personnage suit un chat du regard](#case-120) | 3D et animation | Mouvements du regard et de la tête dans une scène | Démonstration |
-| [121. Un jeu d’avion de lutte contre les feux](#case-121) | Jeux et scènes | Un avion et des fronts de feu près d’un réservoir | Démonstration |
-| [122. Deux modèles animent une série de paysages](#case-122) | 3D et animation | Séquences de paysages étiquetées de deux modèles | Évaluation |
-| [123. Quatre modèles animent des chevaux en pleine nature](#case-123) | 3D et animation | Quatre animations de chevaux étiquetées | Évaluation |
-| [124. Physique capillaire pour un personnage 3D](#case-124) | 3D et animation | Contrôles capillaires avec aperçus de marche et d’attente au combat | Démonstration |
-| [125. Trois îles flottantes créées en un essai](#case-125) | 3D et animation | Trois versions d’une île flottante de jour et de nuit | Évaluation |
-| [126. Un benchmark d’habitat martien en un essai](#case-126) | Jeux et scènes | Habitat martien dans une comparaison à prompt commun | Évaluation |
-| [60. Tableau de bord chronologique Frontier Observatory](#case-60) | Interfaces web et mouvement | Graphique de production des laboratoires, filtres et archives | Démonstration |
-| [61. Dessiner des cerisiers en fleurs côte à côte](#case-61) | Interfaces web et mouvement | Comparaison d’art collaboratif en JavaScript | Évaluation |
-| [62. Un jeu d’hélicoptère alpin dans un HTML](#case-62) | Jeux et scènes | Vol alpin avec trois vues de caméra | Démonstration |
-| [63. Quatre modèles animent des engrenages imbriqués](#case-63) | 3D et animation | Quatre mécanismes d’engrenages étiquetés | Évaluation |
-| [64. Quatre pages pour une pizzeria new-yorkaise](#case-64) | Interfaces web et mouvement | Quatre versions d’une pizzeria fictive | Évaluation |
-| [65. Deux études d’ossature architecturale](#case-65) | 3D et animation | Rendus d’ossature par Astra et Fable | Évaluation |
-| [66. Le Firefall de Yosemite rendu par du code](#case-66) | Interfaces web et mouvement | Une cascade change de couleur contre une falaise | Démonstration |
-| [67. Une chanson séquencée dans un éditeur piano roll](#case-67) | Interfaces web et mouvement | Une chanson attribuée au modèle et son arrangement | Démonstration |
-| [68. Ondes de distorsion dans un tableau de bord domotique](#case-68) | Interfaces web et mouvement | Un tableau de bord avec un effet guidé par référence | Démonstration |
-| [69. Thème de ville Game Boy et vidéo de partition](#case-69) | Interfaces web et mouvement | Vidéo en pixel art à côté d’une partition | Démonstration |
-| [70. Un visualiseur de conformères moléculaires pour macOS](#case-70) | 3D et animation | Conformères moléculaires interactifs et commandes de l’application | Démonstration |
-| [71. Une animation d’attente avec clignement dans Godot](#case-71) | 3D et animation | Un personnage attend et cligne des yeux dans le moteur | Démonstration |
-| [72. Voiliers interactifs en Three.js](#case-72) | 3D et animation | Deux voiliers Three.js étiquetés | Évaluation |
-| [73. Une partie d’échecs entre Astra et Fable](#case-73) | Jeux et scènes | Une partie enregistrée avec deux étiquettes de modèle | Évaluation |
-| [74. Un château voxel avec cycle jour-nuit](#case-74) | Jeux et scènes | Un monde voxel avec château et mode de vol | Démonstration |
-| [37. Un T-Rex assemblé à partir d’une ressource téléchargée](#case-37) | 3D et animation | T-Rex terminé et indication de provenance de la ressource | Limite |
-| [38. Poses de basketteurs avec un seul appel](#case-38) | 3D et animation | Basket avec squelettes superposés aux joueurs | Démonstration |
-| [39. Un donjon Babylon.js enrichi par une demande supplémentaire](#case-39) | Jeux et scènes | Donjon, forge et rencontre avec un golem | Démonstration |
-| [40. Code de manipulation robotique dans les essais LIBERO](#case-40) | 3D et animation | Séquences étiquetées de manipulation robotique simulée | Évaluation |
-| [41. Modèles de voitures avec des budgets d’itération différents](#case-41) | 3D et animation | Deux modèles étiquetés de voitures de sport blanches | Évaluation |
-| [42. Une licorne TikZ entre générations de modèles](#case-42) | Illustration | Deux licornes pour une même consigne TikZ | Évaluation |
-| [43. Un film de cowboy jouet réalisé dans Blender](#case-43) | 3D et animation | Deux versions étiquetées d’un court film de cowboy jouet | Évaluation |
-| [44. Jeux de vol en pixel art avec consigne commune](#case-44) | Jeux et scènes | Vidéos étiquetées de jeux de vol et coûts annoncés | Évaluation |
-| [45. Un jukebox CD de navigateur au chargement animé](#case-45) | Interfaces web et mouvement | Bras CD animé, deux platines et choix des morceaux | Démonstration |
-| [46. Un clip décliné en trois publicités produit](#case-46) | Interfaces web et mouvement | Processus de clip à publicités avec plusieurs outils | Tutoriel |
-| [47. Séparer deux pièces en forme de pince entrelacées](#case-47) | 3D et animation | Deux séquences étiquetées de manipulation de pièces | Évaluation |
-| [48. Vêtements futuristes et deux déclinaisons publicitaires](#case-48) | Interfaces web et mouvement | Quatre images de concept/contexte et deux clips promotionnels | Démonstration |
-| [49. Vingt scènes voxel aux étiquettes de modèle mixtes](#case-49) | 3D et animation | Dix-sept scènes étiquetées Astra, deux Sol et une sans étiquette | Démonstration |
-| [50. Explorer Atlantis dans un jeu de sous-marin](#case-50) | Jeux et scènes | Deux scènes étiquetées d’exploration sous-marine | Évaluation |
-| [51. Un navire pirate sur des vagues animées](#case-51) | Interfaces web et mouvement | Voilier, coucher de soleil et mer en mouvement | Démonstration |
-| [52. Exemples Wojak 3D près d’un tableau de benchmark](#case-52) | Illustration | Classement illustré avec exemples de personnages | Évaluation |
-| [53. Yonkers devient un mecha au-dessus de New York](#case-53) | 3D et animation | Deux traitements étiquetés d’une animation mecha et carte | Évaluation |
-| [54. Recréation Pac-Man en une page dans PacBench](#case-54) | Jeux et scènes | Labyrinthe Pac-Man, commandes et journal d’exécution publié | Évaluation |
-| [55. AX Ball avec éditeur de niveaux](#case-55) | Jeux et scènes | Casse-briques, éditeur de niveaux et interface | Démonstration |
-| [56. Pélicans SVG avec cinq efforts de raisonnement](#case-56) | Illustration | Cinq pélicans SVG de low à max | Évaluation |
-| [57. Comparaison SVG de hamsters au tennis de table](#case-57) | Illustration | Deux SVG étiquetés de hamsters au tennis de table | Évaluation |
-| [58. Scènes de ramen interactives avec cinq réglages d’effort](#case-58) | Interfaces web et mouvement | Cinq réalisations de scènes interactives de ramen | Évaluation |
-| [59. Meridian Sound Racing dans le navigateur](#case-59) | Jeux et scènes | Course futuriste officielle et sélection des véhicules | Démonstration |
-| [1. Scènes d’hélicoptère en 3D](#case-1) | 3D et animation | Deux environnements d’hélicoptère en Three.js | Évaluation |
-| [2. Une manette PS5 réaliste en SVG](#case-2) | Illustration | Illustration de manette avec ombrage | Démonstration |
-| [3. Un robot s’éveille dans une forêt dessinée à la main](#case-3) | Interfaces web et mouvement | Scène de robot en forêt et envol | Évaluation |
-| [4. Un pélican à vélo parcourt une boucle verticale](#case-4) | 3D et animation | Mouvement d’un vélo sur une boucle verticale | Démonstration |
-| [5. Un RPG 3D en monde semi-ouvert](#case-5) | Jeux et scènes | Monde à la troisième personne et interface de jeu | Démonstration |
-| [6. Coastal Cruise : un pélican cycliste en 3D](#case-6) | 3D et animation | Scène 3D avec commandes de lecture | Démonstration |
-| [7. The Pelican Cyclist : une balade côtière illustrée](#case-7) | 3D et animation | Étude de mouvement côtière dessinée à la main | Démonstration |
-| [8. Une ville fantastique japonaise en pixel art](#case-8) | Jeux et scènes | Deux villes au bord de l’eau en pixel art | Évaluation |
-| [9. Une présentation animée du modèle](#case-9) | Interfaces web et mouvement | Graphismes abstraits et typographie | Démonstration |
-| [10. Quatre modèles créent un RPG en monde ouvert](#case-10) | Jeux et scènes | Quatre variantes de scènes RPG avec leurs libellés | Évaluation |
-| [11. Comparaison de quatre manettes PS5](#case-11) | Illustration | Quatre rendus identifiés issus des mêmes consignes | Évaluation |
-| [12. Comparaison de SVG de Hitori Gotoh sur une guitare](#case-12) | Illustration | Cinq rendus avec et sans référence | Évaluation |
-| [13. The Snow Post, une gare interactive](#case-13) | Interfaces web et mouvement | Gare enneigée avec une lettre et des commandes de caméra | Démonstration |
-| [14. Une créature vole au-dessus des nuages](#case-14) | Jeux et scènes | Deux scènes de vol identifiées dans Arena | Évaluation |
-| [15. Un pélican sur la côte en animation et en image fixe](#case-15) | 3D et animation | Une scène côtière animée et une image fixe | Évaluation |
-| [16. Un paysage de Minecraft en SVG](#case-16) | Illustration | Paysage au style pixellisé et barre d’inventaire | Démonstration |
-| [17. Animation de paysages et d’architecture chinoise](#case-17) | Interfaces web et mouvement | Paysage à l’encre, pavillon de jardin et intérieur architectural | Démonstration |
-| [18. The Kite That Pulled the Sky, une animation web](#case-18) | Interfaces web et mouvement | Cerf-volant rouge, nuages d’orage qui s’écartent et lever du soleil | Démonstration |
-| [19. Démonstration d’un environnement de jeu de Root](#case-19) | Jeux et scènes | Enregistrement de l’environnement et de l’interface du jeu | Démonstration |
-| [20. Ruby Kart, un jeu de course pour navigateur](#case-20) | Jeux et scènes | Course de kart en HTML avec circuits et menus | Démonstration |
-| [21. Un combat de Pokémon en SVG](#case-21) | Illustration | Trois créatures dans une composition de combat dramatique | Démonstration |
-| [22. Deux animations de robot dans une forêt moussue](#case-22) | Interfaces web et mouvement | Une nouvelle vidéo de robot au-dessus d’un extrait réutilisé pour la comparaison | Évaluation |
-| [23. Hatch Panic!, prototype de jeu de survie](#case-23) | Jeux et scènes | Menu de survie et séquence de jeu | Démonstration |
-| [24. Comparaison de pélicans sur la côte en SVG](#case-24) | 3D et animation | Compositions et géométrie des vélos à partir des mêmes consignes | Évaluation |
-| [25. Comparaison de paons mécaniques en verre](#case-25) | Illustration | Deux représentations de paons à l’aspect de verre | Évaluation |
-| [26. Une ville de dragons au-dessus des nuages](#case-26) | Illustration | Deux scènes avec un dragon et des bâtiments dans les nuages | Évaluation |
-| [27. Un perroquet conduit une trottinette électrique](#case-27) | Interfaces web et mouvement | Illustration côtière au sein d’une page web | Démonstration |
-| [28. Comparaison de vues éclatées d’un mouvement de montre](#case-28) | Illustration | Deux schémas où les pièces de montre sont séparées | Évaluation |
-| [29. Grille illustrée du zodiaque chinois](#case-29) | Illustration | Deux dispositions des douze animaux du zodiaque | Évaluation |
-| [30. Comparaison de vitrines de papillons](#case-30) | Illustration | Deux grilles encadrées de spécimens de papillons | Évaluation |
-| [31. Le Roi des singes pilote un avion dans deux animations](#case-31) | Interfaces web et mouvement | Deux interprétations d’un avion rouge et de son pilote | Évaluation |
-| [32. Un court thriller spatial](#case-32) | Interfaces web et mouvement | Cockpit stylisé et séquences de suspense spatial | Démonstration |
-| [33. Deux illustrations réalistes de pélicans à vélo](#case-33) | Illustration | Deux rendus de pélicans issus des mêmes consignes, sans indication du modèle | Évaluation |
-| [34. Étude de l’éclairage de la gare de Sakuragaoka](#case-34) | Interfaces web et mouvement | Une scène de gare sous plusieurs éclairages | Démonstration |
-| [35. Comparaison d’interfaces planétaires inspirées de Stellaris](#case-35) | Jeux et scènes | Deux enregistrements d’interfaces avec des planètes à anneaux | Évaluation |
-| [36. Une baleine bondit au lever du soleil](#case-36) | Interfaces web et mouvement | Animation verticale du bateau au bond de la baleine | Démonstration |
-
-[Vue d’ensemble](#overview) · [Démarrage rapide](#quick-start) · [Dépôts associés](#related-repositories) · [Remerciements](#acknowledge)
-
-## 🎬 Démonstrations de la communauté
-
-<a id="case-136"></a>
-### Cas 136: [Deux bassins de carpes koï animés aux coûts différents](https://x.com/vib3coded/status/2124612292490752267) (par [@vib3coded](https://x.com/vib3coded))
-
-**Comparez eau, plantes et mouvements des poissons pour voir comment les scènes animent un petit bassin.**
-
-Le créateur compare ChatGPT-6.2 Astra et Claude Fable 5.2. La publication annonce 28 minutes et $8.71 pour Astra, puis 16 minutes et $12.44 pour Fable.
-
-[![Deux bassins de carpes koï animés aux coûts différents](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-poster-15373fbc4243.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-e2a396f1cd1f.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-137"></a>
-### Cas 137: [Trois modèles animent la consigne Space Train](https://x.com/EnvolDev/status/2124600807123288538) (par [@EnvolDev](https://x.com/EnvolDev))
-
-**Comparez train, paysage et mouvements de caméra dans trois exécutions d’une même consigne.**
-
-Le créateur indique utiliser le même prompt Space Train avec GPT-6.2 Astra, Fable 5.2 et Opus 5.5. Les exécutions annoncées sont respectivement de 37m 19s et $6.74, 1h 50m 58s et $72.12, puis 1h 52m 56s et $23.46.
-
-[![Trois modèles animent la consigne Space Train](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-poster-8c34e61385c9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-2513333f389a.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-138"></a>
-### Cas 138: [Une peinture de banc de poissons aux motifs répétés](https://x.com/DeryaTR_/status/2124573385485152312) (par [@DeryaTR_](https://x.com/DeryaTR_))
-
-**Étudiez comment formes répétées et variations de couleur donnent du mouvement au banc de poissons.**
-
-Le créateur publie une illustration terminée et la crédite comme “6.2 Astra Image 2.6”, sans préciser les rôles de production.
-
-[![Une peinture de banc de poissons aux motifs répétés](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)
-
-Type: Demo | Date: 2026-11-22
-
----
-
-<a id="case-139"></a>
-### Cas 139: [Deux survols de la tour Eiffel en Extra High](https://x.com/EnvolDev/status/2124540409242071503) (par [@EnvolDev](https://x.com/EnvolDev))
-
-**Comparez l’équilibre entre détails structurels de la tour et ville environnante dans chaque survol.**
-
-Le créateur a utilisé le même prompt de tour Eiffel pour GPT-6.2 Astra et Fable 5.2 en Extra High Effort. Il annonce $7.73 et 38m 59s pour Astra, puis $59.97 et 1h 25m 43s pour Fable.
-
-[![Deux survols de la tour Eiffel en Extra High](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-poster-0f5ba8179812.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-fbf9b6cf8ee9.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-140"></a>
-### Cas 140: [Deux terrains de padel sur des îles flottantes pixelisées](https://x.com/vib3coded/status/2124529713125187838) (par [@vib3coded](https://x.com/vib3coded))
-
-**Comparez palettes et agencement des deux petites scènes d’îles flottantes.**
-
-Le créateur compare Claude Sonnet 5.5 et GPT-6.2 Astra. La source annonce 27 minutes et $17.34 pour Sonnet, puis 56 minutes et $14.68 pour Astra.
-
-[![Deux terrains de padel sur des îles flottantes pixelisées](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-poster-b828361165ef.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-f3d6ad1d026f.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-141"></a>
-### Cas 141: [Neon gagne une partie d’échecs en High](https://x.com/kamkmgamer/status/2124507083165073805) (par [@kamkmgamer](https://x.com/kamkmgamer))
-
-**Revoyez l’échiquier enregistré pour examiner les coups ayant déterminé cette partie.**
-
-L’enregistrement étiquette GPT-6.2 Astra avec les blancs et Gemini 4 Neon avec les noirs, tous deux à l’effort High. Le créateur annonce une victoire de Neon dans cette partie.
-
-[![Neon gagne une partie d’échecs en High](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-poster-d68988a67a00.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-31a255573965.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-127"></a>
-### Cas 127: [Quatre modèles animent le vol Alpine Gold](https://x.com/EnvolDev/status/2124238419140444661) (par [@EnvolDev](https://x.com/EnvolDev))
-
-**Comparez eau, relief et mouvement de caméra issus de la même consigne Alpine Gold dans quatre exécutions.**
-
-Le créateur compare GPT-6.2 Astra et Fable 5.2 avec Gemini 4 Neon et Argon 4 sur la même consigne. Les exécutions Astra et Fable figuraient déjà dans une comparaison antérieure de l’auteur. Les durées et coûts annoncés concernent ces exécutions individuelles.
-
-[Comparaison Alpine Gold antérieure du créateur](https://x.com/EnvolDev/status/2122803967272866254).
-
-[![Quatre modèles animent le vol Alpine Gold](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-poster-7b7e9c3c0400.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-c98130ae5151.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-128"></a>
-### Cas 128: [Quatre tours Eiffel construites en Three.js](https://x.com/Bhavani_00007/status/2124203254011854973) (par [@Bhavani_00007](https://x.com/Bhavani_00007))
-
-**Comparez silhouette, treillis et environnement de la tour dans quatre interprétations Three.js.**
-
-Le créateur a demandé à Gemini 4 Neon, GPT-6.2 Astra, GPT-6.2 Sol et Opus 5.5 de construire la tour Eiffel en Three.js. Un clip réunit leurs résultats.
-
-[![Quatre tours Eiffel construites en Three.js](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-poster-8c3d0b97c961.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-ee11cc01b612.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-129"></a>
-### Cas 129: [Affiner et animer des ressources de village Blender](https://x.com/TokenGremlin/status/2124186601118990667) (par [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Associez planche de ressources et vidéo pour étudier le passage de la modélisation à la finition et l’animation.**
-
-Le créateur indique que GPT-6.2 Sol en mode Ultra a modélisé les ressources dans Blender et que GPT-6.2 Astra a affiné leurs détails et géré l’animation. Le processus utilise l’extension SVG & 3D Design, des références visuelles et plusieurs séries de retours.
-
-[Extension SVG & 3D Design](https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1).
-
-<table><thead><tr><th>Village animé</th><th>Planche de ressources Blender</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-7487fe42afa1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-poster-79bed0296846.jpg" alt="Village animé" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg" alt="Planche de ressources Blender" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-130"></a>
-### Cas 130: [Deux côtes volcaniques issues de la même consigne](https://x.com/EnvolDev/status/2124178021154431319) (par [@EnvolDev](https://x.com/EnvolDev))
-
-**Comparez lave, relief et lumière de deux exécutions pour la même consigne côtière.**
-
-La publication montre GPT-6.2 Astra et Fable 5.2 pour le même prompt Black Coast Burns. Le créateur annonce 43m 54s et $10.19 pour Astra, et 2h 42m 27s et $41.11 pour Fable dans cette comparaison.
-
-[![Deux côtes volcaniques issues de la même consigne](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-poster-ddeb65d9c07a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-313a31b0e561.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-131"></a>
-### Cas 131: [Visualiser le ballottement d’une citerne au freinage](https://x.com/TokenGremlin/status/2124171631320875451) (par [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Changez de fluide et comparez ses vagues lorsque la citerne simulée tourne et freine.**
-
-Le créateur utilise GPT-6.2 Astra en mode Ultra avec une référence, Blender, Three.js et HTML. La démo montre eau, huile et glycérine avec différents amortissements et relevés d’accélération. Le créateur annonce un HTML hors ligne de 1.39 MB exécuté sur circuit graphique intégré Intel UHD.
-
-<table><thead><tr><th>Simulation du ballottement de citerne</th><th>Image complémentaire de citerne</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-b78b7ec6e596.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-poster-3c7a43ed6234.jpg" alt="Simulation du ballottement de citerne" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg" alt="Image complémentaire de citerne" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-132"></a>
-### Cas 132: [Petits explorateurs dans un court Blender avec Python](https://x.com/dingchilling/status/2124166516476461488) (par [@dingchilling](https://x.com/dingchilling))
-
-**Étudiez la mise en scène de plusieurs personnages animés dans une même forêt.**
-
-Le créateur crédite un processus Blender piloté par Python dans T3 Code et indique Neon comme orchestrateur, avec Claude Opus 5.5 Medium et GPT-6.2 Astra Medium. La publication les présente comme contributeurs au même court métrage.
-
-[![Petits explorateurs dans un court Blender avec Python](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-poster-1b6a17ed62f9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-e3201c1daeaf.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-133"></a>
-### Cas 133: [Explorer un cargo dans une tempête en mer](https://x.com/TokenGremlin/status/2124154102661722370) (par [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Essayez la version jouable et réglez vagues ou lumière en explorant le cargo à la troisième personne.**
-
-Le créateur attribue la scène jouable à GPT-6.2 Astra et indique avoir importé les ressources Blender dans Three.js, puis regroupé le tout dans un HTML unique. Les enregistrements montrent pont et passerelle pendant le jeu ; la publication lie la version navigateur.
-
-[Jouer à la version navigateur](https://galewatch-atlantico.tokengremlin.chatgpt.site).
-
-<table><thead><tr><th>Pont de chargement et vagues</th><th>Vue de la passerelle</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-d37219a56375.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-poster-893f2a9d3cea.jpg" alt="Pont de chargement et vagues" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-80621e706dc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-poster-655d619b1a0c.jpg" alt="Vue de la passerelle" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Commandes de l’océan et de l’éclairage</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-9abee7b31b59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-poster-19b50942461b.jpg" alt="Commandes de l’océan et de l’éclairage" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-134"></a>
-### Cas 134: [Une démo d’habillage animé sur le thème Spotify](https://x.com/DesignSorceress/status/2124139597986677083) (par [@DesignSorceress](https://x.com/DesignSorceress))
-
-**Étudiez comment cartes d’albums mobiles et changements de palette construisent une courte séquence de découverte musicale.**
-
-Le créateur attribue le clip de design animé à GPT-6.2 Astra. La vidéo passe d’un lecteur musical à des pochettes d’albums animées puis à un carton final Spotify.
-
-[![Une démo d’habillage animé sur le thème Spotify](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-poster-2706797ab9f0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-b85393f7f08e.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-135"></a>
-### Cas 135: [Un feu de forêt sur une crête rendu par code](https://x.com/diegocabezas01/status/2124125928640885180) (par [@diegocabezas01](https://x.com/diegocabezas01))
-
-**Examinez comment lumière, fumée et mouvement expriment l’échelle de la crête.**
-
-Le créateur étiquette la scène GPT-6.2 Astra Ultra. Sa consigne publique demande une scène HTML autonome générée par code, sans images ni modèles 3D téléchargés, avec commandes de caméra pour souris et écran tactile. La vidéo montre la scène nocturne obtenue.
-
-[![Un feu de forêt sur une crête rendu par code](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-poster-48891251cf6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-bd319cbb9284.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-75"></a>
-### Cas 75: [Un village au clair de lune dans l’eau calme](https://x.com/vib3coded/status/2123907432334217548) (par [@vib3coded](https://x.com/vib3coded))
-
-**Examinez l’alignement des reflets de la lune, des bâtiments et du personnage dans une scène nocturne stylisée.**
-
-Le clip du créateur étiquette la scène GPT-6.2 Astra et montre un village apparemment parcourable au-dessus d’une surface miroir. Le créateur annonce 22 minutes et $15.78 pour cette exécution.
-
-[![Un village au clair de lune dans l’eau calme](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123907177018507264-poster-8b5915b5cb42.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123907177018507264-3cec25771a89.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-76"></a>
-### Cas 76: [Quatre amerrissages à Bora Bora](https://x.com/eliadele/status/2123878763624857693) (par [@eliadele](https://x.com/eliadele))
-
-**Comparez la façon dont quatre scènes en fichier unique traitent le même vol, amerrissage et débarquement.**
-
-OutputBench étiquette les résultats GPT-6.2 Astra, Gemini 4 Neon, Claude Fable 5.2 et Claude Opus 5.5. Le créateur annonce un HTML de 31.7 MB pour Astra et précise qu’il n’utilise pas Three.js. Les durées et coûts indiqués concernent cette exécution.
-
-[![Quatre amerrissages à Bora Bora](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123878694540419072-poster-3c30831d16e8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123878694540419072-67b50b3ed20b.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-77"></a>
-### Cas 77: [Deux bras robotiques vident une boîte](https://x.com/ArtificialAnlys/status/2123866468156854664) (par [@ArtificialAnlys](https://x.com/ArtificialAnlys))
-
-**Observez l’utilisation des bras par deux modèles pour le même rangement et comparez le nombre de commandes.**
-
-Artificial Analysis montre GPT-6.2 Astra aux côtés de Claude Fable 5.2 dans une tâche de rangement de boîte AA-Robotics v0.1. L’éditeur annonce 92 commandes de bras pour Astra sur cette tâche.
-
-[![Deux bras robotiques vident une boîte](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123856804627263488-poster-2bad71afd4cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123856804627263488-a148951ccf68.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-78"></a>
-### Cas 78: [Un jeu à travers plusieurs décors de cinéma](https://x.com/noclipepe/status/2123858223778423081) (par [@noclipepe](https://x.com/noclipepe))
-
-**Comparez la façon dont lieux et costumes distinguent les rôles dans un jeu.**
-
-Le créateur crédite GPT-6.2 Astra et Claude Fable 5.2. Le clip montre Casino Royale et d’autres décors de films. Les coûts sont indiqués par modèle, sans préciser quel modèle a créé chaque ressource.
-
-[![Un jeu à travers plusieurs décors de cinéma](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123855457005531136-poster-e5a65763a696.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123855457005531136-2a967059fc14.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-79"></a>
-### Cas 79: [Une introduction animée pour une conférence Nerdearla](https://x.com/victornunez/status/2123851782249906511) (par [@victornunez](https://x.com/victornunez))
-
-**Étudiez comment typographie animée et quelques illustrations introduisent une présentation technique.**
-
-La personne intervenante attribue à GPT-6.2 Astra la création de l’ouverture de sa conférence Nerdearla. L’enregistrement montre le titre espagnol et des visuels animés.
-
-[![Une introduction animée pour une conférence Nerdearla](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123851737052176385-poster-2742f66d4b73.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123851737052176385-21e6c4adabe8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-80"></a>
-### Cas 80: [Un diorama flottant de New York par couches](https://x.com/semichenkko/status/2123837890182414567) (par [@semichenkko](https://x.com/semichenkko))
-
-**Suivez l’assemblage de rues, taxis et immeubles en un diorama par couches.**
-
-Le créateur attribue l’animation à GPT-6.2 Astra et décrit une séquence allant d’un élément de statue aux accessoires de rue, puis à un New York flottant avec des couches souterraines.
-
-[![Un diorama flottant de New York par couches](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123837704336994304-poster-f1d129334ff4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123837704336994304-ac5fa41b4ed7.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-81"></a>
-### Cas 81: [Un hydravion pilotable dans les montagnes d’Alaska](https://x.com/LuminaBench/status/2123833392386957812) (par [@LuminaBench](https://x.com/LuminaBench))
-
-**Vérifiez si commandes de vol et de caméra rendent lisible la scène du lac pendant le vol.**
-
-LuminaBench étiquette la démo GPT-6.2 Astra et décrit l’hydravion comme pilotable. L’enregistrement montre l’avion et l’interface de vol devant un lac de montagne.
-
-[![Un hydravion pilotable dans les montagnes d’Alaska](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123832337444032512-poster-95c236530659.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123832337444032512-489e986fe614.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-82"></a>
-### Cas 82: [Deux châteaux hivernaux issus d’un même prompt](https://x.com/EnvolDev/status/2123815633347543159) (par [@EnvolDev](https://x.com/EnvolDev))
-
-**Comparez tours, éclairage et intérieurs visibles dans deux réalisations du même château.**
-
-Le créateur annonce une consigne de château hivernal en un essai pour GPT-6.2 Astra et Claude Fable 5.2. La vidéo étiquette les modèles et la publication fournit des durées et coûts distincts.
-
-[![Deux châteaux hivernaux issus d’un même prompt](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123811012814180352-poster-e3ea5da5fb5b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123811012814180352-a3432100f89e.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-83"></a>
-### Cas 83: [Calibrer une chute de Jenga dans MuJoCo](https://x.com/withplayground/status/2123807543462117768) (par [@withplayground](https://x.com/withplayground))
-
-**Examinez dans les images de studio et de simulation l’effet des paramètres sur l’effondrement.**
-
-L’équipe attribue à GPT-6.2 Astra l’ajustement d’une reconstruction MuJoCo et annonce un écart de 0.33° avec la prise de vue en studio. La vidéo rapproche effondrement physique et reconstructions simulées.
-
-[![Calibrer une chute de Jenga dans MuJoCo](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123807439707320320-poster-2f228274728a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123807439707320320-d8af440a22d7.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-84"></a>
-### Cas 84: [Le mont Fuji et quatre montagnes en code](https://x.com/notjazii/status/2123797532757389487) (par [@notjazii](https://x.com/notjazii))
-
-**Comparez neige, reflets et profondeur dans les cinq vues créées par code.**
-
-Le créateur attribue les scènes à GPT-6.2 Astra et annonce un essai par scène sans référence ni ressource externe. Les cinq vues comprennent le mont Fuji au-dessus d’un lac.
-
-<table><thead><tr><th>Mont Fuji</th><th>Étude de montagne 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg" alt="Mont Fuji" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131761004544-7706dda84d56.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131761004544-7706dda84d56.jpg" alt="Étude de montagne 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de montagne 3</th><th>Étude de montagne 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131815489537-a79031cc9b9b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131815489537-a79031cc9b9b.jpg" alt="Étude de montagne 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797132444680192-b4074d52f001.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797132444680192-b4074d52f001.jpg" alt="Étude de montagne 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de montagne 5</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131878440960-298d6ebd4720.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131878440960-298d6ebd4720.jpg" alt="Étude de montagne 5" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-85"></a>
-### Cas 85: [D’une référence océanique à une scène Three.js](https://x.com/TokenGremlin/status/2123797090274885924) (par [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Comparez vagues, couleurs et perspective entre référence et scène en fonctionnement.**
-
-Le créateur a donné une image de référence à GPT-6.2 Astra et demandé un HTML unique avec Three.js. La publication comprend une animation océanique et une image fixe, toutes deux avec une sphère blanche au-dessus des vagues.
-
-<table><thead><tr><th>Animation océanique Three.js</th><th>Image de référence</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123795272635453440-661d1abef2f9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123795272635453440-poster-90f8120738ea.jpg" alt="Animation océanique Three.js" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797033358098433-a9bacf4d3fc3.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797033358098433-a9bacf4d3fc3.png" alt="Image de référence" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-86"></a>
-### Cas 86: [Coins de rue dessinés et explorables avec Pocket City](https://x.com/Aprilzz423/status/2123788440714260673) (par [@Aprilzz423](https://x.com/Aprilzz423))
-
-**Utilisez un lieu familier pour évaluer le transfert des mesures locales et détails saisonniers vers une miniature.**
-
-Le créateur crédite Claude Fable 5.2 et GPT-6.2 Astra pour Pocket City et indique utiliser les mesures OpenStreetMap. Il décrit l’ajout d’une météo, de saisons et d’événements propres au lieu.
-
-[![Coins de rue dessinés et explorables avec Pocket City](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123788215530508288-poster-6dd5aed6626c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123788215530508288-3019336544b9.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-87"></a>
-### Cas 87: [Trois modèles créent une scène de rallye](https://x.com/ivanainai/status/2123787634787098976) (par [@ivanainai](https://x.com/ivanainai))
-
-**Comparez détails routiers et mouvement des véhicules dans trois versions réalisées en code.**
-
-Le clip étiquette Claude Opus 5.5, Gemini 4 Neon et GPT-6.2 Astra. Le créateur affirme utiliser du code sans ressources 3D préfabriquées et donne des coûts API estimés distincts.
-
-[![Trois modèles créent une scène de rallye](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123786637641465856-poster-3ccc80918ea7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123786637641465856-b688b2b82c9a.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-88"></a>
-### Cas 88: [Tachyon Sprint dans Chrome avec WebGPU](https://x.com/_satyam_ai/status/2123787482747764918) (par [@_satyam_ai](https://x.com/_satyam_ai))
-
-**Testez le circuit public et examinez ressources de voiture, vue de conduite et démarrage.**
-
-Le créateur développe le moteur et attribue la plupart des ressources, dont la voiture, à Claude Fable 5.2 et GPT-6.2 Astra. La publication exige Chrome avec accélération GPU et mentionne chargement initial et optimisation.
-
-[Jouer à la version navigateur](https://satyam-fp.github.io/race/v1/).
-
-[![Tachyon Sprint dans Chrome avec WebGPU](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123785351915548672-poster-03a90e4033c5.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123785351915548672-aeb398b5cdd8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-89"></a>
-### Cas 89: [Une bataille spatiale au départ d’un hangar](https://x.com/loktar00/status/2123778891642998857) (par [@loktar00](https://x.com/loktar00))
-
-**Examinez l’articulation entre hangar, vue de vol et indicateurs de combat.**
-
-L’enregistrement étiquette GPT-6.2 Astra et montre un vaisseau, un hangar avec repère de baie et l’interface de vol à l’écran.
-
-[![Une bataille spatiale au départ d’un hangar](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123658240625934336-poster-2461fd898139.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123658240625934336-f7f6e7893385.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-90"></a>
-### Cas 90: [Une peinture devient un niveau Godot jouable](https://x.com/thomas_guilcher/status/2123774006683709684) (par [@thomas_guilcher](https://x.com/thomas_guilcher))
-
-**Suivez le tutoriel de la peinture source à une scène navigable dans Godot.**
-
-Le créateur a utilisé GPT-6.2 Astra Max avec ImageGen dans Codex pour l’environnement 2.5D. La vidéo présente la méthode et les deux prompts.
-
-[Skill d’environnements Godot](https://github.com/Thmsglchr/godot-2-5d-environments).
-
-[![Une peinture devient un niveau Godot jouable](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123773344352792576-poster-2a25a87c6d70.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123773344352792576-36f440091c07.mp4)
-
-Type: Tutorial | Date: 2026-11-20
-
----
-
-<a id="case-91"></a>
-### Cas 91: [Deux jeux de blocs au raisonnement maximal](https://x.com/notjazii/status/2123771548142305667) (par [@notjazii](https://x.com/notjazii))
-
-**Comparez étendue du monde et traitement graphique avec une même consigne.**
-
-Le créateur annonce tester GPT-6.2 Astra et Claude Fable 5.2 au raisonnement maximal disponible. Il indique qu’Astra ajoute des mondes et oppose cette extension aux graphismes de Fable. Durées et coûts sont ses mesures.
-
-[![Deux jeux de blocs au raisonnement maximal](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123771114099027970-poster-50bcdb266fa4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123771114099027970-d9d1e40314c7.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-92"></a>
-### Cas 92: [Un observatoire enneigé dans Blender et Three.js](https://x.com/givros/status/2123763298839806347) (par [@givros](https://x.com/givros))
-
-**Étudiez comment monument, routes et relief définissent la forme d’un niveau.**
-
-Le créateur étiquette la réalisation GPT-6.2 Astra Ultra et crédite Blender, Three.js et une skill personnalisée. L’enregistrement montre Meridian Observatory dans les montagnes enneigées. Une carte de jeu de tir est envisagée comme usage futur.
-
-[![Un observatoire enneigé dans Blender et Three.js](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123669667164143616-poster-32ff17e3bba8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123669667164143616-01604ab782b4.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-93"></a>
-### Cas 93: [Une partie entre Astra et Gemini Neon](https://x.com/Leapofcode/status/2123757501531476294) (par [@Leapofcode](https://x.com/Leapofcode))
-
-**Revoyez une partie pour examiner coups et consommation de tokens annoncée.**
-
-La source montre GPT-6.2 Astra jouant les blancs contre Gemini 4 Neon. Le créateur annonce une victoire d’Astra en 107 coups et donne les tokens de cette partie.
-
-[![Une partie entre Astra et Gemini Neon](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123757243657277440-poster-584f2ee050e0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123757243657277440-a9b885b8c116.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-94"></a>
-### Cas 94: [Trois ruelles pluvieuses de Kyoto dans Blender](https://x.com/mizugame_22/status/2123756243827486822) (par [@mizugame_22](https://x.com/mizugame_22))
-
-**Comparez reflets, pavés mouillés et éclairage avec la même consigne Blender d’une ligne.**
-
-Le créateur a donné la même demande de ruelle de Kyoto à Claude Fable 5.2, GPT-6.2 Astra et Gemini 4 Neon. Selon lui, les modèles ont rendu et révisé les scènes respectivement 37, 29 et 25 fois. Les ressources externes viennent de Poly Haven sous CC0 ; la pluie sonore est synthétique.
-
-[![Trois ruelles pluvieuses de Kyoto dans Blender](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123756217856339968-poster-755187bb4797.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123756217856339968-952aba727f0f.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-95"></a>
-### Cas 95: [Quatre vaisseaux sur la même orbite terrestre](https://x.com/Lummox_eth/status/2123752557503775111) (par [@Lummox_eth](https://x.com/Lummox_eth))
-
-**Comparez le cadrage du cockpit, du vaisseau et de la planète dans un même défi.**
-
-Le créateur montre GPT-6.2 Astra, GPT-6 Astra, Claude Fable 5.2 et Claude Opus 5.5. La publication liste durées et coûts individuels des quatre exemples.
-
-[![Quatre vaisseaux sur la même orbite terrestre](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752477862309888-poster-fb1b75d4f4b9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752477862309888-47e76ac2849d.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-96"></a>
-### Cas 96: [Une vue d’araignée manque la perspective demandée](https://x.com/itssotsot/status/2123752414679334944) (par [@itssotsot](https://x.com/itssotsot))
-
-**Comparez le point de vue rendu à celui attendu des multiples yeux demandés.**
-
-Le créateur a demandé à GPT-6.2 Astra une vidéo en vue subjective d’araignée. L’aperçu montre une pièce au ras du sol ; selon lui, la vue attendue des huit yeux manque.
-
-[![Une vue d’araignée manque la perspective demandée](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752109325611008-poster-cc2e7a186010.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752109325611008-fbc9202d8805.mp4)
-
-Type: Limit | Date: 2026-11-20
-
----
-
-<a id="case-97"></a>
-### Cas 97: [Un niveau personnalisé dans Sonic Unleashed](https://x.com/patchzyy/status/2123752217018569032) (par [@patchzyy](https://x.com/patchzyy))
-
-**Examinez parcours et obstacles avec les notes critiques de test de l’auteur.**
-
-Le créateur a demandé à GPT-6.2 Astra un niveau personnalisé sans accompagnement. L’enregistrement montre le niveau dans Sonic Unleashed. Il le considère jouable, mais faible comme niveau personnalisé.
-
-[![Un niveau personnalisé dans Sonic Unleashed](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123751068261552128-poster-178169248f6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123751068261552128-a0445dadc6ac.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-98"></a>
-### Cas 98: [Deux transformations de loup en léopard](https://x.com/kinderlayer/status/2123742786096632076) (par [@kinderlayer](https://x.com/kinderlayer))
-
-**Comparez changements de silhouette et rythme pour une même consigne de mouvement.**
-
-La publication étiquette Claude Fable 5.2 et GPT-6.2 Astra et décrit un prompt commun : un loup noir sort de la glace et devient léopard des neiges.
-
-[![Deux transformations de loup en léopard](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123742702470610944-poster-4f22a561f5c2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123742702470610944-2c3a819cf22d.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-99"></a>
-### Cas 99: [Deux personnages 3D à partir des mêmes références](https://x.com/noclipepe/status/2123720356930224464) (par [@noclipepe](https://x.com/noclipepe))
-
-**Comparez proportions, formes et textures issues des mêmes références de personnage.**
-
-Le créateur montre deux interprétations 3D de Mandy de GTA 6, étiquetées GPT-6.2 Astra et Claude Fable 5.2. Il indique avoir fourni le même prompt et les mêmes références.
-
-[![Deux personnages 3D à partir des mêmes références](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123720001379028992-poster-71f4c07b73df.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123720001379028992-4ba41c3b45e0.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-100"></a>
-### Cas 100: [Une référence de robot devient modèle de navigateur](https://x.com/ouchi/status/2123707803932274901) (par [@ouchi](https://x.com/ouchi))
-
-**Comparez la planche de design au modèle texturé animé dans le navigateur.**
-
-Le créateur utilise GPT-6.2 Astra pour tester un processus image vers 3D et indique le faire fonctionner dans un navigateur. La publication montre le robot animé et une planche de détails visuels et de texture.
-
-<table><thead><tr><th>Animation dans le navigateur</th><th>Planche de design du robot</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123705173768122368-f561fa526faf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123705173768122368-poster-545dcc485ab7.jpg" alt="Animation dans le navigateur" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123706189297119232-9c3c265bf33e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123706189297119232-9c3c265bf33e.jpg" alt="Planche de design du robot" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-101"></a>
-### Cas 101: [Astra conseille l’animation d’un jeu](https://x.com/Capetlevrai/status/2123704355153129960) (par [@Capetlevrai](https://x.com/Capetlevrai))
-
-**Étudiez la répartition entre développement principal et conseil en animation par deux modèles.**
-
-Le créateur utilise Claude Fable 5.2 comme développeur principal et GPT-6.2 Astra comme conseiller. Il décrit une demande d’animation et montre le résultat dans la vue de test en première personne du projet.
-
-[![Astra conseille l’animation d’un jeu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-102"></a>
-### Cas 102: [Trois illustrations d’un compartiment ferroviaire](https://x.com/dken_w/status/2123697313868591219) (par [@dken_w](https://x.com/dken_w))
-
-**Comparez les illustrations au récit du créateur sur les préférences différentes des modèles et des humains.**
-
-Le créateur étiquette Claude Fable 5.2 xhigh, GPT-6.2 Astra xhigh et GPT-6.2 Astra max. Tous utilisent la même consigne ; il indique un léger accompagnement pour l’exécution max.
-
-<table><thead><tr><th>Claude Fable 5.2 xhigh</th><th>GPT-6.2 Astra xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg" alt="Claude Fable 5.2 xhigh" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304410742784-5cf5c829152c.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304410742784-5cf5c829152c.jpg" alt="GPT-6.2 Astra xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304335220736-8e1748b48fae.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304335220736-8e1748b48fae.jpg" alt="GPT-6.2 Astra max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-103"></a>
-### Cas 103: [Deux missions d’avion réalisées en un essai](https://x.com/askKlaus/status/2123693176162595179) (par [@askKlaus](https://x.com/askKlaus))
-
-**Comparez personnages, éclairage et environnement avec la même consigne de scène de jeu.**
-
-Le créateur a demandé à GPT-6.2 Astra et Gemini Neon d’interpréter la même mission d’avion GTA 6, en un essai chacun. Le clip étiquette les sorties ; l’auteur annonce environ 16 et 22 minutes respectivement.
-
-[![Deux missions d’avion réalisées en un essai](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123692883169427456-poster-60e1f3063866.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123692883169427456-eeb64ea4b9c2.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-104"></a>
-### Cas 104: [Deux courses de rue avec les mêmes ressources Meshy](https://x.com/MeshyAI/status/2123687796154200495) (par [@MeshyAI](https://x.com/MeshyAI))
-
-**Testez les différences de conception en gardant consigne et ressources 3D constantes.**
-
-Meshy a donné à Claude Fable 5.2 et GPT-6.2 Astra le même prompt de course Three.js et 19 ressources Meshy. Le test autorisait une génération par modèle, sans recherche Web ni modification de code.
-
-[![Deux courses de rue avec les mêmes ressources Meshy](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123668358394683392-poster-97730eadf00a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123668358394683392-e734f340de41.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-105"></a>
-### Cas 105: [Un assemblage de PC éclaté dans Blender](https://x.com/aijoey/status/2123684286318669976) (par [@aijoey](https://x.com/aijoey))
-
-**Examinez comment la vue éclatée communique ordre et relations des composants.**
-
-Le créateur crédite GPT-6.2 Astra et Blender. L’animation comprend boîtier, refroidisseur, carte mère et puce ; la puce se sépare aussi en couches.
-
-[![Un assemblage de PC éclaté dans Blender](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123684189996298240-poster-ac319371f43a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123684189996298240-84a10f9675b8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-106"></a>
-### Cas 106: [Un collage de papier animé inspiré du dadaïsme](https://x.com/Leviwoyun/status/2123681305951187449) (par [@Leviwoyun](https://x.com/Leviwoyun))
-
-**Étudiez l’apport du papier, de la typographie et des découpes à une courte animation.**
-
-Le créateur dit tester GPT-6.2 Astra dans un style dadaïste et lie la skill publique employée. L’aperçu montre des textures de papier et un musicien stylisé près d’une partition.
-
-[Skill utilisée dans la démo](https://github.com/lemomo-ai/lemo-opuscar).
-
-[![Un collage de papier animé inspiré du dadaïsme](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123680714784972800-poster-2512353c3b3c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123680714784972800-49001bfc9723.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-107"></a>
-### Cas 107: [Une photo de cascade devient scène Vision Pro](https://x.com/xbh_artist/status/2123680650628649116) (par [@xbh_artist](https://x.com/xbh_artist))
-
-**Distinguez conversion spatiale, réutilisation de ressources et interaction dans ce processus photo vers scène.**
-
-Le créateur a converti sa photo de Seljalandsfoss avec ML-SHARP, écrit l’interaction Vision Pro avec GPT-6.2 Astra et réutilisé un rocher tourné créé avec Tripo.
-
-[![Une photo de cascade devient scène Vision Pro](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123675541492695040-poster-4fb3dd2a5df4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123675541492695040-3320e19b56d6.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-108"></a>
-### Cas 108: [Des nénuphars réinterprétés en études façon Monet](https://x.com/wenwen11703261/status/2123665297773338890) (par [@wenwen11703261](https://x.com/wenwen11703261))
-
-**Comparez touches, lumière et palette dans les variantes d’un même sujet.**
-
-Le créateur dit avoir photographié les nénuphars en avril et demandé à GPT-6.2 Astra une réinterprétation de la photo dans le style de Monet. La publication contient la série obtenue.
-
-<table><thead><tr><th>Étude de nénuphars 1</th><th>Étude de nénuphars 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png" alt="Étude de nénuphars 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664282902769664-2a02fcb010fc.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664282902769664-2a02fcb010fc.png" alt="Étude de nénuphars 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de nénuphars 3</th><th>Étude de nénuphars 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664302435606528-f392875a263c.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664302435606528-f392875a263c.png" alt="Étude de nénuphars 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664320961912832-68781ae65e56.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664320961912832-68781ae65e56.png" alt="Étude de nénuphars 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de nénuphars 5</th><th>Étude de nénuphars 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664339588829184-ef0d7253b0e4.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664339588829184-ef0d7253b0e4.png" alt="Étude de nénuphars 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664355623583744-f00cfac016e1.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664355623583744-f00cfac016e1.png" alt="Étude de nénuphars 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de nénuphars 7</th><th>Étude de nénuphars 8</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664372899999745-a5f9a4d5032f.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664372899999745-a5f9a4d5032f.png" alt="Étude de nénuphars 7" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664393422684160-ecfcbf888d72.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664393422684160-ecfcbf888d72.png" alt="Étude de nénuphars 8" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de nénuphars 9</th><th>Étude de nénuphars 10</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664416294219776-3216d977bd79.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664416294219776-3216d977bd79.png" alt="Étude de nénuphars 9" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664435629940736-15eb08e4da56.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664435629940736-15eb08e4da56.png" alt="Étude de nénuphars 10" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Étude de nénuphars 11</th><th>Étude de nénuphars 12</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664450637246464-ff45c7c4ad2e.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664450637246464-ff45c7c4ad2e.png" alt="Étude de nénuphars 11" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664463664742400-bf34d46c0138.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664463664742400-bf34d46c0138.png" alt="Étude de nénuphars 12" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-109"></a>
-### Cas 109: [Sept illustrations en code sous une arche commune](https://x.com/dingchilling/status/2123653695141564431) (par [@dingchilling](https://x.com/dingchilling))
-
-**Utilisez le cadrage répété pour observer les variations de couleur et de sujet.**
-
-Le créateur attribue les images multistyles à GPT-6.2 Astra et précise qu’elles sont réalisées en code. Chaque illustration montre une scène ou un traitement différent à travers une arche.
-
-<table><thead><tr><th>Illustration d’arche 1</th><th>Illustration d’arche 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg" alt="Illustration d’arche 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652607894056960-2f1aa20c9a21.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652607894056960-2f1aa20c9a21.jpg" alt="Illustration d’arche 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Illustration d’arche 3</th><th>Illustration d’arche 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606665056256-5dc78a0c9c04.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606665056256-5dc78a0c9c04.jpg" alt="Illustration d’arche 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606694400000-fc0d662be0d6.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606694400000-fc0d662be0d6.jpg" alt="Illustration d’arche 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Illustration d’arche 5</th><th>Illustration d’arche 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606690299904-166f6d3f0ac1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606690299904-166f6d3f0ac1.jpg" alt="Illustration d’arche 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606677716992-1f4a6952d054.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606677716992-1f4a6952d054.jpg" alt="Illustration d’arche 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Illustration d’arche 7</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606656696320-b60fa970a0a3.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606656696320-b60fa970a0a3.jpg" alt="Illustration d’arche 7" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-110"></a>
-### Cas 110: [Deux promenades à l’aube dans Kyoto en Three.js](https://x.com/teddyaisi/status/2123627618146959641) (par [@teddyaisi](https://x.com/teddyaisi))
-
-**Comparez lumière et tracé des chemins lorsque deux modèles animent la même promenade.**
-
-Le créateur étiquette le clip supérieur GPT-6.2 Astra et l’inférieur Gemini 4 Neon. La consigne couvre Senbon Torii et la bambouseraie d’Arashiyama en une promenade Three.js de 20 secondes.
-
-[![Deux promenades à l’aube dans Kyoto en Three.js](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123627040813568000-poster-6539af395982.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123627040813568000-533499dd1423.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-111"></a>
-### Cas 111: [Recréer un modèle de course de drones dans OpenMotion](https://x.com/Leviwoyun/status/2123622476160868724) (par [@Leviwoyun](https://x.com/Leviwoyun))
-
-**Comparez la séquence recréée au modèle original pour voir l’apport de deux séries de changements.**
-
-Le créateur a utilisé GPT-6.2 Astra high pour tester OpenMotion, projet libre, sur son modèle de course de drones AI Grand Prix. L’enregistrement côte à côte documente le résultat après deux séries de révisions.
-
-[![Recréer un modèle de course de drones dans OpenMotion](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123620702435872768-poster-6f3ad265f211.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123620702435872768-1e77e08568b7.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-112"></a>
-### Cas 112: [Une vignette de fleur de prunier conçue avec Astra](https://x.com/superfang119/status/2123608080781099337) (par [@superfang119](https://x.com/superfang119))
-
-**Distinguez conception et rendu en comparant l’image fixe et le clip terminé.**
-
-Le créateur a demandé à GPT-6.2 Astra d’imaginer un personnage et décrit un voyageur s’arrêtant pour une fleur de prunier qui tombe. Il attribue le rendu vidéo de 15 secondes à MiniMax H3 en local et dit partager les deux prompts dans les réponses.
-
-<table><thead><tr><th>Image fixe du personnage</th><th>Vidéo rendue avec MiniMax H3</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916209152001-0bbee0b5d360.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916209152001-0bbee0b5d360.jpg" alt="Image fixe du personnage" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916242784256-953fc751a3e3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916242784256-poster-76dd339e8f7f.jpg" alt="Vidéo rendue avec MiniMax H3" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-113"></a>
-### Cas 113: [Un chaton explore une pièce rendue en code](https://x.com/rockeymen/status/2123605250825486383) (par [@rockeymen](https://x.com/rockeymen))
-
-**Examinez les déplacements d’un petit personnage dans une pièce construite en 3D.**
-
-Le créateur attribue la scène 3D à GPT-6.2 Astra et décrit un rendu vidéo par code. Le clip montre l’aventure d’un chaton dans une pièce meublée.
-
-[![Un chaton explore une pièce rendue en code](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123602208608690176-poster-ba1e502f7eb0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123602208608690176-6d17303a6166.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-114"></a>
-### Cas 114: [Un prototype de conduite affiné entre modèles](https://x.com/rubenssoto_ai/status/2123604745571164180) (par [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**Étudiez le passage entre modèles du prototype jouable à l’amélioration graphique.**
-
-Le créateur a commencé le jeu automobile en monde ouvert avec GPT-6.2 Astra puis demandé à Claude Opus 5.5 d’améliorer les graphismes. Le travail continue et il annonce au moins dix prompts.
-
-[Jouer à la version publiée dans le navigateur](https://horizon-run.rubenssoto2005.chatgpt.site/).
-
-[![Un prototype de conduite affiné entre modèles](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-poster-9552d8380ec0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-19d42737e58f.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-115"></a>
-### Cas 115: [Des personnages animés ajoutés à une vidéo réelle](https://x.com/samyamiam/status/2123593275844293039) (par [@samyamiam](https://x.com/samyamiam))
-
-**Associez une image générée à une animation distincte et vérifiez l’intégration des personnages dans le plan.**
-
-Le créateur décrit une image initiale générée dans ChatGPT, puis demande à GPT-6.2 Astra de l’animer. Le clip montre les personnages insérés dans des prises de vue réelles autour d’un bureau.
-
-[![Des personnages animés ajoutés à une vidéo réelle](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123588252024328192-poster-98d967cbaf70.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123588252024328192-508732c0ed5a.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-116"></a>
-### Cas 116: [Scènes Three.js comparées à une vidéo Seedance](https://x.com/ArtificialAnlys/status/2123581865965855205) (par [@ArtificialAnlys](https://x.com/ArtificialAnlys))
-
-**Comparez le suivi des mêmes trajets de caméra demandés par le rendu en code et la vidéo générée.**
-
-Artificial Analysis montre GPT-6.2 Astra écrivant du Three.js pour l’opéra de Sydney, une montre éclatée et une scène de dragon. Dreamina Seedance 2.5 a reçu des consignes de caméra textuelles et des images de référence de trajet. Les deux sont présentés en 15 secondes, 1080p et 24 fps.
-
-[![Scènes Three.js comparées à une vidéo Seedance](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123581196999475200-poster-361d733cb014.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123581196999475200-2b6c9773903c.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-117"></a>
-### Cas 117: [Astra rend un dragon Blender sur GPU loué](https://x.com/TokenGremlin/status/2123572605516964080) (par [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Utilisez la session comme exemple de projet Blender confié à un agent pour configurer GPU et export.**
-
-Le créateur attribue à GPT-6.2 Astra dans Higgsfield Supercomputer la configuration d’OptiX sur NVIDIA L40S et le rendu d’un projet Blender existant. La session annoncée produit 960 images en 1920×804 en environ 88 minutes.
-
-[![Astra rend un dragon Blender sur GPU loué](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123555734533062656-poster-f3028f50a126.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123555734533062656-5bd123bb9579.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-118"></a>
-### Cas 118: [Un grand papillon de nuit animé en gros plan](https://x.com/lemomo_ai/status/2123569820105162899) (par [@lemomo_ai](https://x.com/lemomo_ai))
-
-**Examinez le rythme des ailes et les petits mouvements du corps dans cette courte étude.**
-
-Le créateur étiquette le clip GPT-6.2 Astra High et présente un grand papillon de nuit en mouvement.
-
-[![Un grand papillon de nuit animé en gros plan](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123569653385756672-poster-529770d3f347.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123569653385756672-3730d65684ec.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-119"></a>
-### Cas 119: [Une animation de lancement fictif en Three.js](https://x.com/zavrenn/status/2123566988148846777) (par [@zavrenn](https://x.com/zavrenn))
-
-**Examinez la mise en scène d’un lancement miniature par la géométrie et le mouvement de caméra.**
-
-Le créateur attribue la scène Three.js à GPT-6.2 Astra et précise ne pas utiliser de modèles importés. L’enregistrement montre un lancement fictif et la publication lie une scène explorable.
-
-[Explorer la scène Three.js](https://worldframe.zavrenn.workers.dev).
-
-[![Une animation de lancement fictif en Three.js](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123565693966733312-poster-46a3f850761a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123565693966733312-971a0dd5f771.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-120"></a>
-### Cas 120: [Un personnage suit un chat du regard](https://x.com/ShadeLurk/status/2123542270381293970) (par [@ShadeLurk](https://x.com/ShadeLurk))
-
-**Comparez les petits déplacements du regard aux grands mouvements de tête lorsque le chat sort du champ.**
-
-Le créateur crédite Tripo et GPT-6.2 Astra et cite MetaHuman Animator Markerless Motion Capture, Kimodo pour UE 5.9 et blender-skills. Le clip montre un personnage stylisé interagissant avec un chat.
-
-[![Un personnage suit un chat du regard](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123540959745257472-poster-ec2513b0c52d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123540959745257472-021bdb1710ef.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-121"></a>
-### Cas 121: [Un jeu d’avion de lutte contre les feux](https://x.com/loktar00/status/2123541074232901885) (par [@loktar00](https://x.com/loktar00))
-
-**Observez comment vues embarquées et indications de mission guident le joueur entre eau et feux de forêt.**
-
-Le clip étiquette la réalisation GPT-6.2 Astra et montre un avion survolant une forêt et un lac avec des fronts de feu actifs. L’auteur le présente comme un jeu de lutte contre les incendies.
-
-[![Un jeu d’avion de lutte contre les feux](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123527155371958272-poster-af2b66a0652f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123527155371958272-ce34500615ad.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-122"></a>
-### Cas 122: [Deux modèles animent une série de paysages](https://x.com/codewithjerry01/status/2123535538317594832) (par [@codewithjerry01](https://x.com/codewithjerry01))
-
-**Comparez lumière et mouvement entre les deux versions de chaque paysage.**
-
-L’enregistrement place Claude Fable 5.2 au-dessus de GPT-6.2 Astra dans plusieurs séquences de paysages. La publication nomme les modèles, sans préciser réglages d’exécution ni durées.
-
-[![Deux modèles animent une série de paysages](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123535464544034817-poster-a73fc2132ba0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123535464544034817-b6e58a8f93e0.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-123"></a>
-### Cas 123: [Quatre modèles animent des chevaux en pleine nature](https://x.com/jony_palino/status/2123521701891748223) (par [@jony_palino](https://x.com/jony_palino))
-
-**Comparez allure, poids et éclairage extérieur du cheval dans chaque version.**
-
-Le clip étiquette GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon et Claude Fable 5.2. Les quatre panneaux montrent différentes interprétations d’un cheval en extérieur.
-
-[![Quatre modèles animent des chevaux en pleine nature](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123519811388895232-poster-9685bf212f54.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123519811388895232-36ca6ae1a681.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-124"></a>
-### Cas 124: [Physique capillaire pour un personnage 3D](https://x.com/ryanflorence/status/2123521045105975357) (par [@ryanflorence](https://x.com/ryanflorence))
-
-**Associez image de configuration et vidéo pour examiner les cheveux dans deux animations du personnage.**
-
-Le créateur crédite GPT-6.2 Astra après lui avoir demandé d’ajouter de la physique aux cheveux du personnage. L’image montre la configuration sous plusieurs angles et le clip présente une marche et une attente en posture de combat.
-
-<table><thead><tr><th>Configuration des cheveux sous trois angles</th><th>Aperçu de marche et d’attente au combat</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520274520027136-463c7b021ab0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520274520027136-463c7b021ab0.jpg" alt="Configuration des cheveux sous trois angles" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520741723480064-7b5ac4ccabd0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520741723480064-poster-ce9ba80482a5.jpg" alt="Aperçu de marche et d’attente au combat" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-125"></a>
-### Cas 125: [Trois îles flottantes créées en un essai](https://x.com/0xShoopy/status/2123518721981374468) (par [@0xShoopy](https://x.com/0xShoopy))
-
-**Comparez les mêmes trois scènes de jour et de nuit, lorsque les différences d’éclairage deviennent plus visibles.**
-
-Le créateur annonce un essai par configuration avec le même prompt : GPT-6.2 Astra, Claude Fable 5.2 et Claude Opus 5.5 avec Fable comme conseiller. La publication fournit durée et coût de chaque exécution ; le clip réunit les trois résultats.
-
-[![Trois îles flottantes créées en un essai](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517971037327361-poster-7e27baf7db87.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517971037327361-9b7656c668d0.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-126"></a>
-### Cas 126: [Un benchmark d’habitat martien en un essai](https://x.com/anshuc/status/2123517628258058470) (par [@anshuc](https://x.com/anshuc))
-
-**Examinez l’habitat avant de comparer les exécutions d’une même consigne dans dream-loop.**
-
-Le créateur indique que plusieurs modèles ont reçu la même tâche d’habitat martien en un essai. La vidéo montre une comparaison de six modèles et la publication lie le benchmark public avec ses étiquettes de modèle.
-
-[Comparaison du benchmark](https://dreambench.anshu.dev).
-
-[![Un benchmark d’habitat martien en un essai](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517504727449600-poster-7a6b7360c92f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517504727449600-9c01502da96b.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-60"></a>
-### Cas 60: [Tableau de bord chronologique Frontier Observatory](https://news.ycombinator.com/item?id=50553966) (par [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp))
-
-**Transformez une consigne de veille scientifique en tableau de bord interactif compact.**
-
-mnhcorp partage Frontier Observatory, un site permettant de parcourir dans le temps les publications et recherches de laboratoires de pointe. Le créateur attribue le travail à GPT-6.2 Astra High et décrit l’affinement d’une consigne publique initiale. L’interface réunit sélecteur de période, graphique temporel, résumés des nouveautés par laboratoire, filtres et navigation des archives. C’est un résultat d’interface consultable ; les événements indexés et prévisions restent les données et estimations du projet, pas une mesure vérifiée indépendamment de la production des laboratoires.
-
-[Explorer le tableau de bord publié](https://frontier-lab-observatory.lucentcarrot1.chatgpt.site/).
-
-[![Tableau de bord chronologique Frontier Observatory](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-61"></a>
-### Cas 61: [Dessiner des cerisiers en fleurs côte à côte](https://x.com/nicochristie/status/2123185990923874325) (par [@nicochristie](https://x.com/nicochristie))
-
-**Comparez la construction d’une même scène par deux modèles, trait après trait.**
-
-Nico Christie montre deux scènes de cerisiers en fleurs dans Draw with Me, étiquetées Claude Fable 5.2 et GPT-6.2 Astra. L’enregistrement illustre des compositions et séquences de dessin différentes dans une interface commune. Il s’agit d’un exemple du créateur, sans note contrôlée de qualité artistique.
-
-[![Dessiner des cerisiers en fleurs côte à côte](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123185045305470976-poster-83a549c6f6b2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123185045305470976-29f433f6e329.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-62"></a>
-### Cas 62: [Un jeu d’hélicoptère alpin dans un HTML](https://x.com/vib3coded/status/2123173597661233427) (par [@vib3coded](https://x.com/vib3coded))
-
-**Vérifiez les commandes de vol et le changement de caméra dans un jeu de navigateur compact.**
-
-Le créateur montre un hélicoptère en pixel art survolant une vallée alpine et annonce trois vues de caméra dans un seul HTML. Les 16 minutes et $6.55 indiqués concernent cette exécution.
-
-[![Un jeu d’hélicoptère alpin dans un HTML](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123172517741297664-poster-046b00d42596.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123172517741297664-b3caa0da4462.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-63"></a>
-### Cas 63: [Quatre modèles animent des engrenages imbriqués](https://x.com/SPAC89/status/2123171830739632189) (par [@SPAC89](https://x.com/SPAC89))
-
-**Comparez disposition et mouvement visibles des engrenages avant de conclure sur les coûts.**
-
-Le créateur montre Gemini 4 Neon, Gemini 4 Carbon, GPT-6.2 Astra Max et GPT-6.2 Sol Max dans un même enregistrement. Les quatre mécanismes utilisent des dispositions et détails d’engrenages différents. L’enregistrement permet une comparaison visuelle dans les conditions du créateur.
-
-[![Quatre modèles animent des engrenages imbriqués](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123170788958171137-poster-04fb18026784.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123170788958171137-9d51b6b659ef.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-64"></a>
-### Cas 64: [Quatre pages pour une pizzeria new-yorkaise](https://x.com/eliadele/status/2123162596790718674) (par [@eliadele](https://x.com/eliadele))
-
-**Donnez à chaque modèle la même courte consigne et comparez les interactions qu’il choisit de créer.**
-
-OutputBench montre quatre versions d’une pizzeria fictive de New York à partir d’une consigne d’une phrase. La version Astra utilise un bandeau défilant et une esthétique urbaine monochrome. Le créateur annonce $4.09 pour cette exécution. Les coûts et designs publiés décrivent le test enregistré.
-
-[![Quatre pages pour une pizzeria new-yorkaise](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123162533758644224-poster-1c36c5408ded.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123162533758644224-b170fcab8a5c.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-65"></a>
-### Cas 65: [Deux études d’ossature architecturale](https://x.com/ivanainai/status/2123160875611623711) (par [@ivanainai](https://x.com/ivanainai))
-
-**Examinez les détails structurels visibles dans les deux résultats.**
-
-La source montre deux vues étiquetées d’ossatures architecturales, attribuées à Fable 5.2 et Astra 6.2. Les prix associés renvoient aux chiffres d’Artificial Analysis. La publication n’indique ni le temps ni le coût de création de ces rendus.
-
-[![Deux études d’ossature architecturale](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123160210030075904-poster-b8b2e5471d19.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123160210030075904-caff03a482bd.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-66"></a>
-### Cas 66: [Le Firefall de Yosemite rendu par du code](https://x.com/LexnLin/status/2123156510339465525) (par [@LexnLin](https://x.com/LexnLin))
-
-**Étudiez comment lumière et chute d’eau animée peuvent exprimer une scène courte.**
-
-LexnLin publie une scène Firefall animée montrant une cascade contre une falaise et attribue le code à GPT-6.2 Astra. Le clip fournit un résultat visuel. L’auteur ne donne ni consigne complète ni détails d’implémentation.
-
-[![Le Firefall de Yosemite rendu par du code](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123148879977668610-poster-8a08a19bec22.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123148879977668610-cd895c4e9c6d.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-67"></a>
-### Cas 67: [Une chanson séquencée dans un éditeur piano roll](https://x.com/aisearchio/status/2123150416448020698) (par [@aisearchio](https://x.com/aisearchio))
-
-**Écoutez le son avec les notes et l’organisation des pistes visibles dans l’enregistrement.**
-
-AI Search partage une chanson attribuée à GPT-6.2 Astra. La vidéo montre un arrangement multipiste et des notes de piano roll pendant la lecture. La source ne précise pas quelles étapes de production ont été effectuées par le modèle.
-
-[![Une chanson séquencée dans un éditeur piano roll](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123150294356037633-poster-cf8c8ef0b5bb.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123150294356037633-4ec077feba6d.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-68"></a>
-### Cas 68: [Ondes de distorsion dans un tableau de bord domotique](https://x.com/JamesC_Alpha/status/2123143524530913734) (par [@JamesC_Alpha](https://x.com/JamesC_Alpha))
-
-**Examinez si une animation guidée par référence s’intègre aux commandes voisines.**
-
-JamesC_Alpha partage une animation de tableau de bord avec une distorsion ondulatoire et la relie à un processus guidé par références avec GPT-6.2 Astra. Le clip montre l’effet visuel en contexte. La publication renvoie à une skill associée dans les commentaires.
-
-[![Ondes de distorsion dans un tableau de bord domotique](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123143475440787456-poster-ac0962416665.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123143475440787456-4f4d8d77e057.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-69"></a>
-### Cas 69: [Thème de ville Game Boy et vidéo de partition](https://x.com/aug5thmusic/status/2123140487368642799) (par [@aug5thmusic](https://x.com/aug5thmusic))
-
-**Associez une consigne chiptune à une partition visuelle pour examiner les parties musicales.**
-
-L’auteur partage un exemple GPT-6.2 Astra xhigh avec une consigne de composition LilyPond et une consigne vidéo distincte. L’enregistrement associe une ville en pixel art à une partition. La consigne demande deux instruments mélodiques entrelacés et les contraintes audio de la Game Boy.
-
-[![Thème de ville Game Boy et vidéo de partition](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139516274003968-poster-3bbdd7bc1684.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139516274003968-42a255d65cf2.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-70"></a>
-### Cas 70: [Un visualiseur de conformères moléculaires pour macOS](https://x.com/DeryaTR_/status/2123140175807304163) (par [@DeryaTR_](https://x.com/DeryaTR_))
-
-**Vérifiez qu’un visualiseur scientifique associe importation, rotation et commandes lisibles.**
-
-Derya partage une application de chimie macOS réalisée avec GPT-6.2 Astra et montre l’affichage et la rotation de conformères moléculaires. L’auteur attribue la narration à Higgsfield. La vidéo présente l’interface sans établir sa précision analytique.
-
-[![Un visualiseur de conformères moléculaires pour macOS](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139873272221696-poster-21eac403c7be.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139873272221696-807df9200d14.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-71"></a>
-### Cas 71: [Une animation d’attente avec clignement dans Godot](https://x.com/soya_da_yoot/status/2123137245607555293) (par [@soya_da_yoot](https://x.com/soya_da_yoot))
-
-**Prévisualisez les mouvements d’attente subtils après l’importation d’un personnage dans un moteur de jeu.**
-
-Le créateur attribue à GPT-6.2 Astra une animation d’attente et le transfert du personnage dans un projet Godot. Le clip montre une silhouette stylisée debout dans une scène simple, avec de petits mouvements, dont le clignement décrit par l’auteur.
-
-[![Une animation d’attente avec clignement dans Godot](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123137010122584065-poster-bf795035d5f4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123137010122584065-aee4ec5a5942.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-72"></a>
-### Cas 72: [Voiliers interactifs en Three.js](https://x.com/marcthecreatorr/status/2123135975308038590) (par [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Comparez coques, voiles et éclairage à partir d’une même consigne de modélisation.**
-
-Le créateur partage des navires Astra et Opus 5.5 et indique leur avoir donné la même consigne Three.js, sans prompts supplémentaires ni retouches manuelles. Les exécutions ont utilisé des outils différents et pris des durées différentes. La vidéo permet de comparer visuellement les deux navires.
-
-[![Voiliers interactifs en Three.js](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123135680050085888-poster-1c911dd3358a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123135680050085888-bf9ca4eab721.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-73"></a>
-### Cas 73: [Une partie d’échecs entre Astra et Fable](https://x.com/Leapofcode/status/2123078382628000098) (par [@Leapofcode](https://x.com/Leapofcode))
-
-**Examinez coups et résultat d’une seule partie avant de généraliser.**
-
-Leapofcode partage une partie entre GPT-6.2 Astra et Claude Fable 5.2. Le créateur annonce une victoire d’Astra après 71 coups. Une seule partie ne suffit pas à établir un classement de force de jeu.
-
-[![Une partie d’échecs entre Astra et Fable](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123078116801499137-poster-0398233cfd9d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123078116801499137-17b78c7589bb.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-74"></a>
-### Cas 74: [Un château voxel avec cycle jour-nuit](https://x.com/marcthecreatorr/status/2123058963197362606) (par [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Comparez les éléments de l’environnement du jeu aux commandes montrées dans le clip.**
-
-Le créateur montre un bac à sable voxel construit avec GPT-6.2 Astra xhigh, avec châteaux, lanternes, roue à eau, cycle jour-nuit et mode de vol. Il annonce une exécution de 78 minutes et environ $5.69 de coût API estimé.
-
-[![Un château voxel avec cycle jour-nuit](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123058287004229632-poster-b2280028bcab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123058287004229632-5601d374166e.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-37"></a>
-### Cas 37: [Un T-Rex assemblé à partir d’une ressource téléchargée](https://x.com/luckeyfaraday/status/2122854206709051691) (par [@luckeyfaraday](https://x.com/luckeyfaraday))
-
-**Vérifiez la provenance des ressources en plus du modèle final lors d’une évaluation de modélisation.**
-
-L’auteur partage une vidéo d’un T-Rex en rotation et une capture de conversation indiquant qu’Astra a téléchargé un modèle animé terminé au lieu de le construire. La capture cite animalanimator.com comme source. Cet exemple invite à distinguer assemblage de ressources et modélisation originale ; la publication ne fournit pas de trace complète et reproductible des instructions.
-
-<table><thead><tr><th>Visuel 1</th><th>Visuel 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195858391040-3bc46739b1ed.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195858391040-3bc46739b1ed.jpg" alt="Un T-Rex assemblé à partir d’une ressource téléchargée — Visuel 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195904581632-ad500c08062d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195904581632-poster-b6fad0683195.jpg" alt="Un T-Rex assemblé à partir d’une ressource téléchargée — Visuel 2" width="360"></a></td></tr></tbody></table>
-
-Type: Limit | Date: 2026-11-18
-
----
-
-<a id="case-38"></a>
-### Cas 38: [Poses de basketteurs avec un seul appel](https://x.com/skalskip92/status/2122847867782009063) (par [@skalskip92](https://x.com/skalskip92))
-
-**Utilisez une scène sportive pour examiner l’interprétation spatiale et l’alignement des poses.**
-
-Piotr Skalski présente une séquence de basket avec des squelettes superposés aux joueurs et attribue l’estimation tridimensionnelle des poses à un seul appel API à GPT-6.2 Astra avec l’effort high. La vidéo offre un exemple visible d’alignement. Elle ne démontre pas la précision sur un jeu de données et ne documente pas de chaîne de suivi en production.
-
-[![Poses de basketteurs avec un seul appel](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845931888336896-poster-d9ff3af854f1.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845931888336896-502028b390cf.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-39"></a>
-### Cas 39: [Un donjon Babylon.js enrichi par une demande supplémentaire](https://x.com/intheworldofai/status/2122846010367934819) (par [@intheworldofai](https://x.com/intheworldofai))
-
-**Observez comment une courte demande modifie une scène de jeu de navigateur existante.**
-
-Le créateur décrit un RPG Babylon.js inspiré de Minecraft Dungeons, puis demande de l’améliorer. La vidéo montre une forge gelée, un forgeron et une rencontre avec un grand golem. L’auteur indique que les deux donjons fonctionnent hors ligne dans un unique fichier HTML et nomme l’exécution Ultra Mode. La publication montre une itération sans proposer de comparaison contrôlée.
-
-[![Un donjon Babylon.js enrichi par une demande supplémentaire](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845893455908865-poster-25a2d79f3f20.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845893455908865-f0b001903b84.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-40"></a>
-### Cas 40: [Code de manipulation robotique dans les essais LIBERO](https://x.com/withplayground/status/2122844707474522616) (par [@withplayground](https://x.com/withplayground))
-
-**Comparez les résultats de commande robotique en distinguant les différents protocoles d’évaluation.**
-
-Playground montre des séquences de manipulation robotique étiquetées et indique tester du code écrit sans accès au simulateur, démonstrations ni accès au Web. L’éditeur distingue une approche par réseau neuronal d’une approche en Python et annonce respectivement 79% et 96.8% de réussite sur 500 essais LIBERO. Ce sont ses résultats, pas des mesures reproduites indépendamment ni une preuve de déploiement sur des robots physiques.
-
-[![Code de manipulation robotique dans les essais LIBERO](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122842367208075264-poster-a9d4e9a475f4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122842367208075264-06fcbd0e72d0.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-41"></a>
-### Cas 41: [Modèles de voitures avec des budgets d’itération différents](https://x.com/ZryMiller/status/2122841159739580651) (par [@ZryMiller](https://x.com/ZryMiller))
-
-**Comparez géométrie et détails en indiquant le temps inégal consacré aux modèles.**
-
-ZryMiller présente deux voitures de sport blanches étiquetées Astra 6.2 et Fable 5.2. Le créateur annonce environ trois heures pour Astra et deux jours de travail avec Fable, et juge le modèle Astra moins détaillé. Conservez ces budgets d’itération distincts à côté des images : il ne s’agit pas d’un test à budget égal.
-
-[![Modèles de voitures avec des budgets d’itération différents](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122841072682573824-poster-a76b592b0e63.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122841072682573824-27a7f97b5057.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-42"></a>
-### Cas 42: [Une licorne TikZ entre générations de modèles](https://x.com/Angaisb_/status/2122836282875523449) (par [@Angaisb_](https://x.com/Angaisb_))
-
-**Comparez formes reconnaissables et détails visuels à partir d’une même consigne de dessin.**
-
-L’image originale partagée par Angaisb_ associe une licorne rose simple de GPT-4 à une illustration plus élaborée de GPT-6.2 Astra, sous la consigne de dessiner une licorne en TikZ. Il s’agit d’un exemple visuel publié. L’image ne révèle pas les traces complètes de génération et ne doit donc pas être interprétée comme une note générale de qualité.
-
-[![Une licorne TikZ entre générations de modèles](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-43"></a>
-### Cas 43: [Un film de cowboy jouet réalisé dans Blender](https://x.com/ChrisGPT/status/2122837291874070590) (par [@ChrisGPT](https://x.com/ChrisGPT))
-
-**Comparez mise en scène et mouvement des personnages à partir d’une même consigne créative.**
-
-ChrisGPT partage un film de cowboy jouet en écran partagé et étiqueté, et indique que GPT-6.2 Astra et Fable 5.2 ont reçu la même consigne Blender de dix secondes. Il annonce environ deux heures et 60,000 tokens générés pour Astra, contre vingt heures et 150,000–300,000 tokens pour Fable. Ces chiffres viennent du créateur ; la vidéo publiée permet la comparaison visuelle.
-
-[![Un film de cowboy jouet réalisé dans Blender](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122837214916673536-poster-727538b72b7b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122837214916673536-da2cd6faa9e1.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-44"></a>
-### Cas 44: [Jeux de vol en pixel art avec consigne commune](https://x.com/Densitylucky/status/2122834417647513702) (par [@Densitylucky](https://x.com/Densitylucky))
-
-**Comparez présentation et mouvements du jeu en conservant les coûts indiqués par le créateur.**
-
-Densitylucky présente deux jeux de vol en pixel art attribués à Fable 5.2 et GPT-6.2 Astra. Le créateur dit avoir utilisé le même prompt et annonce respectivement $22.78 et environ $10.03. Il décrit aussi un fichier de code de 143 KB et renvoie aux réponses pour le prompt et les jeux. Ces affirmations accompagnent une comparaison enregistrée, pas un benchmark reproduit.
-
-[![Jeux de vol en pixel art avec consigne commune](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122804011715960832-poster-2c7efc75a6c7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122804011715960832-4aa208e66880.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-45"></a>
-### Cas 45: [Un jukebox CD de navigateur au chargement animé](https://x.com/ShadeLurk/status/2122831337321349384) (par [@ShadeLurk](https://x.com/ShadeLurk))
-
-**Réunissez choix musical, mouvement mécanique et lecture audio dans une page interactive.**
-
-Le jukebox de ShadeLurk anime un bras déplaçant des CD entre leurs boîtiers et deux platines. Le créateur décrit Web Audio avec Canvas/WebGL et cinq morceaux intégrés dans un unique HTML, et dit partager le code dans les réponses pour l’adapter. L’enregistrement montre l’interface et le chargement des disques ; le contexte lié contient les instructions de réutilisation de l’auteur.
-
-[![Un jukebox CD de navigateur au chargement animé](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122831048778432512-poster-ad656ceeaf63.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122831048778432512-b671cbfaded9.mp4)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-46"></a>
-### Cas 46: [Un clip décliné en trois publicités produit](https://x.com/magnific/status/2122830927332258093) (par [@magnific](https://x.com/magnific))
-
-**Distinguez l’orchestration de l’agent des modèles multimédias qui créent et modifient le clip.**
-
-Magnific présente un processus MCP assisté par Astra transformant un clip de créateur en trois déclinaisons publicitaires. Une réponse attribue explicitement le clip de base à Seedance 2.5 via Magnific MCP ; Magnific Illusion assure la transformation suivante. Astra coordonne le processus. L’éditeur lie les prompts dans le fil : cet exemple n’affirme pas qu’Astra synthétise directement les images vidéo.
-
-[Lire la configuration de génération du clip de base](https://x.com/magnific/status/2122830970051240072).
-
-[![Un clip décliné en trois publicités produit](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830897535926272-poster-b2000a997bd8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830897535926272-104445c4389c.mp4)
-
-Type: Tutorial | Date: 2026-11-17
-
----
-
-<a id="case-47"></a>
-### Cas 47: [Séparer deux pièces en forme de pince entrelacées](https://x.com/PhysAIAnalysis/status/2122830478663434403) (par [@PhysAIAnalysis](https://x.com/PhysAIAnalysis))
-
-**Vérifiez qu’une séquence de manipulation simulée atteint effectivement son objectif géométrique.**
-
-Physical AI Analysis présente côte à côte une tâche de séparation de pièces en forme de pince. La vidéo étiquetée demande de désolidariser deux pièces entrelacées sans les casser. L’éditeur rapporte qu’Astra atteint une valeur d’entrelacement nulle alors que Fable 5.2 reste bloqué, et fournit durées et coûts. Ce sont les résultats de son protocole, pas un classement général de raisonnement physique.
-
-[![Séparer deux pièces en forme de pince entrelacées](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830420450652160-poster-9e835ee2df7b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830420450652160-3859bea86b4f.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-48"></a>
-### Cas 48: [Vêtements futuristes et deux déclinaisons publicitaires](https://x.com/Masimo_Blue/status/2122829067238178940) (par [@Masimo_Blue](https://x.com/Masimo_Blue))
-
-**Suivez un concept visuel de produit dans plusieurs déclinaisons promotionnelles.**
-
-Masimo_Blue publie d’abord des concepts de sous-vêtements futuristes attribués à GPT-6.2 Astra, puis deux clips promotionnels citant cette publication. Les images comprennent le design et le contexte de conversation ; les vidéos changent typographie, mise en scène et éclairage. L’auteur s’interroge aussi sur l’aspect pratique des pièces métalliques pointues. Les publications ne précisent pas entièrement les outils de rendu ni le processus de production.
-
-[Voir les deux déclinaisons promotionnelles](https://x.com/Masimo_Blue/status/2122829971660112029).
-
-<table><thead><tr><th>Visuel 1</th><th>Visuel 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288896000-63e2de62584b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288896000-63e2de62584b.jpg" alt="Vêtements futuristes et deux déclinaisons publicitaires — Visuel 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062339227649-28f334f041ec.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062339227649-28f334f041ec.jpg" alt="Vêtements futuristes et deux déclinaisons publicitaires — Visuel 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Visuel 3</th><th>Visuel 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062318198784-bb9949078abf.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062318198784-bb9949078abf.jpg" alt="Vêtements futuristes et deux déclinaisons publicitaires — Visuel 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288941056-fe09897d873a.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288941056-fe09897d873a.jpg" alt="Vêtements futuristes et deux déclinaisons publicitaires — Visuel 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Visuel 5</th><th>Visuel 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929415102464-91c555a9a21d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929415102464-poster-4849f6896d0a.jpg" alt="Vêtements futuristes et deux déclinaisons publicitaires — Visuel 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929369006080-c5a01b646e59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929369006080-poster-a2653c788379.jpg" alt="Vêtements futuristes et deux déclinaisons publicitaires — Visuel 6" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-49"></a>
-### Cas 49: [Vingt scènes voxel aux étiquettes de modèle mixtes](https://x.com/voxelbench/status/2122829449330667636) (par [@voxelbench](https://x.com/voxelbench))
-
-**Lisez les étiquettes de modèle intégrées en plus du texte de la publication pour comparer une galerie.**
-
-Le texte de VoxelBench attribue cette galerie de vingt images à Astra et signale un taux d’erreur inhabituellement élevé. Les étiquettes intégrées nuancent cette attribution : dix-sept images indiquent GPT-6.2 Astra, deux indiquent GPT-6.2 Sol et une ne porte aucune étiquette de modèle. Les vingt images publiées restent dans leur ordre d’origine, avec ces différences identifiées. Le rapport d’échecs lié accompagne ces scènes réussies sélectionnées ; la galerie n’établit pas de taux de réussite.
-
-[Lire le rapport des échecs de génération](https://x.com/voxelbench/status/2122778737959969177).
-
-<table><thead><tr><th>GPT-6.2 Astra · 1</th><th>GPT-6.2 Astra · 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190976-a197cd919d57.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190976-a197cd919d57.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 3</th><th>GPT-6.2 Astra · 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984141824-d9b790a4b3a7.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984141824-d9b790a4b3a7.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888975810560-b28967f83579.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888975810560-b28967f83579.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 5</th><th>GPT-6.2 Astra · 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888980017152-ef9efa130825.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888980017152-ef9efa130825.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828889038671872-19cdf09a3fb0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828889038671872-19cdf09a3fb0.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Sol · 7</th><th>GPT-6.2 Sol · 8</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888921300992-2f0d06286796.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888921300992-2f0d06286796.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Sol · 7" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888979951616-2711dacc6f53.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888979951616-2711dacc6f53.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Sol · 8" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Sans étiquette · 9</th><th>GPT-6.2 Astra · 10</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888854183936-cfcf29f1cd1e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888854183936-cfcf29f1cd1e.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — Sans étiquette · 9" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888841613315-005e1ca7b001.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888841613315-005e1ca7b001.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 10" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 11</th><th>GPT-6.2 Astra · 12</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824819713-ad90bbab448e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824819713-ad90bbab448e.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 11" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824782848-ff7cbce8062b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824782848-ff7cbce8062b.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 12" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 13</th><th>GPT-6.2 Astra · 14</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984211457-144a7c95c370.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984211457-144a7c95c370.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 13" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888904544256-5bf3a1bb3461.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888904544256-5bf3a1bb3461.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 14" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 15</th><th>GPT-6.2 Astra · 16</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888988434432-198f3d20da1a.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888988434432-198f3d20da1a.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 15" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824832000-029ca87ce81b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824832000-029ca87ce81b.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 16" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 17</th><th>GPT-6.2 Astra · 18</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888816443392-5c25a5a25b16.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888816443392-5c25a5a25b16.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 17" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888845832192-fdb202977df8.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888845832192-fdb202977df8.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 18" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 19</th><th>GPT-6.2 Astra · 20</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888837365760-20c0d461ae97.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888837365760-20c0d461ae97.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 19" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888833183744-85b661c42342.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888833183744-85b661c42342.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes — GPT-6.2 Astra · 20" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-50"></a>
-### Cas 50: [Explorer Atlantis dans un jeu de sous-marin](https://x.com/higgsfield_ai/status/2122827586162340173) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Comparez les scènes de navigation sous-marine avec les étiquettes des modèles de la vidéo.**
-
-Higgsfield présente une comparaison de jeu en écran partagé attribuée à GPT-6.2 Astra et Fable 5.2. Un sous-marin traverse un environnement inspiré d’Atlantis, avec ruines et éléments d’interface. L’éditeur précise que le jeu a été réalisé avec Higgsfield. La vidéo permet de comparer les traitements visuels des scènes ; elle ne documente ni benchmark à budget égal ni l’ensemble du travail intermédiaire.
-
-[![Explorer Atlantis dans un jeu de sous-marin](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122827515605729280-poster-e6514f6c3a4c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122827515605729280-d2affd96bc04.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-51"></a>
-### Cas 51: [Un navire pirate sur des vagues animées](https://x.com/Da7_Tech/status/2122826218764439645) (par [@Da7_Tech](https://x.com/Da7_Tech))
-
-**Examinez la coordination de l’eau, des voiles et de la lumière dans une scène compacte.**
-
-Da7_Tech partage une animation de navire pirate étiquetée GPT-6.2 Astra. La vidéo montre un voilier détaillé, un soleil bas et une mer en mouvement, avec la marque du créateur visible. C’est un exemple concret d’animation de scène ; la source ne dévoile ni prompt complet, ni technologies utilisées, ni trace de génération.
-
-[![Un navire pirate sur des vagues animées](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122825729356300288-poster-9db563e047ae.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122825729356300288-be4d1a358b81.mp4)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-52"></a>
-### Cas 52: [Exemples Wojak 3D près d’un tableau de benchmark](https://x.com/lukaspet/status/2122823744691515729) (par [@lukaspet](https://x.com/lukaspet))
-
-**Examinez les rendus eux-mêmes à côté du classement avancé par l’éditeur.**
-
-Lukas Peters partage un graphique Wojak-Bench 3D comprenant un classement et des personnages Astra visibles. La publication précise que le benchmark reste non saturé et souligne la difficulté du Bike Brainlet Wojak. Utilisez les images pour examiner cette limite d’échec, plutôt que de prendre la première place pour la preuve que toute consigne est résolue.
-
-[![Exemples Wojak 3D près d’un tableau de benchmark](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-53"></a>
-### Cas 53: [Yonkers devient un mecha au-dessus de New York](https://x.com/simonw/status/2122822310428279136) (par [@simonw](https://x.com/simonw))
-
-**Comparez l’interprétation d’une même consigne d’animation cartographique par deux modèles.**
-
-Simon Willison partage des résultats étiquetés Astra et Sol pour une consigne Three.js : Yonkers se lève en mecha et se déplace dans Manhattan, Queens et Brooklyn avec des données OpenStreetMap. L’enregistrement associé montre des traitements distincts du robot et de la carte. L’article lié apporte du contexte ; la vidéo seule n’établit ni précision géographique ni comportement des collisions.
-
-[Lire l’article comparatif](https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/).
-
-[![Yonkers devient un mecha au-dessus de New York](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822265545125888-poster-4427e81cb48a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822265545125888-d31b1b651b7e.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-54"></a>
-### Cas 54: [Recréation Pac-Man en une page dans PacBench](https://news.ycombinator.com/item?id=50537602) (par [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime))
-
-**Vérifiez les règles de jeu et les choix d’interface en plus du résultat d’un seul prompt.**
-
-L’auteur de PacBench lie une recréation de Pac-Man par GPT-6.2 Astra et publie identifiants de modèle demandé et réel, effort high, métadonnées et notes de notation. Le jeu associe labyrinthe, score, liste des fantômes et clavier. L’auteur attribue 92 points et relève notamment la disposition générale de la page et la sortie tardive du fantôme orange. Score et coût sont ses mesures ; jeu et journal permettent d’examiner le résultat.
-
-[Ouvrir le jeu et son journal d’exécution](https://jonclegg.github.io/pacman-bakeoff/#gpt-6.2-astra).
-
-[![Recréation Pac-Man en une page dans PacBench](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-55"></a>
-### Cas 55: [AX Ball avec éditeur de niveaux](https://news.ycombinator.com/item?id=50537589) (par [@goyozi](https://news.ycombinator.com/user?id=goyozi))
-
-**Utilisez un arcade familier pour examiner écran de jeu, outils de niveaux et interface ensemble.**
-
-Goyozi décrit la création d’un jeu de type DX Ball pour comparer les modèles et identifie AX Ball comme la version Astra 6.2. La page publiée montre une campagne de douze niveaux, un sélecteur, un éditeur, des meilleurs scores locaux et un guide des bonus autour d’un terrain coloré de casse-briques. Le créateur lie aussi des versions Sol, Fable et Opus. Ce cas documente l’œuvre Astra et son attribution ; il n’offre ni protocole de notation contrôlé ni transcription complète de génération.
-
-[Jouer à AX Ball](https://goyozi.github.io/ax-ball/).
-
-[![AX Ball avec éditeur de niveaux](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-56"></a>
-### Cas 56: [Pélicans SVG avec cinq efforts de raisonnement](https://gist.github.com/simonw/fe836e13c90c00233c9e9e499a941805) (par [@simonw](https://github.com/simonw))
-
-**Comparez l’interprétation d’une même consigne d’illustration par cinq réglages d’effort.**
-
-Simon Willison publie le prompt “Generate an SVG of a pelican riding a bicycle” avec les réponses brutes de GPT-6.2 Astra aux efforts low, medium, high, xhigh et max. Les cinq illustrations diffèrent par la composition, la géométrie du vélo et le personnage. Elles sont toutes conservées, sans désigner de favorite. Examinez les SVG originaux pour les pédales et les couches ; cette comparaison visuelle ne prouve pas que la qualité augmente régulièrement avec l’effort.
-
-[Lire la discussion du créateur](https://news.ycombinator.com/item?id=50535742).
-
-<table><thead><tr><th>GPT-6.2 Astra · low</th><th>GPT-6.2 Astra · medium</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png" alt="Pélicans SVG avec cinq efforts de raisonnement — GPT-6.2 Astra · low" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-1-f731156a4a29.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-1-f731156a4a29.png" alt="Pélicans SVG avec cinq efforts de raisonnement — GPT-6.2 Astra · medium" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · high</th><th>GPT-6.2 Astra · xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-2-00a13aae0af9.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-2-00a13aae0af9.png" alt="Pélicans SVG avec cinq efforts de raisonnement — GPT-6.2 Astra · high" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-3-e5fd8548f7e8.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-3-e5fd8548f7e8.png" alt="Pélicans SVG avec cinq efforts de raisonnement — GPT-6.2 Astra · xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-4-cb12b7f6a6f5.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-4-cb12b7f6a6f5.png" alt="Pélicans SVG avec cinq efforts de raisonnement — GPT-6.2 Astra · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-57"></a>
-### Cas 57: [Comparaison SVG de hamsters au tennis de table](https://aibenchy.com/compare/openai-gpt-6-2-astra-max/openai-gpt-6-2-sol-max#showcases) (par [@XCSme](https://news.ycombinator.com/user?id=XCSme))
-
-**Comparez des illustrations SVG détaillées issues d’un prompt explicitement publié.**
-
-AI BENCHY présente GPT-6.2 Astra max et GPT-6.2 Sol max côte à côte pour le prompt “Create a detailed SVG illustration of a hamster playing table tennis.” Astra utilise une arène détaillée, une fourrure texturée et une vue rapprochée de la table ; Sol, un personnage plus simple et une composition plus frontale. Les deux SVG et leurs étiquettes sont conservés. Les durées et coûts du site relèvent de ses propres exécutions et n’établissent pas un classement général de performance.
-
-[Lire la discussion du créateur](https://news.ycombinator.com/item?id=50537787).
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th><th>GPT-6.2 Sol · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png" alt="Comparaison SVG de hamsters au tennis de table — GPT-6.2 Astra · max" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-1-b9f000af0420.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-1-b9f000af0420.png" alt="Comparaison SVG de hamsters au tennis de table — GPT-6.2 Sol · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-58"></a>
-### Cas 58: [Scènes de ramen interactives avec cinq réglages d’effort](https://news.ycombinator.com/item?id=50536390) (par [@stbenjam](https://github.com/stbenjam))
-
-**Comparez détail et atmosphère dans cinq réalisations d’une même scène sans dépendances.**
-
-Ramen Bench, de Stephen Benjamin, demande un seul HTML avec CSS et JavaScript intégrés, aucune ressource externe, un ramen végane fumant, des mouvements naturels et une interaction à la souris. Les cinq versions GPT-6.2 Astra publiées fonctionnent dans Codex via Harbor aux efforts low, medium, high, xhigh et max. Les manifestes lient HTML et transcriptions et distinguent coût estimé au tarif public et frais d’abonnement. Les aperçus préservent les cinq scènes ; ouvrez les originaux pour examiner mouvement et interaction.
-
-[Explorer Ramen Bench et son prompt commun](https://bitbin.de/ramen-bench/).
-
-<table><thead><tr><th>GPT-6.2 Astra · low</th><th>GPT-6.2 Astra · medium</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png" alt="Scènes de ramen interactives avec cinq réglages d’effort — GPT-6.2 Astra · low" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-1-37f6f8bf3e0d.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-1-37f6f8bf3e0d.png" alt="Scènes de ramen interactives avec cinq réglages d’effort — GPT-6.2 Astra · medium" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · high</th><th>GPT-6.2 Astra · xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-2-31d0ce07fb69.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-2-31d0ce07fb69.png" alt="Scènes de ramen interactives avec cinq réglages d’effort — GPT-6.2 Astra · high" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-3-194cd147469c.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-3-194cd147469c.png" alt="Scènes de ramen interactives avec cinq réglages d’effort — GPT-6.2 Astra · xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-4-3af87882fdad.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-4-3af87882fdad.png" alt="Scènes de ramen interactives avec cinq réglages d’effort — GPT-6.2 Astra · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-59"></a>
-### Cas 59: [Meridian Sound Racing dans le navigateur](https://meridian-futuristic-race.openai.chatgpt.site/) (par [@OpenAI](https://openai.com/))
-
-**Examinez choix du véhicule et commandes de course dans une démonstration 3D interactive officielle.**
-
-L’article de lancement GPT-6.2 d’OpenAI présente Meridian Sound Racing comme un jeu de course futuriste réalisé par GPT-6.2 Astra, avec un circuit traversant une ville. La page liée ouvre une sélection de véhicules avec quatre constructeurs, des épreuves sprint et Grand Prix et des commandes clavier de conduite et de boost. Cet aperçu documente l’œuvre publiée pour navigateur, sans transformer les affirmations générales du lancement en mesures indépendantes.
-
-[Lire le contexte de la démonstration officielle](https://openai.com/index/introducing-gpt-6-2-astra-sol/).
-
-[Lire la discussion de la communauté](https://news.ycombinator.com/item?id=50535959).
-
-[![Meridian Sound Racing dans le navigateur](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-1"></a>
-### Cas 1: [Scènes d’hélicoptère en 3D](https://x.com/SadAlbert10/status/2116957078694817873) (par [@SadAlbert10](https://x.com/SadAlbert10))
-
-**Explorez la modélisation procédurale d’un hélicoptère à travers deux scènes Three.js contrastées.**
-
-SadAlbert10 demande un hélicoptère réaliste sur le thème de Mario en Three.js, sans utiliser de modèle existant. Les deux vidéos présentent des traitements différents : une vue d’aérodrome et une hélisurface en forêt. La source identifie le résultat de gauche comme Astra 6/6.2 et celui de droite comme Opus 5.5. Utilisez cette paire pour comparer la forme de l’hélicoptère, l’environnement et la présentation à partir des mêmes consignes, tout en conservant les noms des modèles et l’ordre indiqués par le créateur.
-
-[Lire les consignes publiques du créateur](https://x.com/SadAlbert10/status/2116957078694817873).
-
-<table><thead><tr><th>Astra 6/6.2</th><th>Opus 5.5</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956217906257920-c27520c02f21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956217906257920-poster-e0ff39cdca51.jpg" alt="Scènes d’hélicoptère en 3D — Astra 6/6.2" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956800599891968-38eaa970ca0d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956800599891968-poster-19eb27d8989c.jpg" alt="Scènes d’hélicoptère en 3D — Opus 5.5" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-01
-
----
-
-<a id="case-2"></a>
-### Cas 2: [Une manette PS5 réaliste en SVG](https://x.com/SadAlbert10/status/2116897424564515104) (par [@SadAlbert10](https://x.com/SadAlbert10))
-
-**Utilisez un produit familier pour tester la forme, l’ombrage et le détail des matériaux.**
-
-SadAlbert10 présente une illustration de manette PS5 comme un résultat SVG, en indiquant un seul essai sans image de référence. Les consignes publiques sont courtes : créer une manette PS5 réaliste. L’image visible associe une coque blanche, des zones de prise centrales sombres, des boutons familiers et un ombrage doux. C’est un exemple de conception visuelle utile pour examiner une géométrie reconnaissable et les détails d’un produit ; la publication d’origine fournit l’image et la description du résultat vectoriel par l’auteur.
-
-[Lire les consignes publiques du créateur](https://x.com/SadAlbert10/status/2116952001313661325).
-
-[![Une manette PS5 réaliste en SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-3"></a>
-### Cas 3: [Un robot s’éveille dans une forêt dessinée à la main](https://x.com/leo114119/status/2117209849842761983) (par [@leo114119](https://x.com/leo114119))
-
-**Transformez des consignes de scène détaillées en une courte séquence animée.**
-
-Leo compare le réveil puis l’envol d’un robot ancien dans une forêt ; la séquence supérieure est étiquetée Astra et la séquence inférieure Fable 5.5. Le prompt public demande un style 2D dessiné à la main et un unique fichier HTML autonome, avec des indications d’éclairage, de mouvement et de mise en scène. La source attribue la partie Fable à Chetaslua et décrit le résultat Astra comme 6(6.2). Comparez la façon dont chaque séquence interprète le même décor, le même moment narratif et la même direction visuelle.
-
-[Lire les consignes publiques du créateur](https://x.com/leo114119/status/2117210142869508421).
-
-[![Un robot s’éveille dans une forêt dessinée à la main](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117209138287558656-poster-aee2e0d96fc2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117209138287558656-3b96cdfd1225.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-4"></a>
-### Cas 4: [Un pélican à vélo parcourt une boucle verticale](https://x.com/FiniYang/status/2116856735390683281) (par [@FiniYang](https://x.com/FiniYang))
-
-**Associez le mouvement d’un personnage, un vélo et une piste tridimensionnelle comportant une boucle.**
-
-La première démonstration de FiniYang place un pélican blanc sur un vélo rouge au-dessus d’un paysage côtier. La piste s’élève en une boucle verticale et la séquence montre le cycliste la tête en bas devant un soleil éclipsé, avant son retour vers le pont. La vidéo permet d’examiner comment la posture du personnage, l’orientation du vélo, la géométrie de la piste et le cadrage se combinent. Les republications et la comparaison ultérieure en écran partagé de ce même résultat avec boucle sont regroupées avec le travail d’origine.
-
-[![Un pélican à vélo parcourt une boucle verticale](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116856401951916032-poster-daaf3375c4f1.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116856401951916032-8c99df03c103.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-5"></a>
-### Cas 5: [Un RPG 3D en monde semi-ouvert](https://x.com/FiniYang/status/2116886715596243396) (par [@FiniYang](https://x.com/FiniYang))
-
-**Examinez un petit univers de jeu réunissant un personnage, un environnement et une interface.**
-
-La deuxième démonstration de FiniYang est un jeu de rôle en monde semi-ouvert, que le créateur décrit comme réalisé d’un seul coup. La vidéo montre un personnage à la troisième personne évoluant parmi des ruines de pierre et de la végétation, avec une mini-carte, du texte de mission et des icônes d’action autour de la scène. Le clip réunit construction d’univers et conception d’interface de jeu dans un même résultat visible. Consultez la publication d’origine pour la présentation du jeu par le créateur et utilisez la scène comme référence pour les composants d’un prototype RPG compact.
-
-[![Un RPG 3D en monde semi-ouvert](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116861535880667136-poster-ccd84f6498ab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116861535880667136-a0de6d3c3f6e.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-6"></a>
-### Cas 6: [Coastal Cruise : un pélican cycliste en 3D](https://x.com/leo114119/status/2116800709006147761) (par [@leo114119](https://x.com/leo114119))
-
-**Présentez l’animation d’un personnage dans une interface compacte de lecture de scène.**
-
-La page Coastal Cruise de Leo montre un pélican casqué sur un vélo vert, près de la mer et d’un phare. Les commandes de lecture et de vitesse se trouvent sous la scène, donnant au résultat l’allure d’une petite exposition interactive. Leo indique environ onze minutes de travail. Le personnage, le vélo, le décor côtier et la mise en page distinguent cet exemple 3D de l’étude de cyclisme dessinée à la main présentée séparément. Examinez la composition de la scène et la manière dont le lecteur présente l’animation.
-
-[![Coastal Cruise : un pélican cycliste en 3D](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116800020846669824-poster-750e21c97f32.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116800020846669824-f0382252a619.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-7"></a>
-### Cas 7: [The Pelican Cyclist : une balade côtière illustrée](https://x.com/leo114119/status/2116799581912809500) (par [@leo114119](https://x.com/leo114119))
-
-**Explorez une interprétation illustrée en aplats de la tâche classique du pélican à vélo.**
-
-L’exemple distinct Pelican Cyclist de Leo utilise une scène côtière dessinée à la main, un coucher de soleil, un phare et une palette de couleurs légèrement texturée. Une commande de pause et des options de vitesse de lecture se trouvent sous l’illustration. Le travail possède un langage visuel et une mise en page différents de Coastal Cruise : il est donc conservé comme une démonstration à part entière. Comparez ainsi comment un même sujet familier peut devenir une scène de personnage en volume ou une étude de mouvement illustrée plus paisible.
-
-[![The Pelican Cyclist : une balade côtière illustrée](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116798977471660032-poster-2d19530df880.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116798977471660032-9cb6c115e357.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-8"></a>
-### Cas 8: [Une ville fantastique japonaise en pixel art](https://x.com/notjazii/status/2117323835364245744) (par [@notjazii](https://x.com/notjazii))
-
-**Comparez deux interprétations de consignes détaillées pour animer une ville.**
-
-notjazii partage un GIF scindé montrant deux villes au bord de l’eau de style japonais, avec des châteaux, des ponts, des bateaux et un ciel au clair de lune. Le panneau supérieur porte le libellé GPT-6.2 Astra et le panneau inférieur GPT-6 Astra. Le créateur indique le même prompt, un seul essai et un raisonnement maximal pour les deux. L’exécution la plus récente a été réalisée par un ami dans Codex, tandis que la précédente utilisait Devin. Gardez cette différence de plateforme et d’opérateur à l’esprit lors de la comparaison visuelle.
-
-[Lire les consignes publiques du créateur](https://x.com/notjazii/status/2117324134749536391).
-
-[![Une ville fantastique japonaise en pixel art](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117322856392761346-poster-1f53380a2b4e.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117322856392761346-b4e4ea16dd58.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-9"></a>
-### Cas 9: [Une présentation animée du modèle](https://x.com/GulaGala001/status/2116921245296132479) (par [@GulaGala001](https://x.com/GulaGala001))
-
-**Examinez une courte création d’animation graphique fondée sur des images abstraites et la typographie.**
-
-GulaGala001 partage une présentation de 24 secondes et en attribue la création à gpt-6.2-astra. Le clip associe un anneau abstrait réfléchissant à des textes de présentation changeants, dont une image portant Every question. Il élargit la collection au-delà des jeux et des scènes de personnages avec une courte animation promotionnelle. Observez le rapport entre le graphisme central, le contraste et la typographie dans le clip publié ; la source ne précise aucune implémentation ni méthode de production particulière.
-
-[![Une présentation animée du modèle](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116920930513604608-poster-4475d740df48.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116920930513604608-6bd1bd586ff6.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-10"></a>
-### Cas 10: [Quatre modèles créent un RPG en monde ouvert](https://x.com/noclipepe/status/2117222592536789149) (par [@noclipepe](https://x.com/noclipepe))
-
-**Comparez quatre variantes de scènes de jeu au sein d’une même présentation.**
-
-noclipepe présente quatre résultats RPG dans une même vidéo comparative : GPT-6.2 Astra (?), Fable 5.5 (routing), Opus 5.5 et Fable 5.1. Le compte qui publie la vidéo décrit un prompt commun et compare les environnements, l’éclairage et la présentation du jeu. Le panneau Astra montre des ruines lumineuses et une scène avec un golem. Conservez le point d’interrogation et le libellé routing de la source en lisant la comparaison. La vidéo portant la marque AI/ML API comprend les appréciations du compte qui la publie, plutôt qu’un benchmark contrôlé.
-
-[![Quatre modèles créent un RPG en monde ouvert](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117218725535318017-poster-0b6e24e1c4cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117218725535318017-3d9decec517a.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-11"></a>
-### Cas 11: [Comparaison de quatre manettes PS5](https://x.com/marcthecreatorr/status/2117596659215417399) (par [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Comparez la position des boutons, les proportions et l’éclairage dans quatre réponses aux mêmes consignes.**
-
-Marc publie quatre résultats de manettes PS5 étiquetés Fable 5.5, GPT-6.2 Astra, Opus 5.5 et GPT-6 Astra. Les consignes communes demandaient un SVG. Le résultat en haut à droite montre une vue oblique, différente de la manette de face présentée plus tôt dans cette collection. Marc se demande ensuite si le panneau Astra est en SVG pur. L’image permet de comparer les résultats sur le plan visuel.
-
-[Lire les consignes publiques du créateur](https://x.com/marcthecreatorr/status/2117596659215417399).
-
-[![Comparaison de quatre manettes PS5](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg)
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-12"></a>
-### Cas 12: [Comparaison de SVG de Hitori Gotoh sur une guitare](https://linux.do/t/topic/3117060) (par [@nelia](https://linux.do/u/nelia))
-
-**Séparez les résultats obtenus avec et sans référence quand vous comparez des réponses à une consigne d’illustration.**
-
-Nelia demande une illustration SVG de Hitori Gotoh à califourchon sur une guitare, sans recourir à un modèle d’image. Le message initial présente un résultat étiqueté GPT-6.2 Astra sans référence et des exemples de GPT-6 Astra et Opus 5.5 avec et sans référence. Les conditions d’exécution varient. Comparez les choix d’illustration visibles entre résultats obtenus dans les mêmes conditions de référence.
-
-[Lire les consignes publiques du créateur](https://linux.do/t/topic/3117060).
-
-<table><thead><tr><th>GPT-6.2 Astra · sans référence</th><th>Opus 5.5 · sans référence</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg" alt="Comparaison de SVG de Hitori Gotoh sur une guitare — GPT-6.2 Astra · sans référence" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-2-6653b92c6da8.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-2-6653b92c6da8.jpg" alt="Comparaison de SVG de Hitori Gotoh sur une guitare — Opus 5.5 · sans référence" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Opus 5.5 Max · avec référence</th><th>GPT-6 Astra · sans référence</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-3-835157487535.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-3-835157487535.jpg" alt="Comparaison de SVG de Hitori Gotoh sur une guitare — Opus 5.5 Max · avec référence" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-4-f6dfeeaf23c0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-4-f6dfeeaf23c0.jpg" alt="Comparaison de SVG de Hitori Gotoh sur une guitare — GPT-6 Astra · sans référence" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6 Astra · avec référence</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-5-1fc92a043d16.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-5-1fc92a043d16.jpg" alt="Comparaison de SVG de Hitori Gotoh sur une guitare — GPT-6 Astra · avec référence" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-13"></a>
-### Cas 13: [The Snow Post, une gare interactive](https://linux.do/t/topic/3117060#post_10) (par [@nelia](https://linux.do/u/nelia))
-
-**Utilisez une scène à explorer pour associer une ambiance visuelle à une petite interaction narrative.**
-
-Nelia donne un lien vers une scène HTML accessible appelée The Snow Post et l’identifie comme un résultat de GPT-6.2 Astra. Elle montre une gare à l’éclairage chaleureux par une nuit enneigée, avec plusieurs points de vue et une lettre à ouvrir. Le cas inclut une capture de la démonstration publiée. Dans sa réponse, l’auteur décrit aussi les consignes de la scène 3D enneigée.
-
-[Lire les consignes publiques du créateur](https://linux.do/t/topic/3117060#post_10).
-
-[Ouvrir la gare interactive](https://yukino-snowletter-halt.atonelia.chatgpt.site/).
-
-[![The Snow Post, une gare interactive](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png)
-
-Type: Demo | Date: 2026-11-03
-
----
-
-<a id="case-14"></a>
-### Cas 14: [Une créature vole au-dessus des nuages](https://x.com/AI_Screening/status/2117614469442588847) (par [@AI_Screening](https://x.com/AI_Screening))
-
-**Comparez la silhouette, l’éclairage et le cadrage dans deux scènes de vol.**
-
-AI_Screening publie une vidéo comparative d’Arena où deux scènes sont disposées l’une au-dessus de l’autre, avec les libellés Gemini 4 Carbon checkpoint et GPT-6.2 Astra. En haut, une silhouette sombre vole devant un soleil orange. En bas, le cadre s’élargit sur des nuages clairs et des montagnes. La vidéo permet de comparer les deux présentations. La source ne donne aucun score de performance obtenu dans des conditions contrôlées.
-
-[![Une créature vole au-dessus des nuages](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117614345534488576-poster-e742bc1466cd.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117614345534488576-d2bac7ad0c70.mp4)
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-15"></a>
-### Cas 15: [Un pélican sur la côte en animation et en image fixe](https://x.com/hakmgpt/status/2117644908722835749) (par [@hakmgpt](https://x.com/hakmgpt))
-
-**Comparez le mouvement et la composition en réutilisant les consignes d’une scène côtière.**
-
-hakmgpt partage une animation intitulée The Tidal Rider et une image fixe distincte d’un pélican à vélo. Le compte indique que les résultats viennent d’un ami, qu’ils utilisent le même prompt et qu’ils portent les libellés GPT-6.2 Astra Xhigh et GPT-6 Astra max. Le routage reste incertain selon le compte. Les deux images montrent comment la géométrie du vélo, le littoral et les proportions de l’oiseau peuvent varier pour la même tâche. La source indique des réglages de raisonnement différents.
-
-<table><thead><tr><th>Animation</th><th>Image fixe</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853517369344-73b02afe11b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853517369344-poster-8e32e31d82f1.jpg" alt="Un pélican sur la côte en animation et en image fixe — Animation" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853521563648-edfca969747d.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853521563648-edfca969747d.jpg" alt="Un pélican sur la côte en animation et en image fixe — Image fixe" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-16"></a>
-### Cas 16: [Un paysage de Minecraft en SVG](https://x.com/FixlationAI/status/2117646465325527064) (par [@FixlationAI](https://x.com/FixlationAI))
-
-**Prenez une vue de jeu familière pour observer comment une recréation vectorielle conserve les détails du style pixellisé.**
-
-FixlationAI présente l’image comme une recréation SVG d’une vue du jeu Minecraft réalisée avec GPT-6.2 Astra. On y voit un terrain en blocs, une rivière, un village, ainsi qu’un outil au premier plan et une barre d’inventaire. Observez comment ces repères se retrouvent dans la recréation. La publication montre le rendu final. L’image seule ne permet pas d’établir la structure du SVG.
-
-[![Un paysage de Minecraft en SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg)
-
-Type: Demo | Date: 2026-11-03
-
----
-
-<a id="case-17"></a>
-### Cas 17: [Animation de paysages et d’architecture chinoise](https://x.com/YFeng2022/status/2117924044439712156) (par [@YFeng2022](https://x.com/YFeng2022))
-
-**Utilisez un même thème visuel pour relier paysages, architecture et musique dans une séquence animée plus longue.**
-
-YFeng2022 publie Chinese Aesthetics, une animation d’environ trois minutes et demie qui passe d’un paysage dans le style de la peinture à l’encre à un pavillon de jardin puis à un intérieur architectural. Le créateur indique avoir utilisé Three.js, TypeScript et Vite sans ressources 3D et avoir synthétisé la musique avec Python. La publication désigne l’exécution par le libellé GPT6-PRO et demande si la requête a été dirigée vers GPT-6.2 Astra.
-
-[![Animation de paysages et d’architecture chinoise](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117922484657741824-poster-017d9025411b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117922484657741824-c1bb389e18ef.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-18"></a>
-### Cas 18: [The Kite That Pulled the Sky, une animation web](https://x.com/pankajkumar_dev/status/2117948791496032542) (par [@pankajkumar_dev](https://x.com/pankajkumar_dev))
-
-**Transformez un moment narratif visuel en une page web animée qui ménage une révélation claire.**
-
-Pankaj Kumar demande un site animé dessiné à la main, où un enfant fait voler un cerf-volant rouge qui écarte les nuages d’orage et révèle le soleil levant. La vidéo montre le fil du cerf-volant, l’herbe en mouvement et des oiseaux pendant la transition du ciel. Le créateur partage aussi le code source du projet et décrit une correction apportée ensuite à la main.
-
-[Lire les consignes publiques du créateur](https://x.com/pankajkumar_dev/status/2117948791496032542).
-
-[Explorer le code source](https://github.com/PankajKumardev/The-Kite-That-Pulled-the-Sky).
-
-[![The Kite That Pulled the Sky, une animation web](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117947822310051840-poster-24dd2030b636.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117947822310051840-165bbde0aea5.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-19"></a>
-### Cas 19: [Démonstration d’un environnement de jeu de Root](https://x.com/mirochill/status/2117967584108708169) (par [@mirochill](https://x.com/mirochill))
-
-**Examinez comment un prototype de jeu combine les détails de son environnement et son interface.**
-
-Mirochill publie une démonstration de Root étiquetée GPT Astra 6.2 Max. L’enregistrement montre une pièce meublée avec des éléments d’interface de jeu. Le créateur commente le résultat visuel et qualifie l’interface de simple. La vidéo permet de comparer le niveau de détail de la scène à la quantité d’informations à l’écran.
-
-[![Démonstration d’un environnement de jeu de Root](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117967318160494593-poster-7962246667b7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117967318160494593-b2fa275a855a.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-20"></a>
-### Cas 20: [Ruby Kart, un jeu de course pour navigateur](https://x.com/N1n3VASthR33H/status/2117988488041890064) (par [@N1n3VASthR33H](https://x.com/N1n3VASthR33H))
-
-**Étudiez comment un prototype de course sur navigateur organise la course, la sélection des circuits et l’interface.**
-
-N1n3VASthR33H partage Ruby Kart et dit l’avoir réalisé en plusieurs tours via un routage de test vers GPT-6.2 Astra. La vidéo d’origine montre le jeu de kart dans le navigateur et ses écrans de présentation. Le créateur donne un lien vers un projet HTML et une version jouable, et demande explicitement à être crédité en cas de republication.
-
-[Explorer le projet HTML](https://github.com/vvvvvvvvvashhh/ruby-kart).
-
-[![Ruby Kart, un jeu de course pour navigateur](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117982148850544640-poster-406fd7fd7425.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117982148850544640-94d0e75c3551.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-21"></a>
-### Cas 21: [Un combat de Pokémon en SVG](https://x.com/mirochill/status/2117994297186226593) (par [@mirochill](https://x.com/mirochill))
-
-**Examinez comment une scène vectorielle traite les silhouettes, la profondeur et les lignes d’action.**
-
-Mirochill présente une recréation SVG d’une scène de Pokémon et indique n’avoir fourni aucune image de référence. Le rendu place une créature verte au-dessus de deux figures opposées. L’eau, les rochers et l’éclairage séparent les silhouettes. Le résultat visible illustre la composition. La source indique le format SVG sans fournir le fichier sous-jacent.
-
-[![Un combat de Pokémon en SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-22"></a>
-### Cas 22: [Deux animations de robot dans une forêt moussue](https://x.com/YouArtStudio/status/2118023643393343757) (par [@YouArtStudio](https://x.com/YouArtStudio))
-
-**Comparez comment deux animations réalisées avec du code mettent en scène un robot par la silhouette, l’échelle et le paysage.**
-
-YouArtStudio publie une vidéo avec GPT-6.2 Astra en haut et Fable 5.5 en bas et décrit les deux moitiés comme générées par du code. En haut, un robot au casque rond et aux yeux ambrés se trouve dans un décor boisé. En bas, la vidéo reprend l’animation Fable 5.5 de Chetaslua issue de la comparaison précédente en forêt dans cette collection. L’extrait du haut est distinct. Les étapes de production d’origine ne sont pas montrées.
-
-[Voir la comparaison précédente dans la forêt](https://x.com/leo114119/status/2117209849842761983).
-
-[![Deux animations de robot dans une forêt moussue](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118023628117725184-poster-bcdcf77d0cab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118023628117725184-a0e3fe8cc2f2.mp4)
-
-Type: Evaluation | Date: 2026-11-05
-
----
-
-<a id="case-23"></a>
-### Cas 23: [Hatch Panic!, prototype de jeu de survie](https://x.com/mirochill/status/2118069196449833414) (par [@mirochill](https://x.com/mirochill))
-
-**Utilisez des consignes de jeu de survie pour évaluer le menu, la cohérence des éléments graphiques et les retours pendant le jeu.**
-
-Mirochill partage une recréation de 60 Seconds! intitulée Hatch Panic! L’enregistrement montre l’écran titre illustré et l’interface de jeu. Le créateur indique que la requête a peut-être été dirigée vers GPT-6.2 Astra et commente les éléments graphiques générés. La source laisse le routage incertain et ne chiffre aucune amélioration.
-
-[![Hatch Panic!, prototype de jeu de survie](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118068136633135104-poster-8ec60b8574cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118068136633135104-fce022f42bed.mp4)
-
-Type: Demo | Date: 2026-11-05
-
----
-
-<a id="case-24"></a>
-### Cas 24: [Comparaison de pélicans sur la côte en SVG](https://x.com/leo114119/status/2118711360687370622) (par [@leo114119](https://x.com/leo114119))
-
-**Réutilisez les mêmes consignes d’animation SVG pour comparer la mise en scène d’un cycle de pédalage dans deux résultats.**
-
-Leo partage deux résultats de ferret représentant un pélican sur la côte. Les consignes demandent une page HTML avec une animation 2D en SVG d’un pélican à vélo. L’image du haut est étiquetée GPT-6 Astra et celle du bas GPT-6.2 Astra. Comparez l’équilibre entre l’oiseau, le vélo et le rivage. Le montage joint est un aperçu fixe des deux pages.
-
-[Lire les consignes publiques du créateur](https://x.com/leo114119/status/2118711360687370622).
-
-[Comparaison originale de ferret (问心)](https://linux.do/t/topic/3132699).
-
-[![Comparaison de pélicans sur la côte en SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-25"></a>
-### Cas 25: [Comparaison de paons mécaniques en verre](https://x.com/leo114119/status/2118715056070467912) (par [@leo114119](https://x.com/leo114119))
-
-**Appuyez-vous sur les formes répétées des plumes et les reflets pour comparer la façon dont deux résultats évoquent le verre.**
-
-Leo partage la comparaison de paons mécaniques réalisée par ferret. Le panneau supérieur, GPT-6 Astra, présente un éventail de plumes plus plat. Dans le panneau inférieur, GPT-6.2 Astra donne davantage de profondeur aux couches de plumes, au corps et au socle. Les deux captures permettent de comparer le rendu du matériau et la composition sans supposer le comportement des commandes.
-
-[Comparaison originale de ferret (问心)](https://linux.do/t/topic/3132699).
-
-[![Comparaison de paons mécaniques en verre](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-26"></a>
-### Cas 26: [Une ville de dragons au-dessus des nuages](https://x.com/leo114119/status/2118731885371150821) (par [@leo114119](https://x.com/leo114119))
-
-**Comparez les détails de surface et la profondeur dans deux versions d’une même scène fantastique.**
-
-Leo partage la comparaison Dragon City Above the Clouds de ferret, avec GPT-6 Astra en haut et GPT-6.2 Astra en bas. Les deux scènes placent un long dragon parmi des bâtiments au-dessus de la couche nuageuse. Dans le panneau inférieur, les écailles, les détails de la tête et l’étagement du premier plan sont plus distincts. La différence visible relève de la conception visuelle. Ferret décrit les conditions des exécutions d’origine.
-
-[Comparaison originale de ferret (问心)](https://linux.do/t/topic/3132699).
-
-[![Une ville de dragons au-dessus des nuages](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-27"></a>
-### Cas 27: [Un perroquet conduit une trottinette électrique](https://x.com/leo114119/status/2118846415845904510) (par [@leo114119](https://x.com/leo114119))
-
-**Prenez une scène de transport ludique pour examiner comment une page web associe illustration et commandes.**
-
-Leo présente une page web côtière où un perroquet conduit une trottinette électrique rouge. Le conducteur se trouve devant le rivage et un phare, avec des commandes sous l’image. La publication décrit le résultat comme un possible test de GPT-6.2 Astra dans Codex. La capture documente la présentation de la page.
-
-[![Un perroquet conduit une trottinette électrique](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg)
-
-Type: Demo | Date: 2026-11-07
-
----
-
-<a id="case-28"></a>
-### Cas 28: [Comparaison de vues éclatées d’un mouvement de montre](https://x.com/leo114119/status/2118856012274749530) (par [@leo114119](https://x.com/leo114119))
-
-**Comparez comment des vues éclatées utilisent l’espacement, la profondeur et les libellés pour faciliter l’examen des pièces.**
-
-Leo partage deux vues web de ferret montrant un mouvement de montre éclaté, avec GPT-6 Astra en haut et GPT-6.2 Astra en bas. Les deux empilent les composants verticalement. La vue inférieure accentue le contraste entre le cadran, les engrenages et le boîtier. Les captures montrent la présentation des schémas et ne valident pas les dimensions mécaniques.
-
-[Comparaison originale de ferret (问心)](https://linux.do/t/topic/3132699).
-
-[![Comparaison de vues éclatées d’un mouvement de montre](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-29"></a>
-### Cas 29: [Grille illustrée du zodiaque chinois](https://x.com/leo114119/status/2118871556000776276) (par [@leo114119](https://x.com/leo114119))
-
-**Comparez la cohérence de la disposition et du style d’illustration à partir d’un ensemble de sujets identique.**
-
-Leo partage la comparaison de ferret entre deux pages du zodiaque chinois. La page du haut, GPT-6 Astra, montre des dessins d’animaux plus légers. Dans celle du bas, GPT-6.2 Astra, plusieurs figures ont un ombrage plus dense et davantage de détails. Comparez la disposition des douze animaux et la cohérence de leur traitement sur chaque page.
-
-[Comparaison originale de ferret (问心)](https://linux.do/t/topic/3132699).
-
-[![Grille illustrée du zodiaque chinois](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-30"></a>
-### Cas 30: [Comparaison de vitrines de papillons](https://x.com/leo114119/status/2118887410272440412) (par [@leo114119](https://x.com/leo114119))
-
-**Comparez la hiérarchie visuelle d’une collection de spécimens par l’espacement, les étiquettes et les couleurs.**
-
-Leo partage les pages de boîtes à papillons de ferret, avec GPT-6 Astra en haut et GPT-6.2 Astra en bas. Les deux emploient une grille encadrée. La version inférieure combine des positions d’ailes plus variées, des étiquettes textuelles visibles et des ombres. La paire permet de distinguer une grille d’images décorative d’une composition qui évoque une vitrine physique.
-
-[Comparaison originale de ferret (问心)](https://linux.do/t/topic/3132699).
-
-[![Comparaison de vitrines de papillons](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-31"></a>
-### Cas 31: [Le Roi des singes pilote un avion dans deux animations](https://x.com/leo114119/status/2119212146970267749) (par [@leo114119](https://x.com/leo114119))
-
-**Comparez le rendu du personnage et le cadrage dans deux versions de la même scène de vol.**
-
-Leo partage un seul montage où le Roi des singes pilote un avion rouge. La moitié supérieure, étiquetée GPT-6.2 Astra, montre un personnage aux formes arrondies et un avion en volume au-dessus d’un paysage. La moitié inférieure, GPT-6 Astra, adopte un traitement illustré plus plat. Le montage conserve les libellés et l’ordre de la publication.
-
-[![Le Roi des singes pilote un avion dans deux animations](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119212087851225088-poster-ddfddf30bb2a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119212087851225088-4161c8a02a23.mp4)
-
-Type: Evaluation | Date: 2026-11-08
-
----
-
-<a id="case-32"></a>
-### Cas 32: [Un court thriller spatial](https://x.com/ATFANSEN/status/2119323025229410673) (par [@ATFANSEN](https://x.com/ATFANSEN))
-
-**Examinez séparément la composition des plans et le rythme lorsque vous comparez de courts récits filmés.**
-
-ATFANSEN fournit la vidéo en réponse à une demande de test d’un prompt. UFO2002616 renvoie précisément à cette vidéo et l’attribue à une exécution de GPT-6.2 Astra par un ami. On y voit un cockpit stylisé et des images spatiales dramatiques. L’auteur du prompt commente séparément les détails visuels et le rythme. Ces impressions concernent la vidéo partagée.
-
-[Lire l’attribution donnée par l’auteur du prompt](https://x.com/UFO2002616/status/2119344880115740709).
-
-[![Un court thriller spatial](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119322919436484608-poster-a58b8c5be500.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119322919436484608-e7b0b2653a7e.mp4)
-
-Type: Demo | Date: 2026-11-08
-
----
-
-<a id="case-33"></a>
-### Cas 33: [Deux illustrations réalistes de pélicans à vélo](https://x.com/Mashiro_0619/status/2119369786513821916) (par [@Mashiro_0619](https://x.com/Mashiro_0619))
-
-**Comparez le traitement des plumes, la géométrie du vélo et la lumière côtière dans deux images fixes.**
-
-Mashiro publie deux illustrations de pélicans sur la côte et indique avoir utilisé le même prompt avec GPT-6.2 Astra et Fable 5.5. L’un des oiseaux a un plumage plus sombre sous une lumière plus chaude. L’autre est plus blanc devant un ciel bleu plus dégagé. La publication invite à deviner quel modèle a produit chaque image. La comparaison conserve l’ordre d’origine et laisse cette attribution ouverte.
-
-<table><thead><tr><th>Résultat 1</th><th>Résultat 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg" alt="Deux illustrations réalistes de pélicans à vélo — Résultat 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369776367816704-70ba33013015.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369776367816704-70ba33013015.jpg" alt="Deux illustrations réalistes de pélicans à vélo — Résultat 2" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-08
-
----
-
-<a id="case-34"></a>
-### Cas 34: [Étude de l’éclairage de la gare de Sakuragaoka](https://x.com/NFT_Chen/status/2119445997193773129) (par [@NFT_Chen](https://x.com/NFT_Chen))
-
-**Vérifiez si la signalétique et les petits détails de la scène restent lisibles lorsque l’éclairage change.**
-
-NFT_Chen publie une vidéo étiquetée GPT-6.2 Astra montrant une rue et une gare dont le panneau indique 桜ヶ丘. La source décrit trois traitements lumineux, des tons du crépuscule aux roses et violets nocturnes. Le nom visible de la gare et les détails récurrents au premier plan permettent de comparer la continuité entre les traitements.
-
-[![Étude de l’éclairage de la gare de Sakuragaoka](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119444368012845056-poster-de4d6c90607d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119444368012845056-ee64f913b52c.mp4)
-
-Type: Demo | Date: 2026-11-08
-
----
-
-<a id="case-35"></a>
-### Cas 35: [Comparaison d’interfaces planétaires inspirées de Stellaris](https://x.com/j4kcdq/status/2119666983272882237) (par [@j4kcdq](https://x.com/j4kcdq))
-
-**Comparez la manière dont deux prototypes associent le rendu d’une planète à des commandes d’interface lisibles.**
-
-j4kcdq partage deux résultats inspirés de Stellaris, réalisés chacun en un tour. La source identifie le premier enregistrement comme GPT-6.2 Astra et le second comme GPT-6 Astra. La première vidéo ne montre qu’une planète. Limitez la comparaison à la présentation de la planète à anneaux, à l’éclairage et à l’interface visibles.
-
-[Lire les consignes publiques du créateur](https://x.com/j4kcdq/status/2119666983272882237).
-
-<table><thead><tr><th>GPT-6.2 Astra</th><th>GPT-6 Astra</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666926402326528-81f6d792ecfb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666926402326528-poster-3bedb13f8283.jpg" alt="Comparaison d’interfaces planétaires inspirées de Stellaris — GPT-6.2 Astra" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666954751643648-d6f6a666e7b9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666954751643648-poster-a84dc8f15c6c.jpg" alt="Comparaison d’interfaces planétaires inspirées de Stellaris — GPT-6 Astra" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-09
-
----
-
-<a id="case-36"></a>
-### Cas 36: [Une baleine bondit au lever du soleil](https://x.com/twno1indiaa3/status/2119697671007146271) (par [@twno1indiaa3](https://x.com/twno1indiaa3))
-
-**Indiquez le minutage et une suite d’événements claire dans les consignes d’une courte animation verticale.**
-
-Le créateur publie une vidéo verticale d’un petit bateau en mer à l’aube, suivie du bond d’une baleine et d’un arc-en-ciel. Les consignes publiques décrivent le moment du saut et les changements de lumière. La vidéo partagée dure environ 4,55 secondes au total. Le créateur demande si la requête a été dirigée vers GPT-6.2 Astra. La vidéo montre la séquence et l’attribution du modèle reste une question posée par le créateur.
-
-[Lire les consignes publiques du créateur](https://x.com/twno1indiaa3/status/2119697671007146271).
-
-[![Une baleine bondit au lever du soleil](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119697636861386752-poster-aaeedf32e13f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119697636861386752-ad3e3804e9bc.mp4)
-
-Type: Demo | Date: 2026-11-09
-
----
+- [🎬 6.3 · Jeux et simulations](#astra-63-play) (31)
+- [🎬 6.3 · Scènes et modèles 3D](#astra-63-world) (55)
+- [🎬 6.3 · Animation et caméra](#astra-63-film) (48)
+- [🎬 6.3 · Montage et commentaire](#astra-63-cut) (40)
+- [🎬 6.3 · Code et ingénierie](#astra-63-build) (16)
+- [🎬 6.3 · Illustration et interfaces](#astra-63-visual) (25)
+- [🎬 6.3 · Musique et son](#astra-63-audio) (23)
+- [🎬 6.2 · 3D et animation](#astra-62-3d-animation) (55)
+- [🎬 6.2 · Illustration](#astra-62-illustration) (20)
+- [🎬 6.2 · Jeux et scènes](#astra-62-games-scenes) (35)
+- [🎬 6.2 · Interfaces web et mouvement](#astra-62-front-end-motion) (31)
+- [Dépôts associés](#related-repositories)
+- [Démarrage rapide](#quick-start)
+- [Remerciements](#acknowledge)
+
+<a id="astra-63-play"></a>
+## 🎬 6.3 · Jeux et simulations
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-142"></a><a href="usecases/fr/astra-63-142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-6-0-card-6e4bbf8b180b10d41d.gif" alt="Foule dans une tour · WebGPU" width="100%"></a><br><a href="https://x.com/dreamwieber/status/2131583766497996974"><b>Foule dans une tour · WebGPU</b></a><br><sub><a href="https://x.com/dreamwieber">@dreamwieber</a> · <a href="usecases/fr/astra-63-142.md">Voir le cas 142</a></sub></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="usecases/fr/astra-63-143.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-84-0-card-87da145a240e207f88.gif" alt="Jeu en un fichier · HTML · ＜15 MB" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131553197080576035"><b>Jeu en un fichier · HTML · ＜15 MB</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-63-143.md">Voir le cas 143</a></sub></td>
+<td width="33%" valign="top"><a id="case-148"></a><a href="usecases/fr/astra-63-148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-323-0-card-0dd0b36443c458e398.gif" alt="Simulateur océanique · 3D" width="100%"></a><br><a href="https://x.com/pter/status/2131511624758669562"><b>Simulateur océanique · 3D</b></a><br><sub><a href="https://x.com/pter">@pter</a> · <a href="usecases/fr/astra-63-148.md">Voir le cas 148</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-149"></a><a href="usecases/fr/astra-63-149.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-455-0-card-1e8f083cd8ec2083c4.gif" alt="Jeu en pixels sur moteur maison · RPG" width="100%"></a><br><a href="https://x.com/Dimillian/status/2131495034520297508"><b>Jeu en pixels sur moteur maison · RPG</b></a><br><sub><a href="https://x.com/Dimillian">@Dimillian</a> · <a href="usecases/fr/astra-63-149.md">Voir le cas 149</a></sub></td>
+<td width="33%" valign="top"><a id="case-153"></a><a href="usecases/fr/astra-63-153.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-3-0-card-f33c2f7ad19a49a077.gif" alt="Jeu d’évasion au clavier · fal" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2131588668800565550"><b>Jeu d’évasion au clavier · fal</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="usecases/fr/astra-63-153.md">Voir le cas 153</a></sub></td>
+<td width="33%" valign="top"><a id="case-155"></a><a href="usecases/fr/astra-63-155.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-12-0-card-020376fd3c34c7e777.gif" alt="Carte du paquebot · Aftershock · Capsize" width="100%"></a><br><a href="https://x.com/mattshumer_/status/2131579748094501333"><b>Carte du paquebot · Aftershock · Capsize</b></a><br><sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · <a href="usecases/fr/astra-63-155.md">Voir le cas 155</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-159"></a><a href="usecases/fr/astra-63-159.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-112-0-card-bbf4890a0dcf7a697c.gif" alt="Ville dans la tempête · Blender" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131546330287784256"><b>Ville dans la tempête · Blender</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-63-159.md">Voir le cas 159</a></sub></td>
+<td width="33%" valign="top"><a id="case-161"></a><a href="usecases/fr/astra-63-161.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-143-0-card-96c3f0e737d97ec337.gif" alt="Jeu de rôle dans une cathédrale · Three.js" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131539183445446770"><b>Jeu de rôle dans une cathédrale · Three.js</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-63-161.md">Voir le cas 161</a></sub></td>
+<td width="33%" valign="top"><a id="case-164"></a><a href="usecases/fr/astra-63-164.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-236-0-card-5be985a9819fb1d87e.gif" alt="Quartier de jeu en 35 modèles · Blender · Python · Three.js" width="100%"></a><br><a href="https://x.com/kimmonismus/status/2131522912675156443"><b>Quartier de jeu en 35 modèles · Blender · Python · Three.js</b></a><br><sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="usecases/fr/astra-63-164.md">Voir le cas 164</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-168"></a><a href="usecases/fr/astra-63-168.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-10-0-card-2f6dc1ee159968b0d3.gif" alt="Jeu de course en direct · Unreal Engine 5.9" width="100%"></a><br><a href="https://x.com/_MaxBlade/status/2131582084250567106"><b>Jeu de course en direct · Unreal Engine 5.9</b></a><br><sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · <a href="usecases/fr/astra-63-168.md">Voir le cas 168</a></sub></td>
+<td width="33%" valign="top"><a id="case-181"></a><a href="usecases/fr/astra-63-181.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-57-0-card-74c61db732fcfb53cc.gif" alt="Ville destructible · Rust" width="100%"></a><br><a href="https://x.com/notf/status/2131562506388955328"><b>Ville destructible · Rust</b></a><br><sub><a href="https://x.com/notf">@notf</a> · <a href="usecases/fr/astra-63-181.md">Voir le cas 181</a></sub></td>
+<td width="33%" valign="top"><a id="case-184"></a><a href="usecases/fr/astra-63-184.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-60-0-card-16621848aa80c76f4d.gif" alt="Jeu de pirates · Three.js" width="100%"></a><br><a href="https://x.com/akakuma0219/status/2131561938668945746"><b>Jeu de pirates · Three.js</b></a><br><sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · <a href="usecases/fr/astra-63-184.md">Voir le cas 184</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-213"></a><a href="usecases/fr/astra-63-213.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-184-0-card-39ec173755f784a151.gif" alt="Jeu de plateforme rétro · Blender · Three.js" width="100%"></a><br><a href="https://x.com/kimmonismus/status/2131531545668182490"><b>Jeu de plateforme rétro · Blender · Three.js</b></a><br><sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="usecases/fr/astra-63-213.md">Voir le cas 213</a></sub></td>
+<td width="33%" valign="top"><a id="case-246"></a><a href="usecases/fr/astra-63-246.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-289-0-card-f538e2647b819fe977.gif" alt="Jeu de plateforme rétro · Amiga · Ion Strider" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2131516075418567002"><b>Jeu de plateforme rétro · Amiga · Ion Strider</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/fr/astra-63-246.md">Voir le cas 246</a></sub></td>
+<td width="33%" valign="top"><a id="case-247"></a><a href="usecases/fr/astra-63-247.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-291-0-card-67ecc552888d3b83e3.gif" alt="Survie à Manhattan · Rust · Last Light" width="100%"></a><br><a href="https://x.com/notf/status/2131515537612214365"><b>Survie à Manhattan · Rust · Last Light</b></a><br><sub><a href="https://x.com/notf">@notf</a> · <a href="usecases/fr/astra-63-247.md">Voir le cas 247</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-257"></a><a href="usecases/fr/astra-63-257.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-327-0-card-ac24a67d6b7d13c62a.gif" alt="Simulateur de chat en monde ouvert" width="100%"></a><br><a href="https://x.com/BLCNYY/status/2131511491702518091"><b>Simulateur de chat en monde ouvert</b></a><br><sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · <a href="usecases/fr/astra-63-257.md">Voir le cas 257</a></sub></td>
+<td width="33%" valign="top"><a id="case-258"></a><a href="usecases/fr/astra-63-258.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-336-0-card-badeb30d2ead360e37.gif" alt="Combat de boss revisité · Three.js" width="100%"></a><br><a href="https://x.com/MohammedAshraf/status/2131510340601233874"><b>Combat de boss revisité · Three.js</b></a><br><sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · <a href="usecases/fr/astra-63-258.md">Voir le cas 258</a></sub></td>
+<td width="33%" valign="top"><a id="case-275"></a><a href="usecases/fr/astra-63-275.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-378-0-card-bb77d1ebadd84597b1.gif" alt="Jeu de gestion de tour · SimTower" width="100%"></a><br><a href="https://x.com/rpnickson/status/2131504090370970072"><b>Jeu de gestion de tour · SimTower</b></a><br><sub><a href="https://x.com/rpnickson">@rpnickson</a> · <a href="usecases/fr/astra-63-275.md">Voir le cas 275</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-278"></a><a href="usecases/fr/astra-63-278.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-390-0-card-7533275d9ed5a96ff5.gif" alt="Jeu sans ressources personnalisées · Three.js · Ultracode" width="100%"></a><br><a href="https://x.com/Avenoxai/status/2131502600424149452"><b>Jeu sans ressources personnalisées · Three.js · Ultracode</b></a><br><sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · <a href="usecases/fr/astra-63-278.md">Voir le cas 278</a></sub></td>
+<td width="33%" valign="top"><a id="case-279"></a><a href="usecases/fr/astra-63-279.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-393-0-180263e80db563ec53.jpg" alt="Cartes d’arcade des années 80 · Truco" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131502071002063281"><b>Cartes d’arcade des années 80 · Truco</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/fr/astra-63-279.md">Voir le cas 279</a></sub></td>
+<td width="33%" valign="top"><a id="case-281"></a><a href="usecases/fr/astra-63-281.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-404-0-card-0ec82f27d8933c543d.gif" alt="Jeu de golf en deux demandes" width="100%"></a><br><a href="https://x.com/johnfurr538500/status/2131501203842371800"><b>Jeu de golf en deux demandes</b></a><br><sub><a href="https://x.com/johnfurr538500">@johnfurr538500</a> · <a href="usecases/fr/astra-63-281.md">Voir le cas 281</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-287"></a><a href="usecases/fr/astra-63-287.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-414-0-card-a9f4cff508cd5fee42.gif" alt="Simulateur d’abeille · Three.js" width="100%"></a><br><a href="https://x.com/vi4m/status/2131500383638012031"><b>Simulateur d’abeille · Three.js</b></a><br><sub><a href="https://x.com/vi4m">@vi4m</a> · <a href="usecases/fr/astra-63-287.md">Voir le cas 287</a></sub></td>
+<td width="33%" valign="top"><a id="case-288"></a><a href="usecases/fr/astra-63-288.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-416-0-card-ca0d45f6acd332f4a1.gif" alt="Convoi dans le désert" width="100%"></a><br><a href="https://x.com/kodavid/status/2131500124484653397"><b>Convoi dans le désert</b></a><br><sub><a href="https://x.com/kodavid">@kodavid</a> · <a href="usecases/fr/astra-63-288.md">Voir le cas 288</a></sub></td>
+<td width="33%" valign="top"><a id="case-304"></a><a href="usecases/fr/astra-63-304.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-467-0-card-77a839b1103a85daa1.gif" alt="Véhicules sur terrain réel" width="100%"></a><br><a href="https://x.com/PrtkYdv/status/2131494080849072141"><b>Véhicules sur terrain réel</b></a><br><sub><a href="https://x.com/PrtkYdv">@PrtkYdv</a> · <a href="usecases/fr/astra-63-304.md">Voir le cas 304</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-306"></a><a href="usecases/fr/astra-63-306.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-472-0-card-ba2f4d78c7a5b9ef96.gif" alt="Combat sous-marin" width="100%"></a><br><a href="https://x.com/PixelLabAI/status/2131493969943220256"><b>Combat sous-marin</b></a><br><sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · <a href="usecases/fr/astra-63-306.md">Voir le cas 306</a></sub></td>
+<td width="33%" valign="top"><a id="case-320"></a><a href="usecases/fr/astra-63-320.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-386-0-card-642c43c9bf9bfcecab.gif" alt="Prototype de jeu avec images générées · Codex" width="100%"></a><br><a href="https://x.com/p_rabtsevich/status/2131502810151694730"><b>Prototype de jeu avec images générées · Codex</b></a><br><sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · <a href="usecases/fr/astra-63-320.md">Voir le cas 320</a></sub></td>
+<td width="33%" valign="top"><a id="case-331"></a><a href="usecases/fr/astra-63-331.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-191-0-card-f76ded79bcaeb49d0b.gif" alt="Exploration urbaine rétro · Dreamcast" width="100%"></a><br><a href="https://x.com/alexfredo87/status/2131530143692636231"><b>Exploration urbaine rétro · Dreamcast</b></a><br><sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · <a href="usecases/fr/astra-63-331.md">Voir le cas 331</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-346"></a><a href="usecases/fr/astra-63-346.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-280-0-card-e753a22802c69d7d50.gif" alt="Chasse aux géants sur tablette · iPad Pro" width="100%"></a><br><a href="https://x.com/hakmgpt/status/2131517044461838740"><b>Chasse aux géants sur tablette · iPad Pro</b></a><br><sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · <a href="usecases/fr/astra-63-346.md">Voir le cas 346</a></sub></td>
+<td width="33%" valign="top"><a id="case-364"></a><a href="usecases/fr/astra-63-364.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-223-0-card-f4f6386668b5afebab.gif" alt="Jeu du moulin et du portail" width="100%"></a><br><a href="https://x.com/rehan_shei/status/2131525096200437919"><b>Jeu du moulin et du portail</b></a><br><sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · <a href="usecases/fr/astra-63-364.md">Voir le cas 364</a></sub></td>
+<td width="33%" valign="top"><a id="case-366"></a><a href="usecases/fr/astra-63-366.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-246-0-card-26ee475c0149d27b2e.gif" alt="Monde sous-marin dans le navigateur · Three.js" width="100%"></a><br><a href="https://x.com/dom_scholz/status/2131521935389712756"><b>Monde sous-marin dans le navigateur · Three.js</b></a><br><sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · <a href="usecases/fr/astra-63-366.md">Voir le cas 366</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-379"></a><a href="usecases/fr/astra-63-379.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-483-0-card-cb18dbf9e778b1daa0.gif" alt="Nouveau quartier dans le jeu · Green Valley" width="100%"></a><br><a href="https://x.com/martin_casado/status/2131493341770772977"><b>Nouveau quartier dans le jeu · Green Valley</b></a><br><sub><a href="https://x.com/martin_casado">@martin_casado</a> · <a href="usecases/fr/astra-63-379.md">Voir le cas 379</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-world"></a>
+## 🎬 6.3 · Scènes et modèles 3D
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-144"></a><a href="usecases/fr/astra-63-144.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-118-0-card-3d833adc0c3bc3779f.gif" alt="Modèles 3D à partir de photos · 5×" width="100%"></a><br><a href="https://x.com/ghosttyped/status/2131543893795639654"><b>Modèles 3D à partir de photos · 5×</b></a><br><sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · <a href="usecases/fr/astra-63-144.md">Voir le cas 144</a></sub></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="usecases/fr/astra-63-147.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-305-0-card-d5da42842a127f9534.gif" alt="Colorisation d’une sculpture · Blender · 13×" width="100%"></a><br><a href="https://x.com/andreysuperior/status/2131513461654036866"><b>Colorisation d’une sculpture · Blender · 13×</b></a><br><sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · <a href="usecases/fr/astra-63-147.md">Voir le cas 147</a></sub></td>
+<td width="33%" valign="top"><a id="case-162"></a><a href="usecases/fr/astra-63-162.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-164-0-card-b67696b47b0fb47482.gif" alt="Promenade dans le rouleau de Qingming · 3D" width="100%"></a><br><a href="https://x.com/Khazix0918/status/2131535183144996911"><b>Promenade dans le rouleau de Qingming · 3D</b></a><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · <a href="usecases/fr/astra-63-162.md">Voir le cas 162</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-167"></a><a href="usecases/fr/astra-63-167.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-2-0-card-e45893815fc59fbd26.gif" alt="Paysage onirique chinois · 3D" width="100%"></a><br><a href="https://x.com/op7418/status/2131590027503436112"><b>Paysage onirique chinois · 3D</b></a><br><sub><a href="https://x.com/op7418">@op7418</a> · <a href="usecases/fr/astra-63-167.md">Voir le cas 167</a></sub></td>
+<td width="33%" valign="top"><a id="case-178"></a><a href="usecases/fr/astra-63-178.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-53-0-card-c1d0df9324489ab105.gif" alt="Dix échelles de l’univers · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131564077793358143"><b>Dix échelles de l’univers · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/fr/astra-63-178.md">Voir le cas 178</a></sub></td>
+<td width="33%" valign="top"><a id="case-180"></a><a href="usecases/fr/astra-63-180.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-55-0-card-826e90b31b2003deac.gif" alt="Voilier aux voiles rouges" width="100%"></a><br><a href="https://x.com/vib3coded/status/2131563068262072526"><b>Voilier aux voiles rouges</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/fr/astra-63-180.md">Voir le cas 180</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-191"></a><a href="usecases/fr/astra-63-191.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-104-0-card-0ec2c3e21572f5d407.gif" alt="Modélisation en accéléré · Blender" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131547081362100494"><b>Modélisation en accéléré · Blender</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/fr/astra-63-191.md">Voir le cas 191</a></sub></td>
+<td width="33%" valign="top"><a id="case-198"></a><a href="usecases/fr/astra-63-198.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-135-0-card-02089e08879c199d0f.gif" alt="Cathédrales de vampires · Minecraft · Neon" width="100%"></a><br><a href="https://x.com/jan_volad/status/2131540127071564158"><b>Cathédrales de vampires · Minecraft · Neon</b></a><br><sub><a href="https://x.com/jan_volad">@jan_volad</a> · <a href="usecases/fr/astra-63-198.md">Voir le cas 198</a></sub></td>
+<td width="33%" valign="top"><a id="case-199"></a><a href="usecases/fr/astra-63-199.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-139-0-card-a84d57ee0d001864f6.gif" alt="Personnages low poly · Fable 5.2" width="100%"></a><br><a href="https://x.com/gamemangaanime/status/2131539601630347516"><b>Personnages low poly · Fable 5.2</b></a><br><sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · <a href="usecases/fr/astra-63-199.md">Voir le cas 199</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-200"></a><a href="usecases/fr/astra-63-200.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-144-0-card-006c187820dd21b70d.gif" alt="Arbres et feu en ville · Blender" width="100%"></a><br><a href="https://x.com/leodev/status/2131538684738421025"><b>Arbres et feu en ville · Blender</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/fr/astra-63-200.md">Voir le cas 200</a></sub></td>
+<td width="33%" valign="top"><a id="case-201"></a><a href="usecases/fr/astra-63-201.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-146-0-card-b3ee4ee3eef2204d43.gif" alt="Ancien palais d’été · Blender" width="100%"></a><br><a href="https://x.com/shenfanlaogou/status/2131538187952771177"><b>Ancien palais d’été · Blender</b></a><br><sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · <a href="usecases/fr/astra-63-201.md">Voir le cas 201</a></sub></td>
+<td width="33%" valign="top"><a id="case-204"></a><a href="usecases/fr/astra-63-204.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-153-0-card-b5d7f47fc9ab7ab5ed.gif" alt="Ville vue de la rue · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131537082774700214"><b>Ville vue de la rue · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/fr/astra-63-204.md">Voir le cas 204</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-207"></a><a href="usecases/fr/astra-63-207.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-160-0-card-807a0f9cdc78bd1d68.gif" alt="Îles aux moulins · Fable 5.2 · xHigh" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131535538561655168"><b>Îles aux moulins · Fable 5.2 · xHigh</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/fr/astra-63-207.md">Voir le cas 207</a></sub></td>
+<td width="33%" valign="top"><a id="case-209"></a><a href="usecases/fr/astra-63-209.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-172-0-card-0f572b5b4eefd7002e.gif" alt="Essai routier · Uno Mille · 1996" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131534226776285560"><b>Essai routier · Uno Mille · 1996</b></a><br><sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · <a href="usecases/fr/astra-63-209.md">Voir le cas 209</a></sub></td>
+<td width="33%" valign="top"><a id="case-210"></a><a href="usecases/fr/astra-63-210.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-173-0-card-d47f50f7fe2664b7ea.gif" alt="Visite à Londres · Conway Hall" width="100%"></a><br><a href="https://x.com/Psythor/status/2131533997901517224"><b>Visite à Londres · Conway Hall</b></a><br><sub><a href="https://x.com/Psythor">@Psythor</a> · <a href="usecases/fr/astra-63-210.md">Voir le cas 210</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-212"></a><a href="usecases/fr/astra-63-212.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-183-0-card-b6784707eeef6662e6.gif" alt="Personnage d’horreur · UEFN" width="100%"></a><br><a href="https://x.com/MoralzzX/status/2131531594741542978"><b>Personnage d’horreur · UEFN</b></a><br><sub><a href="https://x.com/MoralzzX">@MoralzzX</a> · <a href="usecases/fr/astra-63-212.md">Voir le cas 212</a></sub></td>
+<td width="33%" valign="top"><a id="case-214"></a><a href="usecases/fr/astra-63-214.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-185-0-card-db2f3818c88e28c03c.gif" alt="Avatar par extension · VRM · Codex" width="100%"></a><br><a href="https://x.com/hajimetwi3/status/2131531270819844483"><b>Avatar par extension · VRM · Codex</b></a><br><sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · <a href="usecases/fr/astra-63-214.md">Voir le cas 214</a></sub></td>
+<td width="33%" valign="top"><a id="case-215"></a><a href="usecases/fr/astra-63-215.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-187-0-card-f6bd20d5f650f085ed.gif" alt="Modèle en couches de pixels · Porsche 930" width="100%"></a><br><a href="https://x.com/dwhitedesign/status/2131530777359700018"><b>Modèle en couches de pixels · Porsche 930</b></a><br><sub><a href="https://x.com/dwhitedesign">@dwhitedesign</a> · <a href="usecases/fr/astra-63-215.md">Voir le cas 215</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-218"></a><a href="usecases/fr/astra-63-218.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-194-0-5f0687f9f6949e057a.jpg" alt="Pyramide du Louvre · Blender · Codex" width="100%"></a><br><a href="https://x.com/Xiemaimai610/status/2131529880357790135"><b>Pyramide du Louvre · Blender · Codex</b></a><br><sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · <a href="usecases/fr/astra-63-218.md">Voir le cas 218</a></sub></td>
+<td width="33%" valign="top"><a id="case-222"></a><a href="usecases/fr/astra-63-222.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-206-0-card-9845667c9eed7aee3a.gif" alt="Rendu libre avec musique · Bryce" width="100%"></a><br><a href="https://x.com/pleometric/status/2131527191280107545"><b>Rendu libre avec musique · Bryce</b></a><br><sub><a href="https://x.com/pleometric">@pleometric</a> · <a href="usecases/fr/astra-63-222.md">Voir le cas 222</a></sub></td>
+<td width="33%" valign="top"><a id="case-233"></a><a href="usecases/fr/astra-63-233.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-235-0-card-7736e72d54712f7da3.gif" alt="Proportions des personnages · Blender · Fable 5.2" width="100%"></a><br><a href="https://x.com/0xCodder/status/2131522915979894810"><b>Proportions des personnages · Blender · Fable 5.2</b></a><br><sub><a href="https://x.com/0xCodder">@0xCodder</a> · <a href="usecases/fr/astra-63-233.md">Voir le cas 233</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-242"></a><a href="usecases/fr/astra-63-242.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-270-0-card-a6019487e6c5c6137c.gif" alt="Scène de chalet · Viral Cottage" width="100%"></a><br><a href="https://x.com/GrulkeLamonte/status/2131518756811604112"><b>Scène de chalet · Viral Cottage</b></a><br><sub><a href="https://x.com/GrulkeLamonte">@GrulkeLamonte</a> · <a href="usecases/fr/astra-63-242.md">Voir le cas 242</a></sub></td>
+<td width="33%" valign="top"><a id="case-243"></a><a href="usecases/fr/astra-63-243.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-274-0-72c9f0c88154a9c02a.jpg" alt="Figure d’après référence · Blender" width="100%"></a><br><a href="https://x.com/flowersslop/status/2131517689004757108"><b>Figure d’après référence · Blender</b></a><br><sub><a href="https://x.com/flowersslop">@flowersslop</a> · <a href="usecases/fr/astra-63-243.md">Voir le cas 243</a></sub></td>
+<td width="33%" valign="top"><a id="case-248"></a><a href="usecases/fr/astra-63-248.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-292-0-card-82a47fb1e86d1f0b8d.gif" alt="Détails absents du modèle · Blender" width="100%"></a><br><a href="https://x.com/hiyouwhatsapp/status/2131515514157679082"><b>Détails absents du modèle · Blender</b></a><br><sub><a href="https://x.com/hiyouwhatsapp">@hiyouwhatsapp</a> · <a href="usecases/fr/astra-63-248.md">Voir le cas 248</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-249"></a><a href="usecases/fr/astra-63-249.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-293-0-card-3ffa53c6b617af5800.gif" alt="Siège miniature de Carthage" width="100%"></a><br><a href="https://x.com/cbot_build/status/2131515350026260753"><b>Siège miniature de Carthage</b></a><br><sub><a href="https://x.com/cbot_build">@cbot_build</a> · <a href="usecases/fr/astra-63-249.md">Voir le cas 249</a></sub></td>
+<td width="33%" valign="top"><a id="case-250"></a><a href="usecases/fr/astra-63-250.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-302-2-card-309abbac0fa16fd650.gif" alt="Scène interactive d’après image · Three.js" width="100%"></a><br><a href="https://x.com/alina_aalx/status/2131513993315406069"><b>Scène interactive d’après image · Three.js</b></a><br><sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · <a href="usecases/fr/astra-63-250.md">Voir le cas 250</a></sub></td>
+<td width="33%" valign="top"><a id="case-260"></a><a href="usecases/fr/astra-63-260.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-340-0-card-13d25dcd424615c6ff.gif" alt="Modèles de tyrannosaure · 6.2 · 6.3 · Fable 5.2" width="100%"></a><br><a href="https://x.com/luckeyfaraday/status/2131509497407426881"><b>Modèles de tyrannosaure · 6.2 · 6.3 · Fable 5.2</b></a><br><sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · <a href="usecases/fr/astra-63-260.md">Voir le cas 260</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-265"></a><a href="usecases/fr/astra-63-265.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-354-0-card-aca0bb49f019acbf32.gif" alt="Modèle de navire pirate · Blender" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131506959748657193"><b>Modèle de navire pirate · Blender</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/fr/astra-63-265.md">Voir le cas 265</a></sub></td>
+<td width="33%" valign="top"><a id="case-267"></a><a href="usecases/fr/astra-63-267.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-365-0-card-d0e6b5d3912288cb13.gif" alt="Ville révélée par la lumière · Rose Window" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2131505461593792514"><b>Ville révélée par la lumière · Rose Window</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="usecases/fr/astra-63-267.md">Voir le cas 267</a></sub></td>
+<td width="33%" valign="top"><a id="case-270"></a><a href="usecases/fr/astra-63-270.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-369-0-card-b0b00718d981334444.gif" alt="Marché de Noël de Nuremberg en ligne" width="100%"></a><br><a href="https://x.com/FlorianGallwitz/status/2131504954884112869"><b>Marché de Noël de Nuremberg en ligne</b></a><br><sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · <a href="usecases/fr/astra-63-270.md">Voir le cas 270</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-273"></a><a href="usecases/fr/astra-63-273.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-374-0-card-3d635fdce44b218d18.gif" alt="Manhattan en 3D · Venice" width="100%"></a><br><a href="https://x.com/VeniceAI/status/2131504339529384133"><b>Manhattan en 3D · Venice</b></a><br><sub><a href="https://x.com/VeniceAI">@VeniceAI</a> · <a href="usecases/fr/astra-63-273.md">Voir le cas 273</a></sub></td>
+<td width="33%" valign="top"><a id="case-274"></a><a href="usecases/fr/astra-63-274.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-375-0-card-39d103e1166cfd40f8.gif" alt="Château de nuit à l’essai" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2131504258235445485"><b>Château de nuit à l’essai</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="usecases/fr/astra-63-274.md">Voir le cas 274</a></sub></td>
+<td width="33%" valign="top"><a id="case-277"></a><a href="usecases/fr/astra-63-277.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-380-0-card-10f2595b6b7ada8466.gif" alt="Cathédrales de glace · Fable 5.2" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2131503961979212154"><b>Cathédrales de glace · Fable 5.2</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/fr/astra-63-277.md">Voir le cas 277</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-285"></a><a href="usecases/fr/astra-63-285.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-411-0-card-0afe8d798d9a68d05f.gif" alt="Du filaire au rendu · Blender" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131500862757560344"><b>Du filaire au rendu · Blender</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/fr/astra-63-285.md">Voir le cas 285</a></sub></td>
+<td width="33%" valign="top"><a id="case-290"></a><a href="usecases/fr/astra-63-290.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-419-0-card-b9b7b4e041072399fd.gif" alt="Test de modélisation aéronautique · Boeing · xHigh" width="100%"></a><br><a href="https://x.com/victormustar/status/2131499445204513063"><b>Test de modélisation aéronautique · Boeing · xHigh</b></a><br><sub><a href="https://x.com/victormustar">@victormustar</a> · <a href="usecases/fr/astra-63-290.md">Voir le cas 290</a></sub></td>
+<td width="33%" valign="top"><a id="case-292"></a><a href="usecases/fr/astra-63-292.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-422-0-card-4b15778c83270974e4.gif" alt="Zhuangzi en code" width="100%"></a><br><a href="https://x.com/lanshu/status/2131498828822085869"><b>Zhuangzi en code</b></a><br><sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="usecases/fr/astra-63-292.md">Voir le cas 292</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-294"></a><a href="usecases/fr/astra-63-294.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-433-0-8dfac3a283fcda9df1.jpg" alt="Modèles de bottes comparés · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/keegabit/status/2131497613820055870"><b>Modèles de bottes comparés · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/keegabit">@keegabit</a> · <a href="usecases/fr/astra-63-294.md">Voir le cas 294</a></sub></td>
+<td width="33%" valign="top"><a id="case-296"></a><a href="usecases/fr/astra-63-296.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-440-0-card-2adf4c91c2f26adee9.gif" alt="Piscines en verre comparées · Fable 5.2" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131496869192769783"><b>Piscines en verre comparées · Fable 5.2</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/fr/astra-63-296.md">Voir le cas 296</a></sub></td>
+<td width="33%" valign="top"><a id="case-302"></a><a href="usecases/fr/astra-63-302.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-462-0-card-a0088ac4c80ca309ac.gif" alt="Deux villes solarpunk · Fable 5.2" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2131494399662084114"><b>Deux villes solarpunk · Fable 5.2</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/fr/astra-63-302.md">Voir le cas 302</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-305"></a><a href="usecases/fr/astra-63-305.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-468-0-card-b9f51e218af371a7b9.gif" alt="Papillons mécaniques · xHigh / Max" width="100%"></a><br><a href="https://x.com/DFintelligence/status/2131494040843493852"><b>Papillons mécaniques · xHigh / Max</b></a><br><sub><a href="https://x.com/DFintelligence">@DFintelligence</a> · <a href="usecases/fr/astra-63-305.md">Voir le cas 305</a></sub></td>
+<td width="33%" valign="top"><a id="case-318"></a><a href="usecases/fr/astra-63-318.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-347-0-card-ce78f8d7a6b42ca33b.gif" alt="Terre vue de l’orbite · Three.js" width="100%"></a><br><a href="https://x.com/camperaigg/status/2131507834009584072"><b>Terre vue de l’orbite · Three.js</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="usecases/fr/astra-63-318.md">Voir le cas 318</a></sub></td>
+<td width="33%" valign="top"><a id="case-319"></a><a href="usecases/fr/astra-63-319.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-373-0-05d303e75bfc9bb084.jpg" alt="Coupe d’une pièce miniature · Blender" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131504503262261437"><b>Coupe d’une pièce miniature · Blender</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/fr/astra-63-319.md">Voir le cas 319</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-323"></a><a href="usecases/fr/astra-63-323.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-300-0-card-7289120c9b6aca17e8.gif" alt="Étude de surface · Three.js" width="100%"></a><br><a href="https://x.com/farzyness/status/2131514683064807466"><b>Étude de surface · Three.js</b></a><br><sub><a href="https://x.com/farzyness">@farzyness</a> · <a href="usecases/fr/astra-63-323.md">Voir le cas 323</a></sub></td>
+<td width="33%" valign="top"><a id="case-324"></a><a href="usecases/fr/astra-63-324.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-11-0-card-da6b22e1b32bf015b8.gif" alt="Modèles du même visage · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2131579793409745298"><b>Modèles du même visage · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/fr/astra-63-324.md">Voir le cas 324</a></sub></td>
+<td width="33%" valign="top"><a id="case-325"></a><a href="usecases/fr/astra-63-325.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-92-0-card-cda6f304780aa48ede.gif" alt="Reconstitution des bains · Sutro Baths" width="100%"></a><br><a href="https://x.com/0xJokker/status/2131550921586778121"><b>Reconstitution des bains · Sutro Baths</b></a><br><sub><a href="https://x.com/0xJokker">@0xJokker</a> · <a href="usecases/fr/astra-63-325.md">Voir le cas 325</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-334"></a><a href="usecases/fr/astra-63-334.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-271-0-card-02f0c12fbe06ed3e37.gif" alt="Temps de création et de rendu · Blender · 16 + 20 min" width="100%"></a><br><a href="https://x.com/argofowl/status/2131518117188919803"><b>Temps de création et de rendu · Blender · 16 + 20 min</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/fr/astra-63-334.md">Voir le cas 334</a></sub></td>
+<td width="33%" valign="top"><a id="case-347"></a><a href="usecases/fr/astra-63-347.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-312-0-card-2176bc114df6037c53.gif" alt="Scène 3D en un seul essai · Blender" width="100%"></a><br><a href="https://x.com/AI_masaou/status/2131512759380828499"><b>Scène 3D en un seul essai · Blender</b></a><br><sub><a href="https://x.com/AI_masaou">@AI_masaou</a> · <a href="usecases/fr/astra-63-347.md">Voir le cas 347</a></sub></td>
+<td width="33%" valign="top"><a id="case-349"></a><a href="usecases/fr/astra-63-349.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-474-0-card-fe2447145bca4777b2.gif" alt="Siège historique en 3D" width="100%"></a><br><a href="https://x.com/dpkomiseri/status/2131493726673424559"><b>Siège historique en 3D</b></a><br><sub><a href="https://x.com/dpkomiseri">@dpkomiseri</a> · <a href="usecases/fr/astra-63-349.md">Voir le cas 349</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-354"></a><a href="usecases/fr/astra-63-354.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-63-0-card-2fa10a7c53c10e11bb.gif" alt="Toits de Paris · GPT Image" width="100%"></a><br><a href="https://x.com/leodev/status/2131561469754192173"><b>Toits de Paris · GPT Image</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/fr/astra-63-354.md">Voir le cas 354</a></sub></td>
+<td width="33%" valign="top"><a id="case-358"></a><a href="usecases/fr/astra-63-358.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-147-0-card-7174b784f10e800166.gif" alt="Baleine dans la fontaine · Granary Square" width="100%"></a><br><a href="https://x.com/SamuelAlbanie/status/2131538096718332321"><b>Baleine dans la fontaine · Granary Square</b></a><br><sub><a href="https://x.com/SamuelAlbanie">@SamuelAlbanie</a> · <a href="usecases/fr/astra-63-358.md">Voir le cas 358</a></sub></td>
+<td width="33%" valign="top"><a id="case-360"></a><a href="usecases/fr/astra-63-360.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-167-0-card-32524099a894559fe0.gif" alt="Bateau et falaises dans la tempête · Blender · 23 s" width="100%"></a><br><a href="https://x.com/0xDeniAi/status/2131534554733093182"><b>Bateau et falaises dans la tempête · Blender · 23 s</b></a><br><sub><a href="https://x.com/0xDeniAi">@0xDeniAi</a> · <a href="usecases/fr/astra-63-360.md">Voir le cas 360</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-361"></a><a href="usecases/fr/astra-63-361.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-186-0-card-e348931a8eae4e7818.gif" alt="Toit en caméra libre · Three.js" width="100%"></a><br><a href="https://x.com/rpnickson/status/2131531185922687160"><b>Toit en caméra libre · Three.js</b></a><br><sub><a href="https://x.com/rpnickson">@rpnickson</a> · <a href="usecases/fr/astra-63-361.md">Voir le cas 361</a></sub></td>
+<td width="33%" valign="top"><a id="case-367"></a><a href="usecases/fr/astra-63-367.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-262-0-card-ad0ceef0977e305770.gif" alt="Retouches d’une citadelle insulaire · Three.js" width="100%"></a><br><a href="https://x.com/ZryMiller/status/2131519443230663107"><b>Retouches d’une citadelle insulaire · Three.js</b></a><br><sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · <a href="usecases/fr/astra-63-367.md">Voir le cas 367</a></sub></td>
+<td width="33%" valign="top"><a id="case-370"></a><a href="usecases/fr/astra-63-370.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-298-0-card-4039eb36c8d6779556.gif" alt="Monde imaginaire sans référence · Blender" width="100%"></a><br><a href="https://x.com/julianwhatif/status/2131514770813751784"><b>Monde imaginaire sans référence · Blender</b></a><br><sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · <a href="usecases/fr/astra-63-370.md">Voir le cas 370</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-376"></a><a href="usecases/fr/astra-63-376.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-423-0-card-86b1a5f3cb10702bab.gif" alt="Imaginer le centre du monde" width="100%"></a><br><a href="https://x.com/TedSpare/status/2131498788670050444"><b>Imaginer le centre du monde</b></a><br><sub><a href="https://x.com/TedSpare">@TedSpare</a> · <a href="usecases/fr/astra-63-376.md">Voir le cas 376</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-film"></a>
+## 🎬 6.3 · Animation et caméra
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="usecases/fr/astra-63-145.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-151-0-card-f4f2d315b3622d1000.gif" alt="En voiture dans les bois · 40 s" width="100%"></a><br><a href="https://x.com/dkundel/status/2131537806073684464"><b>En voiture dans les bois · 40 s</b></a><br><sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="usecases/fr/astra-63-145.md">Voir le cas 145</a></sub></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="usecases/fr/astra-63-146.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-203-0-card-8c792bc707516f747e.gif" alt="Appareil en mode manuel · 3D" width="100%"></a><br><a href="https://x.com/skirano/status/2131528006225084892"><b>Appareil en mode manuel · 3D</b></a><br><sub><a href="https://x.com/skirano">@skirano</a> · <a href="usecases/fr/astra-63-146.md">Voir le cas 146</a></sub></td>
+<td width="33%" valign="top"><a id="case-152"></a><a href="usecases/fr/astra-63-152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-7-0-card-d6173765e91431ae43.gif" alt="Itérations d’un avatar · 1 → 4" width="100%"></a><br><a href="https://x.com/mreflow/status/2131583102275444892"><b>Itérations d’un avatar · 1 → 4</b></a><br><sub><a href="https://x.com/mreflow">@mreflow</a> · <a href="usecases/fr/astra-63-152.md">Voir le cas 152</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-157"></a><a href="usecases/fr/astra-63-157.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-26-0-card-e9c7d24c925469714f.gif" alt="Animation du compagnon · Unity · Pokémon Black" width="100%"></a><br><a href="https://x.com/JasonTurco/status/2131574932144521678"><b>Animation du compagnon · Unity · Pokémon Black</b></a><br><sub><a href="https://x.com/JasonTurco">@JasonTurco</a> · <a href="usecases/fr/astra-63-157.md">Voir le cas 157</a></sub></td>
+<td width="33%" valign="top"><a id="case-158"></a><a href="usecases/fr/astra-63-158.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-35-0-card-b0097c2651f338dc05.gif" alt="Visite d’une usine de puces · TSMC · Blender" width="100%"></a><br><a href="https://x.com/0interestrates/status/2131570192144908325"><b>Visite d’une usine de puces · TSMC · Blender</b></a><br><sub><a href="https://x.com/0interestrates">@0interestrates</a> · <a href="usecases/fr/astra-63-158.md">Voir le cas 158</a></sub></td>
+<td width="33%" valign="top"><a id="case-169"></a><a href="usecases/fr/astra-63-169.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-14-0-card-3c5f17f0acdf642b19.gif" alt="19 plans de synthèse · C++" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131579293029597259"><b>19 plans de synthèse · C++</b></a><br><sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="usecases/fr/astra-63-169.md">Voir le cas 169</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-185"></a><a href="usecases/fr/astra-63-185.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-65-0-card-469e487ddbdbf89e3a.gif" alt="Vibrations dans le sable · Higgsfield" width="100%"></a><br><a href="https://x.com/axultan/status/2131560837458596236"><b>Vibrations dans le sable · Higgsfield</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="usecases/fr/astra-63-185.md">Voir le cas 185</a></sub></td>
+<td width="33%" valign="top"><a id="case-186"></a><a href="usecases/fr/astra-63-186.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-79-0-card-f6b867f255a85d51e5.gif" alt="Ville animée en code · 10 s" width="100%"></a><br><a href="https://x.com/UniverseIce/status/2131554583587729475"><b>Ville animée en code · 10 s</b></a><br><sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="usecases/fr/astra-63-186.md">Voir le cas 186</a></sub></td>
+<td width="33%" valign="top"><a id="case-194"></a><a href="usecases/fr/astra-63-194.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-110-0-card-ee15fa1905ac877109.gif" alt="Personnage au bord de l’eau · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131546833864610236"><b>Personnage au bord de l’eau · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/fr/astra-63-194.md">Voir le cas 194</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-206"></a><a href="usecases/fr/astra-63-206.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-158-0-card-8ce66012b8a6649e74.gif" alt="Juke-box et bruitages · Blender MCP" width="100%"></a><br><a href="https://x.com/hayashimon1/status/2131535987293728953"><b>Juke-box et bruitages · Blender MCP</b></a><br><sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · <a href="usecases/fr/astra-63-206.md">Voir le cas 206</a></sub></td>
+<td width="33%" valign="top"><a id="case-216"></a><a href="usecases/fr/astra-63-216.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-188-0-card-c0435b8c898d8dd4f9.gif" alt="Danse en bâtons" width="100%"></a><br><a href="https://x.com/miyayu_jp/status/2131530719952576700"><b>Danse en bâtons</b></a><br><sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · <a href="usecases/fr/astra-63-216.md">Voir le cas 216</a></sub></td>
+<td width="33%" valign="top"><a id="case-219"></a><a href="usecases/fr/astra-63-219.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-196-0-card-14882afb329b6a02d9.gif" alt="Survol musical de San Francisco · Blender · Strudel" width="100%"></a><br><a href="https://x.com/jake11moran/status/2131529562748227820"><b>Survol musical de San Francisco · Blender · Strudel</b></a><br><sub><a href="https://x.com/jake11moran">@jake11moran</a> · <a href="usecases/fr/astra-63-219.md">Voir le cas 219</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-231"></a><a href="usecases/fr/astra-63-231.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-233-0-card-542e959edb360ae128.gif" alt="Une phrase, quatre émotions" width="100%"></a><br><a href="https://x.com/craigsdennis/status/2131523524737286512"><b>Une phrase, quatre émotions</b></a><br><sub><a href="https://x.com/craigsdennis">@craigsdennis</a> · <a href="usecases/fr/astra-63-231.md">Voir le cas 231</a></sub></td>
+<td width="33%" valign="top"><a id="case-235"></a><a href="usecases/fr/astra-63-235.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-245-0-card-2c2f47a21e625a2e03.gif" alt="Du dessin à l’oiseau mécanique" width="100%"></a><br><a href="https://x.com/gizakdag/status/2131522144416764387"><b>Du dessin à l’oiseau mécanique</b></a><br><sub><a href="https://x.com/gizakdag">@gizakdag</a> · <a href="usecases/fr/astra-63-235.md">Voir le cas 235</a></sub></td>
+<td width="33%" valign="top"><a id="case-238"></a><a href="usecases/fr/astra-63-238.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-254-0-card-3b291e30bddf23e062.gif" alt="Lumière et reflets sur le pont · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131520535398076718"><b>Lumière et reflets sur le pont · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/fr/astra-63-238.md">Voir le cas 238</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-240"></a><a href="usecases/fr/astra-63-240.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-263-0-card-f348d8337873821d3c.gif" alt="Dragon à l’encre en code" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2131519395314925694"><b>Dragon à l’encre en code</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/fr/astra-63-240.md">Voir le cas 240</a></sub></td>
+<td width="33%" valign="top"><a id="case-244"></a><a href="usecases/fr/astra-63-244.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-275-0-card-cbc834a84a7d1761ea.gif" alt="Balle sur le cordage · Higgsfield" width="100%"></a><br><a href="https://x.com/axultan/status/2131517420846424520"><b>Balle sur le cordage · Higgsfield</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="usecases/fr/astra-63-244.md">Voir le cas 244</a></sub></td>
+<td width="33%" valign="top"><a id="case-253"></a><a href="usecases/fr/astra-63-253.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-313-0-card-738c903590b158b91e.gif" alt="Voyage temporel du pélican à vélo" width="100%"></a><br><a href="https://x.com/lanshu/status/2131512729165017433"><b>Voyage temporel du pélican à vélo</b></a><br><sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="usecases/fr/astra-63-253.md">Voir le cas 253</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-254"></a><a href="usecases/fr/astra-63-254.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-314-0-card-13d28974bd87d3d917.gif" alt="Rendu du sable cinétique · xHigh" width="100%"></a><br><a href="https://x.com/ivanfioravanti/status/2131512567596192180"><b>Rendu du sable cinétique · xHigh</b></a><br><sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · <a href="usecases/fr/astra-63-254.md">Voir le cas 254</a></sub></td>
+<td width="33%" valign="top"><a id="case-262"></a><a href="usecases/fr/astra-63-262.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-344-0-card-621e4246b45053aa60.gif" alt="Vol dans une station spatiale · Three.js" width="100%"></a><br><a href="https://x.com/notjazii/status/2131508389771460956"><b>Vol dans une station spatiale · Three.js</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/fr/astra-63-262.md">Voir le cas 262</a></sub></td>
+<td width="33%" valign="top"><a id="case-264"></a><a href="usecases/fr/astra-63-264.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-351-0-card-337a59af549902c73d.gif" alt="Loup invisible à l’arrêt" width="100%"></a><br><a href="https://x.com/alina_aalx/status/2131507408254169238"><b>Loup invisible à l’arrêt</b></a><br><sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · <a href="usecases/fr/astra-63-264.md">Voir le cas 264</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-276"></a><a href="usecases/fr/astra-63-276.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-379-0-card-0ab4894da843ea4fa8.gif" alt="Mains robotiques comparées · Blender · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/AmirMushich/status/2131503993704816766"><b>Mains robotiques comparées · Blender · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="usecases/fr/astra-63-276.md">Voir le cas 276</a></sub></td>
+<td width="33%" valign="top"><a id="case-282"></a><a href="usecases/fr/astra-63-282.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-406-0-card-9eb8c0ebeb3472e0d4.gif" alt="Fusion de 200 oursons en gomme" width="100%"></a><br><a href="https://x.com/0xRhinoX/status/2131500967778553909"><b>Fusion de 200 oursons en gomme</b></a><br><sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · <a href="usecases/fr/astra-63-282.md">Voir le cas 282</a></sub></td>
+<td width="33%" valign="top"><a id="case-283"></a><a href="usecases/fr/astra-63-283.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-409-0-card-9f7a740b952f2d19ff.gif" alt="Retriever virtuel" width="100%"></a><br><a href="https://x.com/scottstts/status/2131500873498972455"><b>Retriever virtuel</b></a><br><sub><a href="https://x.com/scottstts">@scottstts</a> · <a href="usecases/fr/astra-63-283.md">Voir le cas 283</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-293"></a><a href="usecases/fr/astra-63-293.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-431-0-card-adf343dc2d70307492.gif" alt="Animation en pâte à modeler · Blender" width="100%"></a><br><a href="https://x.com/ChrisGPT/status/2131497771006046484"><b>Animation en pâte à modeler · Blender</b></a><br><sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="usecases/fr/astra-63-293.md">Voir le cas 293</a></sub></td>
+<td width="33%" valign="top"><a id="case-297"></a><a href="usecases/fr/astra-63-297.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-442-0-card-ea374bbe3c33564366.gif" alt="Pélican à cheval" width="100%"></a><br><a href="https://x.com/AnikaCodes/status/2131496466455871739"><b>Pélican à cheval</b></a><br><sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <a href="usecases/fr/astra-63-297.md">Voir le cas 297</a></sub></td>
+<td width="33%" valign="top"><a id="case-301"></a><a href="usecases/fr/astra-63-301.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-461-0-card-455b21389d6e250960.gif" alt="Monstre de lave et son synthétique" width="100%"></a><br><a href="https://x.com/TimJayas/status/2131494412199104667"><b>Monstre de lave et son synthétique</b></a><br><sub><a href="https://x.com/TimJayas">@TimJayas</a> · <a href="usecases/fr/astra-63-301.md">Voir le cas 301</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-307"></a><a href="usecases/fr/astra-63-307.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-478-0-card-f4bc7c5bf7449e3149.gif" alt="Course filmée par dix agents · F1 · GPU" width="100%"></a><br><a href="https://x.com/leodev/status/2131493545710162018"><b>Course filmée par dix agents · F1 · GPU</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/fr/astra-63-307.md">Voir le cas 307</a></sub></td>
+<td width="33%" valign="top"><a id="case-308"></a><a href="usecases/fr/astra-63-308.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-479-0-card-8344987f0b15ec23d5.gif" alt="Combat de robots en code · xHigh · 45 s" width="100%"></a><br><a href="https://x.com/AiBattle_/status/2131493531911090261"><b>Combat de robots en code · xHigh · 45 s</b></a><br><sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · <a href="usecases/fr/astra-63-308.md">Voir le cas 308</a></sub></td>
+<td width="33%" valign="top"><a id="case-309"></a><a href="usecases/fr/astra-63-309.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-482-0-card-642175881fb71626ad.gif" alt="Duel de personnages bâtons · Fable 5.2" width="100%"></a><br><a href="https://x.com/DanielZambrini/status/2131493396325773423"><b>Duel de personnages bâtons · Fable 5.2</b></a><br><sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · <a href="usecases/fr/astra-63-309.md">Voir le cas 309</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-313"></a><a href="usecases/fr/astra-63-313.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-101-0-card-2812e48b4190a8e44a.gif" alt="Squelette et animation de jeu · fal MCP · Blender" width="100%"></a><br><a href="https://x.com/fal/status/2131547952401309803"><b>Squelette et animation de jeu · fal MCP · Blender</b></a><br><sub><a href="https://x.com/fal">@fal</a> · <a href="usecases/fr/astra-63-313.md">Voir le cas 313</a></sub></td>
+<td width="33%" valign="top"><a id="case-321"></a><a href="usecases/fr/astra-63-321.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-56-0-card-42512312704dcca666.gif" alt="Cellule immunitaire et bactérie" width="100%"></a><br><a href="https://x.com/UniverseIce/status/2131562578136662109"><b>Cellule immunitaire et bactérie</b></a><br><sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="usecases/fr/astra-63-321.md">Voir le cas 321</a></sub></td>
+<td width="33%" valign="top"><a id="case-322"></a><a href="usecases/fr/astra-63-322.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-116-0-card-40d57a07e2202aec38.gif" alt="Rue sous la pluie · Blender" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131544224730611876"><b>Rue sous la pluie · Blender</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/fr/astra-63-322.md">Voir le cas 322</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-326"></a><a href="usecases/fr/astra-63-326.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-21-0-card-5d680b327859a39e56.gif" alt="Scène d’action programmée · Higgsfield" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2131575686003560886"><b>Scène d’action programmée · Higgsfield</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/fr/astra-63-326.md">Voir le cas 326</a></sub></td>
+<td width="33%" valign="top"><a id="case-336"></a><a href="usecases/fr/astra-63-336.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-321-0-card-c7fa9651f524f7b0a7.gif" alt="Mouvement de caméra par code · Higgsfield" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2131512002866717117"><b>Mouvement de caméra par code · Higgsfield</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/fr/astra-63-336.md">Voir le cas 336</a></sub></td>
+<td width="33%" valign="top"><a id="case-338"></a><a href="usecases/fr/astra-63-338.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-337-0-card-d2cf1f05089602f838.gif" alt="Salutation en vidéo" width="100%"></a><br><a href="https://x.com/gabrielchua/status/2131510090822029437"><b>Salutation en vidéo</b></a><br><sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="usecases/fr/astra-63-338.md">Voir le cas 338</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-350"></a><a href="usecases/fr/astra-63-350.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-453-0-card-d5e4b6ef8a95d5d406.gif" alt="Court métrage sur l’IA libre" width="100%"></a><br><a href="https://x.com/BasedTorba/status/2131495222588706823"><b>Court métrage sur l’IA libre</b></a><br><sub><a href="https://x.com/BasedTorba">@BasedTorba</a> · <a href="usecases/fr/astra-63-350.md">Voir le cas 350</a></sub></td>
+<td width="33%" valign="top"><a id="case-351"></a><a href="usecases/fr/astra-63-351.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-15-0-card-08b03c1b3c890368e8.gif" alt="Épisode spatial en espagnol" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131578706250391674"><b>Épisode spatial en espagnol</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/fr/astra-63-351.md">Voir le cas 351</a></sub></td>
+<td width="33%" valign="top"><a id="case-352"></a><a href="usecases/fr/astra-63-352.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-22-0-card-ac5bbb947c7f4987f4.gif" alt="Effets à partir d’une animation · Tripo" width="100%"></a><br><a href="https://x.com/GamefxAI/status/2131575678143221822"><b>Effets à partir d’une animation · Tripo</b></a><br><sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · <a href="usecases/fr/astra-63-352.md">Voir le cas 352</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-353"></a><a href="usecases/fr/astra-63-353.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-28-0-card-91b569cc0ae483b5a1.gif" alt="Court métrage pour sceptiques" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131574080411161073"><b>Court métrage pour sceptiques</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/fr/astra-63-353.md">Voir le cas 353</a></sub></td>
+<td width="33%" valign="top"><a id="case-355"></a><a href="usecases/fr/astra-63-355.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-69-0-card-edd2db777e163e75bd.gif" alt="Avatar vidéo personnel" width="100%"></a><br><a href="https://x.com/gabrielbuzziv/status/2131559255035797821"><b>Avatar vidéo personnel</b></a><br><sub><a href="https://x.com/gabrielbuzziv">@gabrielbuzziv</a> · <a href="usecases/fr/astra-63-355.md">Voir le cas 355</a></sub></td>
+<td width="33%" valign="top"><a id="case-357"></a><a href="usecases/fr/astra-63-357.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-132-0-card-bf454d1f3b49400187.gif" alt="Rétrospective en points animés · Blender" width="100%"></a><br><a href="https://x.com/Safinazelhadry/status/2131540408186638582"><b>Rétrospective en points animés · Blender</b></a><br><sub><a href="https://x.com/Safinazelhadry">@Safinazelhadry</a> · <a href="usecases/fr/astra-63-357.md">Voir le cas 357</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-359"></a><a href="usecases/fr/astra-63-359.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-157-0-card-42e57e0303550fab2a.gif" alt="Plan d’ascenseur spatial · Blender" width="100%"></a><br><a href="https://x.com/Khazix0918/status/2131536108823662964"><b>Plan d’ascenseur spatial · Blender</b></a><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · <a href="usecases/fr/astra-63-359.md">Voir le cas 359</a></sub></td>
+<td width="33%" valign="top"><a id="case-362"></a><a href="usecases/fr/astra-63-362.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-195-0-card-59668bfec4c91164fc.gif" alt="Deux animations graphiques · 2 × 14 s" width="100%"></a><br><a href="https://x.com/midori_tatsuta/status/2131529582683795481"><b>Deux animations graphiques · 2 × 14 s</b></a><br><sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · <a href="usecases/fr/astra-63-362.md">Voir le cas 362</a></sub></td>
+<td width="33%" valign="top"><a id="case-368"></a><a href="usecases/fr/astra-63-368.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-276-0-card-84ce1a7eaa305454a9.gif" alt="Piano et ressources locales" width="100%"></a><br><a href="https://x.com/rvm0n_/status/2131517376009298160"><b>Piano et ressources locales</b></a><br><sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · <a href="usecases/fr/astra-63-368.md">Voir le cas 368</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-369"></a><a href="usecases/fr/astra-63-369.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-287-0-card-81d791ccf699295327.gif" alt="Motif aquatique libre" width="100%"></a><br><a href="https://x.com/pleometric/status/2131516183631495586"><b>Motif aquatique libre</b></a><br><sub><a href="https://x.com/pleometric">@pleometric</a> · <a href="usecases/fr/astra-63-369.md">Voir le cas 369</a></sub></td>
+<td width="33%" valign="top"><a id="case-371"></a><a href="usecases/fr/astra-63-371.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-318-1-card-eff0b5f8d94ebdbdbc.gif" alt="Avion et traînée sous plusieurs angles" width="100%"></a><br><a href="https://x.com/yassineyousfi_/status/2131512217782919305"><b>Avion et traînée sous plusieurs angles</b></a><br><sub><a href="https://x.com/yassineyousfi_">@yassineyousfi_</a> · <a href="usecases/fr/astra-63-371.md">Voir le cas 371</a></sub></td>
+<td width="33%" valign="top"><a id="case-378"></a><a href="usecases/fr/astra-63-378.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-475-0-card-fa94a3d553107563ee.gif" alt="Éclipse sans générateur d’images · 3D" width="100%"></a><br><a href="https://x.com/kdnbmb/status/2131493724316213388"><b>Éclipse sans générateur d’images · 3D</b></a><br><sub><a href="https://x.com/kdnbmb">@kdnbmb</a> · <a href="usecases/fr/astra-63-378.md">Voir le cas 378</a></sub></td>
+</tr>
+</table>
+
+<a id="astra-63-cut"></a>
+## 🎬 6.3 · Montage et commentaire
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-150"></a><a href="usecases/fr/astra-63-150.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-94-0-card-e3acab0831cd22f2ab.gif" alt="Pub verticale pour café glacé · 15 s" width="100%"></a><br><a href="https://x.com/shenfanlaogou/status/2131550071242281022"><b>Pub verticale pour café glacé · 15 s</b></a><br><sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · <a href="usecases/fr/astra-63-150.md">Voir le cas 150</a></sub></td>
+<td width="33%" valign="top"><a id="case-156"></a><a href="usecases/fr/astra-63-156.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-19-0-card-0199094ead5c329c1a.gif" alt="Montage de danse sur modèle · YouTube" width="100%"></a><br><a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><b>Montage de danse sur modèle · YouTube</b></a><br><sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · <a href="usecases/fr/astra-63-156.md">Voir le cas 156</a></sub></td>
+<td width="33%" valign="top"><a id="case-163"></a><a href="usecases/fr/astra-63-163.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-226-0-card-7e4781d1288c710152.gif" alt="Combat commenté · Street Fighter 6" width="100%"></a><br><a href="https://x.com/gamemangaanime/status/2131524861654876578"><b>Combat commenté · Street Fighter 6</b></a><br><sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · <a href="usecases/fr/astra-63-163.md">Voir le cas 163</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-166"></a><a href="usecases/fr/astra-63-166.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-343-0-card-fad73fe7f6d8e8b7cf.gif" alt="Sumo commenté" width="100%"></a><br><a href="https://x.com/ctgptlb/status/2131508442670227759"><b>Sumo commenté</b></a><br><sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · <a href="usecases/fr/astra-63-166.md">Voir le cas 166</a></sub></td>
+<td width="33%" valign="top"><a id="case-170"></a><a href="usecases/fr/astra-63-170.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-16-0-card-d8abe78ccd75568d94.gif" alt="Critique du montage par un autre agent · Astra × 2" width="100%"></a><br><a href="https://x.com/adonis_singh/status/2131578534569152544"><b>Critique du montage par un autre agent · Astra × 2</b></a><br><sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · <a href="usecases/fr/astra-63-170.md">Voir le cas 170</a></sub></td>
+<td width="33%" valign="top"><a id="case-171"></a><a href="usecases/fr/astra-63-171.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-18-0-card-80554d3d81b0bb4eb3.gif" alt="Paroles, réalisation et montage · ACE-Music · GPT Image · MiniMax H3" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2131577262441115891"><b>Paroles, réalisation et montage · ACE-Music · GPT Image · MiniMax H3</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="usecases/fr/astra-63-171.md">Voir le cas 171</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-176"></a><a href="usecases/fr/astra-63-176.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-43-0-card-f043b4ef0a953e47d9.gif" alt="But analysé en images · Mbappé · Konsa" width="100%"></a><br><a href="https://x.com/TrungTPhan/status/2131568160235302977"><b>But analysé en images · Mbappé · Konsa</b></a><br><sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · <a href="usecases/fr/astra-63-176.md">Voir le cas 176</a></sub></td>
+<td width="33%" valign="top"><a id="case-183"></a><a href="usecases/fr/astra-63-183.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-59-0-card-d445476bc8ac12079e.gif" alt="Annotations et notes de football" width="100%"></a><br><a href="https://x.com/TqMiracle18260/status/2131562369449161098"><b>Annotations et notes de football</b></a><br><sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · <a href="usecases/fr/astra-63-183.md">Voir le cas 183</a></sub></td>
+<td width="33%" valign="top"><a id="case-187"></a><a href="usecases/fr/astra-63-187.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-80-0-card-a474f3b484a7b6d574.gif" alt="Correction de prononciation japonaise" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131554277118370124"><b>Correction de prononciation japonaise</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/fr/astra-63-187.md">Voir le cas 187</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-189"></a><a href="usecases/fr/astra-63-189.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-85-0-card-ce7c363147a910c4d8.gif" alt="Générique de manga" width="100%"></a><br><a href="https://x.com/studiomasakaki/status/2131552933556977959"><b>Générique de manga</b></a><br><sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · <a href="usecases/fr/astra-63-189.md">Voir le cas 189</a></sub></td>
+<td width="33%" valign="top"><a id="case-192"></a><a href="usecases/fr/astra-63-192.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-107-0-card-ff470ad9b5023d58c8.gif" alt="Vidéo de présentation · YMM4 · MCP" width="100%"></a><br><a href="https://x.com/manju_summoner/status/2131546948188659731"><b>Vidéo de présentation · YMM4 · MCP</b></a><br><sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · <a href="usecases/fr/astra-63-192.md">Voir le cas 192</a></sub></td>
+<td width="33%" valign="top"><a id="case-196"></a><a href="usecases/fr/astra-63-196.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-121-0-card-93710c4c3f6c1e46db.gif" alt="Clip promotionnel procédural · 30 s" width="100%"></a><br><a href="https://x.com/de_nier_ai/status/2131543331243208716"><b>Clip promotionnel procédural · 30 s</b></a><br><sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · <a href="usecases/fr/astra-63-196.md">Voir le cas 196</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-197"></a><a href="usecases/fr/astra-63-197.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-129-0-card-c4be038679904050be.gif" alt="Bêtisier du premier essai" width="100%"></a><br><a href="https://x.com/petergostev/status/2131540796348231787"><b>Bêtisier du premier essai</b></a><br><sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="usecases/fr/astra-63-197.md">Voir le cas 197</a></sub></td>
+<td width="33%" valign="top"><a id="case-205"></a><a href="usecases/fr/astra-63-205.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-156-0-card-a3c82a1c64dccc3187.gif" alt="Publicité en un essai · 3DAIStudio" width="100%"></a><br><a href="https://x.com/CreatedByJannn/status/2131536828914352253"><b>Publicité en un essai · 3DAIStudio</b></a><br><sub><a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · <a href="usecases/fr/astra-63-205.md">Voir le cas 205</a></sub></td>
+<td width="33%" valign="top"><a id="case-211"></a><a href="usecases/fr/astra-63-211.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-177-0-card-4006956d14b164a497.gif" alt="Annotation vidéo · Orca" width="100%"></a><br><a href="https://x.com/orca_build/status/2131533376985411757"><b>Annotation vidéo · Orca</b></a><br><sub><a href="https://x.com/orca_build">@orca_build</a> · <a href="usecases/fr/astra-63-211.md">Voir le cas 211</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-220"></a><a href="usecases/fr/astra-63-220.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-198-0-card-b454261e82693e26fd.gif" alt="Autoportrait du modèle · OpenAI" width="100%"></a><br><a href="https://x.com/blueemi99/status/2131528665959731204"><b>Autoportrait du modèle · OpenAI</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="usecases/fr/astra-63-220.md">Voir le cas 220</a></sub></td>
+<td width="33%" valign="top"><a id="case-221"></a><a href="usecases/fr/astra-63-221.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-202-0-card-a2ae0eced7c7b910ac.gif" alt="Analyse tactique du but · Santa Fe · DIM" width="100%"></a><br><a href="https://x.com/alarcon7a/status/2131528082326516021"><b>Analyse tactique du but · Santa Fe · DIM</b></a><br><sub><a href="https://x.com/alarcon7a">@alarcon7a</a> · <a href="usecases/fr/astra-63-221.md">Voir le cas 221</a></sub></td>
+<td width="33%" valign="top"><a id="case-225"></a><a href="usecases/fr/astra-63-225.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-211-0-card-a7416b3d3c59f4fa1e.gif" alt="Montage des gestes du joueur" width="100%"></a><br><a href="https://x.com/Ya8328/status/2131526707152928920"><b>Montage des gestes du joueur</b></a><br><sub><a href="https://x.com/Ya8328">@Ya8328</a> · <a href="usecases/fr/astra-63-225.md">Voir le cas 225</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-228"></a><a href="usecases/fr/astra-63-228.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-227-0-card-669d41cea09993357f.gif" alt="Bande-annonce tirée d’une page" width="100%"></a><br><a href="https://x.com/quintanilha/status/2131524827253293117"><b>Bande-annonce tirée d’une page</b></a><br><sub><a href="https://x.com/quintanilha">@quintanilha</a> · <a href="usecases/fr/astra-63-228.md">Voir le cas 228</a></sub></td>
+<td width="33%" valign="top"><a id="case-234"></a><a href="usecases/fr/astra-63-234.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-238-0-card-b3716b93f9e3a4b517.gif" alt="Touchdown décisif" width="100%"></a><br><a href="https://x.com/TheDocNFL/status/2131522787684876403"><b>Touchdown décisif</b></a><br><sub><a href="https://x.com/TheDocNFL">@TheDocNFL</a> · <a href="usecases/fr/astra-63-234.md">Voir le cas 234</a></sub></td>
+<td width="33%" valign="top"><a id="case-236"></a><a href="usecases/fr/astra-63-236.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-250-0-card-10caa9363b9cca765f.gif" alt="But de la finale · Táchira · Carabobo" width="100%"></a><br><a href="https://x.com/HenryGBC/status/2131521451140542770"><b>But de la finale · Táchira · Carabobo</b></a><br><sub><a href="https://x.com/HenryGBC">@HenryGBC</a> · <a href="usecases/fr/astra-63-236.md">Voir le cas 236</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-239"></a><a href="usecases/fr/astra-63-239.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-258-0-card-3cd864197c00cbaf29.gif" alt="Court métrage stylisé · Frutiger Aero" width="100%"></a><br><a href="https://x.com/ratwell/status/2131519813650419865"><b>Court métrage stylisé · Frutiger Aero</b></a><br><sub><a href="https://x.com/ratwell">@ratwell</a> · <a href="usecases/fr/astra-63-239.md">Voir le cas 239</a></sub></td>
+<td width="33%" valign="top"><a id="case-241"></a><a href="usecases/fr/astra-63-241.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-266-0-card-3ac7a8c7b569e0a9bc.gif" alt="Coûts de montage comparés · Fable" width="100%"></a><br><a href="https://x.com/ben_corde/status/2131519199625568544"><b>Coûts de montage comparés · Fable</b></a><br><sub><a href="https://x.com/ben_corde">@ben_corde</a> · <a href="usecases/fr/astra-63-241.md">Voir le cas 241</a></sub></td>
+<td width="33%" valign="top"><a id="case-251"></a><a href="usecases/fr/astra-63-251.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-306-0-card-816743dbfee7ebfebd.gif" alt="Deux vidéos de lancement · Devin · Neon" width="100%"></a><br><a href="https://x.com/samyok/status/2131513339679588546"><b>Deux vidéos de lancement · Devin · Neon</b></a><br><sub><a href="https://x.com/samyok">@samyok</a> · <a href="usecases/fr/astra-63-251.md">Voir le cas 251</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-252"></a><a href="usecases/fr/astra-63-252.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-311-0-card-efda9e473b64c187cb.gif" alt="Présentation du mode persistant · Codex" width="100%"></a><br><a href="https://x.com/LexnLin/status/2131512792993943833"><b>Présentation du mode persistant · Codex</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="usecases/fr/astra-63-252.md">Voir le cas 252</a></sub></td>
+<td width="33%" valign="top"><a id="case-255"></a><a href="usecases/fr/astra-63-255.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-316-0-card-26f3c3a11b1dee180b.gif" alt="Temps forts du flag football" width="100%"></a><br><a href="https://x.com/toyotamasan/status/2131512331918258258"><b>Temps forts du flag football</b></a><br><sub><a href="https://x.com/toyotamasan">@toyotamasan</a> · <a href="usecases/fr/astra-63-255.md">Voir le cas 255</a></sub></td>
+<td width="33%" valign="top"><a id="case-263"></a><a href="usecases/fr/astra-63-263.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-345-0-card-eadaa4e27acb932ac7.gif" alt="Montage sur téléphone et webcam · iPhone" width="100%"></a><br><a href="https://x.com/nevmed/status/2131508198003646879"><b>Montage sur téléphone et webcam · iPhone</b></a><br><sub><a href="https://x.com/nevmed">@nevmed</a> · <a href="usecases/fr/astra-63-263.md">Voir le cas 263</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-284"></a><a href="usecases/fr/astra-63-284.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-410-0-card-a86c3a676f20dd1a36.gif" alt="Vidéo produit · Tuwa" width="100%"></a><br><a href="https://x.com/turingou/status/2131500866461147342"><b>Vidéo produit · Tuwa</b></a><br><sub><a href="https://x.com/turingou">@turingou</a> · <a href="usecases/fr/astra-63-284.md">Voir le cas 284</a></sub></td>
+<td width="33%" valign="top"><a id="case-289"></a><a href="usecases/fr/astra-63-289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-417-0-card-0316307f1b21fa363b.gif" alt="Court métrage autobiographique" width="100%"></a><br><a href="https://x.com/alexgetmancom/status/2131500103261384898"><b>Court métrage autobiographique</b></a><br><sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · <a href="usecases/fr/astra-63-289.md">Voir le cas 289</a></sub></td>
+<td width="33%" valign="top"><a id="case-300"></a><a href="usecases/fr/astra-63-300.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-456-0-card-003c0a135eb8537435.gif" alt="Court métrage audiovisuel libre · 15 s" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131495016312799453"><b>Court métrage audiovisuel libre · 15 s</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/fr/astra-63-300.md">Voir le cas 300</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-311"></a><a href="usecases/fr/astra-63-311.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-492-0-card-65ae571765d66b16bf.gif" alt="Clip programmé avec musique · 30 s" width="100%"></a><br><a href="https://x.com/jun1228909/status/2131492617477411045"><b>Clip programmé avec musique · 30 s</b></a><br><sub><a href="https://x.com/jun1228909">@jun1228909</a> · <a href="usecases/fr/astra-63-311.md">Voir le cas 311</a></sub></td>
+<td width="33%" valign="top"><a id="case-315"></a><a href="usecases/fr/astra-63-315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-171-0-card-c891472938e01e1d52.gif" alt="Bande-annonce d’un débat · YouTube" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131534311429964147"><b>Bande-annonce d’un débat · YouTube</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/fr/astra-63-315.md">Voir le cas 315</a></sub></td>
+<td width="33%" valign="top"><a id="case-317"></a><a href="usecases/fr/astra-63-317.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-328-0-card-f0c76d3d4e599abed1.gif" alt="Questions en vidéo explicative · fframes" width="100%"></a><br><a href="https://x.com/0xfflock/status/2131511433167016234"><b>Questions en vidéo explicative · fframes</b></a><br><sub><a href="https://x.com/0xfflock">@0xfflock</a> · <a href="usecases/fr/astra-63-317.md">Voir le cas 317</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-328"></a><a href="usecases/fr/astra-63-328.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-113-0-card-7fc4cd346996b01aa8.gif" alt="Remplacer la salutation" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131546300198129710"><b>Remplacer la salutation</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/fr/astra-63-328.md">Voir le cas 328</a></sub></td>
+<td width="33%" valign="top"><a id="case-330"></a><a href="usecases/fr/astra-63-330.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-165-0-card-a6379e30ee60bde582.gif" alt="Raccords de mouvement sur archives · Edge City" width="100%"></a><br><a href="https://x.com/timourxyz/status/2131535063884218515"><b>Raccords de mouvement sur archives · Edge City</b></a><br><sub><a href="https://x.com/timourxyz">@timourxyz</a> · <a href="usecases/fr/astra-63-330.md">Voir le cas 330</a></sub></td>
+<td width="33%" valign="top"><a id="case-335"></a><a href="usecases/fr/astra-63-335.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-303-0-card-bbdc86a1d8a148e92e.gif" alt="Montage musical des réactions · Python" width="100%"></a><br><a href="https://x.com/argofowl/status/2131513920863232005"><b>Montage musical des réactions · Python</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/fr/astra-63-335.md">Voir le cas 335</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-341"></a><a href="usecases/fr/astra-63-341.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-405-0-card-92830aa4ef756e6a01.gif" alt="Soda fictif et boutique" width="100%"></a><br><a href="https://x.com/gregisenberg/status/2131501087408407006"><b>Soda fictif et boutique</b></a><br><sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · <a href="usecases/fr/astra-63-341.md">Voir le cas 341</a></sub></td>
+<td width="33%" valign="top"><a id="case-344"></a><a href="usecases/fr/astra-63-344.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-78-0-card-b1fbfab765a5d185bb.gif" alt="Pourquoi tant de baleines · ElevenLabs" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131554630609821895"><b>Pourquoi tant de baleines · ElevenLabs</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/fr/astra-63-344.md">Voir le cas 344</a></sub></td>
+<td width="33%" valign="top"><a id="case-348"></a><a href="usecases/fr/astra-63-348.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-355-0-card-56b366247576389277.gif" alt="Connexion à la piste de montage · DaVinci Resolve · MCP" width="100%"></a><br><a href="https://x.com/ForwardEditor/status/2131506886113427584"><b>Connexion à la piste de montage · DaVinci Resolve · MCP</b></a><br><sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · <a href="usecases/fr/astra-63-348.md">Voir le cas 348</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-374"></a><a href="usecases/fr/astra-63-374.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-356-0-card-8e01558dca709a96ef.gif" alt="Musique et voix du récit de survie · Juliane Koepcke" width="100%"></a><br><a href="https://x.com/devpedrolive/status/2131506479937343527"><b>Musique et voix du récit de survie · Juliane Koepcke</b></a><br><sub><a href="https://x.com/devpedrolive">@devpedrolive</a> · <a href="usecases/fr/astra-63-374.md">Voir le cas 374</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-build"></a>
+## 🎬 6.3 · Code et ingénierie
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-151"></a><a href="usecases/fr/astra-63-151.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-489-0-card-6840348c2e4485748a.gif" alt="Démo en assembleur · ARM · M5 · 64 KiB" width="100%"></a><br><a href="https://x.com/0x00B1/status/2131492760255369600"><b>Démo en assembleur · ARM · M5 · 64 KiB</b></a><br><sub><a href="https://x.com/0x00B1">@0x00B1</a> · <a href="usecases/fr/astra-63-151.md">Voir le cas 151</a></sub></td>
+<td width="33%" valign="top"><a id="case-173"></a><a href="usecases/fr/astra-63-173.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-33-0-card-120deaddab4358f320.gif" alt="Éditeur de végétation · Three.js" width="100%"></a><br><a href="https://x.com/SamGCoder/status/2131571758138605893"><b>Éditeur de végétation · Three.js</b></a><br><sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · <a href="usecases/fr/astra-63-173.md">Voir le cas 173</a></sub></td>
+<td width="33%" valign="top"><a id="case-177"></a><a href="usecases/fr/astra-63-177.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-51-0-card-370c3a7c1dafae3e3e.gif" alt="Comparaison du routage mémoire · DDR · Fable 5.2" width="100%"></a><br><a href="https://x.com/seveibar/status/2131565328648073414"><b>Comparaison du routage mémoire · DDR · Fable 5.2</b></a><br><sub><a href="https://x.com/seveibar">@seveibar</a> · <a href="usecases/fr/astra-63-177.md">Voir le cas 177</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-193"></a><a href="usecases/fr/astra-63-193.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-108-0-card-e83b3cb47d6bc44ea0.gif" alt="Test de robotique · AtlasCode" width="100%"></a><br><a href="https://x.com/bercankilic/status/2131546881125658958"><b>Test de robotique · AtlasCode</b></a><br><sub><a href="https://x.com/bercankilic">@bercankilic</a> · <a href="usecases/fr/astra-63-193.md">Voir le cas 193</a></sub></td>
+<td width="33%" valign="top"><a id="case-202"></a><a href="usecases/fr/astra-63-202.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-150-0-card-a108173e094f4bcf1e.gif" alt="Deux routages de carte · KiCad · Fable 5.2" width="100%"></a><br><a href="https://x.com/Michaelskywal/status/2131537854820188383"><b>Deux routages de carte · KiCad · Fable 5.2</b></a><br><sub><a href="https://x.com/Michaelskywal">@Michaelskywal</a> · <a href="usecases/fr/astra-63-202.md">Voir le cas 202</a></sub></td>
+<td width="33%" valign="top"><a id="case-203"></a><a href="usecases/fr/astra-63-203.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-152-0-card-4a078c00a3bc9b64ce.gif" alt="Court métrage de science-fiction · JavaScript" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2131537596882825381"><b>Court métrage de science-fiction · JavaScript</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="usecases/fr/astra-63-203.md">Voir le cas 203</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-227"></a><a href="usecases/fr/astra-63-227.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-224-0-card-fe5f35c05cdf1826bc.gif" alt="Résolution de salles · Sokoban · 66/66" width="100%"></a><br><a href="https://x.com/banteg/status/2131525062448853061"><b>Résolution de salles · Sokoban · 66/66</b></a><br><sub><a href="https://x.com/banteg">@banteg</a> · <a href="usecases/fr/astra-63-227.md">Voir le cas 227</a></sub></td>
+<td width="33%" valign="top"><a id="case-259"></a><a href="usecases/fr/astra-63-259.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-339-0-card-7547893a9e04665bf4.gif" alt="Globe en miniature · 4 KiB" width="100%"></a><br><a href="https://x.com/janekm/status/2131509568417284606"><b>Globe en miniature · 4 KiB</b></a><br><sub><a href="https://x.com/janekm">@janekm</a> · <a href="usecases/fr/astra-63-259.md">Voir le cas 259</a></sub></td>
+<td width="33%" valign="top"><a id="case-269"></a><a href="usecases/fr/astra-63-269.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-367-0-340234ccd0b2cdea19.jpg" alt="105 bogues dans deux dépôts" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2131505229463961958"><b>105 bogues dans deux dépôts</b></a><br><sub><a href="https://x.com/PawelHuryn">@PawelHuryn</a> · <a href="usecases/fr/astra-63-269.md">Voir le cas 269</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-286"></a><a href="usecases/fr/astra-63-286.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-412-0-card-6fe16e6169734b35ce.gif" alt="Scène cycliste miniature · 4091 B" width="100%"></a><br><a href="https://x.com/janekm/status/2131500507428524121"><b>Scène cycliste miniature · 4091 B</b></a><br><sub><a href="https://x.com/janekm">@janekm</a> · <a href="usecases/fr/astra-63-286.md">Voir le cas 286</a></sub></td>
+<td width="33%" valign="top"><a id="case-314"></a><a href="usecases/fr/astra-63-314.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-149-0-87932ccd0ecd93ed59.jpg" alt="Erreurs d’outils et consommation · ts-bench" width="100%"></a><br><a href="https://x.com/gosrum/status/2131537891973361674"><b>Erreurs d’outils et consommation · ts-bench</b></a><br><sub><a href="https://x.com/gosrum">@gosrum</a> · <a href="usecases/fr/astra-63-314.md">Voir le cas 314</a></sub></td>
+<td width="33%" valign="top"><a id="case-329"></a><a href="usecases/fr/astra-63-329.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-133-0-card-5385d48370e44bc55b.gif" alt="Comparatif carte 3D et course · Fable 5.2" width="100%"></a><br><a href="https://x.com/edteamlat/status/2131540307271622991"><b>Comparatif carte 3D et course · Fable 5.2</b></a><br><sub><a href="https://x.com/edteamlat">@edteamlat</a> · <a href="usecases/fr/astra-63-329.md">Voir le cas 329</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-339"></a><a href="usecases/fr/astra-63-339.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-348-0-2cd47cc195112a1129.jpg" alt="Lettres diplomatiques saxonnes · 1841–1843" width="100%"></a><br><a href="https://x.com/deredleritt3r/status/2131507816342966685"><b>Lettres diplomatiques saxonnes · 1841–1843</b></a><br><sub><a href="https://x.com/deredleritt3r">@deredleritt3r</a> · <a href="usecases/fr/astra-63-339.md">Voir le cas 339</a></sub></td>
+<td width="33%" valign="top"><a id="case-363"></a><a href="usecases/fr/astra-63-363.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-212-0-card-dce6e3e9052507e51a.gif" alt="Récit urbain animé · C++" width="100%"></a><br><a href="https://x.com/petergostev/status/2131526550495588660"><b>Récit urbain animé · C++</b></a><br><sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="usecases/fr/astra-63-363.md">Voir le cas 363</a></sub></td>
+<td width="33%" valign="top"><a id="case-372"></a><a href="usecases/fr/astra-63-372.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-322-0-card-6d94448158105a4de0.gif" alt="Personnage sur fond lumineux · C++" width="100%"></a><br><a href="https://x.com/henriqueim0veis/status/2131511995111199081"><b>Personnage sur fond lumineux · C++</b></a><br><sub><a href="https://x.com/henriqueim0veis">@henriqueim0veis</a> · <a href="usecases/fr/astra-63-372.md">Voir le cas 372</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-373"></a><a href="usecases/fr/astra-63-373.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-349-0-card-a5e93009673117418d.gif" alt="Durée et coût au basket · 6.3 ↔ 6.2" width="100%"></a><br><a href="https://x.com/vib3coded/status/2131507606032433619"><b>Durée et coût au basket · 6.3 ↔ 6.2</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/fr/astra-63-373.md">Voir le cas 373</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-visual"></a>
+## 🎬 6.3 · Illustration et interfaces
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-154"></a><a href="usecases/fr/astra-63-154.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-9-0-card-e12e3c258884374c2d.gif" alt="Garde-robe à partir de reçus · Gmail + Instagram" width="100%"></a><br><a href="https://x.com/ashebytes/status/2131582293676335490"><b>Garde-robe à partir de reçus · Gmail + Instagram</b></a><br><sub><a href="https://x.com/ashebytes">@ashebytes</a> · <a href="usecases/fr/astra-63-154.md">Voir le cas 154</a></sub></td>
+<td width="33%" valign="top"><a id="case-179"></a><a href="usecases/fr/astra-63-179.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-54-0-2a1b34bef5ae837b1a.jpg" alt="Peintre et critique · The First Bell · Opus 5.5" width="100%"></a><br><a href="https://x.com/aliceisplaying/status/2131563407320977875"><b>Peintre et critique · The First Bell · Opus 5.5</b></a><br><sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · <a href="usecases/fr/astra-63-179.md">Voir le cas 179</a></sub></td>
+<td width="33%" valign="top"><a id="case-182"></a><a href="usecases/fr/astra-63-182.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-58-0-92e2d5dbdaff2c8d5b.jpg" alt="Comparaison de dessins roses · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/airi_desigh7/status/2131562440861102480"><b>Comparaison de dessins roses · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/airi_desigh7">@airi_desigh7</a> · <a href="usecases/fr/astra-63-182.md">Voir le cas 182</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-190"></a><a href="usecases/fr/astra-63-190.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-86-0-dda7fd48405c0bdeed.jpg" alt="Chemin fleuri · The Long Way Home" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131552303694135547"><b>Chemin fleuri · The Long Way Home</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/fr/astra-63-190.md">Voir le cas 190</a></sub></td>
+<td width="33%" valign="top"><a id="case-208"></a><a href="usecases/fr/astra-63-208.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-161-0-2b2dab6d00d27de8c2.jpg" alt="BD vectorielle en quatre cases" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131535355296043231"><b>BD vectorielle en quatre cases</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/fr/astra-63-208.md">Voir le cas 208</a></sub></td>
+<td width="33%" valign="top"><a id="case-217"></a><a href="usecases/fr/astra-63-217.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-193-0-card-ba203cea76c923e62c.gif" alt="Chronologie informatique personnelle · 1997 →" width="100%"></a><br><a href="https://x.com/fkadev/status/2131529917980377485"><b>Chronologie informatique personnelle · 1997 →</b></a><br><sub><a href="https://x.com/fkadev">@fkadev</a> · <a href="usecases/fr/astra-63-217.md">Voir le cas 217</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-223"></a><a href="usecases/fr/astra-63-223.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-207-0-d8795049c1d4f8cdf8.jpg" alt="Trois habillages vidéo · Opus 5.5 · Neon" width="100%"></a><br><a href="https://x.com/atmoio/status/2131527110569419021"><b>Trois habillages vidéo · Opus 5.5 · Neon</b></a><br><sub><a href="https://x.com/atmoio">@atmoio</a> · <a href="usecases/fr/astra-63-223.md">Voir le cas 223</a></sub></td>
+<td width="33%" valign="top"><a id="case-229"></a><a href="usecases/fr/astra-63-229.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-230-0-card-abd82a6e828fcf262e.gif" alt="Machine à écrire festive et sauvegarde" width="100%"></a><br><a href="https://x.com/clairevo/status/2131523754757083497"><b>Machine à écrire festive et sauvegarde</b></a><br><sub><a href="https://x.com/clairevo">@clairevo</a> · <a href="usecases/fr/astra-63-229.md">Voir le cas 229</a></sub></td>
+<td width="33%" valign="top"><a id="case-230"></a><a href="usecases/fr/astra-63-230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-231-0-card-fdf3d924c6297f2a98.gif" alt="Huit créations web" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131523629599068393"><b>Huit créations web</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/fr/astra-63-230.md">Voir le cas 230</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-237"></a><a href="usecases/fr/astra-63-237.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-251-0-card-3bcd9e5aa11f985416.gif" alt="Huile touche par touche" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131520787115049238"><b>Huile touche par touche</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/fr/astra-63-237.md">Voir le cas 237</a></sub></td>
+<td width="33%" valign="top"><a id="case-245"></a><a href="usecases/fr/astra-63-245.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-278-0-ca29eae21695864681.jpg" alt="Application avant et après" width="100%"></a><br><a href="https://x.com/mikepat711/status/2131517274280378416"><b>Application avant et après</b></a><br><sub><a href="https://x.com/mikepat711">@mikepat711</a> · <a href="usecases/fr/astra-63-245.md">Voir le cas 245</a></sub></td>
+<td width="33%" valign="top"><a id="case-256"></a><a href="usecases/fr/astra-63-256.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-320-0-5413915d322f03203d.jpg" alt="Pastel et craie simulés · JavaScript · Carry Me Home" width="100%"></a><br><a href="https://x.com/YanqingCheng/status/2131512005773480075"><b>Pastel et craie simulés · JavaScript · Carry Me Home</b></a><br><sub><a href="https://x.com/YanqingCheng">@YanqingCheng</a> · <a href="usecases/fr/astra-63-256.md">Voir le cas 256</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-261"></a><a href="usecases/fr/astra-63-261.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-342-0-d62b31b4ce150926c7.jpg" alt="Emballage de pommes de terre en code" width="100%"></a><br><a href="https://x.com/argofowl/status/2131509298048217098"><b>Emballage de pommes de terre en code</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/fr/astra-63-261.md">Voir le cas 261</a></sub></td>
+<td width="33%" valign="top"><a id="case-266"></a><a href="usecases/fr/astra-63-266.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-363-0-44afbd013a03bb1492.jpg" alt="Cérémonie en voxels · Varanasi · Ganga Aarti" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131505761985736807"><b>Cérémonie en voxels · Varanasi · Ganga Aarti</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/fr/astra-63-266.md">Voir le cas 266</a></sub></td>
+<td width="33%" valign="top"><a id="case-268"></a><a href="usecases/fr/astra-63-268.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-366-0-card-54dabebbc1c83e2ade.gif" alt="Site personnel selon les échanges" width="100%"></a><br><a href="https://x.com/arihantbansal/status/2131505336616108124"><b>Site personnel selon les échanges</b></a><br><sub><a href="https://x.com/arihantbansal">@arihantbansal</a> · <a href="usecases/fr/astra-63-268.md">Voir le cas 268</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-271"></a><a href="usecases/fr/astra-63-271.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-371-0-card-e521c166dd4c0df5a1.gif" alt="Cascade en voxels · Jewel Changi" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131504703234338879"><b>Cascade en voxels · Jewel Changi</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/fr/astra-63-271.md">Voir le cas 271</a></sub></td>
+<td width="33%" valign="top"><a id="case-295"></a><a href="usecases/fr/astra-63-295.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-434-0-59dbd5c475313dd8e6.jpg" alt="Erreur de superposition du pélican · xHigh / Max" width="100%"></a><br><a href="https://x.com/simonw/status/2131497608992678109"><b>Erreur de superposition du pélican · xHigh / Max</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="usecases/fr/astra-63-295.md">Voir le cas 295</a></sub></td>
+<td width="33%" valign="top"><a id="case-298"></a><a href="usecases/fr/astra-63-298.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-450-0-a41b42a900b9acd591.jpg" alt="Création de commandes · SVG · Stations · Icon Composer" width="100%"></a><br><a href="https://x.com/rudrank/status/2131495395687838040"><b>Création de commandes · SVG · Stations · Icon Composer</b></a><br><sub><a href="https://x.com/rudrank">@rudrank</a> · <a href="usecases/fr/astra-63-298.md">Voir le cas 298</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-299"></a><a href="usecases/fr/astra-63-299.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-452-0-df9f16f503494ef3b2.jpg" alt="Page avant et après" width="100%"></a><br><a href="https://x.com/zwb44/status/2131495228951482872"><b>Page avant et après</b></a><br><sub><a href="https://x.com/zwb44">@zwb44</a> · <a href="usecases/fr/astra-63-299.md">Voir le cas 299</a></sub></td>
+<td width="33%" valign="top"><a id="case-303"></a><a href="usecases/fr/astra-63-303.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-466-0-card-6d8cd927c4dbfacac1.gif" alt="Londres dessiné à la souris · Microsoft Paint" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2131494081184567652"><b>Londres dessiné à la souris · Microsoft Paint</b></a><br><sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · <a href="usecases/fr/astra-63-303.md">Voir le cas 303</a></sub></td>
+<td width="33%" valign="top"><a id="case-312"></a><a href="usecases/fr/astra-63-312.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-493-0-9cb4debf63f16728d8.jpg" alt="Voiture de profil · SVG · BMW M4 CS" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131492567904817646"><b>Voiture de profil · SVG · BMW M4 CS</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/fr/astra-63-312.md">Voir le cas 312</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-327"></a><a href="usecases/fr/astra-63-327.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-46-0-card-320ffe3f43beb0388f.gif" alt="Autoportrait libre" width="100%"></a><br><a href="https://x.com/VoidStateKate/status/2131566776139890869"><b>Autoportrait libre</b></a><br><sub><a href="https://x.com/VoidStateKate">@VoidStateKate</a> · <a href="usecases/fr/astra-63-327.md">Voir le cas 327</a></sub></td>
+<td width="33%" valign="top"><a id="case-333"></a><a href="usecases/fr/astra-63-333.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-247-0-card-aee2b3e76dd8eeffbc.gif" alt="Comparaison d’interfaces · Fable 5.2 ↔ Astra" width="100%"></a><br><a href="https://x.com/developedbyed/status/2131521902963220822"><b>Comparaison d’interfaces · Fable 5.2 ↔ Astra</b></a><br><sub><a href="https://x.com/developedbyed">@developedbyed</a> · <a href="usecases/fr/astra-63-333.md">Voir le cas 333</a></sub></td>
+<td width="33%" valign="top"><a id="case-343"></a><a href="usecases/fr/astra-63-343.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-480-0-93b50ad59cf30c7400.jpg" alt="Premier essai et référence · Fable 5.2" width="100%"></a><br><a href="https://x.com/PSDWizzard/status/2131493459848741249"><b>Premier essai et référence · Fable 5.2</b></a><br><sub><a href="https://x.com/PSDWizzard">@PSDWizzard</a> · <a href="usecases/fr/astra-63-343.md">Voir le cas 343</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-375"></a><a href="usecases/fr/astra-63-375.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-382-0-card-82130a287f5752b17e.gif" alt="Comparaison de maquettes mobiles · Fable" width="100%"></a><br><a href="https://x.com/jaimintf/status/2131503341771645090"><b>Comparaison de maquettes mobiles · Fable</b></a><br><sub><a href="https://x.com/jaimintf">@jaimintf</a> · <a href="usecases/fr/astra-63-375.md">Voir le cas 375</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-audio"></a>
+## 🎬 6.3 · Musique et son
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-160"></a><a href="usecases/fr/astra-63-160.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-124-0-card-c1cf0b4c89817e783f.gif" alt="Recomposition par échantillons · Daft Punk · One More Time" width="100%"></a><br><a href="https://x.com/_mnat_/status/2131543256177750305"><b>Recomposition par échantillons · Daft Punk · One More Time</b></a><br><sub><a href="https://x.com/_mnat_">@_mnat_</a> · <a href="usecases/fr/astra-63-160.md">Voir le cas 160</a></sub></td>
+<td width="33%" valign="top"><a id="case-165"></a><a href="usecases/fr/astra-63-165.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-304-0-card-8ef672838a065c6a81.gif" alt="Guitare annotée · Little Wing · 1969" width="100%"></a><br><a href="https://x.com/gakonst/status/2131513729556815971"><b>Guitare annotée · Little Wing · 1969</b></a><br><sub><a href="https://x.com/gakonst">@gakonst</a> · <a href="usecases/fr/astra-63-165.md">Voir le cas 165</a></sub></td>
+<td width="33%" valign="top"><a id="case-172"></a><a href="usecases/fr/astra-63-172.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-20-0-card-8983948a9f1a44542c.gif" alt="Changement de genre · Rush · Drum and Bass" width="100%"></a><br><a href="https://x.com/_mnat_/status/2131577159823294553"><b>Changement de genre · Rush · Drum and Bass</b></a><br><sub><a href="https://x.com/_mnat_">@_mnat_</a> · <a href="usecases/fr/astra-63-172.md">Voir le cas 172</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-174"></a><a href="usecases/fr/astra-63-174.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-37-0-card-ff0b6df89d74a7be20.gif" alt="Composition sur rouleau de piano" width="100%"></a><br><a href="https://x.com/sellandhold/status/2131569361093804378"><b>Composition sur rouleau de piano</b></a><br><sub><a href="https://x.com/sellandhold">@sellandhold</a> · <a href="usecases/fr/astra-63-174.md">Voir le cas 174</a></sub></td>
+<td width="33%" valign="top"><a id="case-175"></a><a href="usecases/fr/astra-63-175.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-42-0-card-7134ee11837bbf404d.gif" alt="Clip au rythme du morceau · Suno" width="100%"></a><br><a href="https://x.com/turingou/status/2131568180229456097"><b>Clip au rythme du morceau · Suno</b></a><br><sub><a href="https://x.com/turingou">@turingou</a> · <a href="usecases/fr/astra-63-175.md">Voir le cas 175</a></sub></td>
+<td width="33%" valign="top"><a id="case-188"></a><a href="usecases/fr/astra-63-188.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-83-0-card-0b2c41f5d62a8ccb13.gif" alt="Composition par réécoute" width="100%"></a><br><a href="https://x.com/maxxrubin_/status/2131553240227733796"><b>Composition par réécoute</b></a><br><sub><a href="https://x.com/maxxrubin_">@maxxrubin_</a> · <a href="usecases/fr/astra-63-188.md">Voir le cas 188</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-195"></a><a href="usecases/fr/astra-63-195.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-117-0-card-e87fa789f08185b32e.gif" alt="Tablature tirée d’un cours" width="100%"></a><br><a href="https://x.com/LukeW/status/2131544195328512042"><b>Tablature tirée d’un cours</b></a><br><sub><a href="https://x.com/LukeW">@LukeW</a> · <a href="usecases/fr/astra-63-195.md">Voir le cas 195</a></sub></td>
+<td width="33%" valign="top"><a id="case-224"></a><a href="usecases/fr/astra-63-224.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-208-0-card-34bcc029f2bbac554e.gif" alt="Variation nocturne · Bach · BWV 639" width="100%"></a><br><a href="https://x.com/nihilunbounded/status/2131526955703124406"><b>Variation nocturne · Bach · BWV 639</b></a><br><sub><a href="https://x.com/nihilunbounded">@nihilunbounded</a> · <a href="usecases/fr/astra-63-224.md">Voir le cas 224</a></sub></td>
+<td width="33%" valign="top"><a id="case-226"></a><a href="usecases/fr/astra-63-226.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-217-0-card-55098b9f65f0116d6d.gif" alt="Mazurka en fa dièse mineur · F♯" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131526219766358397"><b>Mazurka en fa dièse mineur · F♯</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/fr/astra-63-226.md">Voir le cas 226</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-232"></a><a href="usecases/fr/astra-63-232.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-234-0-card-5322f8d8efdf668b18.gif" alt="Écoute d’un solo de batterie" width="100%"></a><br><a href="https://x.com/jxnlco/status/2131523441056784524"><b>Écoute d’un solo de batterie</b></a><br><sub><a href="https://x.com/jxnlco">@jxnlco</a> · <a href="usecases/fr/astra-63-232.md">Voir le cas 232</a></sub></td>
+<td width="33%" valign="top"><a id="case-272"></a><a href="usecases/fr/astra-63-272.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-372-0-card-0199381b1f34f9b34c.gif" alt="Transcription d’un enregistrement · Fauré · Op. 17 No. 3" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131504597432946922"><b>Transcription d’un enregistrement · Fauré · Op. 17 No. 3</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/fr/astra-63-272.md">Voir le cas 272</a></sub></td>
+<td width="33%" valign="top"><a id="case-280"></a><a href="usecases/fr/astra-63-280.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-403-0-card-3a7655a836c6c9162c.gif" alt="Fugue pour orgue en ré mineur · LilyPond" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131501359803642098"><b>Fugue pour orgue en ré mineur · LilyPond</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/fr/astra-63-280.md">Voir le cas 280</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-291"></a><a href="usecases/fr/astra-63-291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-420-0-card-46e9ac8f91e906709c.gif" alt="Montage sur la mélodie · OpenAIDevs" width="100%"></a><br><a href="https://x.com/romainhuet/status/2131499393945899177"><b>Montage sur la mélodie · OpenAIDevs</b></a><br><sub><a href="https://x.com/romainhuet">@romainhuet</a> · <a href="usecases/fr/astra-63-291.md">Voir le cas 291</a></sub></td>
+<td width="33%" valign="top"><a id="case-310"></a><a href="usecases/fr/astra-63-310.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-484-0-card-75d0c662a1622f9a18.gif" alt="Symphonie de la dernière baleine" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2131493135901765827"><b>Symphonie de la dernière baleine</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="usecases/fr/astra-63-310.md">Voir le cas 310</a></sub></td>
+<td width="33%" valign="top"><a id="case-316"></a><a href="usecases/fr/astra-63-316.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-221-0-card-8ba1093246c4898d36.gif" alt="Trois expériences musicales · Suno" width="100%"></a><br><a href="https://x.com/minchoi/status/2131525452095230302"><b>Trois expériences musicales · Suno</b></a><br><sub><a href="https://x.com/minchoi">@minchoi</a> · <a href="usecases/fr/astra-63-316.md">Voir le cas 316</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-332"></a><a href="usecases/fr/astra-63-332.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-209-0-dfb3b23831965caa1f.jpg" alt="Identifier le style et les instruments" width="100%"></a><br><a href="https://x.com/Masimo_Blue/status/2131526945485840883"><b>Identifier le style et les instruments</b></a><br><sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · <a href="usecases/fr/astra-63-332.md">Voir le cas 332</a></sub></td>
+<td width="33%" valign="top"><a id="case-337"></a><a href="usecases/fr/astra-63-337.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-332-0-card-fdd96a3ad9021deaa9.gif" alt="Sonate pour piano en 144 mesures" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2131510792445206581"><b>Sonate pour piano en 144 mesures</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="usecases/fr/astra-63-337.md">Voir le cas 337</a></sub></td>
+<td width="33%" valign="top"><a id="case-340"></a><a href="usecases/fr/astra-63-340.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-397-0-card-05929589e040b185a4.gif" alt="Clip en création libre · NereoMCP" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131501783684182393"><b>Clip en création libre · NereoMCP</b></a><br><sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="usecases/fr/astra-63-340.md">Voir le cas 340</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-342"></a><a href="usecases/fr/astra-63-342.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-451-0-card-cf36cce1af5efcd292.gif" alt="Chanson sur l’humanité · SunoMCP" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131495293971832968"><b>Chanson sur l’humanité · SunoMCP</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/fr/astra-63-342.md">Voir le cas 342</a></sub></td>
+<td width="33%" valign="top"><a id="case-345"></a><a href="usecases/fr/astra-63-345.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-215-0-card-e591816e140f0cc066.gif" alt="Chanson libre" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131526410712006656"><b>Chanson libre</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/fr/astra-63-345.md">Voir le cas 345</a></sub></td>
+<td width="33%" valign="top"><a id="case-356"></a><a href="usecases/fr/astra-63-356.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-125-0-card-3109117fa003cebfae.gif" alt="Concerto en sol mineur" width="100%"></a><br><a href="https://x.com/itsobinnasworld/status/2131543116591288594"><b>Concerto en sol mineur</b></a><br><sub><a href="https://x.com/itsobinnasworld">@itsobinnasworld</a> · <a href="usecases/fr/astra-63-356.md">Voir le cas 356</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-365"></a><a href="usecases/fr/astra-63-365.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-241-0-card-d8de90b5d8f72dc291.gif" alt="Dubstep en une prise" width="100%"></a><br><a href="https://x.com/julianallchin/status/2131522474248642570"><b>Dubstep en une prise</b></a><br><sub><a href="https://x.com/julianallchin">@julianallchin</a> · <a href="usecases/fr/astra-63-365.md">Voir le cas 365</a></sub></td>
+<td width="33%" valign="top"><a id="case-377"></a><a href="usecases/fr/astra-63-377.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-464-0-card-c77076f90f8bba9200.gif" alt="Chanson de présentation et clip codé · Suno" width="100%"></a><br><a href="https://x.com/omercoskun_tech/status/2131494247194906949"><b>Chanson de présentation et clip codé · Suno</b></a><br><sub><a href="https://x.com/omercoskun_tech">@omercoskun_tech</a> · <a href="usecases/fr/astra-63-377.md">Voir le cas 377</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-3d-animation"></a>
+## 🎬 6.2 · 3D et animation
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-136"></a><a href="usecases/fr/astra-62-136.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-136-0-card-a900445e942df4e0db.gif" alt="Deux bassins de carpes koï animés aux coûts différents" width="100%"></a><br><a href="https://x.com/vib3coded/status/2124612292490752267"><b>Deux bassins de carpes koï animés aux coûts différents</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/fr/astra-62-136.md">Voir le cas 136</a></sub></td>
+<td width="33%" valign="top"><a id="case-137"></a><a href="usecases/fr/astra-62-137.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-137-0-card-a564e4690249a73eef.gif" alt="Trois modèles animent la consigne Space Train" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124600807123288538"><b>Trois modèles animent la consigne Space Train</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/fr/astra-62-137.md">Voir le cas 137</a></sub></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="usecases/fr/astra-62-139.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-139-0-card-5c4758b6acfece57a3.gif" alt="Deux survols de la tour Eiffel en Extra High" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124540409242071503"><b>Deux survols de la tour Eiffel en Extra High</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/fr/astra-62-139.md">Voir le cas 139</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="usecases/fr/astra-62-140.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-140-0-card-a48a49cf28822f142b.gif" alt="Deux terrains de padel sur des îles flottantes pixelisées" width="100%"></a><br><a href="https://x.com/vib3coded/status/2124529713125187838"><b>Deux terrains de padel sur des îles flottantes pixelisées</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/fr/astra-62-140.md">Voir le cas 140</a></sub></td>
+<td width="33%" valign="top"><a id="case-127"></a><a href="usecases/fr/astra-62-127.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-127-0-card-2df33c1b998c2070f3.gif" alt="Quatre modèles animent le vol Alpine Gold" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124238419140444661"><b>Quatre modèles animent le vol Alpine Gold</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/fr/astra-62-127.md">Voir le cas 127</a></sub></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="usecases/fr/astra-62-128.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-128-0-card-1bcf995fc152a80551.gif" alt="Quatre tours Eiffel construites en Three.js" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2124203254011854973"><b>Quatre tours Eiffel construites en Three.js</b></a><br><sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · <a href="usecases/fr/astra-62-128.md">Voir le cas 128</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-129"></a><a href="usecases/fr/astra-62-129.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-129-0-card-03acc7cda2b46c510e.gif" alt="Affiner et animer des ressources de village Blender" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124186601118990667"><b>Affiner et animer des ressources de village Blender</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-62-129.md">Voir le cas 129</a></sub></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="usecases/fr/astra-62-130.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-130-0-card-680ed44ebbbf7efd4b.gif" alt="Deux côtes volcaniques issues de la même consigne" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124178021154431319"><b>Deux côtes volcaniques issues de la même consigne</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/fr/astra-62-130.md">Voir le cas 130</a></sub></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="usecases/fr/astra-62-131.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-131-0-card-5ee537310be3bc8a39.gif" alt="Visualiser le ballottement d’une citerne au freinage" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124171631320875451"><b>Visualiser le ballottement d’une citerne au freinage</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-62-131.md">Voir le cas 131</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-132"></a><a href="usecases/fr/astra-62-132.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-132-0-card-0756667274dfa8f072.gif" alt="Petits explorateurs dans un court Blender avec Python" width="100%"></a><br><a href="https://x.com/dingchilling/status/2124166516476461488"><b>Petits explorateurs dans un court Blender avec Python</b></a><br><sub><a href="https://x.com/dingchilling">@dingchilling</a> · <a href="usecases/fr/astra-62-132.md">Voir le cas 132</a></sub></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="usecases/fr/astra-62-135.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-135-0-card-debf261283b6043de9.gif" alt="Un feu de forêt sur une crête rendu par code" width="100%"></a><br><a href="https://x.com/diegocabezas01/status/2124125928640885180"><b>Un feu de forêt sur une crête rendu par code</b></a><br><sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · <a href="usecases/fr/astra-62-135.md">Voir le cas 135</a></sub></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="usecases/fr/astra-62-075.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-75-0-card-db5aa592e6eb1f0523.gif" alt="Un village au clair de lune dans l’eau calme" width="100%"></a><br><a href="https://x.com/vib3coded/status/2123907432334217548"><b>Un village au clair de lune dans l’eau calme</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/fr/astra-62-075.md">Voir le cas 75</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="usecases/fr/astra-62-076.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-76-0-card-59c46e05ee3d5fd332.gif" alt="Quatre amerrissages à Bora Bora" width="100%"></a><br><a href="https://x.com/eliadele/status/2123878763624857693"><b>Quatre amerrissages à Bora Bora</b></a><br><sub><a href="https://x.com/eliadele">@eliadele</a> · <a href="usecases/fr/astra-62-076.md">Voir le cas 76</a></sub></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="usecases/fr/astra-62-077.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-77-0-card-771b210f874e0457c2.gif" alt="Deux bras robotiques vident une boîte" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2123866468156854664"><b>Deux bras robotiques vident une boîte</b></a><br><sub><a href="https://x.com/ArtificialAnlys">@ArtificialAnlys</a> · <a href="usecases/fr/astra-62-077.md">Voir le cas 77</a></sub></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="usecases/fr/astra-62-080.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-80-0-card-0fae27700d7448f481.gif" alt="Un diorama flottant de New York par couches" width="100%"></a><br><a href="https://x.com/semichenkko/status/2123837890182414567"><b>Un diorama flottant de New York par couches</b></a><br><sub><a href="https://x.com/semichenkko">@semichenkko</a> · <a href="usecases/fr/astra-62-080.md">Voir le cas 80</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="usecases/fr/astra-62-082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-82-0-card-52d8864fbc46c87e23.gif" alt="Deux châteaux hivernaux issus d’un même prompt" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2123815633347543159"><b>Deux châteaux hivernaux issus d’un même prompt</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/fr/astra-62-082.md">Voir le cas 82</a></sub></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="usecases/fr/astra-62-083.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-83-0-card-d4412a03e20d192e67.gif" alt="Calibrer une chute de Jenga dans MuJoCo" width="100%"></a><br><a href="https://x.com/withplayground/status/2123807543462117768"><b>Calibrer une chute de Jenga dans MuJoCo</b></a><br><sub><a href="https://x.com/withplayground">@withplayground</a> · <a href="usecases/fr/astra-62-083.md">Voir le cas 83</a></sub></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="usecases/fr/astra-62-085.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-85-0-card-24837690baaa08ee09.gif" alt="D’une référence océanique à une scène Three.js" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2123797090274885924"><b>D’une référence océanique à une scène Three.js</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-62-085.md">Voir le cas 85</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-92"></a><a href="usecases/fr/astra-62-092.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-92-0-card-fe8bf2337435c744fb.gif" alt="Un observatoire enneigé dans Blender et Three.js" width="100%"></a><br><a href="https://x.com/givros/status/2123763298839806347"><b>Un observatoire enneigé dans Blender et Three.js</b></a><br><sub><a href="https://x.com/givros">@givros</a> · <a href="usecases/fr/astra-62-092.md">Voir le cas 92</a></sub></td>
+<td width="33%" valign="top"><a id="case-94"></a><a href="usecases/fr/astra-62-094.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-94-0-card-16c20680c0fdcd5cde.gif" alt="Trois ruelles pluvieuses de Kyoto dans Blender" width="100%"></a><br><a href="https://x.com/mizugame_22/status/2123756243827486822"><b>Trois ruelles pluvieuses de Kyoto dans Blender</b></a><br><sub><a href="https://x.com/mizugame_22">@mizugame_22</a> · <a href="usecases/fr/astra-62-094.md">Voir le cas 94</a></sub></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="usecases/fr/astra-62-095.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-95-0-card-a1f91b5fea9fea51aa.gif" alt="Quatre vaisseaux sur la même orbite terrestre" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2123752557503775111"><b>Quatre vaisseaux sur la même orbite terrestre</b></a><br><sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · <a href="usecases/fr/astra-62-095.md">Voir le cas 95</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-99"></a><a href="usecases/fr/astra-62-099.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-99-0-card-d355b7c51f5e604abd.gif" alt="Deux personnages 3D à partir des mêmes références" width="100%"></a><br><a href="https://x.com/noclipepe/status/2123720356930224464"><b>Deux personnages 3D à partir des mêmes références</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/fr/astra-62-099.md">Voir le cas 99</a></sub></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="usecases/fr/astra-62-100.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-100-0-card-a24ad97f5ba1ceae6c.gif" alt="Une référence de robot devient modèle de navigateur" width="100%"></a><br><a href="https://x.com/ouchi/status/2123707803932274901"><b>Une référence de robot devient modèle de navigateur</b></a><br><sub><a href="https://x.com/ouchi">@ouchi</a> · <a href="usecases/fr/astra-62-100.md">Voir le cas 100</a></sub></td>
+<td width="33%" valign="top"><a id="case-105"></a><a href="usecases/fr/astra-62-105.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-105-0-card-0b5f6fe44c6af2c8d8.gif" alt="Un assemblage de PC éclaté dans Blender" width="100%"></a><br><a href="https://x.com/aijoey/status/2123684286318669976"><b>Un assemblage de PC éclaté dans Blender</b></a><br><sub><a href="https://x.com/aijoey">@aijoey</a> · <a href="usecases/fr/astra-62-105.md">Voir le cas 105</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-107"></a><a href="usecases/fr/astra-62-107.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-107-0-card-8909cbd1b999534ce6.gif" alt="Une photo de cascade devient scène Vision Pro" width="100%"></a><br><a href="https://x.com/xbh_artist/status/2123680650628649116"><b>Une photo de cascade devient scène Vision Pro</b></a><br><sub><a href="https://x.com/xbh_artist">@xbh_artist</a> · <a href="usecases/fr/astra-62-107.md">Voir le cas 107</a></sub></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="usecases/fr/astra-62-110.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-110-0-card-37c01de1c92dbdd58e.gif" alt="Deux promenades à l’aube dans Kyoto en Three.js" width="100%"></a><br><a href="https://x.com/teddyaisi/status/2123627618146959641"><b>Deux promenades à l’aube dans Kyoto en Three.js</b></a><br><sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · <a href="usecases/fr/astra-62-110.md">Voir le cas 110</a></sub></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="usecases/fr/astra-62-113.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-113-0-card-58557f5162ebc48c01.gif" alt="Un chaton explore une pièce rendue en code" width="100%"></a><br><a href="https://x.com/rockeymen/status/2123605250825486383"><b>Un chaton explore une pièce rendue en code</b></a><br><sub><a href="https://x.com/rockeymen">@rockeymen</a> · <a href="usecases/fr/astra-62-113.md">Voir le cas 113</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-116"></a><a href="usecases/fr/astra-62-116.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-116-0-card-7cd4eae47f3cbaab60.gif" alt="Scènes Three.js comparées à une vidéo Seedance" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2123581865965855205"><b>Scènes Three.js comparées à une vidéo Seedance</b></a><br><sub><a href="https://x.com/ArtificialAnlys">@ArtificialAnlys</a> · <a href="usecases/fr/astra-62-116.md">Voir le cas 116</a></sub></td>
+<td width="33%" valign="top"><a id="case-117"></a><a href="usecases/fr/astra-62-117.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-117-0-card-47189463090d36851d.gif" alt="Astra rend un dragon Blender sur GPU loué" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2123572605516964080"><b>Astra rend un dragon Blender sur GPU loué</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-62-117.md">Voir le cas 117</a></sub></td>
+<td width="33%" valign="top"><a id="case-118"></a><a href="usecases/fr/astra-62-118.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-118-0-card-14bb250b56f55bb234.gif" alt="Un grand papillon de nuit animé en gros plan" width="100%"></a><br><a href="https://x.com/lemomo_ai/status/2123569820105162899"><b>Un grand papillon de nuit animé en gros plan</b></a><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · <a href="usecases/fr/astra-62-118.md">Voir le cas 118</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-119"></a><a href="usecases/fr/astra-62-119.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-119-0-card-1c19c7b90eb92127c4.gif" alt="Une animation de lancement fictif en Three.js" width="100%"></a><br><a href="https://x.com/zavrenn/status/2123566988148846777"><b>Une animation de lancement fictif en Three.js</b></a><br><sub><a href="https://x.com/zavrenn">@zavrenn</a> · <a href="usecases/fr/astra-62-119.md">Voir le cas 119</a></sub></td>
+<td width="33%" valign="top"><a id="case-120"></a><a href="usecases/fr/astra-62-120.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-120-0-card-de7ea235632ab79928.gif" alt="Un personnage suit un chat du regard" width="100%"></a><br><a href="https://x.com/ShadeLurk/status/2123542270381293970"><b>Un personnage suit un chat du regard</b></a><br><sub><a href="https://x.com/ShadeLurk">@ShadeLurk</a> · <a href="usecases/fr/astra-62-120.md">Voir le cas 120</a></sub></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="usecases/fr/astra-62-122.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-122-0-card-cd5e9ba4d0f90898c2.gif" alt="Deux modèles animent une série de paysages" width="100%"></a><br><a href="https://x.com/codewithjerry01/status/2123535538317594832"><b>Deux modèles animent une série de paysages</b></a><br><sub><a href="https://x.com/codewithjerry01">@codewithjerry01</a> · <a href="usecases/fr/astra-62-122.md">Voir le cas 122</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-123"></a><a href="usecases/fr/astra-62-123.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-123-0-card-e80267300ab8b5b961.gif" alt="Quatre modèles animent des chevaux en pleine nature" width="100%"></a><br><a href="https://x.com/jony_palino/status/2123521701891748223"><b>Quatre modèles animent des chevaux en pleine nature</b></a><br><sub><a href="https://x.com/jony_palino">@jony_palino</a> · <a href="usecases/fr/astra-62-123.md">Voir le cas 123</a></sub></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="usecases/fr/astra-62-124.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-124-1-card-b1cb9086af3b640bac.gif" alt="Physique capillaire pour un personnage 3D" width="100%"></a><br><a href="https://x.com/ryanflorence/status/2123521045105975357"><b>Physique capillaire pour un personnage 3D</b></a><br><sub><a href="https://x.com/ryanflorence">@ryanflorence</a> · <a href="usecases/fr/astra-62-124.md">Voir le cas 124</a></sub></td>
+<td width="33%" valign="top"><a id="case-125"></a><a href="usecases/fr/astra-62-125.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-125-0-card-1090d26536b5ceb135.gif" alt="Trois îles flottantes créées en un essai" width="100%"></a><br><a href="https://x.com/0xShoopy/status/2123518721981374468"><b>Trois îles flottantes créées en un essai</b></a><br><sub><a href="https://x.com/0xShoopy">@0xShoopy</a> · <a href="usecases/fr/astra-62-125.md">Voir le cas 125</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-63"></a><a href="usecases/fr/astra-62-063.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-63-0-card-fd76df129f3620e2ea.gif" alt="Quatre modèles animent des engrenages imbriqués" width="100%"></a><br><a href="https://x.com/SPAC89/status/2123171830739632189"><b>Quatre modèles animent des engrenages imbriqués</b></a><br><sub><a href="https://x.com/SPAC89">@SPAC89</a> · <a href="usecases/fr/astra-62-063.md">Voir le cas 63</a></sub></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="usecases/fr/astra-62-065.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-65-0-card-1802b0b15c214527d9.gif" alt="Deux études d’ossature architecturale" width="100%"></a><br><a href="https://x.com/ivanainai/status/2123160875611623711"><b>Deux études d’ossature architecturale</b></a><br><sub><a href="https://x.com/ivanainai">@ivanainai</a> · <a href="usecases/fr/astra-62-065.md">Voir le cas 65</a></sub></td>
+<td width="33%" valign="top"><a id="case-70"></a><a href="usecases/fr/astra-62-070.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-70-0-card-84aab6f92480e3f892.gif" alt="Un visualiseur de conformères moléculaires pour macOS" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2123140175807304163"><b>Un visualiseur de conformères moléculaires pour macOS</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/fr/astra-62-070.md">Voir le cas 70</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-71"></a><a href="usecases/fr/astra-62-071.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-71-0-card-4969359c3886fb5e95.gif" alt="Une animation d’attente avec clignement dans Godot" width="100%"></a><br><a href="https://x.com/soya_da_yoot/status/2123137245607555293"><b>Une animation d’attente avec clignement dans Godot</b></a><br><sub><a href="https://x.com/soya_da_yoot">@soya_da_yoot</a> · <a href="usecases/fr/astra-62-071.md">Voir le cas 71</a></sub></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="usecases/fr/astra-62-072.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-72-0-card-0ce607e8d3a383c802.gif" alt="Voiliers interactifs en Three.js" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2123135975308038590"><b>Voiliers interactifs en Three.js</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/fr/astra-62-072.md">Voir le cas 72</a></sub></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="usecases/fr/astra-62-037.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-37-1-card-6f8ec11094391470a1.gif" alt="Un T-Rex assemblé à partir d’une ressource téléchargée" width="100%"></a><br><a href="https://x.com/luckeyfaraday/status/2122854206709051691"><b>Un T-Rex assemblé à partir d’une ressource téléchargée</b></a><br><sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · <a href="usecases/fr/astra-62-037.md">Voir le cas 37</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-38"></a><a href="usecases/fr/astra-62-038.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-38-0-card-081330afa4908a9002.gif" alt="Poses de basketteurs avec un seul appel" width="100%"></a><br><a href="https://x.com/skalskip92/status/2122847867782009063"><b>Poses de basketteurs avec un seul appel</b></a><br><sub><a href="https://x.com/skalskip92">@skalskip92</a> · <a href="usecases/fr/astra-62-038.md">Voir le cas 38</a></sub></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="usecases/fr/astra-62-040.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-40-0-card-9fbd99ff2bc5a7c7dd.gif" alt="Code de manipulation robotique dans les essais LIBERO" width="100%"></a><br><a href="https://x.com/withplayground/status/2122844707474522616"><b>Code de manipulation robotique dans les essais LIBERO</b></a><br><sub><a href="https://x.com/withplayground">@withplayground</a> · <a href="usecases/fr/astra-62-040.md">Voir le cas 40</a></sub></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="usecases/fr/astra-62-041.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-41-0-card-e080b05c9753b7386f.gif" alt="Modèles de voitures avec des budgets d’itération différents" width="100%"></a><br><a href="https://x.com/ZryMiller/status/2122841159739580651"><b>Modèles de voitures avec des budgets d’itération différents</b></a><br><sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · <a href="usecases/fr/astra-62-041.md">Voir le cas 41</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="usecases/fr/astra-62-043.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-43-0-card-d67748eb4a08a11e2d.gif" alt="Un film de cowboy jouet réalisé dans Blender" width="100%"></a><br><a href="https://x.com/ChrisGPT/status/2122837291874070590"><b>Un film de cowboy jouet réalisé dans Blender</b></a><br><sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="usecases/fr/astra-62-043.md">Voir le cas 43</a></sub></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="usecases/fr/astra-62-047.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-47-0-card-46eb2fa2a85d501239.gif" alt="Séparer deux pièces en forme de pince entrelacées" width="100%"></a><br><a href="https://x.com/PhysAIAnalysis/status/2122830478663434403"><b>Séparer deux pièces en forme de pince entrelacées</b></a><br><sub><a href="https://x.com/PhysAIAnalysis">@PhysAIAnalysis</a> · <a href="usecases/fr/astra-62-047.md">Voir le cas 47</a></sub></td>
+<td width="33%" valign="top"><a id="case-49"></a><a href="usecases/fr/astra-62-049.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg" alt="Vingt scènes voxel aux étiquettes de modèle mixtes" width="100%"></a><br><a href="https://x.com/voxelbench/status/2122829449330667636"><b>Vingt scènes voxel aux étiquettes de modèle mixtes</b></a><br><sub><a href="https://x.com/voxelbench">@voxelbench</a> · <a href="usecases/fr/astra-62-049.md">Voir le cas 49</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-53"></a><a href="usecases/fr/astra-62-053.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-53-0-card-fbca0d28503c56b214.gif" alt="Yonkers devient un mecha au-dessus de New York" width="100%"></a><br><a href="https://x.com/simonw/status/2122822310428279136"><b>Yonkers devient un mecha au-dessus de New York</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="usecases/fr/astra-62-053.md">Voir le cas 53</a></sub></td>
+<td width="33%" valign="top"><a id="case-1"></a><a href="usecases/fr/astra-62-001.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-1-0-card-d4231269cf1db13010.gif" alt="Scènes d’hélicoptère en 3D" width="100%"></a><br><a href="https://x.com/SadAlbert10/status/2116957078694817873"><b>Scènes d’hélicoptère en 3D</b></a><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · <a href="usecases/fr/astra-62-001.md">Voir le cas 1</a></sub></td>
+<td width="33%" valign="top"><a id="case-4"></a><a href="usecases/fr/astra-62-004.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-4-0-card-5dfd2366bab064fd9b.gif" alt="Un pélican à vélo parcourt une boucle verticale" width="100%"></a><br><a href="https://x.com/FiniYang/status/2116856735390683281"><b>Un pélican à vélo parcourt une boucle verticale</b></a><br><sub><a href="https://x.com/FiniYang">@FiniYang</a> · <a href="usecases/fr/astra-62-004.md">Voir le cas 4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-6"></a><a href="usecases/fr/astra-62-006.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-6-0-card-7e6a56c2e5e9a4e0e5.gif" alt="Coastal Cruise : un pélican cycliste en 3D" width="100%"></a><br><a href="https://x.com/leo114119/status/2116800709006147761"><b>Coastal Cruise : un pélican cycliste en 3D</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-006.md">Voir le cas 6</a></sub></td>
+<td width="33%" valign="top"><a id="case-7"></a><a href="usecases/fr/astra-62-007.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-7-0-card-c9e242847681c0f3af.gif" alt="The Pelican Cyclist : une balade côtière illustrée" width="100%"></a><br><a href="https://x.com/leo114119/status/2116799581912809500"><b>The Pelican Cyclist : une balade côtière illustrée</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-007.md">Voir le cas 7</a></sub></td>
+<td width="33%" valign="top"><a id="case-15"></a><a href="usecases/fr/astra-62-015.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-15-0-card-70f76ce8d731e9c54c.gif" alt="Un pélican sur la côte en animation et en image fixe" width="100%"></a><br><a href="https://x.com/hakmgpt/status/2117644908722835749"><b>Un pélican sur la côte en animation et en image fixe</b></a><br><sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · <a href="usecases/fr/astra-62-015.md">Voir le cas 15</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-24"></a><a href="usecases/fr/astra-62-024.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg" alt="Comparaison de pélicans sur la côte en SVG" width="100%"></a><br><a href="https://x.com/leo114119/status/2118711360687370622"><b>Comparaison de pélicans sur la côte en SVG</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-024.md">Voir le cas 24</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-illustration"></a>
+## 🎬 6.2 · Illustration
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-138"></a><a href="usecases/fr/astra-62-138.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg" alt="Une peinture de banc de poissons aux motifs répétés" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2124573385485152312"><b>Une peinture de banc de poissons aux motifs répétés</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/fr/astra-62-138.md">Voir le cas 138</a></sub></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="usecases/fr/astra-62-084.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg" alt="Le mont Fuji et quatre montagnes en code" width="100%"></a><br><a href="https://x.com/notjazii/status/2123797532757389487"><b>Le mont Fuji et quatre montagnes en code</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/fr/astra-62-084.md">Voir le cas 84</a></sub></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="usecases/fr/astra-62-102.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg" alt="Trois illustrations d’un compartiment ferroviaire" width="100%"></a><br><a href="https://x.com/dken_w/status/2123697313868591219"><b>Trois illustrations d’un compartiment ferroviaire</b></a><br><sub><a href="https://x.com/dken_w">@dken_w</a> · <a href="usecases/fr/astra-62-102.md">Voir le cas 102</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="usecases/fr/astra-62-108.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png" alt="Des nénuphars réinterprétés en études façon Monet" width="100%"></a><br><a href="https://x.com/wenwen11703261/status/2123665297773338890"><b>Des nénuphars réinterprétés en études façon Monet</b></a><br><sub><a href="https://x.com/wenwen11703261">@wenwen11703261</a> · <a href="usecases/fr/astra-62-108.md">Voir le cas 108</a></sub></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="usecases/fr/astra-62-109.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg" alt="Sept illustrations en code sous une arche commune" width="100%"></a><br><a href="https://x.com/dingchilling/status/2123653695141564431"><b>Sept illustrations en code sous une arche commune</b></a><br><sub><a href="https://x.com/dingchilling">@dingchilling</a> · <a href="usecases/fr/astra-62-109.md">Voir le cas 109</a></sub></td>
+<td width="33%" valign="top"><a id="case-42"></a><a href="usecases/fr/astra-62-042.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg" alt="Une licorne TikZ entre générations de modèles" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2122836282875523449"><b>Une licorne TikZ entre générations de modèles</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/fr/astra-62-042.md">Voir le cas 42</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="usecases/fr/astra-62-052.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg" alt="Exemples Wojak 3D près d’un tableau de benchmark" width="100%"></a><br><a href="https://x.com/lukaspet/status/2122823744691515729"><b>Exemples Wojak 3D près d’un tableau de benchmark</b></a><br><sub><a href="https://x.com/lukaspet">@lukaspet</a> · <a href="usecases/fr/astra-62-052.md">Voir le cas 52</a></sub></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="usecases/fr/astra-62-056.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png" alt="Pélicans SVG avec cinq efforts de raisonnement" width="100%"></a><br><a href="https://gist.github.com/simonw/fe836e13c90c00233c9e9e499a941805"><b>Pélicans SVG avec cinq efforts de raisonnement</b></a><br><sub><a href="https://github.com/simonw">@simonw</a> · <a href="usecases/fr/astra-62-056.md">Voir le cas 56</a></sub></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="usecases/fr/astra-62-057.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png" alt="Comparaison SVG de hamsters au tennis de table" width="100%"></a><br><a href="https://aibenchy.com/compare/openai-gpt-6-2-astra-max/openai-gpt-6-2-sol-max#showcases"><b>Comparaison SVG de hamsters au tennis de table</b></a><br><sub><a href="https://news.ycombinator.com/user?id=XCSme">@XCSme</a> · <a href="usecases/fr/astra-62-057.md">Voir le cas 57</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-2"></a><a href="usecases/fr/astra-62-002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg" alt="Une manette PS5 réaliste en SVG" width="100%"></a><br><a href="https://x.com/SadAlbert10/status/2116897424564515104"><b>Une manette PS5 réaliste en SVG</b></a><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · <a href="usecases/fr/astra-62-002.md">Voir le cas 2</a></sub></td>
+<td width="33%" valign="top"><a id="case-11"></a><a href="usecases/fr/astra-62-011.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg" alt="Comparaison de quatre manettes PS5" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2117596659215417399"><b>Comparaison de quatre manettes PS5</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/fr/astra-62-011.md">Voir le cas 11</a></sub></td>
+<td width="33%" valign="top"><a id="case-12"></a><a href="usecases/fr/astra-62-012.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg" alt="Comparaison de SVG de Hitori Gotoh sur une guitare" width="100%"></a><br><a href="https://linux.do/t/topic/3117060"><b>Comparaison de SVG de Hitori Gotoh sur une guitare</b></a><br><sub><a href="https://linux.do/t/topic/3117060">@nelia</a> · <a href="usecases/fr/astra-62-012.md">Voir le cas 12</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-16"></a><a href="usecases/fr/astra-62-016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg" alt="Un paysage de Minecraft en SVG" width="100%"></a><br><a href="https://x.com/FixlationAI/status/2117646465325527064"><b>Un paysage de Minecraft en SVG</b></a><br><sub><a href="https://x.com/FixlationAI">@FixlationAI</a> · <a href="usecases/fr/astra-62-016.md">Voir le cas 16</a></sub></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="usecases/fr/astra-62-021.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg" alt="Un combat de Pokémon en SVG" width="100%"></a><br><a href="https://x.com/mirochill/status/2117994297186226593"><b>Un combat de Pokémon en SVG</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/fr/astra-62-021.md">Voir le cas 21</a></sub></td>
+<td width="33%" valign="top"><a id="case-25"></a><a href="usecases/fr/astra-62-025.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg" alt="Comparaison de paons mécaniques en verre" width="100%"></a><br><a href="https://x.com/leo114119/status/2118715056070467912"><b>Comparaison de paons mécaniques en verre</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-025.md">Voir le cas 25</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-26"></a><a href="usecases/fr/astra-62-026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg" alt="Une ville de dragons au-dessus des nuages" width="100%"></a><br><a href="https://x.com/leo114119/status/2118731885371150821"><b>Une ville de dragons au-dessus des nuages</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-026.md">Voir le cas 26</a></sub></td>
+<td width="33%" valign="top"><a id="case-28"></a><a href="usecases/fr/astra-62-028.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg" alt="Comparaison de vues éclatées d’un mouvement de montre" width="100%"></a><br><a href="https://x.com/leo114119/status/2118856012274749530"><b>Comparaison de vues éclatées d’un mouvement de montre</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-028.md">Voir le cas 28</a></sub></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="usecases/fr/astra-62-029.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg" alt="Grille illustrée du zodiaque chinois" width="100%"></a><br><a href="https://x.com/leo114119/status/2118871556000776276"><b>Grille illustrée du zodiaque chinois</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-029.md">Voir le cas 29</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="usecases/fr/astra-62-030.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg" alt="Comparaison de vitrines de papillons" width="100%"></a><br><a href="https://x.com/leo114119/status/2118887410272440412"><b>Comparaison de vitrines de papillons</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-030.md">Voir le cas 30</a></sub></td>
+<td width="33%" valign="top"><a id="case-33"></a><a href="usecases/fr/astra-62-033.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg" alt="Deux illustrations réalistes de pélicans à vélo" width="100%"></a><br><a href="https://x.com/Mashiro_0619/status/2119369786513821916"><b>Deux illustrations réalistes de pélicans à vélo</b></a><br><sub><a href="https://x.com/Mashiro_0619">@Mashiro_0619</a> · <a href="usecases/fr/astra-62-033.md">Voir le cas 33</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-games-scenes"></a>
+## 🎬 6.2 · Jeux et scènes
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-141"></a><a href="usecases/fr/astra-62-141.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-141-0-card-2a925ab9c7fad7daf9.gif" alt="Neon gagne une partie d’échecs en High" width="100%"></a><br><a href="https://x.com/kamkmgamer/status/2124507083165073805"><b>Neon gagne une partie d’échecs en High</b></a><br><sub><a href="https://x.com/kamkmgamer">@kamkmgamer</a> · <a href="usecases/fr/astra-62-141.md">Voir le cas 141</a></sub></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="usecases/fr/astra-62-133.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-133-0-card-081bb3f774a0ac95a0.gif" alt="Explorer un cargo dans une tempête en mer" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124154102661722370"><b>Explorer un cargo dans une tempête en mer</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/fr/astra-62-133.md">Voir le cas 133</a></sub></td>
+<td width="33%" valign="top"><a id="case-78"></a><a href="usecases/fr/astra-62-078.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-78-0-card-c2b6e577a62f8b98d7.gif" alt="Un jeu à travers plusieurs décors de cinéma" width="100%"></a><br><a href="https://x.com/noclipepe/status/2123858223778423081"><b>Un jeu à travers plusieurs décors de cinéma</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/fr/astra-62-078.md">Voir le cas 78</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-81"></a><a href="usecases/fr/astra-62-081.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-81-0-card-ec3fedceb4f894470d.gif" alt="Un hydravion pilotable dans les montagnes d’Alaska" width="100%"></a><br><a href="https://x.com/LuminaBench/status/2123833392386957812"><b>Un hydravion pilotable dans les montagnes d’Alaska</b></a><br><sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · <a href="usecases/fr/astra-62-081.md">Voir le cas 81</a></sub></td>
+<td width="33%" valign="top"><a id="case-86"></a><a href="usecases/fr/astra-62-086.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-86-0-card-2458cfe6e6d324ed15.gif" alt="Coins de rue dessinés et explorables avec Pocket City" width="100%"></a><br><a href="https://x.com/Aprilzz423/status/2123788440714260673"><b>Coins de rue dessinés et explorables avec Pocket City</b></a><br><sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · <a href="usecases/fr/astra-62-086.md">Voir le cas 86</a></sub></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="usecases/fr/astra-62-087.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-87-0-card-deab7b3c1fcdee0195.gif" alt="Trois modèles créent une scène de rallye" width="100%"></a><br><a href="https://x.com/ivanainai/status/2123787634787098976"><b>Trois modèles créent une scène de rallye</b></a><br><sub><a href="https://x.com/ivanainai">@ivanainai</a> · <a href="usecases/fr/astra-62-087.md">Voir le cas 87</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="usecases/fr/astra-62-088.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-88-0-card-4511520d01f990fe4b.gif" alt="Tachyon Sprint dans Chrome avec WebGPU" width="100%"></a><br><a href="https://x.com/_satyam_ai/status/2123787482747764918"><b>Tachyon Sprint dans Chrome avec WebGPU</b></a><br><sub><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · <a href="usecases/fr/astra-62-088.md">Voir le cas 88</a></sub></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="usecases/fr/astra-62-089.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-89-0-card-09b906e911ed0d6263.gif" alt="Une bataille spatiale au départ d’un hangar" width="100%"></a><br><a href="https://x.com/loktar00/status/2123778891642998857"><b>Une bataille spatiale au départ d’un hangar</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="usecases/fr/astra-62-089.md">Voir le cas 89</a></sub></td>
+<td width="33%" valign="top"><a id="case-90"></a><a href="usecases/fr/astra-62-090.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-90-0-card-9eda25b425cedc7881.gif" alt="Une peinture devient un niveau Godot jouable" width="100%"></a><br><a href="https://x.com/thomas_guilcher/status/2123774006683709684"><b>Une peinture devient un niveau Godot jouable</b></a><br><sub><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · <a href="usecases/fr/astra-62-090.md">Voir le cas 90</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-91"></a><a href="usecases/fr/astra-62-091.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-91-0-card-63f1100afc087686d2.gif" alt="Deux jeux de blocs au raisonnement maximal" width="100%"></a><br><a href="https://x.com/notjazii/status/2123771548142305667"><b>Deux jeux de blocs au raisonnement maximal</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/fr/astra-62-091.md">Voir le cas 91</a></sub></td>
+<td width="33%" valign="top"><a id="case-93"></a><a href="usecases/fr/astra-62-093.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-93-0-card-cfce014c53e98a7a20.gif" alt="Une partie entre Astra et Gemini Neon" width="100%"></a><br><a href="https://x.com/Leapofcode/status/2123757501531476294"><b>Une partie entre Astra et Gemini Neon</b></a><br><sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · <a href="usecases/fr/astra-62-093.md">Voir le cas 93</a></sub></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="usecases/fr/astra-62-097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-97-0-card-56ea9afc4b5cbdf201.gif" alt="Un niveau personnalisé dans Sonic Unleashed" width="100%"></a><br><a href="https://x.com/patchzyy/status/2123752217018569032"><b>Un niveau personnalisé dans Sonic Unleashed</b></a><br><sub><a href="https://x.com/patchzyy">@patchzyy</a> · <a href="usecases/fr/astra-62-097.md">Voir le cas 97</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-101"></a><a href="usecases/fr/astra-62-101.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg" alt="Astra conseille l’animation d’un jeu" width="100%"></a><br><a href="https://x.com/Capetlevrai/status/2123704355153129960"><b>Astra conseille l’animation d’un jeu</b></a><br><sub><a href="https://x.com/Capetlevrai">@Capetlevrai</a> · <a href="usecases/fr/astra-62-101.md">Voir le cas 101</a></sub></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="usecases/fr/astra-62-103.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-103-0-card-31fff75f5c207df048.gif" alt="Deux missions d’avion réalisées en un essai" width="100%"></a><br><a href="https://x.com/askKlaus/status/2123693176162595179"><b>Deux missions d’avion réalisées en un essai</b></a><br><sub><a href="https://x.com/askKlaus">@askKlaus</a> · <a href="usecases/fr/astra-62-103.md">Voir le cas 103</a></sub></td>
+<td width="33%" valign="top"><a id="case-104"></a><a href="usecases/fr/astra-62-104.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-104-0-card-f415ff4dbfe812de25.gif" alt="Deux courses de rue avec les mêmes ressources Meshy" width="100%"></a><br><a href="https://x.com/MeshyAI/status/2123687796154200495"><b>Deux courses de rue avec les mêmes ressources Meshy</b></a><br><sub><a href="https://x.com/MeshyAI">@MeshyAI</a> · <a href="usecases/fr/astra-62-104.md">Voir le cas 104</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="usecases/fr/astra-62-114.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-114-0-card-65772ec5b9a3579474.gif" alt="Un prototype de conduite affiné entre modèles" width="100%"></a><br><a href="https://x.com/rubenssoto_ai/status/2123604745571164180"><b>Un prototype de conduite affiné entre modèles</b></a><br><sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · <a href="usecases/fr/astra-62-114.md">Voir le cas 114</a></sub></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="usecases/fr/astra-62-121.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-121-0-card-9a6b2a6a348ac32aa1.gif" alt="Un jeu d’avion de lutte contre les feux" width="100%"></a><br><a href="https://x.com/loktar00/status/2123541074232901885"><b>Un jeu d’avion de lutte contre les feux</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="usecases/fr/astra-62-121.md">Voir le cas 121</a></sub></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="usecases/fr/astra-62-126.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-126-0-card-4c3e1f7b9dffba79cd.gif" alt="Un benchmark d’habitat martien en un essai" width="100%"></a><br><a href="https://x.com/anshuc/status/2123517628258058470"><b>Un benchmark d’habitat martien en un essai</b></a><br><sub><a href="https://x.com/anshuc">@anshuc</a> · <a href="usecases/fr/astra-62-126.md">Voir le cas 126</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-62"></a><a href="usecases/fr/astra-62-062.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-62-0-card-1cffd59f6594a4e3e8.gif" alt="Un jeu d’hélicoptère alpin dans un HTML" width="100%"></a><br><a href="https://x.com/vib3coded/status/2123173597661233427"><b>Un jeu d’hélicoptère alpin dans un HTML</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/fr/astra-62-062.md">Voir le cas 62</a></sub></td>
+<td width="33%" valign="top"><a id="case-73"></a><a href="usecases/fr/astra-62-073.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-73-0-card-8e17efafe45aba9fe6.gif" alt="Une partie d’échecs entre Astra et Fable" width="100%"></a><br><a href="https://x.com/Leapofcode/status/2123078382628000098"><b>Une partie d’échecs entre Astra et Fable</b></a><br><sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · <a href="usecases/fr/astra-62-073.md">Voir le cas 73</a></sub></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="usecases/fr/astra-62-074.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-74-0-card-2372c75b975f1e1677.gif" alt="Un château voxel avec cycle jour-nuit" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2123058963197362606"><b>Un château voxel avec cycle jour-nuit</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/fr/astra-62-074.md">Voir le cas 74</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="usecases/fr/astra-62-039.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-39-0-card-8771b435f187fe1f9a.gif" alt="Un donjon Babylon.js enrichi par une demande supplémentaire" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2122846010367934819"><b>Un donjon Babylon.js enrichi par une demande supplémentaire</b></a><br><sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · <a href="usecases/fr/astra-62-039.md">Voir le cas 39</a></sub></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="usecases/fr/astra-62-044.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-44-0-card-43e93086b58ab80aea.gif" alt="Jeux de vol en pixel art avec consigne commune" width="100%"></a><br><a href="https://x.com/Densitylucky/status/2122834417647513702"><b>Jeux de vol en pixel art avec consigne commune</b></a><br><sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · <a href="usecases/fr/astra-62-044.md">Voir le cas 44</a></sub></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="usecases/fr/astra-62-050.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-50-0-card-27025ca98fd7811338.gif" alt="Explorer Atlantis dans un jeu de sous-marin" width="100%"></a><br><a href="https://github.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases/blob/d8ec7a764108948fbdeabb86238c7cc2e0ea3515/README.md#case-50"><b>Explorer Atlantis dans un jeu de sous-marin</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/fr/astra-62-050.md">Voir le cas 50</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-54"></a><a href="usecases/fr/astra-62-054.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png" alt="Recréation Pac-Man en une page dans PacBench" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50537602"><b>Recréation Pac-Man en une page dans PacBench</b></a><br><sub><a href="https://news.ycombinator.com/user?id=thefourthchime">@thefourthchime</a> · <a href="usecases/fr/astra-62-054.md">Voir le cas 54</a></sub></td>
+<td width="33%" valign="top"><a id="case-55"></a><a href="usecases/fr/astra-62-055.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png" alt="AX Ball avec éditeur de niveaux" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50537589"><b>AX Ball avec éditeur de niveaux</b></a><br><sub><a href="https://news.ycombinator.com/user?id=goyozi">@goyozi</a> · <a href="usecases/fr/astra-62-055.md">Voir le cas 55</a></sub></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="usecases/fr/astra-62-059.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png" alt="Meridian Sound Racing dans le navigateur" width="100%"></a><br><a href="https://meridian-futuristic-race.openai.chatgpt.site/"><b>Meridian Sound Racing dans le navigateur</b></a><br><sub><a href="https://openai.com/">@OpenAI</a> · <a href="usecases/fr/astra-62-059.md">Voir le cas 59</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-5"></a><a href="usecases/fr/astra-62-005.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-5-0-card-88e812e6e1d3188b2c.gif" alt="Un RPG 3D en monde semi-ouvert" width="100%"></a><br><a href="https://x.com/FiniYang/status/2116886715596243396"><b>Un RPG 3D en monde semi-ouvert</b></a><br><sub><a href="https://x.com/FiniYang">@FiniYang</a> · <a href="usecases/fr/astra-62-005.md">Voir le cas 5</a></sub></td>
+<td width="33%" valign="top"><a id="case-8"></a><a href="usecases/fr/astra-62-008.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-8-0-card-6f97f12812b4e72095.gif" alt="Une ville fantastique japonaise en pixel art" width="100%"></a><br><a href="https://x.com/notjazii/status/2117323835364245744"><b>Une ville fantastique japonaise en pixel art</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/fr/astra-62-008.md">Voir le cas 8</a></sub></td>
+<td width="33%" valign="top"><a id="case-10"></a><a href="usecases/fr/astra-62-010.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-10-0-card-9d72343dd045e31b77.gif" alt="Quatre modèles créent un RPG en monde ouvert" width="100%"></a><br><a href="https://x.com/noclipepe/status/2117222592536789149"><b>Quatre modèles créent un RPG en monde ouvert</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/fr/astra-62-010.md">Voir le cas 10</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-14"></a><a href="usecases/fr/astra-62-014.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-14-0-card-0998c5ca618ddec7a5.gif" alt="Une créature vole au-dessus des nuages" width="100%"></a><br><a href="https://x.com/AI_Screening/status/2117614469442588847"><b>Une créature vole au-dessus des nuages</b></a><br><sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <a href="usecases/fr/astra-62-014.md">Voir le cas 14</a></sub></td>
+<td width="33%" valign="top"><a id="case-19"></a><a href="usecases/fr/astra-62-019.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-19-0-card-7b11f30168f54aa1e1.gif" alt="Démonstration d’un environnement de jeu de Root" width="100%"></a><br><a href="https://x.com/mirochill/status/2117967584108708169"><b>Démonstration d’un environnement de jeu de Root</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/fr/astra-62-019.md">Voir le cas 19</a></sub></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="usecases/fr/astra-62-020.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-20-0-card-ccdead013fb5e9b250.gif" alt="Ruby Kart, un jeu de course pour navigateur" width="100%"></a><br><a href="https://x.com/N1n3VASthR33H/status/2117988488041890064"><b>Ruby Kart, un jeu de course pour navigateur</b></a><br><sub><a href="https://x.com/N1n3VASthR33H">@N1n3VASthR33H</a> · <a href="usecases/fr/astra-62-020.md">Voir le cas 20</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-23"></a><a href="usecases/fr/astra-62-023.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-23-0-card-d4e8e7af6a25e57c0b.gif" alt="Hatch Panic!, prototype de jeu de survie" width="100%"></a><br><a href="https://x.com/mirochill/status/2118069196449833414"><b>Hatch Panic!, prototype de jeu de survie</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/fr/astra-62-023.md">Voir le cas 23</a></sub></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="usecases/fr/astra-62-035.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-35-0-card-a2d11ae5199b31f961.gif" alt="Comparaison d’interfaces planétaires inspirées de Stellaris" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2119666983272882237"><b>Comparaison d’interfaces planétaires inspirées de Stellaris</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/fr/astra-62-035.md">Voir le cas 35</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-front-end-motion"></a>
+## 🎬 6.2 · Interfaces web et mouvement
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="usecases/fr/astra-62-134.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-134-0-card-7319be6d32af401426.gif" alt="Une démo d’habillage animé sur le thème Spotify" width="100%"></a><br><a href="https://x.com/DesignSorceress/status/2124139597986677083"><b>Une démo d’habillage animé sur le thème Spotify</b></a><br><sub><a href="https://x.com/DesignSorceress">@DesignSorceress</a> · <a href="usecases/fr/astra-62-134.md">Voir le cas 134</a></sub></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="usecases/fr/astra-62-079.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-79-0-card-77aa89110e4eee416a.gif" alt="Une introduction animée pour une conférence Nerdearla" width="100%"></a><br><a href="https://x.com/victornunez/status/2123851782249906511"><b>Une introduction animée pour une conférence Nerdearla</b></a><br><sub><a href="https://x.com/victornunez">@victornunez</a> · <a href="usecases/fr/astra-62-079.md">Voir le cas 79</a></sub></td>
+<td width="33%" valign="top"><a id="case-96"></a><a href="usecases/fr/astra-62-096.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-96-0-card-41dc9ba7819cf90095.gif" alt="Une vue d’araignée manque la perspective demandée" width="100%"></a><br><a href="https://x.com/itssotsot/status/2123752414679334944"><b>Une vue d’araignée manque la perspective demandée</b></a><br><sub><a href="https://x.com/itssotsot">@itssotsot</a> · <a href="usecases/fr/astra-62-096.md">Voir le cas 96</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-98"></a><a href="usecases/fr/astra-62-098.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-98-0-card-38b67ecd920448b069.gif" alt="Deux transformations de loup en léopard" width="100%"></a><br><a href="https://x.com/kinderlayer/status/2123742786096632076"><b>Deux transformations de loup en léopard</b></a><br><sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · <a href="usecases/fr/astra-62-098.md">Voir le cas 98</a></sub></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="usecases/fr/astra-62-106.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-106-0-card-6267ded29707cbe70d.gif" alt="Un collage de papier animé inspiré du dadaïsme" width="100%"></a><br><a href="https://x.com/Leviwoyun/status/2123681305951187449"><b>Un collage de papier animé inspiré du dadaïsme</b></a><br><sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · <a href="usecases/fr/astra-62-106.md">Voir le cas 106</a></sub></td>
+<td width="33%" valign="top"><a id="case-111"></a><a href="usecases/fr/astra-62-111.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-111-0-card-a2cabc4c312e4d0742.gif" alt="Recréer un modèle de course de drones dans OpenMotion" width="100%"></a><br><a href="https://x.com/Leviwoyun/status/2123622476160868724"><b>Recréer un modèle de course de drones dans OpenMotion</b></a><br><sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · <a href="usecases/fr/astra-62-111.md">Voir le cas 111</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="usecases/fr/astra-62-112.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-112-1-card-8a973f1061c63774b6.gif" alt="Une vignette de fleur de prunier conçue avec Astra" width="100%"></a><br><a href="https://x.com/superfang119/status/2123608080781099337"><b>Une vignette de fleur de prunier conçue avec Astra</b></a><br><sub><a href="https://x.com/superfang119">@superfang119</a> · <a href="usecases/fr/astra-62-112.md">Voir le cas 112</a></sub></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="usecases/fr/astra-62-115.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-115-0-card-6dfec68f9b17e68144.gif" alt="Des personnages animés ajoutés à une vidéo réelle" width="100%"></a><br><a href="https://x.com/samyamiam/status/2123593275844293039"><b>Des personnages animés ajoutés à une vidéo réelle</b></a><br><sub><a href="https://x.com/samyamiam">@samyamiam</a> · <a href="usecases/fr/astra-62-115.md">Voir le cas 115</a></sub></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="usecases/fr/astra-62-060.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png" alt="Tableau de bord chronologique Frontier Observatory" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50553966"><b>Tableau de bord chronologique Frontier Observatory</b></a><br><sub><a href="https://news.ycombinator.com/user?id=mnhcorp">@mnhcorp</a> · <a href="usecases/fr/astra-62-060.md">Voir le cas 60</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="usecases/fr/astra-62-061.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-61-0-card-73c372f37e71708fd9.gif" alt="Dessiner des cerisiers en fleurs côte à côte" width="100%"></a><br><a href="https://x.com/nicochristie/status/2123185990923874325"><b>Dessiner des cerisiers en fleurs côte à côte</b></a><br><sub><a href="https://x.com/nicochristie">@nicochristie</a> · <a href="usecases/fr/astra-62-061.md">Voir le cas 61</a></sub></td>
+<td width="33%" valign="top"><a id="case-64"></a><a href="usecases/fr/astra-62-064.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-64-0-card-c0ce7e599eaf78f4fb.gif" alt="Quatre pages pour une pizzeria new-yorkaise" width="100%"></a><br><a href="https://x.com/eliadele/status/2123162596790718674"><b>Quatre pages pour une pizzeria new-yorkaise</b></a><br><sub><a href="https://x.com/eliadele">@eliadele</a> · <a href="usecases/fr/astra-62-064.md">Voir le cas 64</a></sub></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="usecases/fr/astra-62-066.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-66-0-card-106172e8d8d2dfaa5f.gif" alt="Le Firefall de Yosemite rendu par du code" width="100%"></a><br><a href="https://x.com/LexnLin/status/2123156510339465525"><b>Le Firefall de Yosemite rendu par du code</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="usecases/fr/astra-62-066.md">Voir le cas 66</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="usecases/fr/astra-62-067.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-67-0-card-f5faebdc404352e6ff.gif" alt="Une chanson séquencée dans un éditeur piano roll" width="100%"></a><br><a href="https://x.com/aisearchio/status/2123150416448020698"><b>Une chanson séquencée dans un éditeur piano roll</b></a><br><sub><a href="https://x.com/aisearchio">@aisearchio</a> · <a href="usecases/fr/astra-62-067.md">Voir le cas 67</a></sub></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="usecases/fr/astra-62-068.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-68-0-card-a400243a7a696f3bbd.gif" alt="Ondes de distorsion dans un tableau de bord domotique" width="100%"></a><br><a href="https://x.com/JamesC_Alpha/status/2123143524530913734"><b>Ondes de distorsion dans un tableau de bord domotique</b></a><br><sub><a href="https://x.com/JamesC_Alpha">@JamesC_Alpha</a> · <a href="usecases/fr/astra-62-068.md">Voir le cas 68</a></sub></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="usecases/fr/astra-62-069.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-69-0-card-c8e97bc78d18f09040.gif" alt="Thème de ville Game Boy et vidéo de partition" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2123140487368642799"><b>Thème de ville Game Boy et vidéo de partition</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/fr/astra-62-069.md">Voir le cas 69</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-45"></a><a href="usecases/fr/astra-62-045.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-45-0-card-2a96b4e1d70112e880.gif" alt="Un jukebox CD de navigateur au chargement animé" width="100%"></a><br><a href="https://x.com/ShadeLurk/status/2122831337321349384"><b>Un jukebox CD de navigateur au chargement animé</b></a><br><sub><a href="https://x.com/ShadeLurk">@ShadeLurk</a> · <a href="usecases/fr/astra-62-045.md">Voir le cas 45</a></sub></td>
+<td width="33%" valign="top"><a id="case-46"></a><a href="usecases/fr/astra-62-046.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-46-0-card-36320f3777481be25b.gif" alt="Un clip décliné en trois publicités produit" width="100%"></a><br><a href="https://x.com/magnific/status/2122830927332258093"><b>Un clip décliné en trois publicités produit</b></a><br><sub><a href="https://x.com/magnific">@magnific</a> · <a href="usecases/fr/astra-62-046.md">Voir le cas 46</a></sub></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="usecases/fr/astra-62-048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-48-4-card-fcf69bc0406456110c.gif" alt="Vêtements futuristes et deux déclinaisons publicitaires" width="100%"></a><br><a href="https://x.com/Masimo_Blue/status/2122829067238178940"><b>Vêtements futuristes et deux déclinaisons publicitaires</b></a><br><sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · <a href="usecases/fr/astra-62-048.md">Voir le cas 48</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-51"></a><a href="usecases/fr/astra-62-051.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-51-0-card-8eaf5b3b1a8db7757a.gif" alt="Un navire pirate sur des vagues animées" width="100%"></a><br><a href="https://x.com/Da7_Tech/status/2122826218764439645"><b>Un navire pirate sur des vagues animées</b></a><br><sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · <a href="usecases/fr/astra-62-051.md">Voir le cas 51</a></sub></td>
+<td width="33%" valign="top"><a id="case-58"></a><a href="usecases/fr/astra-62-058.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png" alt="Scènes de ramen interactives avec cinq réglages d’effort" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50536390"><b>Scènes de ramen interactives avec cinq réglages d’effort</b></a><br><sub><a href="https://github.com/stbenjam">@stbenjam</a> · <a href="usecases/fr/astra-62-058.md">Voir le cas 58</a></sub></td>
+<td width="33%" valign="top"><a id="case-3"></a><a href="usecases/fr/astra-62-003.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-3-0-card-328a7589877ebaaf9d.gif" alt="Un robot s’éveille dans une forêt dessinée à la main" width="100%"></a><br><a href="https://x.com/leo114119/status/2117209849842761983"><b>Un robot s’éveille dans une forêt dessinée à la main</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-003.md">Voir le cas 3</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-9"></a><a href="usecases/fr/astra-62-009.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-9-0-card-f6c20bd85abb4df30d.gif" alt="Une présentation animée du modèle" width="100%"></a><br><a href="https://x.com/GulaGala001/status/2116921245296132479"><b>Une présentation animée du modèle</b></a><br><sub><a href="https://x.com/GulaGala001">@GulaGala001</a> · <a href="usecases/fr/astra-62-009.md">Voir le cas 9</a></sub></td>
+<td width="33%" valign="top"><a id="case-13"></a><a href="usecases/fr/astra-62-013.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png" alt="The Snow Post, une gare interactive" width="100%"></a><br><a href="https://linux.do/t/topic/3117060#post_10"><b>The Snow Post, une gare interactive</b></a><br><sub><a href="https://linux.do/t/topic/3117060">@nelia</a> · <a href="usecases/fr/astra-62-013.md">Voir le cas 13</a></sub></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="usecases/fr/astra-62-017.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-17-0-card-e105e226238070bc36.gif" alt="Animation de paysages et d’architecture chinoise" width="100%"></a><br><a href="https://x.com/YFeng2022/status/2117924044439712156"><b>Animation de paysages et d’architecture chinoise</b></a><br><sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · <a href="usecases/fr/astra-62-017.md">Voir le cas 17</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-18"></a><a href="usecases/fr/astra-62-018.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-18-0-card-759df437ddde670677.gif" alt="The Kite That Pulled the Sky, une animation web" width="100%"></a><br><a href="https://x.com/pankajkumar_dev/status/2117948791496032542"><b>The Kite That Pulled the Sky, une animation web</b></a><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <a href="usecases/fr/astra-62-018.md">Voir le cas 18</a></sub></td>
+<td width="33%" valign="top"><a id="case-22"></a><a href="usecases/fr/astra-62-022.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-22-0-card-e28370663e52f86385.gif" alt="Deux animations de robot dans une forêt moussue" width="100%"></a><br><a href="https://x.com/YouArtStudio/status/2118023643393343757"><b>Deux animations de robot dans une forêt moussue</b></a><br><sub><a href="https://x.com/YouArtStudio">@YouArtStudio</a> · <a href="usecases/fr/astra-62-022.md">Voir le cas 22</a></sub></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="usecases/fr/astra-62-027.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg" alt="Un perroquet conduit une trottinette électrique" width="100%"></a><br><a href="https://x.com/leo114119/status/2118846415845904510"><b>Un perroquet conduit une trottinette électrique</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-027.md">Voir le cas 27</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-31"></a><a href="usecases/fr/astra-62-031.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-31-0-card-5fe670241dea666bca.gif" alt="Le Roi des singes pilote un avion dans deux animations" width="100%"></a><br><a href="https://x.com/leo114119/status/2119212146970267749"><b>Le Roi des singes pilote un avion dans deux animations</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/fr/astra-62-031.md">Voir le cas 31</a></sub></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="usecases/fr/astra-62-032.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-32-0-card-c69ff56e7fe30ef120.gif" alt="Un court thriller spatial" width="100%"></a><br><a href="https://x.com/ATFANSEN/status/2119323025229410673"><b>Un court thriller spatial</b></a><br><sub><a href="https://x.com/ATFANSEN">@ATFANSEN</a> · <a href="usecases/fr/astra-62-032.md">Voir le cas 32</a></sub></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="usecases/fr/astra-62-034.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-34-0-card-f690ae904b0877df1a.gif" alt="Étude de l’éclairage de la gare de Sakuragaoka" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2119445997193773129"><b>Étude de l’éclairage de la gare de Sakuragaoka</b></a><br><sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · <a href="usecases/fr/astra-62-034.md">Voir le cas 34</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="usecases/fr/astra-62-036.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-36-0-card-ff6aed2d69bbe3d76e.gif" alt="Une baleine bondit au lever du soleil" width="100%"></a><br><a href="https://x.com/twno1indiaa3/status/2119697671007146271"><b>Une baleine bondit au lever du soleil</b></a><br><sub><a href="https://x.com/twno1indiaa3">@twno1indiaa3</a> · <a href="usecases/fr/astra-62-036.md">Voir le cas 36</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 <a id="related-repositories"></a>
-## Related Repositories
+## Dépôts associés
 
 | Dépôt | À découvrir |
 |---|---|
@@ -2183,6 +794,6 @@ Type: Demo | Date: 2026-11-09
 <a id="acknowledge"></a>
 ## 🙏 Remerciements
 
-[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
+[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/t/topic/3117060), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [@dreamwieber](https://x.com/dreamwieber), [@ghosttyped](https://x.com/ghosttyped), [@dkundel](https://x.com/dkundel), [@skirano](https://x.com/skirano), [@andreysuperior](https://x.com/andreysuperior), [@pter](https://x.com/pter), [@Dimillian](https://x.com/Dimillian), [@shenfanlaogou](https://x.com/shenfanlaogou), [@0x00B1](https://x.com/0x00B1), [@mreflow](https://x.com/mreflow), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@ashebytes](https://x.com/ashebytes), [@mattshumer_](https://x.com/mattshumer_), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@JasonTurco](https://x.com/JasonTurco), [@0interestrates](https://x.com/0interestrates), [@_mnat_](https://x.com/_mnat_), [@Khazix0918](https://x.com/Khazix0918), [@gamemangaanime](https://x.com/gamemangaanime), [@kimmonismus](https://x.com/kimmonismus), [@gakonst](https://x.com/gakonst), [@ctgptlb](https://x.com/ctgptlb), [@op7418](https://x.com/op7418), [@_MaxBlade](https://x.com/_MaxBlade), [@studio_yebisu](https://x.com/studio_yebisu), [@adonis_singh](https://x.com/adonis_singh), [@nemumusitocha](https://x.com/nemumusitocha), [@SamGCoder](https://x.com/SamGCoder), [@sellandhold](https://x.com/sellandhold), [@turingou](https://x.com/turingou), [@TrungTPhan](https://x.com/TrungTPhan), [@seveibar](https://x.com/seveibar), [@aliceisplaying](https://x.com/aliceisplaying), [@notf](https://x.com/notf), [@airi_desigh7](https://x.com/airi_desigh7), [@TqMiracle18260](https://x.com/TqMiracle18260), [@akakuma0219](https://x.com/akakuma0219), [@axultan](https://x.com/axultan), [@UniverseIce](https://x.com/UniverseIce), [@aigeboku](https://x.com/aigeboku), [@maxxrubin_](https://x.com/maxxrubin_), [@studiomasakaki](https://x.com/studiomasakaki), [@nayuengin](https://x.com/nayuengin), [@manju_summoner](https://x.com/manju_summoner), [@bercankilic](https://x.com/bercankilic), [@LukeW](https://x.com/LukeW), [@de_nier_ai](https://x.com/de_nier_ai), [@petergostev](https://x.com/petergostev), [@jan_volad](https://x.com/jan_volad), [@leodev](https://x.com/leodev), [@Michaelskywal](https://x.com/Michaelskywal), [@RezAIT00](https://x.com/RezAIT00), [@CreatedByJannn](https://x.com/CreatedByJannn), [@hayashimon1](https://x.com/hayashimon1), [@MrTacticalX](https://x.com/MrTacticalX), [@ViktorKav](https://x.com/ViktorKav), [@Psythor](https://x.com/Psythor), [@orca_build](https://x.com/orca_build), [@MoralzzX](https://x.com/MoralzzX), [@hajimetwi3](https://x.com/hajimetwi3), [@dwhitedesign](https://x.com/dwhitedesign), [@miyayu_jp](https://x.com/miyayu_jp), [@fkadev](https://x.com/fkadev), [@Xiemaimai610](https://x.com/Xiemaimai610), [@jake11moran](https://x.com/jake11moran), [@blueemi99](https://x.com/blueemi99), [@alarcon7a](https://x.com/alarcon7a), [@pleometric](https://x.com/pleometric), [@atmoio](https://x.com/atmoio), [@nihilunbounded](https://x.com/nihilunbounded), [@Ya8328](https://x.com/Ya8328), [@banteg](https://x.com/banteg), [@quintanilha](https://x.com/quintanilha), [@clairevo](https://x.com/clairevo), [@craigsdennis](https://x.com/craigsdennis), [@jxnlco](https://x.com/jxnlco), [@0xCodder](https://x.com/0xCodder), [@TheDocNFL](https://x.com/TheDocNFL), [@gizakdag](https://x.com/gizakdag), [@HenryGBC](https://x.com/HenryGBC), [@ratwell](https://x.com/ratwell), [@ben_corde](https://x.com/ben_corde), [@GrulkeLamonte](https://x.com/GrulkeLamonte), [@flowersslop](https://x.com/flowersslop), [@mikepat711](https://x.com/mikepat711), [@hiyouwhatsapp](https://x.com/hiyouwhatsapp), [@cbot_build](https://x.com/cbot_build), [@alina_aalx](https://x.com/alina_aalx), [@samyok](https://x.com/samyok), [@lanshu](https://x.com/lanshu), [@ivanfioravanti](https://x.com/ivanfioravanti), [@toyotamasan](https://x.com/toyotamasan), [@YanqingCheng](https://x.com/YanqingCheng), [@BLCNYY](https://x.com/BLCNYY), [@MohammedAshraf](https://x.com/MohammedAshraf), [@janekm](https://x.com/janekm), [@argofowl](https://x.com/argofowl), [@nevmed](https://x.com/nevmed), [@HarshithLucky3](https://x.com/HarshithLucky3), [@arihantbansal](https://x.com/arihantbansal), [@PawelHuryn](https://x.com/PawelHuryn), [@FlorianGallwitz](https://x.com/FlorianGallwitz), [@VeniceAI](https://x.com/VeniceAI), [@rpnickson](https://x.com/rpnickson), [@AmirMushich](https://x.com/AmirMushich), [@Avenoxai](https://x.com/Avenoxai), [@maxifirtman](https://x.com/maxifirtman), [@johnfurr538500](https://x.com/johnfurr538500), [@0xRhinoX](https://x.com/0xRhinoX), [@scottstts](https://x.com/scottstts), [@vi4m](https://x.com/vi4m), [@kodavid](https://x.com/kodavid), [@alexgetmancom](https://x.com/alexgetmancom), [@victormustar](https://x.com/victormustar), [@romainhuet](https://x.com/romainhuet), [@keegabit](https://x.com/keegabit), [@AnikaCodes](https://x.com/AnikaCodes), [@rudrank](https://x.com/rudrank), [@zwb44](https://x.com/zwb44), [@TimJayas](https://x.com/TimJayas), [@UFO2002616](https://x.com/UFO2002616), [@PrtkYdv](https://x.com/PrtkYdv), [@DFintelligence](https://x.com/DFintelligence), [@PixelLabAI](https://x.com/PixelLabAI), [@AiBattle_](https://x.com/AiBattle_), [@DanielZambrini](https://x.com/DanielZambrini), [@imjustnewatai](https://x.com/imjustnewatai), [@jun1228909](https://x.com/jun1228909), [@fal](https://x.com/fal), [@gosrum](https://x.com/gosrum), [@minchoi](https://x.com/minchoi), [@0xfflock](https://x.com/0xfflock), [@camperaigg](https://x.com/camperaigg), [@p_rabtsevich](https://x.com/p_rabtsevich), [@farzyness](https://x.com/farzyness), [@0xJokker](https://x.com/0xJokker), [@adilinthewild](https://x.com/adilinthewild), [@VoidStateKate](https://x.com/VoidStateKate), [@edteamlat](https://x.com/edteamlat), [@timourxyz](https://x.com/timourxyz), [@alexfredo87](https://x.com/alexfredo87), [@developedbyed](https://x.com/developedbyed), [@gabrielchua](https://x.com/gabrielchua), [@deredleritt3r](https://x.com/deredleritt3r), [@gregisenberg](https://x.com/gregisenberg), [@PSDWizzard](https://x.com/PSDWizzard), [@AI_masaou](https://x.com/AI_masaou), [@ForwardEditor](https://x.com/ForwardEditor), [@dpkomiseri](https://x.com/dpkomiseri), [@BasedTorba](https://x.com/BasedTorba), [@GamefxAI](https://x.com/GamefxAI), [@gabrielbuzziv](https://x.com/gabrielbuzziv), [@itsobinnasworld](https://x.com/itsobinnasworld), [@Safinazelhadry](https://x.com/Safinazelhadry), [@SamuelAlbanie](https://x.com/SamuelAlbanie), [@0xDeniAi](https://x.com/0xDeniAi), [@midori_tatsuta](https://x.com/midori_tatsuta), [@rehan_shei](https://x.com/rehan_shei), [@julianallchin](https://x.com/julianallchin), [@dom_scholz](https://x.com/dom_scholz), [@rvm0n_](https://x.com/rvm0n_), [@julianwhatif](https://x.com/julianwhatif), [@yassineyousfi_](https://x.com/yassineyousfi_), [@henriqueim0veis](https://x.com/henriqueim0veis), [@devpedrolive](https://x.com/devpedrolive), [@jaimintf](https://x.com/jaimintf), [@TedSpare](https://x.com/TedSpare), [@omercoskun_tech](https://x.com/omercoskun_tech), [@kdnbmb](https://x.com/kdnbmb), [@martin_casado](https://x.com/martin_casado)
 
 Merci aux créateurs et aux personnes qui ont partagé ces démonstrations. Les médias tiers conservent leurs droits d’origine. Pour demander une correction d’attribution ou un retrait, ouvrez une issue avec le lien vers la source concernée.

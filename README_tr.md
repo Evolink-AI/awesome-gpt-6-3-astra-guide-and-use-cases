@@ -1,11 +1,11 @@
 <div align="center">
 
-<h1>GPT-6.2 Astra · Demolar ve Kullanım Örnekleri</h1>
+<h1>GPT-6.3 Astra · Demolar ve Kullanım Örnekleri</h1>
 
-<a href="https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=banner&utm_campaign=gpt-6-2-astra-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/banner-d7e110b5529b.png" alt="GPT-6.2 Astra — Demolar ve Kullanım Örnekleri" width="760"></a>
+<a href="https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=banner&utm_campaign=gpt-6-3-astra-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/banner-245003fb5448945961.png" alt="GPT-6.3 Astra — Demolar ve Kullanım Örnekleri" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-[![EvoLink’i keşfedin](https://img.shields.io/badge/Explore-EvoLink-111111)](https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=badge&utm_campaign=gpt-6-2-astra-usecases&utm_content=model_try)
+[![EvoLink’i keşfedin](https://img.shields.io/badge/Explore-EvoLink-111111)](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=landing_overview)
 
 [![English](https://img.shields.io/badge/English-2563eb)](README.md)
 [![Español](https://img.shields.io/badge/Espa%C3%B1ol-2563eb)](README_es.md)
@@ -23,14 +23,12 @@
 
 ## 🍌 Giriş
 
-İçerik üretici topluluğundan GPT-6.2 Astra demoları ve kullanım örneklerinden oluşan bir derleme.
-
-**3B sahneler, animasyon, görsel tasarım ve oyunlardaki gerçek çıktıları keşfedin.** Her örnek, özgün üreticinin bağlantısını verir ve pratik bir çıkarımı yayımlanmış demoyla bir araya getirir.
+GPT-6.3 Astra’yı oyunlar, kısa filmler ve mühendislik testleriyle keşfedin. GPT-6.2 Astra örnekleri aşağıdadır.
 
 <a id="overview"></a>
 ## 📊 Genel Bakış
 
-141 örnek · 214 demo görseli · 4 görev grubu. İncelenen derlemede ölçütleri karşılayan tüm demolar dahil edilmiştir; aynı çalışmanın yeniden paylaşımları birlikte gruplandırılmıştır. Tam istemlerin bulunması zorunlu değildir.
+- **379 örnek · 497 demo görseli · 11 görev grubu**
 
 > [!NOTE]
 > Model etiketleri, süreler ve karşılaştırma gözlemleri, bağlantısı verilen üreticilerin açıklamalarına dayanır.
@@ -38,2142 +36,755 @@
 <a id="quick-start"></a>
 ## ⚡ Hızlı Başlangıç
 
-1. İçindekiler bölümünden bir görev seçin.
-2. Demoyu izlemek için önizlemeye tıklayın; ardından özgün bağlamı görmek için örneğin başlığını açın.
-3. Varsa paylaşılan görev tarifini izleyin veya fikri kendi görevinize uyarlayın.
-
-[EvoLink’i keşfedin](https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=quickstart&utm_campaign=gpt-6-2-astra-usecases&utm_content=browser_try)
+1. [Menüden](#menu) bir kategori seçin.
+2. Önizlemeden açıklama ve tam içeriğe, başlıktan özgün gönderiye ulaşın.
 
 <a id="menu"></a>
 ## 📑 İçindekiler
 
-| Örnek | Kategori | Gösterilenler | Tür |
-|---|---|---|---|
-| [136. Farklı maliyetlerle iki animasyonlu koi havuzu](#case-136) | 3B ve animasyon | Balık ve hareketli su içeren etiketli iki havuz | Değerlendirme |
-| [137. Üç model Space Train isteğini canlandırıyor](#case-137) | 3B ve animasyon | Fütüristik trenin etiketli üç sürümü | Değerlendirme |
-| [138. Desenli balık sürüsü resmi](#case-138) | İllüstrasyon | Üst üste balıklar ve girdaplı su içeren durağan çizim | Demo |
-| [139. Extra High düzeyinde iki Eyfel Kulesi uçuşu](#case-139) | 3B ve animasyon | Aynı simgenin etiketli iki hava görünümü | Değerlendirme |
-| [140. Yüzen adalarda iki piksel tarzı padel kortu](#case-140) | 3B ve animasyon | Yüzen padel kortunun etiketli iki yorumu | Değerlendirme |
-| [141. High düzeyindeki satranç maçını Neon kazanıyor](#case-141) | Oyunlar ve sahneler | Astra’nın beyazlarla oynadığı kayıtlı maç | Değerlendirme |
-| [127. Dört model Alpine Gold uçuşunu canlandırıyor](#case-127) | 3B ve animasyon | Dağ gölü sahnesinde etiketli dört uçuş | Değerlendirme |
-| [128. Three.js ile yapılan dört Eyfel Kulesi sahnesi](#case-128) | 3B ve animasyon | Aynı simgenin etiketli dört görünümü | Değerlendirme |
-| [129. Blender köy varlıklarını geliştirmek ve canlandırmak](#case-129) | 3B ve animasyon | Blender varlık sayfası ve animasyonlu köy sahnesi | Demo |
-| [130. Aynı istekten iki volkanik kıyı](#case-130) | 3B ve animasyon | Akan lav içeren etiketli iki volkanik manzara | Değerlendirme |
-| [131. Frenlemede tanker çalkalanmasını görselleştirmek](#case-131) | 3B ve animasyon | İvme telemetrili sıvı tanker simülasyonu | Demo |
-| [132. Python kontrollü Blender kısasında küçük kâşifler](#case-132) | 3B ve animasyon | Ormanda stilize karakter kadrosu | Demo |
-| [133. Deniz fırtınasında yük gemisini keşfetmek](#case-133) | Oyunlar ve sahneler | Ayarlanabilir deniz ve ışıklı üçüncü şahıs gemi oyunu | Demo |
-| [134. Spotify temalı hareketli grafik demosu](#case-134) | Ön yüz ve hareket | Animasyonlu albüm kartları ve müzik keşif kapanışı | Demo |
-| [135. Dağ sırtında kodla işlenmiş orman yangını](#case-135) | 3B ve animasyon | Duman ve aydınlatılmış arazi içeren gece sahnesi | Demo |
-| [75. Durgun suya yansıyan ay ışığındaki köy](#case-75) | 3B ve animasyon | Büyük ayın altında su üzerinde bir köy | Demo |
-| [76. Bora Bora üzerinde dört deniz uçağı inişi](#case-76) | 3B ve animasyon | Tek deniz uçağı isteğinden dört çıktı | Değerlendirme |
-| [77. İki robot kol kutudan nesneleri çıkarıyor](#case-77) | 3B ve animasyon | Etiketli iki fiziksel robot yürütümü | Değerlendirme |
-| [78. Birkaç film ortamını kapsayan bir oyun](#case-78) | Oyunlar ve sahneler | Birkaç film temalı ortam içeren karakter oyunu | Demo |
-| [79. Nerdearla konuşmasına animasyonlu giriş](#case-79) | Ön yüz ve hareket | Codexmaxxing başlıklı konferans açılışı | Demo |
-| [80. Katmanlarla kurulan yüzen New York dioraması](#case-80) | 3B ve animasyon | Üst üste sprite sokaklar ve yer altı kesiti | Demo |
-| [81. Alaska dağlarında uçurulabilir deniz uçağı](#case-81) | Oyunlar ve sahneler | Göl ortamında deniz uçağı simülatörü | Demo |
-| [82. Tek istemden iki kış kalesi](#case-82) | 3B ve animasyon | Kule ve iç mekânları olan etiketli iki kale | Değerlendirme |
-| [83. MuJoCo’da Jenga çöküşünü kalibre etmek](#case-83) | 3B ve animasyon | İki simüle blok kulesi yanında stüdyo videosu | Değerlendirme |
-| [84. Fuji Dağı ve kodla yapılan dört dağ sahnesi](#case-84) | İllüstrasyon | Beş dağ kompozisyonu ve ışık yorumu | Demo |
-| [85. Okyanus referansından Three.js sahnesine](#case-85) | 3B ve animasyon | Hareketli okyanus ve eşlik eden referans | Demo |
-| [86. Pocket City ile keşfedilebilir çizilmiş sokak köşeleri](#case-86) | Oyunlar ve sahneler | Dönen minyatür kent ve yer ayrıntıları | Demo |
-| [87. Üç model bir ralli sahnesi kuruyor](#case-87) | Oyunlar ve sahneler | Etiketli üç sürüş sahnesi ve yol ortamları | Değerlendirme |
-| [88. Chrome ve WebGPU ile Tachyon Sprint](#case-88) | Oyunlar ve sahneler | WebGPU yarış oyunu ve açık sürüm | Demo |
-| [89. Hangardan çıkışlı uzay savaşı oyunu](#case-89) | Oyunlar ve sahneler | Uzay aracı, hangar ve savaş arayüzü | Demo |
-| [90. Bir resim oynanabilir Godot bölümüne dönüşüyor](#case-90) | Oyunlar ve sahneler | İstemli 2.5D ortam öğreticisi | Rehber |
-| [91. En yüksek akıl yürütmede iki blok oyunu](#case-91) | Oyunlar ve sahneler | Tek istemden etiketli iki blok dünyası oyunu | Değerlendirme |
-| [92. Blender ve Three.js ile karlı gözlemevi](#case-92) | 3B ve animasyon | Yukarıdan gözlemevi ve dağ yolları | Demo |
-| [93. Astra ve Gemini Neon satranç oynuyor](#case-93) | Oyunlar ve sahneler | Kaydedilmiş Astra ve Neon satranç maçı | Değerlendirme |
-| [94. Blender’da üç yağmurlu Kyoto sokağı](#case-94) | 3B ve animasyon | Etiketli üç gece sokağı görüntüsü | Değerlendirme |
-| [95. Aynı Dünya yörüngesinde dört uzay gemisi](#case-95) | 3B ve animasyon | Etiketli dört kokpit ve yörünge sahnesi | Değerlendirme |
-| [96. Örümcek bakışı istenen açıyı kaçırıyor](#case-96) | Ön yüz ve hareket | Zemin düzeyinde örümcek sahnesi ve belirtilen uyumsuzluk | Sınırlama |
-| [97. Sonic Unleashed içinde özel bölüm](#case-97) | Oyunlar ve sahneler | Özel bölüm ve yazarın oyun testi | Değerlendirme |
-| [98. Tek istekten iki kurt-leopar dönüşümü](#case-98) | Ön yüz ve hareket | Etiketli iki hayvan dönüşümü videosu | Değerlendirme |
-| [99. Ortak referanslardan iki karakter modeli](#case-99) | 3B ve animasyon | İki tam boy karakter modeli çıktısı | Değerlendirme |
-| [100. Robot referansı tarayıcı 3B modeline dönüşüyor](#case-100) | 3B ve animasyon | Dokulu robot ve görsel tasarım sayfası | Demo |
-| [101. Astra bir oyunun animasyonuna danışmanlık yapıyor](#case-101) | Oyunlar ve sahneler | Oyun projesinde birinci şahıs animasyon testi | Demo |
-| [102. Üç tren kompartımanı çizimi](#case-102) | İllüstrasyon | Aynı güneşli tren içinin üç yorumu | Değerlendirme |
-| [103. Tek denemelik iki uçak görevi yorumu](#case-103) | Oyunlar ve sahneler | Etiketli iki uçak görevi sahnesi | Değerlendirme |
-| [104. Aynı Meshy varlıklarıyla iki sokak yarışçısı](#case-104) | Oyunlar ve sahneler | 19 ortak varlıkla iki Three.js yarış oyunu | Değerlendirme |
-| [105. Blender’da ayrıştırılmış PC montajı](#case-105) | 3B ve animasyon | Bilgisayar ve çip ayrılıp yeniden birleşiyor | Demo |
-| [106. Dada esinli animasyonlu kâğıt kolajı](#case-106) | Ön yüz ve hareket | Kesilmiş şekilli grafikler ve animasyonlu müzik öğeleri | Demo |
-| [107. Şelale fotoğrafı Vision Pro sahnesine dönüşüyor](#case-107) | 3B ve animasyon | Şelale görseline açılan karma gerçeklik kapısı | Demo |
-| [108. Nilüfer fotoğrafı Monet tarzı etütlere dönüşüyor](#case-108) | İllüstrasyon | Aynı nilüfer konusunun on iki resim varyantı | Demo |
-| [109. Ortak kemerden görünen yedi kod çizimi](#case-109) | İllüstrasyon | Kemerle çerçevelenen yedi palet ve sahne | Demo |
-| [110. Three.js ile Kyoto’da iki şafak yürüyüşü](#case-110) | 3B ve animasyon | Yağmur sonrası işlenmiş iki Kyoto yolu | Değerlendirme |
-| [111. OpenMotion’da drone yarışı şablonunu yeniden kurmak](#case-111) | Ön yüz ve hareket | Kaynak şablon ve yeniden oluşturulmuş hareket dizisi | Demo |
-| [112. Astra ile planlanan erik çiçeği vinyeti](#case-112) | Ön yüz ve hareket | Durağan görsel ve 15 saniyelik karakter vinyeti | Demo |
-| [113. Yavru kedi kodla işlenmiş odayı keşfediyor](#case-113) | 3B ve animasyon | İşlenmiş oda ve yavru kedinin kısa macerası | Demo |
-| [114. Modeller arasında geliştirilen açık dünya sürüş prototipi](#case-114) | Oyunlar ve sahneler | İkinci modelin grafik geçişli sürüş prototipi | Demo |
-| [115. Gerçek çekime eklenen animasyonlu karakterler](#case-115) | Ön yüz ve hareket | Minyatür animasyonlu karakterler içeren masa videosu | Demo |
-| [116. Three.js sahneleri Seedance videosuyla karşılaştırılıyor](#case-116) | 3B ve animasyon | Kodlu Three.js kamera yolları ve üretilmiş görüntüler | Değerlendirme |
-| [117. Astra kiralık GPU’da Blender ejderhası işliyor](#case-117) | 3B ve animasyon | Ejderha sinematiği ve GPU işleme akışı | Demo |
-| [118. Yakından canlandırılan büyük güve](#case-118) | 3B ve animasyon | Güvenin yakın çekim hareket etüdü | Demo |
-| [119. Three.js içinde kurgusal fırlatma animasyonu](#case-119) | 3B ve animasyon | Minyatür üs ve animasyonlu fırlatma | Demo |
-| [120. Bir karakter kediyi gözleriyle takip ediyor](#case-120) | 3B ve animasyon | Karakter sahnesinde bakış ve baş hareketi | Demo |
-| [121. Orman üzerinde yangın söndürme uçağı oyunu](#case-121) | Oyunlar ve sahneler | Rezervuar yakınında uçak ve yangın cepheleri | Demo |
-| [122. İki model bir manzara serisini canlandırıyor](#case-122) | 3B ve animasyon | İki modelden etiketli manzara dizileri | Değerlendirme |
-| [123. Dört model açık alanda atları canlandırıyor](#case-123) | 3B ve animasyon | Etiketli dört at animasyonu | Değerlendirme |
-| [124. 3B karakter için saç fiziği](#case-124) | 3B ve animasyon | Yürüyüş ve savaş bekleme önizlemeleriyle saç kontrolleri | Demo |
-| [125. Tek denemelik üç yüzen ada yapımı](#case-125) | 3B ve animasyon | Yüzen adanın gündüz ve gece üç sürümü | Değerlendirme |
-| [126. Tek denemelik Mars yaşam alanı kıyaslaması](#case-126) | Oyunlar ve sahneler | Ortak istem karşılaştırmasında Mars yaşam alanı | Değerlendirme |
-| [60. Frontier Observatory zaman çizelgesi paneli](#case-60) | Ön yüz ve hareket | Laboratuvar çıktısı grafiği, filtreler ve arşiv gezinmesi | Demo |
-| [61. Kiraz çiçeklerini yan yana çizmek](#case-61) | Ön yüz ve hareket | JavaScript ile ortaklaşa sanat karşılaştırması | Değerlendirme |
-| [62. Tek HTML dosyasında Alp helikopter oyunu](#case-62) | Oyunlar ve sahneler | Üç kamera görünümüyle Alp uçuşu | Demo |
-| [63. Dört model birbirine geçen dişlileri canlandırıyor](#case-63) | 3B ve animasyon | Etiketli dört dişli mekanizması | Değerlendirme |
-| [64. New York pizzacısı için dört açılış sayfası](#case-64) | Ön yüz ve hareket | Hayalî bir pizzacının dört yorumu | Değerlendirme |
-| [65. İki mimari taşıyıcı sistem çalışması](#case-65) | 3B ve animasyon | Astra ve Fable taşıyıcı sistem görüntüleri | Değerlendirme |
-| [66. Kodla işlenen Yosemite Firefall sahnesi](#case-66) | Ön yüz ve hareket | Uçurum önünde renk değiştiren şelale | Demo |
-| [67. Piyano rulosu editöründe sıralanmış bir şarkı](#case-67) | Ön yüz ve hareket | Modele atfedilen şarkı ve düzenlemesi | Demo |
-| [68. Akıllı ev panelinde bozulma dalgaları](#case-68) | Ön yüz ve hareket | Referansa dayalı efekt içeren panel | Demo |
-| [69. Game Boy kasaba teması ve nota videosu](#case-69) | Ön yüz ve hareket | Müzik notalarının yanında piksel tarzı görüntüler | Demo |
-| [70. macOS için moleküler konformer görüntüleyici](#case-70) | 3B ve animasyon | Etkileşimli moleküler konformerler ve uygulama kontrolleri | Demo |
-| [71. Godot’ta göz kırpan bekleme animasyonu](#case-71) | 3B ve animasyon | Motor sahnesinde bekleyen ve göz kırpan karakter | Demo |
-| [72. Three.js içinde etkileşimli yelkenliler](#case-72) | 3B ve animasyon | Etiketli iki Three.js yelkenlisi | Değerlendirme |
-| [73. Astra ve Fable arasında tek satranç oyunu](#case-73) | Oyunlar ve sahneler | İki model etiketli kaydedilmiş satranç maçı | Değerlendirme |
-| [74. Gece-gündüz döngülü voksel kale oyunu](#case-74) | Oyunlar ve sahneler | Kale ve uçuş modu içeren voksel dünyası | Demo |
-| [37. İndirilen hazır varlıkla oluşturulan bir T-Rex](#case-37) | 3B ve animasyon | Bitmiş T-Rex ve varlığın kaynağına ilişkin açıklama | Sınırlama |
-| [38. Tek model çağrısıyla basketbolcuların pozları](#case-38) | 3B ve animasyon | Oyuncu iskeletleri bindirilmiş basketbol görüntüleri | Demo |
-| [39. Bir ek istekle genişletilen Babylon.js zindanı](#case-39) | Oyunlar ve sahneler | Zindan sahnesi, demirhane ve golem karşılaşması | Demo |
-| [40. LIBERO denemelerinde robot manipülasyon kodu](#case-40) | 3B ve animasyon | Etiketli simüle robot manipülasyon yürütümleri | Değerlendirme |
-| [41. Farklı yineleme bütçeleriyle otomobil modelleri](#case-41) | 3B ve animasyon | Etiketli iki beyaz spor otomobil modeli | Değerlendirme |
-| [42. Model nesilleri arasında TikZ tekboynuz çizimi](#case-42) | İllüstrasyon | Aynı TikZ isteğine dayanan iki tekboynuz çizimi | Değerlendirme |
-| [43. Blender’da yapılmış oyuncak kovboy filmi](#case-43) | 3B ve animasyon | Etiketli iki oyuncak kovboy kısa film yorumu | Değerlendirme |
-| [44. Ortak istekten piksel tarzı uçuş oyunları](#case-44) | Oyunlar ve sahneler | Etiketli uçuş oyunu görüntüleri ve bildirilen maliyetler | Değerlendirme |
-| [45. Animasyonlu yüklemeli tarayıcı CD müzik kutusu](#case-45) | Ön yüz ve hareket | Animasyonlu CD kolu, iki oynatıcı ve parça seçimi | Demo |
-| [46. Bir içerik videosundan üç ürün reklamı](#case-46) | Ön yüz ve hareket | Birden fazla araçla videodan ürün reklamına iş akışı | Rehber |
-| [47. Birbirine kenetli iki pençe parçasını ayırma](#case-47) | 3B ve animasyon | Etiketli iki pençe parçası manipülasyon dizisi | Değerlendirme |
-| [48. Fütüristik giysi tasarımları ve iki reklam yorumu](#case-48) | Ön yüz ve hareket | Dört fikir/bağlam görseli ve iki tanıtım videosu | Demo |
-| [49. Karışık model etiketleriyle yirmi voksel sahnesi](#case-49) | 3B ve animasyon | On yedi Astra etiketli, iki Sol etiketli ve bir etiketsiz sahne | Demo |
-| [50. Denizaltı oyununda Atlantis’i keşfetmek](#case-50) | Oyunlar ve sahneler | Etiketli iki su altı keşif oyunu sahnesi | Değerlendirme |
-| [51. Animasyonlu okyanus dalgalarında korsan gemisi](#case-51) | Ön yüz ve hareket | Yelkenli, gün batımı ve hareketli deniz | Demo |
-| [52. Kıyaslama tablosu yanında Wojak 3D örnekleri](#case-52) | İllüstrasyon | Karakter çıktısı örnekleriyle sıralama görseli | Değerlendirme |
-| [53. Yonkers New York üzerinde bir mecha dönüşüyor](#case-53) | 3B ve animasyon | Etiketli iki mech ve harita animasyonu yorumu | Değerlendirme |
-| [54. PacBench’te tek sayfalık Pac-Man yeniden yapımı](#case-54) | Oyunlar ve sahneler | Pac-Man labirenti, kontroller ve yayımlanan çalışma kaydı | Değerlendirme |
-| [55. Bölüm düzenleyicili AX Ball oyunu](#case-55) | Oyunlar ve sahneler | Tuğla kırma oyunu, bölüm düzenleyici ve arayüz | Demo |
-| [56. Beş akıl yürütme düzeyinde pelikan SVG’leri](#case-56) | İllüstrasyon | Low ile max arasında beş pelikan SVG çıktısı | Değerlendirme |
-| [57. Masa tenisi oynayan hamsterların SVG karşılaştırması](#case-57) | İllüstrasyon | Etiketli iki masa tenisi oynayan hamster SVG’si | Değerlendirme |
-| [58. Beş efor ayarında etkileşimli ramen sahneleri](#case-58) | Ön yüz ve hareket | Etkileşimli ramen sahnesinin beş uygulaması | Değerlendirme |
-| [59. Tarayıcıda Meridian Sound Racing](#case-59) | Oyunlar ve sahneler | Resmî fütüristik yarış oyunu ve araç seçimi | Demo |
-| [1. 3B helikopter sahneleri](#case-1) | 3B ve animasyon | Three.js ile iki helikopter ortamı | Değerlendirme |
-| [2. Gerçekçi PS5 kumandası SVG’si](#case-2) | İllüstrasyon | Gölgelendirilmiş oyun kumandası illüstrasyonu | Demo |
-| [3. Elle çizilmiş bir ormanda uyanan robot](#case-3) | Ön yüz ve hareket | Ormanda robot sahnesi ve havalanma | Değerlendirme |
-| [4. Dikey döngüde bisiklet süren pelikan](#case-4) | 3B ve animasyon | Dikey döngü üzerinde bisiklet hareketi | Demo |
-| [5. Yarı açık dünyalı bir 3B RPG](#case-5) | Oyunlar ve sahneler | Üçüncü şahıs dünyası ve oyun arayüzü | Demo |
-| [6. Coastal Cruise: 3B bir pelikan bisikletçi](#case-6) | 3B ve animasyon | Oynatma kontrollerine sahip 3B sahne | Demo |
-| [7. The Pelican Cyclist: resimli bir sahil gezisi](#case-7) | 3B ve animasyon | Elle çizilmiş kıyı hareket çalışması | Demo |
-| [8. Piksel sanatıyla fantastik bir Japon şehri](#case-8) | Oyunlar ve sahneler | Piksel sanatıyla iki kıyı şehri | Değerlendirme |
-| [9. Animasyonlu bir model tanıtımı](#case-9) | Ön yüz ve hareket | Soyut grafikler ve tipografi | Demo |
-| [10. Dört model açık dünya RPG’si oluşturuyor](#case-10) | Oyunlar ve sahneler | Etiketlenmiş dört RPG sahnesi yorumu | Değerlendirme |
-| [11. Dört PS5 kumandası karşılaştırması](#case-11) | İllüstrasyon | Aynı görev tarifinden gelen dört etiketli kumanda görseli | Değerlendirme |
-| [12. Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması](#case-12) | İllüstrasyon | Referanslı ve referanssız beş işlenmiş sonuç | Değerlendirme |
-| [13. The Snow Post etkileşimli istasyonu](#case-13) | Ön yüz ve hareket | Mektup ve kamera kontrolleri olan karlı istasyon | Demo |
-| [14. Bulutların üzerinde uçan bir yaratık](#case-14) | Oyunlar ve sahneler | Arena’da etiketlenmiş iki uçuş sahnesi | Değerlendirme |
-| [15. Kıyıdaki pelikanın animasyonu ve sabit görseli](#case-15) | 3B ve animasyon | Hareketli bir kıyı sahnesi ve sabit bir görsel | Değerlendirme |
-| [16. SVG biçiminde bir Minecraft manzarası](#case-16) | İllüstrasyon | Piksel tarzı manzara ve envanter çubuğu | Demo |
-| [17. Çin manzaraları ve mimarisi animasyonu](#case-17) | Ön yüz ve hareket | Mürekkep tarzı manzara, bahçe köşkü ve mimari iç mekân | Demo |
-| [18. The Kite That Pulled the Sky web animasyonu](#case-18) | Ön yüz ve hareket | Kırmızı uçurtma, açılan fırtına bulutları ve gün doğumu | Demo |
-| [19. Root oyun ortamı demosu](#case-19) | Oyunlar ve sahneler | Oyun ortamı ve arayüz kaydı | Demo |
-| [20. Ruby Kart tarayıcı yarış oyunu](#case-20) | Oyunlar ve sahneler | Pistleri ve menüleri olan HTML kart yarışı | Demo |
-| [21. SVG biçiminde bir Pokémon savaş sahnesi](#case-21) | İllüstrasyon | Dramatik bir savaş kompozisyonunda üç yaratık | Demo |
-| [22. Yosunlu ormandaki robot animasyonlarının karşılaştırması](#case-22) | Ön yüz ve hareket | Yeniden kullanılan karşılaştırma klibinin üstünde yeni orman robotu klibi | Değerlendirme |
-| [23. Hatch Panic! hayatta kalma oyunu prototipi](#case-23) | Oyunlar ve sahneler | Hayatta kalma oyununun menüsü ve oynanış sahnesi | Demo |
-| [24. Kıyıdaki pelikanların SVG karşılaştırması](#case-24) | 3B ve animasyon | Aynı tarifle üretilen pelikan yerleşimleri ve bisiklet geometrileri | Değerlendirme |
-| [25. Cam görünümlü mekanik tavus kuşlarının karşılaştırması](#case-25) | İllüstrasyon | Camı andıran iki tavus kuşu sunumu | Değerlendirme |
-| [26. Bulutların üzerinde bir ejderha şehri](#case-26) | İllüstrasyon | Bulutlarda bir ejderha ve yapılar gösteren iki sahne | Değerlendirme |
-| [27. Elektrikli scooter süren papağan](#case-27) | Ön yüz ve hareket | Bir web sayfasındaki kıyı illüstrasyonu | Demo |
-| [28. Saat mekanizmasının patlatılmış görünümlerinin karşılaştırması](#case-28) | İllüstrasyon | Saat parçalarını ayrı ayrı gösteren iki şema | Değerlendirme |
-| [29. Çin zodyağının resimli ızgarası](#case-29) | İllüstrasyon | Zodyaktaki on iki hayvanın iki farklı yerleşimi | Değerlendirme |
-| [30. Kelebek koleksiyonu vitrinlerinin karşılaştırması](#case-30) | İllüstrasyon | Kelebek örneklerinin sergilendiği iki çerçeveli ızgara | Değerlendirme |
-| [31. Maymun Kral’ın uçak animasyonlarının karşılaştırması](#case-31) | Ön yüz ve hareket | Kırmızı bir uçak ve pilotunun iki yorumu | Değerlendirme |
-| [32. Kısa bir uzay gerilimi](#case-32) | Ön yüz ve hareket | Stilize kokpit ve gerilimli uzay görüntüleri | Demo |
-| [33. Bisiklet süren pelikanların iki gerçekçi illüstrasyonu](#case-33) | İllüstrasyon | Aynı tarifle oluşturulan, model etiketi bulunmayan pelikan görselleri | Değerlendirme |
-| [34. Sakuragaoka istasyonunda ışık çalışması](#case-34) | Ön yüz ve hareket | Farklı ışıklandırmalarla gösterilen bir istasyon sahnesi | Demo |
-| [35. Stellaris’ten esinlenen gezegen arayüzlerinin karşılaştırması](#case-35) | Oyunlar ve sahneler | Halkalı gezegen arayüzlerinin iki kaydı | Değerlendirme |
-| [36. Gün doğumunda sudan sıçrayan balina](#case-36) | Ön yüz ve hareket | Tekneden balina sıçrayışına uzanan dikey animasyon | Demo |
-
-[Genel Bakış](#overview) · [Hızlı Başlangıç](#quick-start) · [İlgili Depolar](#related-repositories) · [Teşekkür](#acknowledge)
-
-## 🎬 Topluluk Demoları
-
-<a id="case-136"></a>
-### Örnek 136: [Farklı maliyetlerle iki animasyonlu koi havuzu](https://x.com/vib3coded/status/2124612292490752267) (yazan [@vib3coded](https://x.com/vib3coded))
-
-**Su dokusu, bitkiler ve balık hareketinin küçük havuzu nasıl canlandırdığını karşılaştırın.**
-
-Üretici ChatGPT-6.2 Astra ile Claude Fable 5.2’yi karşılaştırıyor. Paylaşım Astra için 28 dakika ve $8.71, Fable için 16 dakika ve $12.44 bildiriyor.
-
-[![Farklı maliyetlerle iki animasyonlu koi havuzu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-poster-15373fbc4243.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-e2a396f1cd1f.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-137"></a>
-### Örnek 137: [Üç model Space Train isteğini canlandırıyor](https://x.com/EnvolDev/status/2124600807123288538) (yazan [@EnvolDev](https://x.com/EnvolDev))
-
-**Aynı isteğin üç çalışmasında tren tasarımını, çevredeki manzarayı ve kamera hareketini karşılaştırın.**
-
-Üretici GPT-6.2 Astra, Fable 5.2 ve Opus 5.5 ile aynı Space Train istemini kullandığını bildiriyor. Bildirilen çalışmalar sırasıyla 37m 19s ve $6.74, 1h 50m 58s ve $72.12, 1h 52m 56s ve $23.46.
-
-[![Üç model Space Train isteğini canlandırıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-poster-8c34e61385c9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-2513333f389a.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-138"></a>
-### Örnek 138: [Desenli balık sürüsü resmi](https://x.com/DeryaTR_/status/2124573385485152312) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
-
-**Tekrarlanan biçimlerin ve renk değişimlerinin balık sürüsüne nasıl hareket kattığını inceleyin.**
-
-Üretici bitmiş bir çizimi paylaşıyor ve üretim rollerini belirtmeden “6.2 Astra Image 2.6” olarak kaynaklandırıyor.
-
-[![Desenli balık sürüsü resmi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)
-
-Type: Demo | Date: 2026-11-22
-
----
-
-<a id="case-139"></a>
-### Örnek 139: [Extra High düzeyinde iki Eyfel Kulesi uçuşu](https://x.com/EnvolDev/status/2124540409242071503) (yazan [@EnvolDev](https://x.com/EnvolDev))
-
-**Her uçuşun kule yapı ayrıntılarıyla çevredeki kenti nasıl dengelediğini karşılaştırın.**
-
-Üretici aynı Eyfel Kulesi istemini GPT-6.2 Astra ve Fable 5.2 için Extra High Effort ile kullandı. Astra için $7.73 ve 38m 59s, Fable için $59.97 ve 1h 25m 43s bildiriyor.
-
-[![Extra High düzeyinde iki Eyfel Kulesi uçuşu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-poster-0f5ba8179812.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-fbf9b6cf8ee9.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-140"></a>
-### Örnek 140: [Yüzen adalarda iki piksel tarzı padel kortu](https://x.com/vib3coded/status/2124529713125187838) (yazan [@vib3coded](https://x.com/vib3coded))
-
-**İki küçük yüzen ada sahnesinin paletlerini ve düzenlerini karşılaştırın.**
-
-Üretici Claude Sonnet 5.5 ile GPT-6.2 Astra’yı karşılaştırıyor. Kaynak Sonnet için 27 dakika ve $17.34, Astra için 56 dakika ve $14.68 bildiriyor.
-
-[![Yüzen adalarda iki piksel tarzı padel kortu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-poster-b828361165ef.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-f3d6ad1d026f.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-141"></a>
-### Örnek 141: [High düzeyindeki satranç maçını Neon kazanıyor](https://x.com/kamkmgamer/status/2124507083165073805) (yazan [@kamkmgamer](https://x.com/kamkmgamer))
-
-**Bu maçın sonucunu belirleyen hamleleri incelemek için kaydedilen tahtayı yeniden izleyin.**
-
-Kayıt GPT-6.2 Astra’yı beyaz, Gemini 4 Neon’u siyah olarak etiketliyor; ikisi de High düzeyinde. Üretici bu oyunda Neon galibiyeti bildiriyor.
-
-[![High düzeyindeki satranç maçını Neon kazanıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-poster-d68988a67a00.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-31a255573965.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-127"></a>
-### Örnek 127: [Dört model Alpine Gold uçuşunu canlandırıyor](https://x.com/EnvolDev/status/2124238419140444661) (yazan [@EnvolDev](https://x.com/EnvolDev))
-
-**Aynı Alpine Gold isteğinin dört çalışmada su, arazi ve kamera hareketine dönüşümünü karşılaştırın.**
-
-Üretici aynı istekte GPT-6.2 Astra ve Fable 5.2’yi Gemini 4 Neon ve Argon 4 ile karşılaştırıyor. Astra ve Fable çalışmaları yazarın önceki karşılaştırmasında da yer almıştı. Bildirilen süre ve maliyetler bu ayrı çalışmalara aittir.
-
-[Üreticinin önceki Alpine Gold karşılaştırması](https://x.com/EnvolDev/status/2122803967272866254).
-
-[![Dört model Alpine Gold uçuşunu canlandırıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-poster-7b7e9c3c0400.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-c98130ae5151.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-128"></a>
-### Örnek 128: [Three.js ile yapılan dört Eyfel Kulesi sahnesi](https://x.com/Bhavani_00007/status/2124203254011854973) (yazan [@Bhavani_00007](https://x.com/Bhavani_00007))
-
-**Dört Three.js yorumunda kulenin silüetini, kafes yapısını ve çevresini karşılaştırın.**
-
-Üretici Gemini 4 Neon, GPT-6.2 Astra, GPT-6.2 Sol ve Opus 5.5’ten Eyfel Kulesi’ni Three.js içinde yapmalarını istedi. Tek video sonuçları birlikte sunuyor.
-
-[![Three.js ile yapılan dört Eyfel Kulesi sahnesi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-poster-8c3d0b97c961.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-ee11cc01b612.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-129"></a>
-### Örnek 129: [Blender köy varlıklarını geliştirmek ve canlandırmak](https://x.com/TokenGremlin/status/2124186601118990667) (yazan [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Modellemeden iyileştirme ve animasyona devri incelemek için varlık sayfasıyla videoyu birlikte kullanın.**
-
-Üretici, Ultra modundaki GPT-6.2 Sol’un varlıkları Blender’da modellediğini, GPT-6.2 Astra’nın ayrıntıları iyileştirip animasyonu yaptığını söylüyor. Akış SVG & 3D Design eklentisi, görsel referanslar ve birkaç geri bildirim turu kullandı.
-
-[SVG & 3D Design eklentisi](https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1).
-
-<table><thead><tr><th>Animasyonlu köy sahnesi</th><th>Blender varlık sayfası</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-7487fe42afa1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-poster-79bed0296846.jpg" alt="Animasyonlu köy sahnesi" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg" alt="Blender varlık sayfası" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-130"></a>
-### Örnek 130: [Aynı istekten iki volkanik kıyı](https://x.com/EnvolDev/status/2124178021154431319) (yazan [@EnvolDev](https://x.com/EnvolDev))
-
-**İki çalışmanın aynı kıyı isteğinde lav hareketini, araziyi ve ışığı nasıl ele aldığını karşılaştırın.**
-
-Paylaşım aynı Black Coast Burns istemi için GPT-6.2 Astra ve Fable 5.2 çıktılarını gösteriyor. Üretici bu karşılaştırmada Astra için 43m 54s ve $10.19, Fable için 2h 42m 27s ve $41.11 bildiriyor.
-
-[![Aynı istekten iki volkanik kıyı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-poster-ddeb65d9c07a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-313a31b0e561.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-131"></a>
-### Örnek 131: [Frenlemede tanker çalkalanmasını görselleştirmek](https://x.com/TokenGremlin/status/2124171631320875451) (yazan [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Simüle tanker dönerken ve frenlerken sıvıları değiştirip dalga hareketlerini karşılaştırın.**
-
-Üretici Ultra modunda GPT-6.2 Astra’yı referans, Blender, Three.js ve HTML ile kullandı. Demo su, yağ ve gliserini farklı sönümlemeler ve ivme göstergeleriyle gösteriyor. Üretici 1.39 MB çevrimdışı HTML dosyası ve tümleşik Intel UHD grafikte çalışma bildiriyor.
-
-<table><thead><tr><th>Tanker çalkalanma simülasyonu</th><th>Eşlik eden tanker görseli</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-b78b7ec6e596.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-poster-3c7a43ed6234.jpg" alt="Tanker çalkalanma simülasyonu" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg" alt="Eşlik eden tanker görseli" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-132"></a>
-### Örnek 132: [Python kontrollü Blender kısasında küçük kâşifler](https://x.com/dingchilling/status/2124166516476461488) (yazan [@dingchilling](https://x.com/dingchilling))
-
-**Tek orman sahnesinde birden fazla animasyonlu karakterin sahnelenmesini inceleyin.**
-
-Üretici T3 Code içinde Python kontrollü Blender akışını kaynak gösteriyor; Claude Opus 5.5 Medium ve GPT-6.2 Astra Medium yanında Neon’u koordinatör olarak listeliyor. Paylaşım bunları aynı kısa filmin katkıcıları olarak sunuyor.
-
-[![Python kontrollü Blender kısasında küçük kâşifler](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-poster-1b6a17ed62f9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-e3201c1daeaf.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-133"></a>
-### Örnek 133: [Deniz fırtınasında yük gemisini keşfetmek](https://x.com/TokenGremlin/status/2124154102661722370) (yazan [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Oynanabilir sürümü deneyip gemiyi üçüncü şahısta gezerken dalga veya ışık ayarlarını değiştirin.**
-
-Üretici oynanabilir sahneyi GPT-6.2 Astra’ya atfediyor; Blender varlıklarının Three.js içine alınıp tek HTML dosyasına paketlendiğini söylüyor. Kayıtlar oynanışta güverte ve köprüyü gösteriyor; paylaşım tarayıcı sürümünü bağlantılıyor.
-
-[Tarayıcı sürümünü oynayın](https://galewatch-atlantico.tokengremlin.chatgpt.site).
-
-<table><thead><tr><th>Yük güvertesi ve dalgalar</th><th>Köprü görünümü</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-d37219a56375.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-poster-893f2a9d3cea.jpg" alt="Yük güvertesi ve dalgalar" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-80621e706dc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-poster-655d619b1a0c.jpg" alt="Köprü görünümü" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Okyanus ve ışık kontrolleri</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-9abee7b31b59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-poster-19b50942461b.jpg" alt="Okyanus ve ışık kontrolleri" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-134"></a>
-### Örnek 134: [Spotify temalı hareketli grafik demosu](https://x.com/DesignSorceress/status/2124139597986677083) (yazan [@DesignSorceress](https://x.com/DesignSorceress))
-
-**Hareketli albüm kartları ve palet değişimlerinin kısa müzik keşif dizisini nasıl taşıdığını inceleyin.**
-
-Üretici hareketli tasarım videosunu GPT-6.2 Astra’ya atfediyor. Video müzik oynatıcı görünümü, animasyonlu albüm kapakları ve Spotify kapanış kartı arasında geçiyor.
-
-[![Spotify temalı hareketli grafik demosu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-poster-2706797ab9f0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-b85393f7f08e.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-135"></a>
-### Örnek 135: [Dağ sırtında kodla işlenmiş orman yangını](https://x.com/diegocabezas01/status/2124125928640885180) (yazan [@diegocabezas01](https://x.com/diegocabezas01))
-
-**Işık, duman ve hareketin sırtın ölçeğini nasıl aktardığını inceleyin.**
-
-Üretici sahneyi GPT-6.2 Astra Ultra olarak etiketliyor. Açık isteği kodla üretilen, indirilen görsel veya 3B model kullanmayan bağımsız HTML sahnesi ve fare ve dokunmatik kullanım için kamera kontrolleri gerektiriyor. Video ortaya çıkan gece sahnesini gösteriyor.
-
-[![Dağ sırtında kodla işlenmiş orman yangını](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-poster-48891251cf6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-bd319cbb9284.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-75"></a>
-### Örnek 75: [Durgun suya yansıyan ay ışığındaki köy](https://x.com/vib3coded/status/2123907432334217548) (yazan [@vib3coded](https://x.com/vib3coded))
-
-**Stilize gece sahnesinde ayın, yapıların ve karakterin yansımalarının nasıl hizalandığını inceleyin.**
-
-Üreticinin videosu sahneyi GPT-6.2 Astra olarak etiketliyor ve ayna benzeri yüzey üzerinde gezilebilir görünen bir köy gösteriyor. Üretici bu çalışma için 22 dakika ve $15.78 bildiriyor.
-
-[![Durgun suya yansıyan ay ışığındaki köy](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123907177018507264-poster-8b5915b5cb42.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123907177018507264-3cec25771a89.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-76"></a>
-### Örnek 76: [Bora Bora üzerinde dört deniz uçağı inişi](https://x.com/eliadele/status/2123878763624857693) (yazan [@eliadele](https://x.com/eliadele))
-
-**Tek dosyalık dört sahnenin aynı uçuş, suya iniş ve yolcu indirme isteğini nasıl ele aldığını karşılaştırın.**
-
-OutputBench sonuçları GPT-6.2 Astra, Gemini 4 Neon, Claude Fable 5.2 ve Claude Opus 5.5 olarak etiketliyor. Üretici, Astra için 31.7 MB HTML çıktısı bildiriyor ve Three.js kullanılmadığını söylüyor. Bildirilen yapım süreleri ve maliyetler bu çalışmaya aittir.
-
-[![Bora Bora üzerinde dört deniz uçağı inişi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123878694540419072-poster-3c30831d16e8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123878694540419072-67b50b3ed20b.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-77"></a>
-### Örnek 77: [İki robot kol kutudan nesneleri çıkarıyor](https://x.com/ArtificialAnlys/status/2123866468156854664) (yazan [@ArtificialAnlys](https://x.com/ArtificialAnlys))
-
-**İki modelin aynı temizlik görevinde kolları nasıl kullandığını izleyip komut sayısını karşılaştırın.**
-
-Artificial Analysis, AA-Robotics v0.1 kutu temizleme görevinde GPT-6.2 Astra ile Claude Fable 5.2’yi yan yana gösteriyor. Bu görevde Astra için 92 kol komutu bildiriyor.
-
-[![İki robot kol kutudan nesneleri çıkarıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123856804627263488-poster-2bad71afd4cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123856804627263488-a148951ccf68.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-78"></a>
-### Örnek 78: [Birkaç film ortamını kapsayan bir oyun](https://x.com/noclipepe/status/2123858223778423081) (yazan [@noclipepe](https://x.com/noclipepe))
-
-**Farklı ortam ve kostümlerin aynı oyundaki rolleri nasıl ayırdığını karşılaştırın.**
-
-Üretici GPT-6.2 Astra ve Claude Fable 5.2’yi kaynak gösteriyor. Video Casino Royale ve başka film ortamlarını gösteriyor. Model başına yapım maliyetleri veriliyor, ancak her varlığı hangi modelin yaptığı ayrılmıyor.
-
-[![Birkaç film ortamını kapsayan bir oyun](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123855457005531136-poster-e5a65763a696.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123855457005531136-2a967059fc14.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-79"></a>
-### Örnek 79: [Nerdearla konuşmasına animasyonlu giriş](https://x.com/victornunez/status/2123851782249906511) (yazan [@victornunez](https://x.com/victornunez))
-
-**Animasyonlu tipografinin ve birkaç çizimin teknik konuşmayı nasıl tanıttığını inceleyin.**
-
-Konuşmacı, Nerdearla konuşmasının açılışını GPT-6.2 Astra’nın oluşturduğunu belirtiyor. Ekran kaydı İspanyolca başlığı ve animasyonlu görselleri sunuyor.
-
-[![Nerdearla konuşmasına animasyonlu giriş](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123851737052176385-poster-2742f66d4b73.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123851737052176385-21e6c4adabe8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-80"></a>
-### Örnek 80: [Katmanlarla kurulan yüzen New York dioraması](https://x.com/semichenkko/status/2123837890182414567) (yazan [@semichenkko](https://x.com/semichenkko))
-
-**Sokak ızgarası, taksiler ve silüetin katmanlı dioramayı nasıl oluşturduğunu izleyin.**
-
-Üretici animasyonu GPT-6.2 Astra’ya atfediyor; tek heykel parçasından sokak nesnelerine, oradan yer altı katmanları içeren yüzen New York sahnesine giden diziyi anlatıyor.
-
-[![Katmanlarla kurulan yüzen New York dioraması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123837704336994304-poster-f1d129334ff4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123837704336994304-ac5fa41b4ed7.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-81"></a>
-### Örnek 81: [Alaska dağlarında uçurulabilir deniz uçağı](https://x.com/LuminaBench/status/2123833392386957812) (yazan [@LuminaBench](https://x.com/LuminaBench))
-
-**Uçak ve kamera kontrollerinin dağ gölü sahnesini uçuşta anlaşılır kılıp kılmadığını kontrol edin.**
-
-LuminaBench demoyu GPT-6.2 Astra olarak etiketliyor ve deniz uçağını uçurulabilir diye tanımlıyor. Kayıt, dağ gölü önünde uçağı ve uçuş arayüzünü gösteriyor.
-
-[![Alaska dağlarında uçurulabilir deniz uçağı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123832337444032512-poster-95c236530659.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123832337444032512-489e986fe614.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-82"></a>
-### Örnek 82: [Tek istemden iki kış kalesi](https://x.com/EnvolDev/status/2123815633347543159) (yazan [@EnvolDev](https://x.com/EnvolDev))
-
-**Aynı kalenin iki denemesinde kule ayrıntılarını, ışığı ve görünen iç mekânları karşılaştırın.**
-
-Üretici, GPT-6.2 Astra ve Claude Fable 5.2 için tek denemelik kış kalesi isteği bildiriyor. Video iki modeli etiketliyor; paylaşım bu karşılaştırmanın ayrı süre ve maliyetlerini veriyor.
-
-[![Tek istemden iki kış kalesi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123811012814180352-poster-e3ea5da5fb5b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123811012814180352-a3432100f89e.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-83"></a>
-### Örnek 83: [MuJoCo’da Jenga çöküşünü kalibre etmek](https://x.com/withplayground/status/2123807543462117768) (yazan [@withplayground](https://x.com/withplayground))
-
-**Parametre ayarlarının kule çöküşünü nasıl değiştirdiğini stüdyo ve simülasyon görüntüleriyle inceleyin.**
-
-Ekip, MuJoCo yeniden kurulumunun ayarını GPT-6.2 Astra’ya atfediyor ve stüdyo kaydından 0.33° fark bildiriyor. Video gerçek çöküşü simüle yeniden kurulumlarla yan yana gösteriyor.
-
-[![MuJoCo’da Jenga çöküşünü kalibre etmek](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123807439707320320-poster-2f228274728a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123807439707320320-d8af440a22d7.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-84"></a>
-### Örnek 84: [Fuji Dağı ve kodla yapılan dört dağ sahnesi](https://x.com/notjazii/status/2123797532757389487) (yazan [@notjazii](https://x.com/notjazii))
-
-**Kodla yapılmış beş görünümde karı, yansımayı ve derinliği karşılaştırın.**
-
-Üretici sahneleri GPT-6.2 Astra’ya atfediyor; her biri için referanssız ve dış varlıksız tek deneme bildiriyor. Beş görünüm, göl üzerindeki Fuji Dağı’nı da içeriyor.
-
-<table><thead><tr><th>Fuji Dağı</th><th>Dağ etüdü 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg" alt="Fuji Dağı" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131761004544-7706dda84d56.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131761004544-7706dda84d56.jpg" alt="Dağ etüdü 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Dağ etüdü 3</th><th>Dağ etüdü 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131815489537-a79031cc9b9b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131815489537-a79031cc9b9b.jpg" alt="Dağ etüdü 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797132444680192-b4074d52f001.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797132444680192-b4074d52f001.jpg" alt="Dağ etüdü 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Dağ etüdü 5</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131878440960-298d6ebd4720.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131878440960-298d6ebd4720.jpg" alt="Dağ etüdü 5" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-85"></a>
-### Örnek 85: [Okyanus referansından Three.js sahnesine](https://x.com/TokenGremlin/status/2123797090274885924) (yazan [@TokenGremlin](https://x.com/TokenGremlin))
-
-**Referansla çalışan sahne arasında dalga biçimi, renk ve perspektifi karşılaştırın.**
-
-Üretici GPT-6.2 Astra’ya referans görseli verip Three.js kullanan tek HTML dosyası istedi. Paylaşımda dalgalar üzerinde beyaz küre bulunan okyanus animasyonu ve durağan görsel var.
-
-<table><thead><tr><th>Three.js okyanus animasyonu</th><th>Referans görseli</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123795272635453440-661d1abef2f9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123795272635453440-poster-90f8120738ea.jpg" alt="Three.js okyanus animasyonu" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797033358098433-a9bacf4d3fc3.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797033358098433-a9bacf4d3fc3.png" alt="Referans görseli" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-86"></a>
-### Örnek 86: [Pocket City ile keşfedilebilir çizilmiş sokak köşeleri](https://x.com/Aprilzz423/status/2123788440714260673) (yazan [@Aprilzz423](https://x.com/Aprilzz423))
-
-**Yerel ölçülerle mevsim ayrıntılarının minyatüre aktarımını tanıdık bir sokak köşesiyle değerlendirin.**
-
-Üretici Pocket City yapımında Claude Fable 5.2 ve GPT-6.2 Astra’yı kaynak gösteriyor, OpenStreetMap ölçülerini kullandığını söylüyor. Konuma özgü hava, mevsim ve etkinlikler eklediğini anlatıyor.
-
-[![Pocket City ile keşfedilebilir çizilmiş sokak köşeleri](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123788215530508288-poster-6dd5aed6626c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123788215530508288-3019336544b9.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-87"></a>
-### Örnek 87: [Üç model bir ralli sahnesi kuruyor](https://x.com/ivanainai/status/2123787634787098976) (yazan [@ivanainai](https://x.com/ivanainai))
-
-**Kodla yapılmış üç sürümde yol kenarı ayrıntılarını ve araç hareketini karşılaştırın.**
-
-Video Claude Opus 5.5, Gemini 4 Neon ve GPT-6.2 Astra’yı etiketliyor. Üretici hazır 3B varlık kullanılmadan kodla yapıldığını söylüyor ve ayrı tahmini API maliyetleri veriyor.
-
-[![Üç model bir ralli sahnesi kuruyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123786637641465856-poster-3ccc80918ea7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123786637641465856-b688b2b82c9a.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-88"></a>
-### Örnek 88: [Chrome ve WebGPU ile Tachyon Sprint](https://x.com/_satyam_ai/status/2123787482747764918) (yazan [@_satyam_ai](https://x.com/_satyam_ai))
-
-**Açık pist sürümünü test edip otomobil varlıklarını, sürüş görünümünü ve açılışı inceleyin.**
-
-Üretici motoru geliştiriyor; otomobil dahil çoğu varlığı Claude Fable 5.2 ve GPT-6.2 Astra’ya atfediyor. Paylaşım GPU hızlandırmalı Chrome gerektiriyor ve ilk yüklemeyle optimizasyon çalışmalarını anıyor.
-
-[Tarayıcı sürümünü oynayın](https://satyam-fp.github.io/race/v1/).
-
-[![Chrome ve WebGPU ile Tachyon Sprint](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123785351915548672-poster-03a90e4033c5.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123785351915548672-aeb398b5cdd8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-89"></a>
-### Örnek 89: [Hangardan çıkışlı uzay savaşı oyunu](https://x.com/loktar00/status/2123778891642998857) (yazan [@loktar00](https://x.com/loktar00))
-
-**Hangar, uçuş görünümü ve savaş göstergelerinin uyumunu inceleyin.**
-
-Oyun kaydı GPT-6.2 Astra etiketini taşıyor; uzay aracı, bölme işaretli hangar ve ekrandaki uçuş arayüzünü gösteriyor.
-
-[![Hangardan çıkışlı uzay savaşı oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123658240625934336-poster-2461fd898139.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123658240625934336-f7f6e7893385.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-90"></a>
-### Örnek 90: [Bir resim oynanabilir Godot bölümüne dönüşüyor](https://x.com/thomas_guilcher/status/2123774006683709684) (yazan [@thomas_guilcher](https://x.com/thomas_guilcher))
-
-**Öğreticiyi boyalı kaynak görselden Godot’ta gezilebilir sahneye kadar izleyin.**
-
-Üretici 2.5D ortam için Codex’te ImageGen ile GPT-6.2 Astra Max kullandı. Video yöntemi gösteriyor ve iki istemi de içeriyor.
-
-[Godot ortam skill’i](https://github.com/Thmsglchr/godot-2-5d-environments).
-
-[![Bir resim oynanabilir Godot bölümüne dönüşüyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123773344352792576-poster-2a25a87c6d70.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123773344352792576-36f440091c07.mp4)
-
-Type: Tutorial | Date: 2026-11-20
-
----
-
-<a id="case-91"></a>
-### Örnek 91: [En yüksek akıl yürütmede iki blok oyunu](https://x.com/notjazii/status/2123771548142305667) (yazan [@notjazii](https://x.com/notjazii))
-
-**Ortak istek altında dünya kapsamını ve grafik yorumunu karşılaştırın.**
-
-Üretici GPT-6.2 Astra ve Claude Fable 5.2’yi en yüksek mevcut akıl yürütmede test ettiğini bildiriyor. Astra’nın ek dünyalar eklediğini söylüyor ve bunu Fable grafikleriyle karşılaştırıyor. Süre ve maliyetler üreticinin ölçümleridir.
-
-[![En yüksek akıl yürütmede iki blok oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123771114099027970-poster-50bcdb266fa4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123771114099027970-d9d1e40314c7.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-92"></a>
-### Örnek 92: [Blender ve Three.js ile karlı gözlemevi](https://x.com/givros/status/2123763298839806347) (yazan [@givros](https://x.com/givros))
-
-**Yapı, yollar ve arazinin bölümün şeklini nasıl belirlediğini inceleyin.**
-
-Üretici yapımı GPT-6.2 Astra Ultra olarak etiketliyor; Blender, Three.js ve özel skill’i kaynak gösteriyor. Kayıt karlı dağlarda Meridian Observatory’yi gösteriyor. Nişancı haritası olasılığı gelecekteki kullanım olarak tartışılıyor.
-
-[![Blender ve Three.js ile karlı gözlemevi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123669667164143616-poster-32ff17e3bba8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123669667164143616-01604ab782b4.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-93"></a>
-### Örnek 93: [Astra ve Gemini Neon satranç oynuyor](https://x.com/Leapofcode/status/2123757501531476294) (yazan [@Leapofcode](https://x.com/Leapofcode))
-
-**Hamleleri ve bildirilen token kullanımını incelemek için tek maçı yeniden izleyin.**
-
-Kaynak GPT-6.2 Astra’nın beyazlarla Gemini 4 Neon’a karşı oyununu kaydediyor. Üretici 107 hamlede Astra galibiyeti bildiriyor ve bu maçın token değerlerini paylaşıyor.
-
-[![Astra ve Gemini Neon satranç oynuyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123757243657277440-poster-584f2ee050e0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123757243657277440-a9b885b8c116.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-94"></a>
-### Örnek 94: [Blender’da üç yağmurlu Kyoto sokağı](https://x.com/mizugame_22/status/2123756243827486822) (yazan [@mizugame_22](https://x.com/mizugame_22))
-
-**Aynı tek satırlık Blender isteğiyle yansıma, ıslak zemin ve ışığı karşılaştırın.**
-
-Üretici Claude Fable 5.2, GPT-6.2 Astra ve Gemini 4 Neon’a aynı Kyoto sokağı isteğini verdi. Ona göre sahneler sırasıyla 37, 29 ve 25 kez işlenip revize edildi. Dış varlıklar CC0 ile Poly Haven’a ait; yağmur sesi sentetiktir.
-
-[![Blender’da üç yağmurlu Kyoto sokağı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123756217856339968-poster-755187bb4797.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123756217856339968-952aba727f0f.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-95"></a>
-### Örnek 95: [Aynı Dünya yörüngesinde dört uzay gemisi](https://x.com/Lummox_eth/status/2123752557503775111) (yazan [@Lummox_eth](https://x.com/Lummox_eth))
-
-**Aynı görevde kokpit, araç ve gezegenin çerçevelenmesini karşılaştırın.**
-
-Üretici GPT-6.2 Astra, GPT-6 Astra, Claude Fable 5.2 ve Claude Opus 5.5 gösteriyor. Paylaşım dört örneğin ayrı süre ve maliyetlerini listeliyor.
-
-[![Aynı Dünya yörüngesinde dört uzay gemisi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752477862309888-poster-fb1b75d4f4b9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752477862309888-47e76ac2849d.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-96"></a>
-### Örnek 96: [Örümcek bakışı istenen açıyı kaçırıyor](https://x.com/itssotsot/status/2123752414679334944) (yazan [@itssotsot](https://x.com/itssotsot))
-
-**İşlenen bakışı istenen çok gözlü perspektifle karşılaştırın.**
-
-Üretici GPT-6.2 Astra’dan örümcek bakış açılı video istedi. Önizleme odayı zemin düzeyinden gösteriyor; üretici beklenen sekiz göz görüşünün kaçırıldığını söylüyor.
-
-[![Örümcek bakışı istenen açıyı kaçırıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752109325611008-poster-cc2e7a186010.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752109325611008-fbc9202d8805.mp4)
-
-Type: Limit | Date: 2026-11-20
-
----
-
-<a id="case-97"></a>
-### Örnek 97: [Sonic Unleashed içinde özel bölüm](https://x.com/patchzyy/status/2123752217018569032) (yazan [@patchzyy](https://x.com/patchzyy))
-
-**Rota ve engelleri üreticinin eleştirel oyun testi notlarıyla birlikte inceleyin.**
-
-Üretici GPT-6.2 Astra’dan yönlendirmesiz özel bölüm istedi. Kayıt, bölümü Sonic Unleashed içinde çalışırken gösteriyor. Üretici oynanabilir buldu, ancak özel bölüm olarak zayıf değerlendirdi.
-
-[![Sonic Unleashed içinde özel bölüm](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123751068261552128-poster-178169248f6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123751068261552128-a0445dadc6ac.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-98"></a>
-### Örnek 98: [Tek istekten iki kurt-leopar dönüşümü](https://x.com/kinderlayer/status/2123742786096632076) (yazan [@kinderlayer](https://x.com/kinderlayer))
-
-**Aynı hareket isteğinde silüet değişimini ve tempoyu karşılaştırın.**
-
-Paylaşım iki çıktıyı Claude Fable 5.2 ve GPT-6.2 Astra olarak etiketliyor; buzdan çıkan siyah kurdun kar leoparına dönüşmesine ilişkin ortak istemi anlatıyor.
-
-[![Tek istekten iki kurt-leopar dönüşümü](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123742702470610944-poster-4f22a561f5c2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123742702470610944-2c3a819cf22d.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-99"></a>
-### Örnek 99: [Ortak referanslardan iki karakter modeli](https://x.com/noclipepe/status/2123720356930224464) (yazan [@noclipepe](https://x.com/noclipepe))
-
-**Aynı karakter referanslarından üretilen oran, biçim ve dokuları karşılaştırın.**
-
-Üretici GTA 6’dan Mandy’nin GPT-6.2 Astra ve Claude Fable 5.2 etiketli iki 3B yorumunu gösteriyor. İki modele aynı istem ve referansları verdiğini bildiriyor.
-
-[![Ortak referanslardan iki karakter modeli](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123720001379028992-poster-71f4c07b73df.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123720001379028992-4ba41c3b45e0.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-100"></a>
-### Örnek 100: [Robot referansı tarayıcı 3B modeline dönüşüyor](https://x.com/ouchi/status/2123707803932274901) (yazan [@ouchi](https://x.com/ouchi))
-
-**Tasarım sayfasını tarayıcıda hareket eden dokulu modelle karşılaştırın.**
-
-Üretici GPT-6.2 Astra ile görselden 3B’ye iş akışını test edip tarayıcıda çalıştırdığını bildiriyor. Paylaşımda sahnede hareket eden robot ile görsel ve doku ayrıntıları sayfası var.
-
-<table><thead><tr><th>Tarayıcı animasyonu</th><th>Robot tasarım sayfası</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123705173768122368-f561fa526faf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123705173768122368-poster-545dcc485ab7.jpg" alt="Tarayıcı animasyonu" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123706189297119232-9c3c265bf33e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123706189297119232-9c3c265bf33e.jpg" alt="Robot tasarım sayfası" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-101"></a>
-### Örnek 101: [Astra bir oyunun animasyonuna danışmanlık yapıyor](https://x.com/Capetlevrai/status/2123704355153129960) (yazan [@Capetlevrai](https://x.com/Capetlevrai))
-
-**İki model arasında ana geliştirme ve animasyon danışmanlığı ayrımını inceleyin.**
-
-Üretici Claude Fable 5.2’yi baş geliştirici, GPT-6.2 Astra’yı danışman kullanıyor. Tek animasyon isteğini anlatıyor ve sonucu projenin birinci şahıs test görünümünde gösteriyor.
-
-[![Astra bir oyunun animasyonuna danışmanlık yapıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-102"></a>
-### Örnek 102: [Üç tren kompartımanı çizimi](https://x.com/dken_w/status/2123697313868591219) (yazan [@dken_w](https://x.com/dken_w))
-
-**Çizimleri üreticinin farklı model ve insan tercihleri anlatımıyla birlikte karşılaştırın.**
-
-Üretici görselleri Claude Fable 5.2 xhigh, GPT-6.2 Astra xhigh ve GPT-6.2 Astra max olarak etiketliyor. Hepsi aynı isteği kullanıyor; max çalışması için az yönlendirme bildiriyor.
-
-<table><thead><tr><th>Claude Fable 5.2 xhigh</th><th>GPT-6.2 Astra xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg" alt="Claude Fable 5.2 xhigh" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304410742784-5cf5c829152c.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304410742784-5cf5c829152c.jpg" alt="GPT-6.2 Astra xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304335220736-8e1748b48fae.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304335220736-8e1748b48fae.jpg" alt="GPT-6.2 Astra max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-103"></a>
-### Örnek 103: [Tek denemelik iki uçak görevi yorumu](https://x.com/askKlaus/status/2123693176162595179) (yazan [@askKlaus](https://x.com/askKlaus))
-
-**Ortak oyun sahnesi isteğinde karakter kullanımını, ışığı ve ortamı karşılaştırın.**
-
-Üretici GPT-6.2 Astra ve Gemini Neon’dan aynı GTA 6 uçak görevini birer denemede yorumlamalarını istedi. Video ikisini etiketliyor; yazar sırasıyla yaklaşık 16 ve 22 dakika bildiriyor.
-
-[![Tek denemelik iki uçak görevi yorumu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123692883169427456-poster-60e1f3063866.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123692883169427456-eeb64ea4b9c2.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-104"></a>
-### Örnek 104: [Aynı Meshy varlıklarıyla iki sokak yarışçısı](https://x.com/MeshyAI/status/2123687796154200495) (yazan [@MeshyAI](https://x.com/MeshyAI))
-
-**İstek ve 3B varlıklar sabitken sahne tasarımındaki farkı test edin.**
-
-Meshy, Claude Fable 5.2 ve GPT-6.2 Astra’ya aynı Three.js sokak yarışı istemiyle 19 Meshy varlığı verdi. Test, web araması ve kod düzenlemesi olmadan model başına bir üretime izin verdi.
-
-[![Aynı Meshy varlıklarıyla iki sokak yarışçısı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123668358394683392-poster-97730eadf00a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123668358394683392-e734f340de41.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-105"></a>
-### Örnek 105: [Blender’da ayrıştırılmış PC montajı](https://x.com/aijoey/status/2123684286318669976) (yazan [@aijoey](https://x.com/aijoey))
-
-**Ayrıştırma görünümünün bileşen sırasını ve ilişkisini nasıl anlattığını inceleyin.**
-
-Üretici GPT-6.2 Astra ve Blender’ı kaynak gösteriyor. Animasyon kasa, soğutucu, anakart ve çipi içeriyor; çip de katmanlara ayrılıyor.
-
-[![Blender’da ayrıştırılmış PC montajı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123684189996298240-poster-ac319371f43a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123684189996298240-84a10f9675b8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-106"></a>
-### Örnek 106: [Dada esinli animasyonlu kâğıt kolajı](https://x.com/Leviwoyun/status/2123681305951187449) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
-
-**Kısa animasyonda kâğıt dokusu, tipografi ve kesilmiş şekilleri inceleyin.**
-
-Üretici GPT-6.2 Astra’yı Dada esinli stilde test ettiğini söylüyor ve kullandığı açık skill’i bağlantılıyor. Önizleme kâğıt dokuları ve nota yanında stilize müzisyen gösteriyor.
-
-[Demoda kullanılan skill](https://github.com/lemomo-ai/lemo-opuscar).
-
-[![Dada esinli animasyonlu kâğıt kolajı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123680714784972800-poster-2512353c3b3c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123680714784972800-49001bfc9723.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-107"></a>
-### Örnek 107: [Şelale fotoğrafı Vision Pro sahnesine dönüşüyor](https://x.com/xbh_artist/status/2123680650628649116) (yazan [@xbh_artist](https://x.com/xbh_artist))
-
-**Fotoğraftan sahneye akışta uzamsal dönüşümü, varlık tekrarını ve etkileşimi ayırın.**
-
-Üretici Seljalandsfoss fotoğrafını ML-SHARP ile dönüştürdü, Vision Pro etkileşimini GPT-6.2 Astra ile yazdı ve Tripo yapımı döndürülmüş kayayı yeniden kullandı.
-
-[![Şelale fotoğrafı Vision Pro sahnesine dönüşüyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123675541492695040-poster-4fb3dd2a5df4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123675541492695040-3320e19b56d6.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-108"></a>
-### Örnek 108: [Nilüfer fotoğrafı Monet tarzı etütlere dönüşüyor](https://x.com/wenwen11703261/status/2123665297773338890) (yazan [@wenwen11703261](https://x.com/wenwen11703261))
-
-**Aynı konunun varyasyonlarında fırça dokusu, ışık ve paleti karşılaştırın.**
-
-Üretici nilüferleri nisanda fotoğrafladığını ve GPT-6.2 Astra’dan fotoğrafı Monet tarzında yorumlamasını istediğini söylüyor. Paylaşım sonuç görsel serisini içeriyor.
-
-<table><thead><tr><th>Nilüfer etüdü 1</th><th>Nilüfer etüdü 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png" alt="Nilüfer etüdü 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664282902769664-2a02fcb010fc.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664282902769664-2a02fcb010fc.png" alt="Nilüfer etüdü 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Nilüfer etüdü 3</th><th>Nilüfer etüdü 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664302435606528-f392875a263c.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664302435606528-f392875a263c.png" alt="Nilüfer etüdü 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664320961912832-68781ae65e56.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664320961912832-68781ae65e56.png" alt="Nilüfer etüdü 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Nilüfer etüdü 5</th><th>Nilüfer etüdü 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664339588829184-ef0d7253b0e4.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664339588829184-ef0d7253b0e4.png" alt="Nilüfer etüdü 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664355623583744-f00cfac016e1.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664355623583744-f00cfac016e1.png" alt="Nilüfer etüdü 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Nilüfer etüdü 7</th><th>Nilüfer etüdü 8</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664372899999745-a5f9a4d5032f.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664372899999745-a5f9a4d5032f.png" alt="Nilüfer etüdü 7" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664393422684160-ecfcbf888d72.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664393422684160-ecfcbf888d72.png" alt="Nilüfer etüdü 8" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Nilüfer etüdü 9</th><th>Nilüfer etüdü 10</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664416294219776-3216d977bd79.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664416294219776-3216d977bd79.png" alt="Nilüfer etüdü 9" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664435629940736-15eb08e4da56.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664435629940736-15eb08e4da56.png" alt="Nilüfer etüdü 10" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Nilüfer etüdü 11</th><th>Nilüfer etüdü 12</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664450637246464-ff45c7c4ad2e.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664450637246464-ff45c7c4ad2e.png" alt="Nilüfer etüdü 11" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664463664742400-bf34d46c0138.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664463664742400-bf34d46c0138.png" alt="Nilüfer etüdü 12" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-109"></a>
-### Örnek 109: [Ortak kemerden görünen yedi kod çizimi](https://x.com/dingchilling/status/2123653695141564431) (yazan [@dingchilling](https://x.com/dingchilling))
-
-**Serideki renk ve konu değişimlerini tekrarlanan çerçeveyle izleyin.**
-
-Üretici çok stilli görselleri GPT-6.2 Astra’ya atfediyor ve kodla yapıldıklarını söylüyor. Her çizim kemerden farklı bir sahne veya yorum gösteriyor.
-
-<table><thead><tr><th>Kemer çizimi 1</th><th>Kemer çizimi 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg" alt="Kemer çizimi 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652607894056960-2f1aa20c9a21.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652607894056960-2f1aa20c9a21.jpg" alt="Kemer çizimi 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Kemer çizimi 3</th><th>Kemer çizimi 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606665056256-5dc78a0c9c04.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606665056256-5dc78a0c9c04.jpg" alt="Kemer çizimi 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606694400000-fc0d662be0d6.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606694400000-fc0d662be0d6.jpg" alt="Kemer çizimi 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Kemer çizimi 5</th><th>Kemer çizimi 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606690299904-166f6d3f0ac1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606690299904-166f6d3f0ac1.jpg" alt="Kemer çizimi 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606677716992-1f4a6952d054.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606677716992-1f4a6952d054.jpg" alt="Kemer çizimi 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Kemer çizimi 7</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606656696320-b60fa970a0a3.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606656696320-b60fa970a0a3.jpg" alt="Kemer çizimi 7" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-110"></a>
-### Örnek 110: [Three.js ile Kyoto’da iki şafak yürüyüşü](https://x.com/teddyaisi/status/2123627618146959641) (yazan [@teddyaisi](https://x.com/teddyaisi))
-
-**İki model aynı şafak yürüyüşünü canlandırırken ışık ve yol tasarımını karşılaştırın.**
-
-Üretici üst videoyu GPT-6.2 Astra, alt videoyu Gemini 4 Neon olarak etiketliyor. İstek, 20 saniyelik Three.js yürüyüşünde Senbon Torii ve Arashiyama bambu korusunu kapsıyor.
-
-[![Three.js ile Kyoto’da iki şafak yürüyüşü](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123627040813568000-poster-6539af395982.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123627040813568000-533499dd1423.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-111"></a>
-### Örnek 111: [OpenMotion’da drone yarışı şablonunu yeniden kurmak](https://x.com/Leviwoyun/status/2123622476160868724) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
-
-**İki tur değişimin etkisini görmek için yeniden kurulan diziyi özgün şablonla karşılaştırın.**
-
-Üretici açık kaynak OpenMotion projesinin AI Grand Prix drone yarışı şablonunu GPT-6.2 Astra high ile test etti. Yan yana kayıt, iki tur revizyon sonrası sonucu belgeliyor.
-
-[![OpenMotion’da drone yarışı şablonunu yeniden kurmak](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123620702435872768-poster-6f3ad265f211.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123620702435872768-1e77e08568b7.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-112"></a>
-### Örnek 112: [Astra ile planlanan erik çiçeği vinyeti](https://x.com/superfang119/status/2123608080781099337) (yazan [@superfang119](https://x.com/superfang119))
-
-**Durağan görselle bitmiş videoyu karşılaştırırken kavram geliştirmeyi işleme aşamasından ayırın.**
-
-Üretici GPT-6.2 Astra’dan karakter hayal etmesini istedi; sahneyi düşen erik çiçeği için duran yolcu olarak anlatıyor. 15 saniyelik video işlemesini yerel MiniMax H3’e atfediyor ve iki istemi de yanıtlarda paylaştığını söylüyor.
-
-<table><thead><tr><th>Karakterin durağan görseli</th><th>MiniMax H3 ile işlenen video</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916209152001-0bbee0b5d360.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916209152001-0bbee0b5d360.jpg" alt="Karakterin durağan görseli" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916242784256-953fc751a3e3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916242784256-poster-76dd339e8f7f.jpg" alt="MiniMax H3 ile işlenen video" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-113"></a>
-### Örnek 113: [Yavru kedi kodla işlenmiş odayı keşfediyor](https://x.com/rockeymen/status/2123605250825486383) (yazan [@rockeymen](https://x.com/rockeymen))
-
-**Küçük karakterin 3B sahne olarak kurulmuş odadaki hareketini inceleyin.**
-
-Üretici 3B sahne yapımını GPT-6.2 Astra’ya atfediyor ve videoyu kodla işlediğini anlatıyor. Video, mobilyalı odada yavru kedinin macerasını gösteriyor.
-
-[![Yavru kedi kodla işlenmiş odayı keşfediyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123602208608690176-poster-ba1e502f7eb0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123602208608690176-6d17303a6166.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-114"></a>
-### Örnek 114: [Modeller arasında geliştirilen açık dünya sürüş prototipi](https://x.com/rubenssoto_ai/status/2123604745571164180) (yazan [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**Oynanabilir otomobil prototipinden grafik iyileştirmeye model devrini inceleyin.**
-
-Üretici açık dünya otomobil oyununa GPT-6.2 Astra ile başlayıp Claude Opus 5.5’ten grafikleri iyileştirmesini istedi. Çalışma sürüyor ve en az on istem kullanıldığını bildiriyor.
-
-[Yayımlanan tarayıcı sürümünü oyna](https://horizon-run.rubenssoto2005.chatgpt.site/).
-
-[![Modeller arasında geliştirilen açık dünya sürüş prototipi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-poster-9552d8380ec0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-19d42737e58f.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-115"></a>
-### Örnek 115: [Gerçek çekime eklenen animasyonlu karakterler](https://x.com/samyamiam/status/2123593275844293039) (yazan [@samyamiam](https://x.com/samyamiam))
-
-**Üretilmiş durağan görseli ayrı animasyonla birleştirip figürlerin plana yerleşimini inceleyin.**
-
-Üretici başlangıç görselini ChatGPT’de üretip GPT-6.2 Astra’dan canlandırmasını istediğini anlatıyor. Video masa çevresindeki gerçek çekime yerleştirilmiş karakterleri gösteriyor.
-
-[![Gerçek çekime eklenen animasyonlu karakterler](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123588252024328192-poster-98d967cbaf70.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123588252024328192-508732c0ed5a.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-116"></a>
-### Örnek 116: [Three.js sahneleri Seedance videosuyla karşılaştırılıyor](https://x.com/ArtificialAnlys/status/2123581865965855205) (yazan [@ArtificialAnlys](https://x.com/ArtificialAnlys))
-
-**Kodla işlenen ve üretilmiş videonun aynı kamera yollarını nasıl izlediğini karşılaştırın.**
-
-Artificial Analysis, GPT-6.2 Astra’nın Sidney Opera Binası, ayrıştırılmış saat ve ejderha sahnesi için Three.js yazmasını gösteriyor. Dreamina Seedance 2.5 kamera yönlerini metin ve rota referans görselleriyle aldı. İkisi de 15 saniye, 1080p ve 24 fps ile gösterildi.
-
-[![Three.js sahneleri Seedance videosuyla karşılaştırılıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123581196999475200-poster-361d733cb014.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123581196999475200-2b6c9773903c.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-117"></a>
-### Örnek 117: [Astra kiralık GPU’da Blender ejderhası işliyor](https://x.com/TokenGremlin/status/2123572605516964080) (yazan [@TokenGremlin](https://x.com/TokenGremlin))
-
-**GPU kurulumu ve dışa aktarma için mevcut Blender projesini ajana verme örneği olarak oturumu inceleyin.**
-
-Üretici, Higgsfield Supercomputer içindeki GPT-6.2 Astra’ya NVIDIA L40S üzerinde OptiX kurulumu ve mevcut Blender projesinin işlenmesini atfediyor. Bildirilen oturumda 1920×804 çözünürlükte 960 kare yaklaşık 88 dakikada işlendi.
-
-[![Astra kiralık GPU’da Blender ejderhası işliyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123555734533062656-poster-f3028f50a126.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123555734533062656-5bd123bb9579.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-118"></a>
-### Örnek 118: [Yakından canlandırılan büyük güve](https://x.com/lemomo_ai/status/2123569820105162899) (yazan [@lemomo_ai](https://x.com/lemomo_ai))
-
-**Kısa böcek etüdünde kanat zamanlamasını ve küçük vücut hareketlerini inceleyin.**
-
-Üretici videoyu GPT-6.2 Astra High olarak etiketliyor ve büyük bir güveyi hareket halinde sunuyor.
-
-[![Yakından canlandırılan büyük güve](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123569653385756672-poster-529770d3f347.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123569653385756672-3730d65684ec.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-119"></a>
-### Örnek 119: [Three.js içinde kurgusal fırlatma animasyonu](https://x.com/zavrenn/status/2123566988148846777) (yazan [@zavrenn](https://x.com/zavrenn))
-
-**Minyatür sahnenin geometri ve kamera hareketiyle fırlatmayı nasıl sunduğunu inceleyin.**
-
-Üretici Three.js sahnesini GPT-6.2 Astra’ya atfediyor ve içe aktarılmış model kullanmadığını söylüyor. Kayıt kurgusal fırlatmayı gösteriyor; paylaşım keşfedilebilir sahneyi bağlantılıyor.
-
-[Three.js sahnesini keşfedin](https://worldframe.zavrenn.workers.dev).
-
-[![Three.js içinde kurgusal fırlatma animasyonu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123565693966733312-poster-46a3f850761a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123565693966733312-971a0dd5f771.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-120"></a>
-### Örnek 120: [Bir karakter kediyi gözleriyle takip ediyor](https://x.com/ShadeLurk/status/2123542270381293970) (yazan [@ShadeLurk](https://x.com/ShadeLurk))
-
-**Kedi görüşten çıktığında küçük bakış kaymalarıyla büyük baş dönüşlerini karşılaştırın.**
-
-Üretici Tripo ve GPT-6.2 Astra’yı kaynak gösteriyor; MetaHuman Animator Markerless Motion Capture, UE 5.9 için Kimodo ve blender-skills’i anıyor. Video, kediyle etkileşen stilize karakteri gösteriyor.
-
-[![Bir karakter kediyi gözleriyle takip ediyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123540959745257472-poster-ec2513b0c52d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123540959745257472-021bdb1710ef.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-121"></a>
-### Örnek 121: [Orman üzerinde yangın söndürme uçağı oyunu](https://x.com/loktar00/status/2123541074232901885) (yazan [@loktar00](https://x.com/loktar00))
-
-**Uçak içi görünümlerin ve görev ipuçlarının oyuncuyu su ile orman yangınları arasında nasıl yönlendirdiğine bakın.**
-
-Video, yapımı GPT-6.2 Astra olarak etiketliyor; etkin yangın cepheleri olan orman ve göl üzerinde uçak gösteriyor. Yazar bunu yangın söndürme oyunu olarak sunuyor.
-
-[![Orman üzerinde yangın söndürme uçağı oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123527155371958272-poster-af2b66a0652f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123527155371958272-ce34500615ad.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-122"></a>
-### Örnek 122: [İki model bir manzara serisini canlandırıyor](https://x.com/codewithjerry01/status/2123535538317594832) (yazan [@codewithjerry01](https://x.com/codewithjerry01))
-
-**Her manzaranın iki sürümünde ışığı ve hareketi karşılaştırın.**
-
-Kayıtta birkaç manzara dizisinde Claude Fable 5.2, GPT-6.2 Astra’nın üzerinde gösteriliyor. Paylaşım modelleri adlandırıyor; çalışma ayarı veya süre ayrıntısı vermiyor.
-
-[![İki model bir manzara serisini canlandırıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123535464544034817-poster-a73fc2132ba0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123535464544034817-b6e58a8f93e0.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-123"></a>
-### Örnek 123: [Dört model açık alanda atları canlandırıyor](https://x.com/jony_palino/status/2123521701891748223) (yazan [@jony_palino](https://x.com/jony_palino))
-
-**Her sürümün at yürüyüşü, vücut ağırlığı ve dış ışığı nasıl aktardığını karşılaştırın.**
-
-Video GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon ve Claude Fable 5.2’yi etiketliyor. Dört panel, dış ortamda bir atın farklı yorumlarını gösteriyor.
-
-[![Dört model açık alanda atları canlandırıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123519811388895232-poster-9685bf212f54.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123519811388895232-36ca6ae1a681.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-124"></a>
-### Örnek 124: [3B karakter için saç fiziği](https://x.com/ryanflorence/status/2123521045105975357) (yazan [@ryanflorence](https://x.com/ryanflorence))
-
-**Saçın iki karakter animasyonundaki tepkisini incelemek için kurulum görseliyle hareket videosunu birlikte kullanın.**
-
-Üretici, karakterin saçına fizik eklenmesini istedikten sonra GPT-6.2 Astra’yı kaynak gösteriyor. Durağan görsel saç kurulumunu birkaç açıdan, video ise yürüyüş ve savaş bekleme animasyonunu gösteriyor.
-
-<table><thead><tr><th>Üç açıdan saç kurulumu</th><th>Yürüyüş ve savaş bekleme önizlemesi</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520274520027136-463c7b021ab0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520274520027136-463c7b021ab0.jpg" alt="Üç açıdan saç kurulumu" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520741723480064-7b5ac4ccabd0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520741723480064-poster-ce9ba80482a5.jpg" alt="Yürüyüş ve savaş bekleme önizlemesi" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-125"></a>
-### Örnek 125: [Tek denemelik üç yüzen ada yapımı](https://x.com/0xShoopy/status/2123518721981374468) (yazan [@0xShoopy](https://x.com/0xShoopy))
-
-**Işık farkları belirginleştiğinde aynı üç sahneyi gündüz ve gece karşılaştırın.**
-
-Üretici aynı istemle her düzen için bir deneme bildiriyor: GPT-6.2 Astra, Claude Fable 5.2 ve Fable danışmanlı Claude Opus 5.5. Paylaşım her çalışmanın süresini ve maliyetini veriyor; video üç çıktıyı birlikte gösteriyor.
-
-[![Tek denemelik üç yüzen ada yapımı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517971037327361-poster-7e27baf7db87.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517971037327361-9b7656c668d0.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-126"></a>
-### Örnek 126: [Tek denemelik Mars yaşam alanı kıyaslaması](https://x.com/anshuc/status/2123517628258058470) (yazan [@anshuc](https://x.com/anshuc))
-
-**dream-loop içinde aynı istekle yapılan çalışmaları karşılaştırmadan önce yaşam alanını inceleyin.**
-
-Üretici birkaç modele aynı tek denemelik Mars yaşam alanı görevinin verildiğini söylüyor. Video altı model karşılaştırması gösteriyor; paylaşım model etiketli açık kıyaslamayı bağlantılıyor.
-
-[Kıyaslama karşılaştırması](https://dreambench.anshu.dev).
-
-[![Tek denemelik Mars yaşam alanı kıyaslaması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517504727449600-poster-7a6b7360c92f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517504727449600-9c01502da96b.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-60"></a>
-### Örnek 60: [Frontier Observatory zaman çizelgesi paneli](https://news.ycombinator.com/item?id=50553966) (yazan [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp))
-
-**Araştırma izleme isteğini kompakt ve etkileşimli bir panele dönüştürün.**
-
-mnhcorp, öncü laboratuvarların duyurularını ve araştırmalarını zaman içinde gezmek için Frontier Observatory sitesini paylaşıyor. Üretici çalışmayı GPT-6.2 Astra High’a atfediyor ve başlangıçtaki açık isteği geliştirdiğini anlatıyor. Canlı arayüz dönem seçici, zaman serisi grafiği, laboratuvar başına son gelişmeler, filtreler ve arşiv gezinmesini birleştiriyor. Bu, incelenebilir bir ön yüz çıktısıdır; dizinlenen olaylar ve öngörüler projenin kendi verileri ve tahminleridir, laboratuvar çıktılarının bağımsız doğrulanmış ölçümü değildir.
-
-[Yayımlanmış paneli keşfedin](https://frontier-lab-observatory.lucentcarrot1.chatgpt.site/).
-
-[![Frontier Observatory zaman çizelgesi paneli](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-61"></a>
-### Örnek 61: [Kiraz çiçeklerini yan yana çizmek](https://x.com/nicochristie/status/2123185990923874325) (yazan [@nicochristie](https://x.com/nicochristie))
-
-**İki modelin aynı sahneyi çizgi çizgi nasıl oluşturduğunu karşılaştırın.**
-
-Nico Christie, Draw with Me içinde Claude Fable 5.2 ve GPT-6.2 Astra etiketli iki kiraz çiçeği sahnesi gösteriyor. Kayıt, ortak arayüzde farklı kompozisyonları ve çizim sıralarını sergiliyor. Üreticinin tek bir örneğidir; kontrollü sanatsal kalite puanı içermez.
-
-[![Kiraz çiçeklerini yan yana çizmek](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123185045305470976-poster-83a549c6f6b2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123185045305470976-29f433f6e329.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-62"></a>
-### Örnek 62: [Tek HTML dosyasında Alp helikopter oyunu](https://x.com/vib3coded/status/2123173597661233427) (yazan [@vib3coded](https://x.com/vib3coded))
-
-**Kompakt bir tarayıcı oyununda uçuş kontrollerini ve kamera geçişlerini kontrol edin.**
-
-Üretici, Alp vadisinde uçan piksel tarzı bir helikopter gösteriyor ve tek HTML dosyasında üç kamera görünümü bulunduğunu bildiriyor. Belirtilen 16 dakika ve $6.55 bu çalışmaya aittir.
-
-[![Tek HTML dosyasında Alp helikopter oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123172517741297664-poster-046b00d42596.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123172517741297664-b3caa0da4462.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-63"></a>
-### Örnek 63: [Dört model birbirine geçen dişlileri canlandırıyor](https://x.com/SPAC89/status/2123171830739632189) (yazan [@SPAC89](https://x.com/SPAC89))
-
-**Maliyet hakkında sonuca varmadan önce görünen dişli düzenlerini ve hareketi karşılaştırın.**
-
-Üretici tek kayıtta Gemini 4 Neon, Gemini 4 Carbon, GPT-6.2 Astra Max ve GPT-6.2 Sol Max gösteriyor. Dört mekanizmanın dişli düzenleri ve ayrıntıları farklı. Kayıt, üreticinin düzeninde görsel karşılaştırma yapmaya olanak tanıyor.
-
-[![Dört model birbirine geçen dişlileri canlandırıyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123170788958171137-poster-04fb18026784.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123170788958171137-9d51b6b659ef.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-64"></a>
-### Örnek 64: [New York pizzacısı için dört açılış sayfası](https://x.com/eliadele/status/2123162596790718674) (yazan [@eliadele](https://x.com/eliadele))
-
-**Her modele aynı kısa isteği verip oluşturmayı seçtiği etkileşimleri karşılaştırın.**
-
-OutputBench, tek cümlelik istekten hayalî bir New York pizzacısının dört yorumunu gösteriyor. Astra sürümü kayan yazı ve tek renkli şehir görünümü kullanıyor. Üretici bu çalışma için $4.09 bildiriyor. Yayımlanan maliyetler ve tasarımlar kaydedilen testi anlatıyor.
-
-[![New York pizzacısı için dört açılış sayfası](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123162533758644224-poster-1c36c5408ded.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123162533758644224-b170fcab8a5c.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-65"></a>
-### Örnek 65: [İki mimari taşıyıcı sistem çalışması](https://x.com/ivanainai/status/2123160875611623711) (yazan [@ivanainai](https://x.com/ivanainai))
-
-**Eşleştirilmiş çıktılarda hangi yapısal ayrıntıların göründüğünü inceleyin.**
-
-Kaynak, Fable 5.2 ve Astra 6.2’ye atfedilen etiketli iki mimari taşıyıcı sistem görünümü gösteriyor. Yanındaki fiyatlar Artificial Analysis verilerine dayanıyor. Paylaşım bu görüntüleri oluşturmanın süresini veya maliyetini bildirmiyor.
-
-[![İki mimari taşıyıcı sistem çalışması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123160210030075904-poster-b8b2e5471d19.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123160210030075904-caff03a482bd.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-66"></a>
-### Örnek 66: [Kodla işlenen Yosemite Firefall sahnesi](https://x.com/LexnLin/status/2123156510339465525) (yazan [@LexnLin](https://x.com/LexnLin))
-
-**Işık ve hareketli şelalenin kısa bir sahneyi nasıl aktarabildiğini inceleyin.**
-
-LexnLin, uçurum önünde şelale gösteren animasyonlu Firefall sahnesini paylaşıyor ve kodu GPT-6.2 Astra’ya atfediyor. Video görsel bir sonuç sağlıyor. Yazar tam isteği veya uygulama ayrıntılarını vermiyor.
-
-[![Kodla işlenen Yosemite Firefall sahnesi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123148879977668610-poster-8a08a19bec22.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123148879977668610-cd895c4e9c6d.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-67"></a>
-### Örnek 67: [Piyano rulosu editöründe sıralanmış bir şarkı](https://x.com/aisearchio/status/2123150416448020698) (yazan [@aisearchio](https://x.com/aisearchio))
-
-**Sesi, kayıtta görünen notalar ve parça düzeniyle birlikte değerlendirin.**
-
-AI Search, GPT-6.2 Astra’ya atfedilen bir şarkı paylaşıyor. Videoda şarkı çalarken çok kanallı düzenleme ve piyano rulosu notaları görülüyor. Kaynak, üretim sürecinin hangi kısımlarını modelin yaptığını belirtmiyor.
-
-[![Piyano rulosu editöründe sıralanmış bir şarkı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123150294356037633-poster-cf8c8ef0b5bb.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123150294356037633-4ec077feba6d.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-68"></a>
-### Örnek 68: [Akıllı ev panelinde bozulma dalgaları](https://x.com/JamesC_Alpha/status/2123143524530913734) (yazan [@JamesC_Alpha](https://x.com/JamesC_Alpha))
-
-**Referansla yönlendirilen animasyonun çevresindeki kontrollere uyup uymadığını inceleyin.**
-
-JamesC_Alpha, dalga biçimli bozulma içeren bir panel animasyonu paylaşıyor ve bunu GPT-6.2 Astra ile referansa dayalı iş akışına bağlıyor. Video görsel efekti bağlam içinde gösteriyor. Paylaşım, ilgili skill için yorumlara yönlendiriyor.
-
-[![Akıllı ev panelinde bozulma dalgaları](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123143475440787456-poster-ac0962416665.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123143475440787456-4f4d8d77e057.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-69"></a>
-### Örnek 69: [Game Boy kasaba teması ve nota videosu](https://x.com/aug5thmusic/status/2123140487368642799) (yazan [@aug5thmusic](https://x.com/aug5thmusic))
-
-**Müzikal parçaları incelemek için chiptune isteğini görsel bir partisyonla birleştirin.**
-
-Yazar, LilyPond beste isteği ve ayrı video isteği içeren bir GPT-6.2 Astra xhigh örneği paylaşıyor. Kayıt, piksel tarzı kasabayı notalarla birleştiriyor. İstek, iç içe geçen iki melodik enstrüman ve Game Boy ses kısıtlarını gerektiriyor.
-
-[![Game Boy kasaba teması ve nota videosu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139516274003968-poster-3bbdd7bc1684.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139516274003968-42a255d65cf2.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-70"></a>
-### Örnek 70: [macOS için moleküler konformer görüntüleyici](https://x.com/DeryaTR_/status/2123140175807304163) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
-
-**Bilimsel görüntüleyicinin içe aktarma, döndürme ve okunaklı kontrolleri birleştirdiğini kontrol edin.**
-
-Derya, GPT-6.2 Astra ile yapılmış macOS kimya uygulamasını paylaşıyor; moleküler konformerleri göstermeyi ve döndürmeyi sergiliyor. Yazar anlatım için Higgsfield’ı kaynak gösteriyor. Kayıt arayüzü gösterse de analitik doğruluğu ortaya koymuyor.
-
-[![macOS için moleküler konformer görüntüleyici](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139873272221696-poster-21eac403c7be.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139873272221696-807df9200d14.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-71"></a>
-### Örnek 71: [Godot’ta göz kırpan bekleme animasyonu](https://x.com/soya_da_yoot/status/2123137245607555293) (yazan [@soya_da_yoot](https://x.com/soya_da_yoot))
-
-**Karakteri oyun motoruna aktardıktan sonra ince bekleme hareketlerini önizleyin.**
-
-Üretici, bekleme animasyonunu ve karakterin Godot projesine aktarılmasını GPT-6.2 Astra’ya atfediyor. Videoda sade bir sahnede duran stilize figürün, yazarın belirttiği göz kırpma da dahil küçük hareketleri görülüyor.
-
-[![Godot’ta göz kırpan bekleme animasyonu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123137010122584065-poster-bf795035d5f4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123137010122584065-aee4ec5a5942.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-72"></a>
-### Örnek 72: [Three.js içinde etkileşimli yelkenliler](https://x.com/marcthecreatorr/status/2123135975308038590) (yazan [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Aynı modelleme isteği altında gövdeleri, yelkenleri ve ışığı karşılaştırın.**
-
-Üretici, Astra ve Opus 5.5 gemilerini paylaşıyor; ikisine de ek istem veya elle düzeltme olmadan aynı Three.js isteğini verdiğini bildiriyor. Çalışmalar farklı araçlar kullandı ve farklı süreler aldı. Görüntüler iki geminin görsel karşılaştırmasını destekliyor.
-
-[![Three.js içinde etkileşimli yelkenliler](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123135680050085888-poster-1c911dd3358a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123135680050085888-bf9ca4eab721.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-73"></a>
-### Örnek 73: [Astra ve Fable arasında tek satranç oyunu](https://x.com/Leapofcode/status/2123078382628000098) (yazan [@Leapofcode](https://x.com/Leapofcode))
-
-**Genelleme yapmadan önce tek maçın hamlelerini ve sonucunu inceleyin.**
-
-Leapofcode, GPT-6.2 Astra ile Claude Fable 5.2 arasındaki satranç oyununu paylaşıyor. Üretici, Astra’nın 71 hamle sonunda kazandığını bildiriyor. Tek oyun, oyun gücü sıralaması oluşturmak için yeterli değildir.
-
-[![Astra ve Fable arasında tek satranç oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123078116801499137-poster-0398233cfd9d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123078116801499137-17b78c7589bb.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-74"></a>
-### Örnek 74: [Gece-gündüz döngülü voksel kale oyunu](https://x.com/marcthecreatorr/status/2123058963197362606) (yazan [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Oyunun çevresel özelliklerini videoda görünen kontrollerle karşılaştırın.**
-
-Üretici, GPT-6.2 Astra xhigh ile yapılmış; kaleler, fenerler, su çarkı, gece-gündüz döngüsü ve uçuş modu içeren bir voksel sandbox gösteriyor. 78 dakikalık çalışma ve yaklaşık $5.69 tahmini API maliyeti bildiriyor.
-
-[![Gece-gündüz döngülü voksel kale oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123058287004229632-poster-b2280028bcab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123058287004229632-5601d374166e.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-37"></a>
-### Örnek 37: [İndirilen hazır varlıkla oluşturulan bir T-Rex](https://x.com/luckeyfaraday/status/2122854206709051691) (yazan [@luckeyfaraday](https://x.com/luckeyfaraday))
-
-**Modelleme görevini değerlendirirken bitmiş modelin yanında kullanılan varlıkların kaynağını da kontrol edin.**
-
-Yazar, dönen bir T-Rex videosuyla birlikte Astra’nın modeli oluşturmak yerine hazır bir animasyonlu model indirdiğini bildiren konuşma ekran görüntüsünü paylaşıyor. Ekran görüntüsü kaynak olarak animalanimator.com adresini gösteriyor. Örnek, hazır varlıkları birleştirmeyle özgün modelleme arasındaki ayrımı somutlaştırıyor; paylaşımda eksiksiz ve yeniden üretilebilir bir talimat kaydı bulunmuyor.
-
-<table><thead><tr><th>Görsel 1</th><th>Görsel 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195858391040-3bc46739b1ed.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195858391040-3bc46739b1ed.jpg" alt="İndirilen hazır varlıkla oluşturulan bir T-Rex — Görsel 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195904581632-ad500c08062d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195904581632-poster-b6fad0683195.jpg" alt="İndirilen hazır varlıkla oluşturulan bir T-Rex — Görsel 2" width="360"></a></td></tr></tbody></table>
-
-Type: Limit | Date: 2026-11-18
-
----
-
-<a id="case-38"></a>
-### Örnek 38: [Tek model çağrısıyla basketbolcuların pozları](https://x.com/skalskip92/status/2122847867782009063) (yazan [@skalskip92](https://x.com/skalskip92))
-
-**Uzamsal yorumlama ve poz hizalamasını incelemek için bir spor sahnesi kullanın.**
-
-Piotr Skalski, oyuncuların üzerine iskeletlerin bindirildiği basketbol görüntüleri sunuyor ve üç boyutlu poz tahminini high düzeyinde tek bir GPT-6.2 Astra API çağrısına bağlıyor. Video, görünür bir hizalama örneği sağlıyor. Bir veri kümesindeki doğruluğu ortaya koymuyor ve üretimde kullanılan bir takip hattını belgelemiyor.
-
-[![Tek model çağrısıyla basketbolcuların pozları](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845931888336896-poster-d9ff3af854f1.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845931888336896-502028b390cf.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-39"></a>
-### Örnek 39: [Bir ek istekle genişletilen Babylon.js zindanı](https://x.com/intheworldofai/status/2122846010367934819) (yazan [@intheworldofai](https://x.com/intheworldofai))
-
-**Kısa bir ek isteğin mevcut tarayıcı oyunu sahnesini nasıl değiştirdiğini inceleyin.**
-
-Üretici, Minecraft Dungeons tarzında bir Babylon.js RPG’sini anlatıyor, ardından iyileştirilmesini istiyor. Paylaşılan görüntülerde donmuş bir demirhane, demirci ve büyük bir golem karşılaşması var. Yazar, iki zindanın da tek HTML dosyasında çevrimdışı çalıştığını söylüyor ve çalışmayı Ultra Mode olarak etiketliyor. Paylaşım yinelemeyi gösteriyor; kontrollü bir karşılaştırma sunmuyor.
-
-[![Bir ek istekle genişletilen Babylon.js zindanı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845893455908865-poster-25a2d79f3f20.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845893455908865-f0b001903b84.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-40"></a>
-### Örnek 40: [LIBERO denemelerinde robot manipülasyon kodu](https://x.com/withplayground/status/2122844707474522616) (yazan [@withplayground](https://x.com/withplayground))
-
-**Her değerlendirme düzenini ayrı tutarak robot kontrol çıktılarını karşılaştırın.**
-
-Playground etiketli robot manipülasyon yürütümleri gösteriyor; simülatör erişimi, gösterimler veya web erişimi olmadan yazılan kodu test ettiğini bildiriyor. Yayıncı, sinir ağı yaklaşımıyla Python kodu yaklaşımını ayırıyor ve 500 LIBERO denemesinde sırasıyla 79% ve 96.8% başarı bildiriyor. Bunlar yayıncının sonuçlarıdır; bağımsız olarak yeniden üretilmiş ölçümler ya da fiziksel robotlarda kullanıma ilişkin kanıt değildir.
-
-[![LIBERO denemelerinde robot manipülasyon kodu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122842367208075264-poster-a9d4e9a475f4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122842367208075264-06fcbd0e72d0.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-41"></a>
-### Örnek 41: [Farklı yineleme bütçeleriyle otomobil modelleri](https://x.com/ZryMiller/status/2122841159739580651) (yazan [@ZryMiller](https://x.com/ZryMiller))
-
-**Geometri ve ayrıntıları karşılaştırırken modellere ayrılan eşit olmayan süreleri kaydedin.**
-
-ZryMiller, Astra 6.2 ve Fable 5.2 etiketli iki beyaz spor otomobil modeli sunuyor. Üretici Astra için yaklaşık üç saat, Fable ile çalışma için iki gün bildiriyor ve Astra modelini daha az ayrıntılı buluyor. Bu farklı yineleme bütçelerini görsellerle birlikte değerlendirin; bu, eşit bütçeli bir test değildir.
-
-[![Farklı yineleme bütçeleriyle otomobil modelleri](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122841072682573824-poster-a76b592b0e63.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122841072682573824-27a7f97b5057.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-42"></a>
-### Örnek 42: [Model nesilleri arasında TikZ tekboynuz çizimi](https://x.com/Angaisb_/status/2122836282875523449) (yazan [@Angaisb_](https://x.com/Angaisb_))
-
-**Tanınabilir biçim ve görsel ayrıntıyı karşılaştırmak için ortak bir çizim isteği kullanın.**
-
-Angaisb_ tarafından paylaşılan özgün görsel, TikZ’de tekboynuz çizme isteği altında GPT-4’ün basit pembe tekboynuzuyla GPT-6.2 Astra’nın daha ayrıntılı çizimini yan yana getiriyor. Bu, yayımlanmış bir görsel karşılaştırma örneğidir. Görsel, tüm üretim kayıtlarını göstermediğinden genel bir kalite puanı olarak yorumlanmamalıdır.
-
-[![Model nesilleri arasında TikZ tekboynuz çizimi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-43"></a>
-### Örnek 43: [Blender’da yapılmış oyuncak kovboy filmi](https://x.com/ChrisGPT/status/2122837291874070590) (yazan [@ChrisGPT](https://x.com/ChrisGPT))
-
-**Aynı yaratıcı istekten çıkan kısa film sahnelemesini ve karakter hareketini karşılaştırın.**
-
-ChrisGPT, etiketli bölünmüş ekran oyuncak kovboy filmi paylaşıyor ve GPT-6.2 Astra ile Fable 5.2’ye aynı on saniyelik Blender isteğinin verildiğini söylüyor. Üretici, Astra için yaklaşık iki saat ve 60,000 üretilmiş token; Fable için yaklaşık yirmi saat ve 150,000–300,000 token bildiriyor. Bunlar üreticinin bildirdiği çalışma değerleridir; yayımlanmış video görsel karşılaştırmayı sağlar.
-
-[![Blender’da yapılmış oyuncak kovboy filmi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122837214916673536-poster-727538b72b7b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122837214916673536-da2cd6faa9e1.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-44"></a>
-### Örnek 44: [Ortak istekten piksel tarzı uçuş oyunları](https://x.com/Densitylucky/status/2122834417647513702) (yazan [@Densitylucky](https://x.com/Densitylucky))
-
-**Üreticinin maliyet etiketlerini koruyarak oyunun sunumunu ve hareketini karşılaştırın.**
-
-Densitylucky, Fable 5.2 ve GPT-6.2 Astra’ya atfedilen iki piksel tarzı uçuş oyunu sunuyor. Üretici aynı istemin kullanıldığını söylüyor; sırasıyla $22.78 ve yaklaşık $10.03 maliyet bildiriyor. Paylaşım ayrıca 143 KB bir kod dosyasından söz ediyor ve istem ile oyun bağlantıları için yanıtlara yönlendiriyor. Bu iddialar kaydedilmiş bir karşılaştırmaya eşlik ediyor; yeniden üretilmiş bir kıyaslama değildir.
-
-[![Ortak istekten piksel tarzı uçuş oyunları](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122804011715960832-poster-2c7efc75a6c7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122804011715960832-4aa208e66880.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-45"></a>
-### Örnek 45: [Animasyonlu yüklemeli tarayıcı CD müzik kutusu](https://x.com/ShadeLurk/status/2122831337321349384) (yazan [@ShadeLurk](https://x.com/ShadeLurk))
-
-**Müzik seçimini, mekanik hareketi ve ses çalmayı tek etkileşimli sayfada birleştirin.**
-
-ShadeLurk’ün müzik kutusu, CD’leri kutularıyla iki oynatıcı arasında taşıyan bir kolu canlandırıyor. Üretici tek HTML dosyasında Web Audio, Canvas/WebGL ve gömülü beş şarkı kullandığını, uyarlama için kaynak kodunu yanıtlarda paylaştığını söylüyor. Kayıt arayüzü ve disk yükleme sırasını gösteriyor; bağlantılı bağlamda yazarın yeniden kullanım talimatları bulunuyor.
-
-[![Animasyonlu yüklemeli tarayıcı CD müzik kutusu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122831048778432512-poster-ad656ceeaf63.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122831048778432512-b671cbfaded9.mp4)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-46"></a>
-### Örnek 46: [Bir içerik videosundan üç ürün reklamı](https://x.com/magnific/status/2122830927332258093) (yazan [@magnific](https://x.com/magnific))
-
-**Ajanın koordinasyonunu videoyu üreten ve düzenleyen medya modellerinden ayırın.**
-
-Magnific, bir içerik üreticisinin videosunu üç ürün reklamı yorumuna dönüştüren Astra destekli MCP iş akışını sunuyor. Bir devam yanıtı, temel videonun Magnific MCP üzerinden Seedance 2.5 ile üretildiğini açıkça belirtiyor; sonraki dönüşümü Magnific Illusion yapıyor. Astra iş akışını koordine ediyor. Yayıncı istemleri konu dizisinde bağlantılıyor; örnek, Astra’nın video karelerini doğrudan sentezlediğini iddia etmiyor.
-
-[Temel videonun üretim düzenini okuyun](https://x.com/magnific/status/2122830970051240072).
-
-[![Bir içerik videosundan üç ürün reklamı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830897535926272-poster-b2000a997bd8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830897535926272-104445c4389c.mp4)
-
-Type: Tutorial | Date: 2026-11-17
-
----
-
-<a id="case-47"></a>
-### Örnek 47: [Birbirine kenetli iki pençe parçasını ayırma](https://x.com/PhysAIAnalysis/status/2122830478663434403) (yazan [@PhysAIAnalysis](https://x.com/PhysAIAnalysis))
-
-**Simüle manipülasyon dizisinin geometrik hedefini gerçekten tamamlayıp tamamlamadığını inceleyin.**
-
-Physical AI Analysis, pençe parçalarını ayırma görevini yan yana sunuyor. Etiketli video, birbirine kenetli iki parçanın kırılmadan ayrılmasını istiyor. Yayıncı, Astra’nın kenetlenme değerini sıfıra indirdiğini, Fable 5.2’nin ise kenetli kaldığını bildiriyor; süre ve maliyetleri de veriyor. Bunlar yayıncının düzenine ait sonuçlardır, genel bir fiziksel akıl yürütme sıralaması değildir.
-
-[![Birbirine kenetli iki pençe parçasını ayırma](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830420450652160-poster-9e835ee2df7b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830420450652160-3859bea86b4f.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-48"></a>
-### Örnek 48: [Fütüristik giysi tasarımları ve iki reklam yorumu](https://x.com/Masimo_Blue/status/2122829067238178940) (yazan [@Masimo_Blue](https://x.com/Masimo_Blue))
-
-**Görsel ürün fikrinin farklı tanıtım yorumlarına dönüşümünü izleyin.**
-
-Masimo_Blue önce GPT-6.2 Astra’ya atfedilen fütüristik iç çamaşırı fikirlerini, ardından tasarım paylaşımını alıntılayan iki tanıtım videosunu paylaşıyor. Görseller tasarımı ve konuşma bağlamını içeriyor; videolar tipografi, ürün sahnelemesi ve ışıkta farklılaşıyor. Yazar, sivri metal parçaların kullanışlılığını da sorguluyor. Paylaşımlar, işleme araçlarını veya üretim hattını eksiksiz belirtmiyor.
-
-[İki tanıtım yorumunu görüntüleyin](https://x.com/Masimo_Blue/status/2122829971660112029).
-
-<table><thead><tr><th>Görsel 1</th><th>Görsel 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288896000-63e2de62584b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288896000-63e2de62584b.jpg" alt="Fütüristik giysi tasarımları ve iki reklam yorumu — Görsel 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062339227649-28f334f041ec.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062339227649-28f334f041ec.jpg" alt="Fütüristik giysi tasarımları ve iki reklam yorumu — Görsel 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Görsel 3</th><th>Görsel 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062318198784-bb9949078abf.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062318198784-bb9949078abf.jpg" alt="Fütüristik giysi tasarımları ve iki reklam yorumu — Görsel 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288941056-fe09897d873a.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288941056-fe09897d873a.jpg" alt="Fütüristik giysi tasarımları ve iki reklam yorumu — Görsel 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Görsel 5</th><th>Görsel 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929415102464-91c555a9a21d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929415102464-poster-4849f6896d0a.jpg" alt="Fütüristik giysi tasarımları ve iki reklam yorumu — Görsel 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929369006080-c5a01b646e59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929369006080-poster-a2653c788379.jpg" alt="Fütüristik giysi tasarımları ve iki reklam yorumu — Görsel 6" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-49"></a>
-### Örnek 49: [Karışık model etiketleriyle yirmi voksel sahnesi](https://x.com/voxelbench/status/2122829449330667636) (yazan [@voxelbench](https://x.com/voxelbench))
-
-**Bir galeriyi karşılaştırırken paylaşım metninin yanında görsellerdeki model etiketlerini de okuyun.**
-
-VoxelBench’in paylaşım metni, yirmi görsellik bu galeriyi Astra’ya atfediyor ve alışılmadık derecede yüksek hata oranını vurguluyor. Görsellere gömülü etiketler ise daha karışık bir tablo gösteriyor: on yedi görsel GPT-6.2 Astra, iki görsel GPT-6.2 Sol diyor ve birinde model etiketi bulunmuyor. Yayımlanan yirmi görselin tümü, bu farklar belirtilerek özgün sıralarında korunuyor. Bağlantılı hata raporu, seçilmiş bu başarılı sahnelere eşlik ediyor; galeri bir başarı oranı ortaya koymuyor.
-
-[Bildirilen üretim hatalarını okuyun](https://x.com/voxelbench/status/2122778737959969177).
-
-<table><thead><tr><th>GPT-6.2 Astra · 1</th><th>GPT-6.2 Astra · 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190976-a197cd919d57.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190976-a197cd919d57.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 3</th><th>GPT-6.2 Astra · 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984141824-d9b790a4b3a7.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984141824-d9b790a4b3a7.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888975810560-b28967f83579.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888975810560-b28967f83579.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 5</th><th>GPT-6.2 Astra · 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888980017152-ef9efa130825.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888980017152-ef9efa130825.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828889038671872-19cdf09a3fb0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828889038671872-19cdf09a3fb0.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Sol · 7</th><th>GPT-6.2 Sol · 8</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888921300992-2f0d06286796.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888921300992-2f0d06286796.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Sol · 7" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888979951616-2711dacc6f53.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888979951616-2711dacc6f53.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Sol · 8" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Etiketsiz · 9</th><th>GPT-6.2 Astra · 10</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888854183936-cfcf29f1cd1e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888854183936-cfcf29f1cd1e.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — Etiketsiz · 9" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888841613315-005e1ca7b001.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888841613315-005e1ca7b001.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 10" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 11</th><th>GPT-6.2 Astra · 12</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824819713-ad90bbab448e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824819713-ad90bbab448e.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 11" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824782848-ff7cbce8062b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824782848-ff7cbce8062b.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 12" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 13</th><th>GPT-6.2 Astra · 14</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984211457-144a7c95c370.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984211457-144a7c95c370.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 13" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888904544256-5bf3a1bb3461.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888904544256-5bf3a1bb3461.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 14" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 15</th><th>GPT-6.2 Astra · 16</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888988434432-198f3d20da1a.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888988434432-198f3d20da1a.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 15" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824832000-029ca87ce81b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824832000-029ca87ce81b.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 16" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 17</th><th>GPT-6.2 Astra · 18</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888816443392-5c25a5a25b16.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888816443392-5c25a5a25b16.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 17" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888845832192-fdb202977df8.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888845832192-fdb202977df8.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 18" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 19</th><th>GPT-6.2 Astra · 20</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888837365760-20c0d461ae97.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888837365760-20c0d461ae97.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 19" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888833183744-85b661c42342.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888833183744-85b661c42342.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi — GPT-6.2 Astra · 20" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-50"></a>
-### Örnek 50: [Denizaltı oyununda Atlantis’i keşfetmek](https://x.com/higgsfield_ai/status/2122827586162340173) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Paylaşılan videodaki model etiketleriyle su altı navigasyon sahnelerini karşılaştırın.**
-
-Higgsfield, GPT-6.2 Astra ve Fable 5.2’ye atfedilen bölünmüş ekran oyun karşılaştırması sunuyor. Denizaltı, kalıntılar ve oyun arayüzü öğeleri içeren Atlantis esinli bir su altı ortamında ilerliyor. Yayıncı, oyunun Higgsfield ile yapıldığını belirtiyor. Video, sahne yorumlarının görsel karşılaştırmasını destekliyor; eşit bütçeli kıyaslamayı veya tüm ara çalışmaları belgelemiyor.
-
-[![Denizaltı oyununda Atlantis’i keşfetmek](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122827515605729280-poster-e6514f6c3a4c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122827515605729280-d2affd96bc04.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-51"></a>
-### Örnek 51: [Animasyonlu okyanus dalgalarında korsan gemisi](https://x.com/Da7_Tech/status/2122826218764439645) (yazan [@Da7_Tech](https://x.com/Da7_Tech))
-
-**Kompakt bir sahnede su, yelken ve ışık hareketinin uyumunu inceleyin.**
-
-Da7_Tech, GPT-6.2 Astra etiketli bir korsan gemisi animasyonu paylaşıyor. Görüntüler ayrıntılı bir yelkenli, alçak güneş ve hareketli deniz suyunu, üreticinin görünür filigranıyla gösteriyor. Somut bir sahne animasyonu örneği sağlıyor; kaynak tam istemi, uygulama teknolojilerini veya üretim kaydını açıklamıyor.
-
-[![Animasyonlu okyanus dalgalarında korsan gemisi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122825729356300288-poster-9db563e047ae.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122825729356300288-be4d1a358b81.mp4)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-52"></a>
-### Örnek 52: [Kıyaslama tablosu yanında Wojak 3D örnekleri](https://x.com/lukaspet/status/2122823744691515729) (yazan [@lukaspet](https://x.com/lukaspet))
-
-**Gerçek işlenmiş örnekleri yayıncının sıralama iddiasıyla birlikte inceleyin.**
-
-Lukas Peters, sıralama tablosu ve görünür Astra karakter çıktıları içeren Wojak-Bench 3D görseli paylaşıyor. Paylaşım, kıyaslamanın henüz doygunluğa ulaşmadığını söylüyor ve özellikle Bike Brainlet Wojak ile yaşanan zorluğu belirtiyor. İlk sıra iddiasını her isteğin çözüldüğüne kanıt saymak yerine gösterilen çıktılarla bu başarısızlık sınırını inceleyin.
-
-[![Kıyaslama tablosu yanında Wojak 3D örnekleri](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-53"></a>
-### Örnek 53: [Yonkers New York üzerinde bir mecha dönüşüyor](https://x.com/simonw/status/2122822310428279136) (yazan [@simonw](https://x.com/simonw))
-
-**İki modelin aynı harita tabanlı animasyon isteğini nasıl yorumladığını karşılaştırın.**
-
-Simon Willison, Yonkers’ın bir mech olarak ayağa kalkıp OpenStreetMap verileriyle Manhattan, Queens ve Brooklyn çevresinde hareket ettiği Three.js isteğine ait Astra ve Sol sonuçlarını etiketli biçimde paylaşıyor. Birleşik kayıt farklı robot ve harita yorumları gösteriyor. Bağlantılı makale bağlam sağlıyor; tek başına video coğrafi doğruluğu veya çarpışma davranışını ortaya koymuyor.
-
-[Karşılaştırma makalesini okuyun](https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/).
-
-[![Yonkers New York üzerinde bir mecha dönüşüyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822265545125888-poster-4427e81cb48a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822265545125888-d31b1b651b7e.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-54"></a>
-### Örnek 54: [PacBench’te tek sayfalık Pac-Man yeniden yapımı](https://news.ycombinator.com/item?id=50537602) (yazan [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime))
-
-**Tek istemle üretilen oyunla birlikte kuralları ve arayüz tercihlerini de kontrol edin.**
-
-PacBench yazarı GPT-6.2 Astra Pac-Man yeniden yapımını bağlantılıyor; istenen ve gerçek model kimliğini, high düzeyini, çalışma metaverilerini ve puanlama notlarını yayımlıyor. Oyun labirent, skor, hayalet listesi ve klavye kontrolünü birleştiriyor. Yazar 92 puan veriyor; çevre sayfa düzeni ve turuncu hayaletin gecikmeli çıkışını sınırlamalar arasında belirtiyor. Puan ve maliyet yazarın ölçümleridir; canlı oyun ve kayıt sonucu inceleme olanağı sağlar.
-
-[Oyunu ve çalışma kaydını açın](https://jonclegg.github.io/pacman-bakeoff/#gpt-6.2-astra).
-
-[![PacBench’te tek sayfalık Pac-Man yeniden yapımı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-55"></a>
-### Örnek 55: [Bölüm düzenleyicili AX Ball oyunu](https://news.ycombinator.com/item?id=50537589) (yazan [@goyozi](https://news.ycombinator.com/user?id=goyozi))
-
-**Tanıdık bir arcade oyunuyla oyun ekranını, bölüm araçlarını ve destekleyici arayüzü birlikte inceleyin.**
-
-Goyozi, model çıktılarını karşılaştırmak için DX Ball tarzı bir oyun geliştirdiğini anlatıyor ve AX Ball’u Astra 6.2 sürümü olarak tanımlıyor. Yayımlanan sayfada renkli tuğla kırma alanı çevresinde on iki bölümlük senaryo, bölüm seçici, düzenleyici, yerel rekorlar ve güçlendirme rehberi bulunuyor. Üretici Sol, Fable ve Opus sürümlerini de bağlantılıyor. Bu örnek Astra çalışmasını ve üretici atfını kaydediyor; kontrollü puanlama protokolü veya eksiksiz üretim dökümü sunmuyor.
-
-[AX Ball oynayın](https://goyozi.github.io/ax-ball/).
-
-[![Bölüm düzenleyicili AX Ball oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-56"></a>
-### Örnek 56: [Beş akıl yürütme düzeyinde pelikan SVG’leri](https://gist.github.com/simonw/fe836e13c90c00233c9e9e499a941805) (yazan [@simonw](https://github.com/simonw))
-
-**Beş efor ayarının aynı küçük çizim isteğini nasıl yorumladığını karşılaştırın.**
-
-Simon Willison “Generate an SVG of a pelican riding a bicycle” istemini, GPT-6.2 Astra’nın low, medium, high, xhigh ve max düzeylerindeki ham yanıtlarıyla yayımlıyor. Beş çizim kompozisyon, bisiklet geometrisi ve karakter yorumunda farklılaşıyor. Tek bir favori seçmek yerine beşinin tümü korunuyor. Pedal konumu ve katmanları özgün SVG’lerde inceleyin; bu görsel karşılaştırma kalitenin eforla sürekli arttığına kanıt değildir.
-
-[Üreticinin tartışmasını okuyun](https://news.ycombinator.com/item?id=50535742).
-
-<table><thead><tr><th>GPT-6.2 Astra · low</th><th>GPT-6.2 Astra · medium</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png" alt="Beş akıl yürütme düzeyinde pelikan SVG’leri — GPT-6.2 Astra · low" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-1-f731156a4a29.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-1-f731156a4a29.png" alt="Beş akıl yürütme düzeyinde pelikan SVG’leri — GPT-6.2 Astra · medium" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · high</th><th>GPT-6.2 Astra · xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-2-00a13aae0af9.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-2-00a13aae0af9.png" alt="Beş akıl yürütme düzeyinde pelikan SVG’leri — GPT-6.2 Astra · high" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-3-e5fd8548f7e8.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-3-e5fd8548f7e8.png" alt="Beş akıl yürütme düzeyinde pelikan SVG’leri — GPT-6.2 Astra · xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-4-cb12b7f6a6f5.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-4-cb12b7f6a6f5.png" alt="Beş akıl yürütme düzeyinde pelikan SVG’leri — GPT-6.2 Astra · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-57"></a>
-### Örnek 57: [Masa tenisi oynayan hamsterların SVG karşılaştırması](https://aibenchy.com/compare/openai-gpt-6-2-astra-max/openai-gpt-6-2-sol-max#showcases) (yazan [@XCSme](https://news.ycombinator.com/user?id=XCSme))
-
-**Açıkça yayımlanmış tek istemden çıkan ayrıntılı SVG çizimlerini karşılaştırın.**
-
-AI BENCHY, “Create a detailed SVG illustration of a hamster playing table tennis.” istemi için GPT-6.2 Astra max ve GPT-6.2 Sol max sonuçlarını yan yana sunuyor. Astra çizimi ayrıntılı arena, dokulu kürk ve masaya yakın bakış kullanırken Sol daha basit karakter ve önden kompozisyon kullanıyor. Her iki SVG ve etiketleri korunuyor. Sitenin süre ve maliyetleri kendi çalışmalarına aittir; genel bir performans sıralaması oluşturmaz.
-
-[Üreticinin tartışmasını okuyun](https://news.ycombinator.com/item?id=50537787).
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th><th>GPT-6.2 Sol · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png" alt="Masa tenisi oynayan hamsterların SVG karşılaştırması — GPT-6.2 Astra · max" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-1-b9f000af0420.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-1-b9f000af0420.png" alt="Masa tenisi oynayan hamsterların SVG karşılaştırması — GPT-6.2 Sol · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-58"></a>
-### Örnek 58: [Beş efor ayarında etkileşimli ramen sahneleri](https://news.ycombinator.com/item?id=50536390) (yazan [@stbenjam](https://github.com/stbenjam))
-
-**Bağımlılıksız tek sahne isteğinin beş uygulamasında görsel ayrıntıyı ve atmosferi karşılaştırın.**
-
-Stephen Benjamin’in Ramen Bench’i, satır içi CSS ve JavaScript içeren tek HTML dosyası, sıfır dış varlık, buharı tüten vegan ramen, doğal hareket ve fare etkileşimi istiyor. Yayımlanan beş GPT-6.2 Astra sürümü Codex’te Harbor üzerinden low, medium, high, xhigh ve max düzeylerinde çalışıyor. Çalışma manifestleri HTML ve dökümlere bağlantı veriyor; tahmini liste fiyatı maliyetini abonelik ücretinden ayırıyor. Önizlemeler beş sahneyi de koruyor; hareket ve etkileşimi incelemek için özgün sayfaları açın.
-
-[Ramen Bench’i ve ortak istemini keşfedin](https://bitbin.de/ramen-bench/).
-
-<table><thead><tr><th>GPT-6.2 Astra · low</th><th>GPT-6.2 Astra · medium</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png" alt="Beş efor ayarında etkileşimli ramen sahneleri — GPT-6.2 Astra · low" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-1-37f6f8bf3e0d.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-1-37f6f8bf3e0d.png" alt="Beş efor ayarında etkileşimli ramen sahneleri — GPT-6.2 Astra · medium" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · high</th><th>GPT-6.2 Astra · xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-2-31d0ce07fb69.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-2-31d0ce07fb69.png" alt="Beş efor ayarında etkileşimli ramen sahneleri — GPT-6.2 Astra · high" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-3-194cd147469c.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-3-194cd147469c.png" alt="Beş efor ayarında etkileşimli ramen sahneleri — GPT-6.2 Astra · xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-4-3af87882fdad.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-4-3af87882fdad.png" alt="Beş efor ayarında etkileşimli ramen sahneleri — GPT-6.2 Astra · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-59"></a>
-### Örnek 59: [Tarayıcıda Meridian Sound Racing](https://meridian-futuristic-race.openai.chatgpt.site/) (yazan [@OpenAI](https://openai.com/))
-
-**Resmî etkileşimli 3B demoda araç seçimini ve yarış kontrollerini inceleyin.**
-
-OpenAI’nin GPT-6.2 tanıtım makalesi, Meridian Sound Racing’i GPT-6.2 Astra tarafından yapılmış, şehir içinde dolanan pistli oynanabilir fütüristik yarış oyunu olarak tanımlıyor. Bağlantılı canlı sayfa dört üreticili araç seçimini, sprint ve Grand Prix etkinliklerini, klavye sürüşü ve hızlanma kontrollerini açıyor. Önizleme yayımlanmış tarayıcı çalışmasını kaydediyor; tanıtımın daha geniş yetenek iddialarını bağımsız ölçülmüş sonuçlar olarak kabul etmiyor.
-
-[Resmî demonun bağlamını okuyun](https://openai.com/index/introducing-gpt-6-2-astra-sol/).
-
-[Topluluk tartışmasını okuyun](https://news.ycombinator.com/item?id=50535959).
-
-[![Tarayıcıda Meridian Sound Racing](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-1"></a>
-### Örnek 1: [3B helikopter sahneleri](https://x.com/SadAlbert10/status/2116957078694817873) (yazan [@SadAlbert10](https://x.com/SadAlbert10))
-
-**Birbirinden farklı iki Three.js sahnesi üzerinden işlemsel helikopter modellemesini inceleyin.**
-
-SadAlbert10, mevcut bir modeli kullanmadan Three.js ile gerçekçi, Mario temalı bir helikopter yapılmasını istiyor. İki klip farklı sahne yorumları gösteriyor: bir havaalanı görünümü ve ormanda bir helikopter pisti. Kaynak, soldaki sonucu Astra 6/6.2, sağdakini ise Opus 5.5 olarak etiketliyor. Üreticinin model etiketlerini ve sıralamasını koruyarak, aynı görev tarifi karşısında helikopterin biçimini, ortamı ve sunumu karşılaştırmak için bu ikiliyi kullanın.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/SadAlbert10/status/2116957078694817873).
-
-<table><thead><tr><th>Astra 6/6.2</th><th>Opus 5.5</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956217906257920-c27520c02f21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956217906257920-poster-e0ff39cdca51.jpg" alt="3B helikopter sahneleri — Astra 6/6.2" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956800599891968-38eaa970ca0d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956800599891968-poster-19eb27d8989c.jpg" alt="3B helikopter sahneleri — Opus 5.5" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-01
-
----
-
-<a id="case-2"></a>
-### Örnek 2: [Gerçekçi PS5 kumandası SVG’si](https://x.com/SadAlbert10/status/2116897424564515104) (yazan [@SadAlbert10](https://x.com/SadAlbert10))
-
-**Biçim, gölgelendirme ve malzeme ayrıntılarını sınamak için tanıdık bir ürün kullanın.**
-
-SadAlbert10, bir PS5 kumandası illüstrasyonunu SVG çıktısı olarak sunuyor ve referans görseli olmadan tek denemede oluşturulduğunu belirtiyor. Paylaşılan görev tarifi kısa: gerçekçi bir PS5 kumandası yap. Görünen görsel; beyaz gövdeyi, koyu renkli orta tutma alanlarını, tanıdık düğmeleri ve yumuşak gölgelendirmeyi birleştiriyor. Tanınabilir geometriyi ve ürün ayrıntılarını incelemek için yararlı bir görsel tasarım örneği; özgün gönderide görsel ve yazarın vektör çıktısına ilişkin açıklaması bulunuyor.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/SadAlbert10/status/2116952001313661325).
-
-[![Gerçekçi PS5 kumandası SVG’si](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-3"></a>
-### Örnek 3: [Elle çizilmiş bir ormanda uyanan robot](https://x.com/leo114119/status/2117209849842761983) (yazan [@leo114119](https://x.com/leo114119))
-
-**Ayrıntılı bir sahne tarifini kısa bir animasyon dizisine dönüştürün.**
-
-Leo, eski bir robotun ormanda uyanıp uçuşa geçmesini karşılaştırıyor; üstteki dizi Astra, alttaki ise Fable 5.5 olarak etiketlenmiş. Paylaşılan istem, elle çizilmiş bir 2B görünüm ve tek başına çalışan tek bir HTML dosyası istiyor; ışıklandırma, hareket ve sahneleme ayrıntılarını belirtiyor. Kaynak, Fable tarafını Chetaslua’ya atfediyor ve Astra sonucunu 6(6.2) olarak tanımlıyor. Her dizinin aynı ortamı, anlatı anını ve görsel yönlendirmeyi nasıl yorumladığını karşılaştırın.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/leo114119/status/2117210142869508421).
-
-[![Elle çizilmiş bir ormanda uyanan robot](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117209138287558656-poster-aee2e0d96fc2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117209138287558656-3b96cdfd1225.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-4"></a>
-### Örnek 4: [Dikey döngüde bisiklet süren pelikan](https://x.com/FiniYang/status/2116856735390683281) (yazan [@FiniYang](https://x.com/FiniYang))
-
-**Karakter hareketini, bir bisikleti ve döngü içeren üç boyutlu bir parkuru birleştirin.**
-
-FiniYang’ın ilk demosu, beyaz bir pelikanı kırmızı bir bisiklet üzerinde, bir kıyı manzarasının üstüne yerleştiriyor. Parkur dikey bir döngüye yükseliyor ve dizide bisikletçi köprüye dönmeden önce tutulmuş bir güneşin önünde baş aşağı görülüyor. Bu klip; karakter pozu, bisikletin yönelimi, parkur geometrisi ve kamera kadrajının birlikte nasıl çalıştığını incelemek için yararlı. Aynı döngülü parkur çıktısının yeniden paylaşımları ve daha sonraki bölünmüş ekran karşılaştırması, özgün çalışmayla birlikte gruplandırılmıştır.
-
-[![Dikey döngüde bisiklet süren pelikan](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116856401951916032-poster-daaf3375c4f1.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116856401951916032-8c99df03c103.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-5"></a>
-### Örnek 5: [Yarı açık dünyalı bir 3B RPG](https://x.com/FiniYang/status/2116886715596243396) (yazan [@FiniYang](https://x.com/FiniYang))
-
-**Karakteri, ortamı ve arayüzü bir araya getiren küçük bir oyun dünyasını inceleyin.**
-
-FiniYang’ın ikinci demosu, üreticisinin tek seferde yapıldığını belirttiği yarı açık dünyalı bir rol yapma oyunu. Görüntülerde üçüncü şahıs bakış açısıyla bir karakterin taş harabeler ve bitki örtüsü arasında ilerlediği görülüyor; mini harita, görev metni ve eylem simgeleri sahneyi çevreliyor. Klip, dünya kurmayı ve oyun arayüzü tasarımını görünür tek bir sonuçta bir araya getiriyor. Üreticinin oynanış sunumu için özgün gönderiye bakın ve sahneyi kompakt bir RPG prototipinin bileşenleri için referans olarak kullanın.
-
-[![Yarı açık dünyalı bir 3B RPG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116861535880667136-poster-ccd84f6498ab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116861535880667136-a0de6d3c3f6e.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-6"></a>
-### Örnek 6: [Coastal Cruise: 3B bir pelikan bisikletçi](https://x.com/leo114119/status/2116800709006147761) (yazan [@leo114119](https://x.com/leo114119))
-
-**Bir karakter animasyonunu kompakt bir sahne oynatıcısı arayüzünde sunun.**
-
-Leo’nun Coastal Cruise sayfası, deniz ve bir deniz fenerinin yanında yeşil bisiklete binen kasklı bir pelikan gösteriyor. Oynatma ve hız kontrolleri sahnenin altında yer alıyor ve sonuca küçük bir etkileşimli sergi hissi veriyor. Leo yaklaşık on bir dakikalık çalışma bildirmiş. Karakter, bisiklet, kıyı ortamı ve sayfa düzeni, bu 3B örneği ayrı sunulan elle çizilmiş bisiklet çalışmasından ayırıyor. Hem sahne kompozisyonunu hem de oynatıcının animasyonu nasıl sunduğunu inceleyin.
-
-[![Coastal Cruise: 3B bir pelikan bisikletçi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116800020846669824-poster-750e21c97f32.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116800020846669824-f0382252a619.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-7"></a>
-### Örnek 7: [The Pelican Cyclist: resimli bir sahil gezisi](https://x.com/leo114119/status/2116799581912809500) (yazan [@leo114119](https://x.com/leo114119))
-
-**Klasik bisiklet süren pelikan görevini düz bir illüstrasyon yaklaşımıyla inceleyin.**
-
-Leo’nun ayrı Pelican Cyclist örneği; elle çizilmiş bir sahil sahnesi, gün batımı, deniz feneri ve hafif dokulu bir renk paleti kullanıyor. İllüstrasyonun altında duraklatma kontrolü ve oynatma hızı seçenekleri bulunuyor. Çalışmanın görsel dili ve sayfa düzeni Coastal Cruise’dan farklı olduğu için bağımsız bir demo olarak korunuyor. Aynı tanıdık konunun nasıl hacimli bir karakter sahnesine veya daha sakin, resimli bir hareket çalışmasına dönüşebildiğini karşılaştırmak için bu örneği kullanın.
-
-[![The Pelican Cyclist: resimli bir sahil gezisi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116798977471660032-poster-2d19530df880.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116798977471660032-9cb6c115e357.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-8"></a>
-### Örnek 8: [Piksel sanatıyla fantastik bir Japon şehri](https://x.com/notjazii/status/2117323835364245744) (yazan [@notjazii](https://x.com/notjazii))
-
-**Ayrıntılı bir şehir animasyonu tarifinin iki farklı yorumunu karşılaştırın.**
-
-notjazii; kaleler, köprüler, tekneler ve ay ışığıyla aydınlanan bir gökyüzü içeren, Japon tarzında iki kıyı şehrini bölünmüş bir GIF olarak paylaşıyor. Üst panel GPT-6.2 Astra, alt panel GPT-6 Astra olarak etiketlenmiş. Üretici, her ikisi için de aynı istemin, tek denemenin ve en yüksek akıl yürütme düzeyinin kullanıldığını belirtiyor. Yeni çalıştırmayı bir arkadaşı Codex’te yapmış; önceki çalıştırmada ise Devin kullanılmış. Görsel karşılaştırmayı yaparken kullanılan ortam ve işlemi yapan kişi arasındaki bu farkı da göz önünde bulundurun.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/notjazii/status/2117324134749536391).
-
-[![Piksel sanatıyla fantastik bir Japon şehri](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117322856392761346-poster-1f53380a2b4e.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117322856392761346-b4e4ea16dd58.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-9"></a>
-### Örnek 9: [Animasyonlu bir model tanıtımı](https://x.com/GulaGala001/status/2116921245296132479) (yazan [@GulaGala001](https://x.com/GulaGala001))
-
-**Soyut imgeler ve tipografi üzerine kurulu kısa bir hareketli tasarım çalışmasını inceleyin.**
-
-GulaGala001, 24 saniyelik bir tanıtım paylaşıyor ve üretimini gpt-6.2-astra’ya atfediyor. Klip; yansıtıcı soyut bir halkayı, Every question yazılı bir kare dahil değişen tanıtım metinleriyle birleştiriyor. Koleksiyonu oyunların ve karakter sahnelerinin ötesine taşıyarak kısa bir tanıtım animasyonu ekliyor. Yayımlanan klipte merkezdeki grafik, kontrast ve tipografi arasındaki ilişkiye bakın; kaynak, belirli bir uygulama veya üretim yöntemi belirtmiyor.
-
-[![Animasyonlu bir model tanıtımı](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116920930513604608-poster-4475d740df48.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116920930513604608-6bd1bd586ff6.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-10"></a>
-### Örnek 10: [Dört model açık dünya RPG’si oluşturuyor](https://x.com/noclipepe/status/2117222592536789149) (yazan [@noclipepe](https://x.com/noclipepe))
-
-**Aynı sunum içinde dört farklı oyun sahnesi yorumunu karşılaştırın.**
-
-noclipepe, tek bir karşılaştırma videosunda dört RPG çıktısı sunuyor: GPT-6.2 Astra (?), Fable 5.5 (routing), Opus 5.5 ve Fable 5.1. Paylaşımı yapan kişi ortak bir istemden söz ederek ortamları, ışıklandırmayı ve oynanış sunumunu karşılaştırıyor. Astra panelinde aydınlık harabeler ve bir golem sahnesi görülüyor. Karşılaştırmayı okurken kaynaktaki soru işaretini ve routing etiketini koruyun. AI/ML API markalı video, kontrollü bir kıyaslama yerine paylaşımı yapan kişinin kendi değerlendirmelerini içeriyor.
-
-[![Dört model açık dünya RPG’si oluşturuyor](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117218725535318017-poster-0b6e24e1c4cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117218725535318017-3d9decec517a.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-11"></a>
-### Örnek 11: [Dört PS5 kumandası karşılaştırması](https://x.com/marcthecreatorr/status/2117596659215417399) (yazan [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Aynı görev tarifine verilen dört yanıtta düğme yerleşimini, oranları ve ışıklandırmayı karşılaştırın.**
-
-Marc, Fable 5.5, GPT-6.2 Astra, Opus 5.5 ve GPT-6 Astra etiketli dört PS5 kumandası sonucu paylaşıyor. Ortak tarif bir SVG istiyordu. Sağ üstteki sonuç eğik açıdan gösteriliyor ve derlemede daha önceki önden kumanda görünümünden farklı. Marc daha sonra Astra panelinin tümüyle SVG olup olmadığını sorguluyor. Görsel, sonuçları görünüşleri üzerinden karşılaştırmaya olanak veriyor.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/marcthecreatorr/status/2117596659215417399).
-
-[![Dört PS5 kumandası karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg)
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-12"></a>
-### Örnek 12: [Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması](https://linux.do/t/topic/3117060) (yazan [@nelia](https://linux.do/u/nelia))
-
-**Bir illüstrasyon tarifinin sonuçlarını karşılaştırırken referans kullanılan ve kullanılmayan çıktıları ayrı gruplarda inceleyin.**
-
-Nelia, bir görsel modeli kullanmadan gitara binmiş Hitori Gotoh’un SVG illüstrasyonunu istiyor. İlk gönderi, GPT-6.2 Astra etiketli referanssız bir sonuç ile GPT-6 Astra ve Opus 5.5’in referanslı ve referanssız örneklerini gösteriyor. Çalıştırma koşulları farklı. Görünen çizim tercihlerini aynı referans koşullarındaki sonuçlar arasında karşılaştırın.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://linux.do/t/topic/3117060).
-
-<table><thead><tr><th>GPT-6.2 Astra · referanssız</th><th>Opus 5.5 · referanssız</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg" alt="Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması — GPT-6.2 Astra · referanssız" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-2-6653b92c6da8.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-2-6653b92c6da8.jpg" alt="Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması — Opus 5.5 · referanssız" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Opus 5.5 Max · referanslı</th><th>GPT-6 Astra · referanssız</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-3-835157487535.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-3-835157487535.jpg" alt="Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması — Opus 5.5 Max · referanslı" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-4-f6dfeeaf23c0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-4-f6dfeeaf23c0.jpg" alt="Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması — GPT-6 Astra · referanssız" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6 Astra · referanslı</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-5-1fc92a043d16.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-5-1fc92a043d16.jpg" alt="Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması — GPT-6 Astra · referanslı" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-13"></a>
-### Örnek 13: [The Snow Post etkileşimli istasyonu](https://linux.do/t/topic/3117060#post_10) (yazan [@nelia](https://linux.do/u/nelia))
-
-**Görsel atmosferi küçük bir anlatı etkileşimiyle buluşturmak için keşfedilebilir bir sahne kullanın.**
-
-Nelia, The Snow Post adlı erişilebilir bir HTML sahnesine bağlantı veriyor ve onu GPT-6.2 Astra çıktısı olarak etiketliyor. Sahne karlı bir gecede sıcak ışıkla aydınlatılmış bir istasyonu, farklı bakış açılarını ve açılabilir bir mektubu gösteriyor. Örnekte yayımlanan demodan bir ekran görüntüsü yer alıyor. Üretici yanıtında karlı 3B sahnenin görev tarifini de anlatıyor.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://linux.do/t/topic/3117060#post_10).
-
-[Etkileşimli istasyonu açın](https://yukino-snowletter-halt.atonelia.chatgpt.site/).
-
-[![The Snow Post etkileşimli istasyonu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png)
-
-Type: Demo | Date: 2026-11-03
-
----
-
-<a id="case-14"></a>
-### Örnek 14: [Bulutların üzerinde uçan bir yaratık](https://x.com/AI_Screening/status/2117614469442588847) (yazan [@AI_Screening](https://x.com/AI_Screening))
-
-**İki uçuş sahnesinde silüeti, ışıklandırmayı ve kamera kadrajını karşılaştırın.**
-
-AI_Screening, Gemini 4 Carbon checkpoint ve GPT-6.2 Astra etiketli iki sahneyi üst üste gösteren bir Arena karşılaştırma videosu paylaşıyor. Üst sahnede turuncu güneşin önünde koyu renkli bir figür uçuyor. Alt sahne açık renkli bulutları ve dağları daha geniş açıdan gösteriyor. Video iki sunumu karşılaştırmaya olanak veriyor. Kaynakta kontrollü koşullarda ölçülmüş bir performans puanı yer almıyor.
-
-[![Bulutların üzerinde uçan bir yaratık](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117614345534488576-poster-e742bc1466cd.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117614345534488576-d2bac7ad0c70.mp4)
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-15"></a>
-### Örnek 15: [Kıyıdaki pelikanın animasyonu ve sabit görseli](https://x.com/hakmgpt/status/2117644908722835749) (yazan [@hakmgpt](https://x.com/hakmgpt))
-
-**Aynı kıyı sahnesi tarifini yeniden kullanırken hareketi ve kompozisyonu karşılaştırın.**
-
-hakmgpt, The Tidal Rider adlı bir animasyonu ve bisiklet süren bir pelikanın ayrı bir sabit görselini paylaşıyor. Paylaşımı yapan kişi, çıktıların bir arkadaşından geldiğini, aynı istemle üretildiğini ve GPT-6.2 Astra Xhigh ile GPT-6 Astra max olarak etiketlendiğini söylüyor. Yönlendirmenin belirsiz olduğunu da belirtiyor. İki sonuç, aynı görevde bisiklet geometrisinin, kıyı çizgisinin ve kuşun oranlarının nasıl değişebildiğini gösteriyor. Kaynak farklı akıl yürütme ayarları bildiriyor.
-
-<table><thead><tr><th>Animasyon</th><th>Sabit görsel</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853517369344-73b02afe11b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853517369344-poster-8e32e31d82f1.jpg" alt="Kıyıdaki pelikanın animasyonu ve sabit görseli — Animasyon" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853521563648-edfca969747d.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853521563648-edfca969747d.jpg" alt="Kıyıdaki pelikanın animasyonu ve sabit görseli — Sabit görsel" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-16"></a>
-### Örnek 16: [SVG biçiminde bir Minecraft manzarası](https://x.com/FixlationAI/status/2117646465325527064) (yazan [@FixlationAI](https://x.com/FixlationAI))
-
-**Bir vektör çizimin piksel tarzı ayrıntıları nasıl koruduğunu tanıdık bir oyun görünümü üzerinden inceleyin.**
-
-FixlationAI, görseli GPT-6.2 Astra ile bir Minecraft oyun görünümünün SVG olarak yeniden oluşturulması şeklinde sunuyor. Karede bloklu arazi, nehir, köy, ön planda bir alet ve envanter çubuğu görülüyor. Bu öğelerin yeni çizimde nasıl korunduğunu inceleyin. Gönderi işlenmiş sonucu gösteriyor. SVG’nin yapısı yalnızca bu görselden anlaşılamıyor.
-
-[![SVG biçiminde bir Minecraft manzarası](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg)
-
-Type: Demo | Date: 2026-11-03
-
----
-
-<a id="case-17"></a>
-### Örnek 17: [Çin manzaraları ve mimarisi animasyonu](https://x.com/YFeng2022/status/2117924044439712156) (yazan [@YFeng2022](https://x.com/YFeng2022))
-
-**Daha uzun bir animasyon dizisinde manzaraları, mimariyi ve müziği ortak bir görsel temayla birleştirin.**
-
-YFeng2022, mürekkep resmi tarzındaki bir manzaradan bahçe köşküne ve bir iç mekâna geçen yaklaşık üç buçuk dakikalık Chinese Aesthetics animasyonunu paylaşıyor. Üretici, 3B hazır varlık kullanmadan Three.js, TypeScript ve Vite kullandığını ve müziği Python ile sentezlediğini belirtiyor. Gönderi çalıştırmayı GPT6-PRO olarak etiketliyor ve isteğin GPT-6.2 Astra’ya yönlendirilip yönlendirilmediğini soruyor.
-
-[![Çin manzaraları ve mimarisi animasyonu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117922484657741824-poster-017d9025411b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117922484657741824-c1bb389e18ef.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-18"></a>
-### Örnek 18: [The Kite That Pulled the Sky web animasyonu](https://x.com/pankajkumar_dev/status/2117948791496032542) (yazan [@pankajkumar_dev](https://x.com/pankajkumar_dev))
-
-**Hikâyedeki bir anı, görsel bir sürprizi belirgin biçimde ortaya çıkaran animasyonlu bir web sayfasına dönüştürün.**
-
-Pankaj Kumar, bir çocuğun kırmızı bir uçurtma uçurduğu, uçurtmanın fırtına bulutlarını ayırarak gün doğumunu ortaya çıkardığı, elle çizilmiş animasyonlu bir site istiyor. Videoda gökyüzü değişirken uçurtmanın ipi, hareket eden çimenler ve kuşlar görülüyor. Üretici ayrıca projenin kaynak kodunu paylaşıyor ve elde sonradan yaptığı bir düzeltmeyi anlatıyor.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/pankajkumar_dev/status/2117948791496032542).
-
-[Kaynak kodu inceleyin](https://github.com/PankajKumardev/The-Kite-That-Pulled-the-Sky).
-
-[![The Kite That Pulled the Sky web animasyonu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117947822310051840-poster-24dd2030b636.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117947822310051840-165bbde0aea5.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-19"></a>
-### Örnek 19: [Root oyun ortamı demosu](https://x.com/mirochill/status/2117967584108708169) (yazan [@mirochill](https://x.com/mirochill))
-
-**Bir oyun prototipinin ortam ayrıntılarını arayüzle nasıl birleştirdiğini inceleyin.**
-
-Mirochill, GPT Astra 6.2 Max etiketli bir Root demosu paylaşıyor. Kayıtta döşenmiş bir oda ve oyun arayüzü öğeleri var. Üretici görsel sonuçtan söz ediyor ve arayüzü basit olarak niteliyor. Klip, sahnedeki ayrıntı düzeyi ile ekranda sunulan bilgi miktarını karşılaştırmaya olanak veriyor.
-
-[![Root oyun ortamı demosu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117967318160494593-poster-7962246667b7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117967318160494593-b2fa275a855a.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-20"></a>
-### Örnek 20: [Ruby Kart tarayıcı yarış oyunu](https://x.com/N1n3VASthR33H/status/2117988488041890064) (yazan [@N1n3VASthR33H](https://x.com/N1n3VASthR33H))
-
-**Bir tarayıcı yarış prototipinin yarışı, pist seçimini ve arayüzü nasıl düzenlediğini inceleyin.**
-
-N1n3VASthR33H, Ruby Kart’ı paylaşıyor ve oyunu GPT-6.2 Astra test yönlendirmesiyle birkaç turda geliştirdiğini belirtiyor. Özgün klipte tarayıcıda çalışan kart yarışı ve sunum ekranları görülüyor. Üretici bir HTML projesinin ve oynanabilir sürümün bağlantılarını paylaşıyor ve yeniden paylaşımlarda açıkça kaynak gösterilmesini istiyor.
-
-[HTML projesini inceleyin](https://github.com/vvvvvvvvvashhh/ruby-kart).
-
-[![Ruby Kart tarayıcı yarış oyunu](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117982148850544640-poster-406fd7fd7425.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117982148850544640-94d0e75c3551.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-21"></a>
-### Örnek 21: [SVG biçiminde bir Pokémon savaş sahnesi](https://x.com/mirochill/status/2117994297186226593) (yazan [@mirochill](https://x.com/mirochill))
-
-**Bir vektör sahnenin karakter silüetlerini, derinliği ve hareket çizgilerini nasıl işlediğini inceleyin.**
-
-Mirochill bir Pokémon sahnesinin SVG olarak yeniden çizimini sunuyor ve referans görseli kullanılmadığını söylüyor. Görselde yeşil bir yaratık karşı karşıya duran iki figürün üstünde yer alıyor. Su, kayalar ve ışıklandırma silüetleri birbirinden ayırıyor. Görsel, kompozisyonu incelemeye olanak veriyor. Kaynak SVG biçimini belirtiyor ancak asıl dosyayı paylaşmıyor.
-
-[![SVG biçiminde bir Pokémon savaş sahnesi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-22"></a>
-### Örnek 22: [Yosunlu ormandaki robot animasyonlarının karşılaştırması](https://x.com/YouArtStudio/status/2118023643393343757) (yazan [@YouArtStudio](https://x.com/YouArtStudio))
-
-**Kodla oluşturulan iki animasyonun robotu silüet, ölçek ve manzarayla nasıl kadraja aldığını karşılaştırın.**
-
-YouArtStudio, GPT-6.2 Astra’nın üstte ve Fable 5.5’in altta etiketlendiği bir video paylaşıyor ve iki yarının da kodla üretildiğini belirtiyor. Üst klipte yuvarlak kasklı ve kehribar gözlü bir robot ağaçlık bir sahnede görülüyor. Alt klipte, bu derlemedeki önceki orman karşılaştırmasından Chetaslua’nın Fable 5.5 animasyonu yeniden kullanılıyor. Üst klip ayrı bir çıktı. Özgün üretim adımları gösterilmiyor.
-
-[Önceki orman karşılaştırmasını görün](https://x.com/leo114119/status/2117209849842761983).
-
-[![Yosunlu ormandaki robot animasyonlarının karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118023628117725184-poster-bcdcf77d0cab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118023628117725184-a0e3fe8cc2f2.mp4)
-
-Type: Evaluation | Date: 2026-11-05
-
----
-
-<a id="case-23"></a>
-### Örnek 23: [Hatch Panic! hayatta kalma oyunu prototipi](https://x.com/mirochill/status/2118069196449833414) (yazan [@mirochill](https://x.com/mirochill))
-
-**Hayatta kalma oyunu tarifini kullanarak menüyü, görsel öğelerin uyumunu ve oynanış geri bildirimini değerlendirin.**
-
-Mirochill, 60 Seconds! oyununun Hatch Panic! adlı yeniden yapımını paylaşıyor. Kayıtta resimli başlık ekranı ve oyun arayüzü görülüyor. Üretici sonucun GPT-6.2 Astra’ya yönlendirilmiş olabileceğini belirtiyor ve üretilen görsel öğelerden söz ediyor. Kaynak yönlendirmeyi kesinleştirmiyor ve bir iyileşmeyi sayısal olarak belirtmiyor.
-
-[![Hatch Panic! hayatta kalma oyunu prototipi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118068136633135104-poster-8ec60b8574cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118068136633135104-fce022f42bed.mp4)
-
-Type: Demo | Date: 2026-11-05
-
----
-
-<a id="case-24"></a>
-### Örnek 24: [Kıyıdaki pelikanların SVG karşılaştırması](https://x.com/leo114119/status/2118711360687370622) (yazan [@leo114119](https://x.com/leo114119))
-
-**İki sonucun bir pedal çevirme döngüsünü nasıl sahnelediğini karşılaştırmak için aynı SVG animasyon tarifini kullanın.**
-
-Leo, ferret’in kıyıda bisiklet süren pelikanı gösteren iki çıktısını paylaşıyor. Görev tarifi, bisiklet süren bir pelikanın 2B SVG animasyonunu içeren bir HTML sayfası istiyor. Üstteki görsel GPT-6 Astra, alttaki GPT-6.2 Astra olarak etiketlenmiş. Kuş, bisiklet ve kıyı arasındaki dengeyi karşılaştırın. Ekli montaj iki sayfanın sabit önizlemesi.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/leo114119/status/2118711360687370622).
-
-[ferret’in (问心) özgün karşılaştırması](https://linux.do/t/topic/3132699).
-
-[![Kıyıdaki pelikanların SVG karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-25"></a>
-### Örnek 25: [Cam görünümlü mekanik tavus kuşlarının karşılaştırması](https://x.com/leo114119/status/2118715056070467912) (yazan [@leo114119](https://x.com/leo114119))
-
-**Tekrarlanan tüy biçimlerine ve parıltılara bakarak iki sonucun camı nasıl çağrıştırdığını karşılaştırın.**
-
-Leo, ferret’in mekanik tavus kuşu karşılaştırmasını paylaşıyor. Üstteki GPT-6 Astra panelinde tüy yelpazesi daha düz görünüyor. Alttaki GPT-6.2 Astra panelinde tüy katmanlarının, gövdenin ve kaidenin derinliği daha belirgin. İki ekran görüntüsü, kontrollerin nasıl çalıştığını varsaymadan malzemenin görünümünü ve kompozisyonu karşılaştırmaya olanak veriyor.
-
-[ferret’in (问心) özgün karşılaştırması](https://linux.do/t/topic/3132699).
-
-[![Cam görünümlü mekanik tavus kuşlarının karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-26"></a>
-### Örnek 26: [Bulutların üzerinde bir ejderha şehri](https://x.com/leo114119/status/2118731885371150821) (yazan [@leo114119](https://x.com/leo114119))
-
-**Aynı fantastik sahnenin iki yorumunda yüzey ayrıntılarını ve derinliği karşılaştırın.**
-
-Leo, ferret’in Dragon City Above the Clouds karşılaştırmasını GPT-6 Astra üstte, GPT-6.2 Astra altta olacak şekilde paylaşıyor. İki sahnede de bulut katmanının üzerindeki yapıların arasında uzun bir ejderha yer alıyor. Alt panelde pullar, baştaki ayrıntılar ve ön plandaki katmanlar daha belirgin. Görünen fark tasarımla ilgili. Özgün çalıştırma koşullarını ferret açıklıyor.
-
-[ferret’in (问心) özgün karşılaştırması](https://linux.do/t/topic/3132699).
-
-[![Bulutların üzerinde bir ejderha şehri](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-27"></a>
-### Örnek 27: [Elektrikli scooter süren papağan](https://x.com/leo114119/status/2118846415845904510) (yazan [@leo114119](https://x.com/leo114119))
-
-**Bir web sayfasının illüstrasyonu ve kontrolleri nasıl bir araya getirdiğini eğlenceli bir ulaşım sahnesi üzerinden inceleyin.**
-
-Leo, kırmızı elektrikli scooter süren bir papağanın yer aldığı kıyı temalı bir web sayfası sunuyor. Sürücü kıyı şeridi ve deniz fenerinin önünde, arayüz kontrolleri ise görselin altında. Gönderi bunu Codex’te olası bir GPT-6.2 Astra testi olarak tanımlıyor. Ekran görüntüsü sayfanın nasıl sunulduğunu gösteriyor.
-
-[![Elektrikli scooter süren papağan](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg)
-
-Type: Demo | Date: 2026-11-07
-
----
-
-<a id="case-28"></a>
-### Örnek 28: [Saat mekanizmasının patlatılmış görünümlerinin karşılaştırması](https://x.com/leo114119/status/2118856012274749530) (yazan [@leo114119](https://x.com/leo114119))
-
-**Parçaları daha kolay incelemek için patlatılmış görünümlerde boşluk, derinlik ve etiketlerin nasıl kullanıldığını karşılaştırın.**
-
-Leo, ferret’in bir saat mekanizmasını parçalarına ayırarak gösteren iki web görünümünü paylaşıyor. GPT-6 Astra üstte, GPT-6.2 Astra altta. İkisi de bileşenleri dikey olarak diziyor. Alt görünümde kadran, dişli biçimleri ve kasa arasındaki kontrast daha belirgin. Ekran görüntüleri şemaların sunumunu gösteriyor ve mekanik ölçüleri doğrulamıyor.
-
-[ferret’in (问心) özgün karşılaştırması](https://linux.do/t/topic/3132699).
-
-[![Saat mekanizmasının patlatılmış görünümlerinin karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-29"></a>
-### Örnek 29: [Çin zodyağının resimli ızgarası](https://x.com/leo114119/status/2118871556000776276) (yazan [@leo114119](https://x.com/leo114119))
-
-**Aynı konuları kullanarak yerleşim ve çizim tarzının tutarlılığını karşılaştırın.**
-
-Leo, ferret’in Çin zodyağını gösteren iki sayfasını karşılaştırmalı olarak paylaşıyor. Üstteki GPT-6 Astra sayfasında hayvan çizimleri daha açık tonlarda. Alttaki GPT-6.2 Astra sayfasında bazı figürlerde gölgelendirme daha yoğun ve ayrıntılar daha fazla. On iki hayvanın dizilişini ve her sayfadaki çizimlerin birbiriyle ne kadar tutarlı olduğunu karşılaştırın.
-
-[ferret’in (问心) özgün karşılaştırması](https://linux.do/t/topic/3132699).
-
-[![Çin zodyağının resimli ızgarası](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-30"></a>
-### Örnek 30: [Kelebek koleksiyonu vitrinlerinin karşılaştırması](https://x.com/leo114119/status/2118887410272440412) (yazan [@leo114119](https://x.com/leo114119))
-
-**Aralık, etiket ve renk üzerinden bir örnek koleksiyonunun görsel hiyerarşisini karşılaştırın.**
-
-Leo, ferret’in kelebek örnek kutusu sayfalarını paylaşıyor. Üstte GPT-6 Astra, altta GPT-6.2 Astra etiketi var. İkisi de çerçeveli bir ızgara kullanıyor. Alt sürüm daha çeşitli kanat pozisyonlarını görünür metin etiketleri ve gölgelerle birleştiriyor. İki sayfa, dekoratif bir görsel ızgara ile fiziksel bir vitrini andıran tasarım arasındaki farkı gösteriyor.
-
-[ferret’in (问心) özgün karşılaştırması](https://linux.do/t/topic/3132699).
-
-[![Kelebek koleksiyonu vitrinlerinin karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-31"></a>
-### Örnek 31: [Maymun Kral’ın uçak animasyonlarının karşılaştırması](https://x.com/leo114119/status/2119212146970267749) (yazan [@leo114119](https://x.com/leo114119))
-
-**Aynı uçuş sahnesinin iki sürümünde karakter çizimini ve kamera yerleşimini karşılaştırın.**
-
-Leo, Maymun Kral’ın kırmızı bir uçakla uçuşunu gösteren tek bir montaj paylaşıyor. Üst yarı GPT-6.2 Astra olarak etiketlenmiş. Manzaranın üzerinde yuvarlak hatlı bir karakter ve hacimli bir uçak gösteriyor. Alttaki GPT-6 Astra yarısında daha düz bir çizim tarzı kullanılmış. Montaj paylaşımı yapan kişinin etiketlerini ve sıralamasını koruyor.
-
-[![Maymun Kral’ın uçak animasyonlarının karşılaştırması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119212087851225088-poster-ddfddf30bb2a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119212087851225088-4161c8a02a23.mp4)
-
-Type: Evaluation | Date: 2026-11-08
-
----
-
-<a id="case-32"></a>
-### Örnek 32: [Kısa bir uzay gerilimi](https://x.com/ATFANSEN/status/2119323025229410673) (yazan [@ATFANSEN](https://x.com/ATFANSEN))
-
-**Kısa hikâye videolarını karşılaştırırken planların kompozisyonunu ve tempoyu ayrı ayrı değerlendirin.**
-
-ATFANSEN, bir istemi test etme talebine yanıt olarak klibi paylaşıyor. UFO2002616 tam olarak bu klibe bağlantı veriyor ve klibin bir arkadaşının GPT-6.2 Astra çalıştırmasından geldiğini belirtiyor. Görüntülerde stilize bir kokpit ve dramatik uzay sahneleri var. İstemin sahibi görsel ayrıntılar ve tempo hakkında ayrı ayrı yorum yapıyor. Bu izlenimler paylaşılan kliple ilgili.
-
-[İstem sahibinin atfını okuyun](https://x.com/UFO2002616/status/2119344880115740709).
-
-[![Kısa bir uzay gerilimi](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119322919436484608-poster-a58b8c5be500.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119322919436484608-e7b0b2653a7e.mp4)
-
-Type: Demo | Date: 2026-11-08
-
----
-
-<a id="case-33"></a>
-### Örnek 33: [Bisiklet süren pelikanların iki gerçekçi illüstrasyonu](https://x.com/Mashiro_0619/status/2119369786513821916) (yazan [@Mashiro_0619](https://x.com/Mashiro_0619))
-
-**İki sabit görselde tüyleri, bisiklet geometrisini ve kıyı ışığını karşılaştırın.**
-
-Mashiro iki kıyı pelikanı illüstrasyonu yayımlıyor ve GPT-6.2 Astra ile Fable 5.5 için aynı istemin kullanıldığını söylüyor. Kuşlardan birinin tüyleri daha sıcak ışık altında daha koyu. Diğeri daha beyaz ve daha açık bir mavi gökyüzünün önünde. Gönderi okuyucuları model eşleştirmesini tahmin etmeye çağırıyor. Karşılaştırma özgün görsel sırasını koruyor ve hangi görselin hangi modele ait olduğunu açık bırakıyor.
-
-<table><thead><tr><th>Çıktı 1</th><th>Çıktı 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg" alt="Bisiklet süren pelikanların iki gerçekçi illüstrasyonu — Çıktı 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369776367816704-70ba33013015.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369776367816704-70ba33013015.jpg" alt="Bisiklet süren pelikanların iki gerçekçi illüstrasyonu — Çıktı 2" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-08
-
----
-
-<a id="case-34"></a>
-### Örnek 34: [Sakuragaoka istasyonunda ışık çalışması](https://x.com/NFT_Chen/status/2119445997193773129) (yazan [@NFT_Chen](https://x.com/NFT_Chen))
-
-**Işık değişirken tabelanın ve küçük sahne ayrıntılarının seçilebilir kalıp kalmadığını karşılaştırın.**
-
-NFT_Chen, GPT-6.2 Astra etiketli bir klipte bir sokak ve 桜ヶ丘 tabelalı bir istasyon gösteriyor. Kaynak alacakaranlık tonlarından pembe ve mor gece renklerine uzanan üç ışıklandırma anlatıyor. Bu yorumlar arasındaki sürekliliği görünür istasyon adı ve ön planda tekrarlanan ayrıntılar üzerinden karşılaştırın.
-
-[![Sakuragaoka istasyonunda ışık çalışması](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119444368012845056-poster-de4d6c90607d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119444368012845056-ee64f913b52c.mp4)
-
-Type: Demo | Date: 2026-11-08
-
----
-
-<a id="case-35"></a>
-### Örnek 35: [Stellaris’ten esinlenen gezegen arayüzlerinin karşılaştırması](https://x.com/j4kcdq/status/2119666983272882237) (yazan [@j4kcdq](https://x.com/j4kcdq))
-
-**İki prototipin gezegen görünümünü okunaklı arayüz kontrolleriyle nasıl birleştirdiğini karşılaştırın.**
-
-j4kcdq, her biri tek turda üretilen Stellaris temalı iki çıktı paylaşıyor. Kaynak ilk kaydı GPT-6.2 Astra, ikinciyi GPT-6 Astra olarak tanımlıyor. İlk klipte tek bir gezegen görülüyor. Karşılaştırmayı halkalı gezegenin sunumu, ışıklandırma ve görünen arayüzle sınırlayın.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/j4kcdq/status/2119666983272882237).
-
-<table><thead><tr><th>GPT-6.2 Astra</th><th>GPT-6 Astra</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666926402326528-81f6d792ecfb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666926402326528-poster-3bedb13f8283.jpg" alt="Stellaris’ten esinlenen gezegen arayüzlerinin karşılaştırması — GPT-6.2 Astra" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666954751643648-d6f6a666e7b9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666954751643648-poster-a84dc8f15c6c.jpg" alt="Stellaris’ten esinlenen gezegen arayüzlerinin karşılaştırması — GPT-6 Astra" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-09
-
----
-
-<a id="case-36"></a>
-### Örnek 36: [Gün doğumunda sudan sıçrayan balina](https://x.com/twno1indiaa3/status/2119697671007146271) (yazan [@twno1indiaa3](https://x.com/twno1indiaa3))
-
-**Kısa bir dikey animasyon tarifinde zamanlamayı ve olay sırasını açıkça belirtin.**
-
-Üretici, şafak vaktinde denizdeki küçük bir tekneyi, ardından sudan sıçrayan bir balinayı ve gökkuşağını gösteren dikey bir klip paylaşıyor. Herkese açık tarif, sıçrayışın zamanlamasını ve değişen ışığı anlatıyor. Paylaşılan klip toplam yaklaşık 4,55 saniye sürüyor. Üretici sonucun GPT-6.2 Astra’ya yönlendirilip yönlendirilmediğini soruyor. Klip olay sırasını gösteriyor ve model atfı üreticinin sorusu olarak kalıyor.
-
-[Üreticinin paylaştığı görev tarifini okuyun](https://x.com/twno1indiaa3/status/2119697671007146271).
-
-[![Gün doğumunda sudan sıçrayan balina](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119697636861386752-poster-aaeedf32e13f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119697636861386752-ad3e3804e9bc.mp4)
-
-Type: Demo | Date: 2026-11-09
-
----
+- [🎬 6.3 · Oyunlar ve simülasyonlar](#astra-63-play) (31)
+- [🎬 6.3 · 3B sahneler ve modeller](#astra-63-world) (55)
+- [🎬 6.3 · Animasyon ve kamera](#astra-63-film) (48)
+- [🎬 6.3 · Kurgu ve anlatım](#astra-63-cut) (40)
+- [🎬 6.3 · Kod ve mühendislik](#astra-63-build) (16)
+- [🎬 6.3 · Çizim ve arayüzler](#astra-63-visual) (25)
+- [🎬 6.3 · Müzik ve ses](#astra-63-audio) (23)
+- [🎬 6.2 · 3B ve animasyon](#astra-62-3d-animation) (55)
+- [🎬 6.2 · İllüstrasyon](#astra-62-illustration) (20)
+- [🎬 6.2 · Oyunlar ve sahneler](#astra-62-games-scenes) (35)
+- [🎬 6.2 · Ön yüz ve hareket](#astra-62-front-end-motion) (31)
+- [İlgili Depolar](#related-repositories)
+- [Hızlı Başlangıç](#quick-start)
+- [Teşekkür](#acknowledge)
+
+<a id="astra-63-play"></a>
+## 🎬 6.3 · Oyunlar ve simülasyonlar
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-142"></a><a href="usecases/tr/astra-63-142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-6-0-card-6e4bbf8b180b10d41d.gif" alt="Gökdelende kalabalık · WebGPU" width="100%"></a><br><a href="https://x.com/dreamwieber/status/2131583766497996974"><b>Gökdelende kalabalık · WebGPU</b></a><br><sub><a href="https://x.com/dreamwieber">@dreamwieber</a> · <a href="usecases/tr/astra-63-142.md">Örneği aç 142</a></sub></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="usecases/tr/astra-63-143.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-84-0-card-87da145a240e207f88.gif" alt="Tek dosyalı oyun · HTML · ＜15 MB" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131553197080576035"><b>Tek dosyalı oyun · HTML · ＜15 MB</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-63-143.md">Örneği aç 143</a></sub></td>
+<td width="33%" valign="top"><a id="case-148"></a><a href="usecases/tr/astra-63-148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-323-0-card-0dd0b36443c458e398.gif" alt="Okyanus simülasyonu · 3D" width="100%"></a><br><a href="https://x.com/pter/status/2131511624758669562"><b>Okyanus simülasyonu · 3D</b></a><br><sub><a href="https://x.com/pter">@pter</a> · <a href="usecases/tr/astra-63-148.md">Örneği aç 148</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-149"></a><a href="usecases/tr/astra-63-149.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-455-0-card-1e8f083cd8ec2083c4.gif" alt="Özel motorlu piksel oyunu · RPG" width="100%"></a><br><a href="https://x.com/Dimillian/status/2131495034520297508"><b>Özel motorlu piksel oyunu · RPG</b></a><br><sub><a href="https://x.com/Dimillian">@Dimillian</a> · <a href="usecases/tr/astra-63-149.md">Örneği aç 149</a></sub></td>
+<td width="33%" valign="top"><a id="case-153"></a><a href="usecases/tr/astra-63-153.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-3-0-card-f33c2f7ad19a49a077.gif" alt="Klavyeyle kaçış oyunu · fal" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2131588668800565550"><b>Klavyeyle kaçış oyunu · fal</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="usecases/tr/astra-63-153.md">Örneği aç 153</a></sub></td>
+<td width="33%" valign="top"><a id="case-155"></a><a href="usecases/tr/astra-63-155.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-12-0-card-020376fd3c34c7e777.gif" alt="Yolcu gemisi haritası · Aftershock · Capsize" width="100%"></a><br><a href="https://x.com/mattshumer_/status/2131579748094501333"><b>Yolcu gemisi haritası · Aftershock · Capsize</b></a><br><sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · <a href="usecases/tr/astra-63-155.md">Örneği aç 155</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-159"></a><a href="usecases/tr/astra-63-159.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-112-0-card-bbf4890a0dcf7a697c.gif" alt="Fırtınalı şehir · Blender" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131546330287784256"><b>Fırtınalı şehir · Blender</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-63-159.md">Örneği aç 159</a></sub></td>
+<td width="33%" valign="top"><a id="case-161"></a><a href="usecases/tr/astra-63-161.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-143-0-card-96c3f0e737d97ec337.gif" alt="Katedralde rol yapma oyunu · Three.js" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131539183445446770"><b>Katedralde rol yapma oyunu · Three.js</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-63-161.md">Örneği aç 161</a></sub></td>
+<td width="33%" valign="top"><a id="case-164"></a><a href="usecases/tr/astra-63-164.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-236-0-card-5be985a9819fb1d87e.gif" alt="35 modelli mahalle oyunu · Blender · Python · Three.js" width="100%"></a><br><a href="https://x.com/kimmonismus/status/2131522912675156443"><b>35 modelli mahalle oyunu · Blender · Python · Three.js</b></a><br><sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="usecases/tr/astra-63-164.md">Örneği aç 164</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-168"></a><a href="usecases/tr/astra-63-168.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-10-0-card-2f6dc1ee159968b0d3.gif" alt="Canlı yayında yarış oyunu · Unreal Engine 5.9" width="100%"></a><br><a href="https://x.com/_MaxBlade/status/2131582084250567106"><b>Canlı yayında yarış oyunu · Unreal Engine 5.9</b></a><br><sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · <a href="usecases/tr/astra-63-168.md">Örneği aç 168</a></sub></td>
+<td width="33%" valign="top"><a id="case-181"></a><a href="usecases/tr/astra-63-181.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-57-0-card-74c61db732fcfb53cc.gif" alt="Yıkılabilir şehir · Rust" width="100%"></a><br><a href="https://x.com/notf/status/2131562506388955328"><b>Yıkılabilir şehir · Rust</b></a><br><sub><a href="https://x.com/notf">@notf</a> · <a href="usecases/tr/astra-63-181.md">Örneği aç 181</a></sub></td>
+<td width="33%" valign="top"><a id="case-184"></a><a href="usecases/tr/astra-63-184.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-60-0-card-16621848aa80c76f4d.gif" alt="Korsan gemisi oyunu · Three.js" width="100%"></a><br><a href="https://x.com/akakuma0219/status/2131561938668945746"><b>Korsan gemisi oyunu · Three.js</b></a><br><sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · <a href="usecases/tr/astra-63-184.md">Örneği aç 184</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-213"></a><a href="usecases/tr/astra-63-213.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-184-0-card-39ec173755f784a151.gif" alt="90’lar platform oyunu · Blender · Three.js" width="100%"></a><br><a href="https://x.com/kimmonismus/status/2131531545668182490"><b>90’lar platform oyunu · Blender · Three.js</b></a><br><sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="usecases/tr/astra-63-213.md">Örneği aç 213</a></sub></td>
+<td width="33%" valign="top"><a id="case-246"></a><a href="usecases/tr/astra-63-246.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-289-0-card-f538e2647b819fe977.gif" alt="Retro platform oyunu · Amiga · Ion Strider" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2131516075418567002"><b>Retro platform oyunu · Amiga · Ion Strider</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/tr/astra-63-246.md">Örneği aç 246</a></sub></td>
+<td width="33%" valign="top"><a id="case-247"></a><a href="usecases/tr/astra-63-247.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-291-0-card-67ecc552888d3b83e3.gif" alt="Manhattan’da hayatta kalma · Rust · Last Light" width="100%"></a><br><a href="https://x.com/notf/status/2131515537612214365"><b>Manhattan’da hayatta kalma · Rust · Last Light</b></a><br><sub><a href="https://x.com/notf">@notf</a> · <a href="usecases/tr/astra-63-247.md">Örneği aç 247</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-257"></a><a href="usecases/tr/astra-63-257.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-327-0-card-ac24a67d6b7d13c62a.gif" alt="Açık dünyada kedi simülasyonu" width="100%"></a><br><a href="https://x.com/BLCNYY/status/2131511491702518091"><b>Açık dünyada kedi simülasyonu</b></a><br><sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · <a href="usecases/tr/astra-63-257.md">Örneği aç 257</a></sub></td>
+<td width="33%" valign="top"><a id="case-258"></a><a href="usecases/tr/astra-63-258.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-336-0-card-badeb30d2ead360e37.gif" alt="Yenilenen bölüm sonu savaşı · Three.js" width="100%"></a><br><a href="https://x.com/MohammedAshraf/status/2131510340601233874"><b>Yenilenen bölüm sonu savaşı · Three.js</b></a><br><sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · <a href="usecases/tr/astra-63-258.md">Örneği aç 258</a></sub></td>
+<td width="33%" valign="top"><a id="case-275"></a><a href="usecases/tr/astra-63-275.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-378-0-card-bb77d1ebadd84597b1.gif" alt="Gökdelen yönetimi · SimTower" width="100%"></a><br><a href="https://x.com/rpnickson/status/2131504090370970072"><b>Gökdelen yönetimi · SimTower</b></a><br><sub><a href="https://x.com/rpnickson">@rpnickson</a> · <a href="usecases/tr/astra-63-275.md">Örneği aç 275</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-278"></a><a href="usecases/tr/astra-63-278.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-390-0-card-7533275d9ed5a96ff5.gif" alt="Özel varlıksız oyun · Three.js · Ultracode" width="100%"></a><br><a href="https://x.com/Avenoxai/status/2131502600424149452"><b>Özel varlıksız oyun · Three.js · Ultracode</b></a><br><sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · <a href="usecases/tr/astra-63-278.md">Örneği aç 278</a></sub></td>
+<td width="33%" valign="top"><a id="case-279"></a><a href="usecases/tr/astra-63-279.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-393-0-180263e80db563ec53.jpg" alt="80’ler tarzı kart oyunu · Truco" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131502071002063281"><b>80’ler tarzı kart oyunu · Truco</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/tr/astra-63-279.md">Örneği aç 279</a></sub></td>
+<td width="33%" valign="top"><a id="case-281"></a><a href="usecases/tr/astra-63-281.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-404-0-card-0ec82f27d8933c543d.gif" alt="İki istemle golf" width="100%"></a><br><a href="https://x.com/johnfurr538500/status/2131501203842371800"><b>İki istemle golf</b></a><br><sub><a href="https://x.com/johnfurr538500">@johnfurr538500</a> · <a href="usecases/tr/astra-63-281.md">Örneği aç 281</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-287"></a><a href="usecases/tr/astra-63-287.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-414-0-card-a9f4cff508cd5fee42.gif" alt="Arı simülasyonu · Three.js" width="100%"></a><br><a href="https://x.com/vi4m/status/2131500383638012031"><b>Arı simülasyonu · Three.js</b></a><br><sub><a href="https://x.com/vi4m">@vi4m</a> · <a href="usecases/tr/astra-63-287.md">Örneği aç 287</a></sub></td>
+<td width="33%" valign="top"><a id="case-288"></a><a href="usecases/tr/astra-63-288.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-416-0-card-ca0d45f6acd332f4a1.gif" alt="Çölde konvoy" width="100%"></a><br><a href="https://x.com/kodavid/status/2131500124484653397"><b>Çölde konvoy</b></a><br><sub><a href="https://x.com/kodavid">@kodavid</a> · <a href="usecases/tr/astra-63-288.md">Örneği aç 288</a></sub></td>
+<td width="33%" valign="top"><a id="case-304"></a><a href="usecases/tr/astra-63-304.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-467-0-card-77a839b1103a85daa1.gif" alt="Gerçek arazide araç değişimi" width="100%"></a><br><a href="https://x.com/PrtkYdv/status/2131494080849072141"><b>Gerçek arazide araç değişimi</b></a><br><sub><a href="https://x.com/PrtkYdv">@PrtkYdv</a> · <a href="usecases/tr/astra-63-304.md">Örneği aç 304</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-306"></a><a href="usecases/tr/astra-63-306.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-472-0-card-ba2f4d78c7a5b9ef96.gif" alt="Su altında bölüm sonu savaşı" width="100%"></a><br><a href="https://x.com/PixelLabAI/status/2131493969943220256"><b>Su altında bölüm sonu savaşı</b></a><br><sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · <a href="usecases/tr/astra-63-306.md">Örneği aç 306</a></sub></td>
+<td width="33%" valign="top"><a id="case-320"></a><a href="usecases/tr/astra-63-320.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-386-0-card-642c43c9bf9bfcecab.gif" alt="Üretilmiş görselli oyun prototipi · Codex" width="100%"></a><br><a href="https://x.com/p_rabtsevich/status/2131502810151694730"><b>Üretilmiş görselli oyun prototipi · Codex</b></a><br><sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · <a href="usecases/tr/astra-63-320.md">Örneği aç 320</a></sub></td>
+<td width="33%" valign="top"><a id="case-331"></a><a href="usecases/tr/astra-63-331.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-191-0-card-f76ded79bcaeb49d0b.gif" alt="Retro sokak gezisi · Dreamcast" width="100%"></a><br><a href="https://x.com/alexfredo87/status/2131530143692636231"><b>Retro sokak gezisi · Dreamcast</b></a><br><sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · <a href="usecases/tr/astra-63-331.md">Örneği aç 331</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-346"></a><a href="usecases/tr/astra-63-346.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-280-0-card-e753a22802c69d7d50.gif" alt="Tablette dev takibi · iPad Pro" width="100%"></a><br><a href="https://x.com/hakmgpt/status/2131517044461838740"><b>Tablette dev takibi · iPad Pro</b></a><br><sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · <a href="usecases/tr/astra-63-346.md">Örneği aç 346</a></sub></td>
+<td width="33%" valign="top"><a id="case-364"></a><a href="usecases/tr/astra-63-364.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-223-0-card-f4f6386668b5afebab.gif" alt="Yel değirmeni ve geçit oyunu" width="100%"></a><br><a href="https://x.com/rehan_shei/status/2131525096200437919"><b>Yel değirmeni ve geçit oyunu</b></a><br><sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · <a href="usecases/tr/astra-63-364.md">Örneği aç 364</a></sub></td>
+<td width="33%" valign="top"><a id="case-366"></a><a href="usecases/tr/astra-63-366.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-246-0-card-26ee475c0149d27b2e.gif" alt="Tarayıcıda su altı sahnesi · Three.js" width="100%"></a><br><a href="https://x.com/dom_scholz/status/2131521935389712756"><b>Tarayıcıda su altı sahnesi · Three.js</b></a><br><sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · <a href="usecases/tr/astra-63-366.md">Örneği aç 366</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-379"></a><a href="usecases/tr/astra-63-379.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-483-0-card-cb18dbf9e778b1daa0.gif" alt="Oyuna yeni konut mahallesi · Green Valley" width="100%"></a><br><a href="https://x.com/martin_casado/status/2131493341770772977"><b>Oyuna yeni konut mahallesi · Green Valley</b></a><br><sub><a href="https://x.com/martin_casado">@martin_casado</a> · <a href="usecases/tr/astra-63-379.md">Örneği aç 379</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-world"></a>
+## 🎬 6.3 · 3B sahneler ve modeller
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-144"></a><a href="usecases/tr/astra-63-144.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-118-0-card-3d833adc0c3bc3779f.gif" alt="Fotoğraftan 3B model · 5×" width="100%"></a><br><a href="https://x.com/ghosttyped/status/2131543893795639654"><b>Fotoğraftan 3B model · 5×</b></a><br><sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · <a href="usecases/tr/astra-63-144.md">Örneği aç 144</a></sub></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="usecases/tr/astra-63-147.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-305-0-card-d5da42842a127f9534.gif" alt="Heykel renklendirme · Blender · 13×" width="100%"></a><br><a href="https://x.com/andreysuperior/status/2131513461654036866"><b>Heykel renklendirme · Blender · 13×</b></a><br><sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · <a href="usecases/tr/astra-63-147.md">Örneği aç 147</a></sub></td>
+<td width="33%" valign="top"><a id="case-162"></a><a href="usecases/tr/astra-63-162.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-164-0-card-b67696b47b0fb47482.gif" alt="Qingming tablosunda gezi · 3D" width="100%"></a><br><a href="https://x.com/Khazix0918/status/2131535183144996911"><b>Qingming tablosunda gezi · 3D</b></a><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · <a href="usecases/tr/astra-63-162.md">Örneği aç 162</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-167"></a><a href="usecases/tr/astra-63-167.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-2-0-card-e45893815fc59fbd26.gif" alt="Etkileşimli Çin manzarası · 3D" width="100%"></a><br><a href="https://x.com/op7418/status/2131590027503436112"><b>Etkileşimli Çin manzarası · 3D</b></a><br><sub><a href="https://x.com/op7418">@op7418</a> · <a href="usecases/tr/astra-63-167.md">Örneği aç 167</a></sub></td>
+<td width="33%" valign="top"><a id="case-178"></a><a href="usecases/tr/astra-63-178.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-53-0-card-c1d0df9324489ab105.gif" alt="Evrenin on ölçeği · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131564077793358143"><b>Evrenin on ölçeği · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/tr/astra-63-178.md">Örneği aç 178</a></sub></td>
+<td width="33%" valign="top"><a id="case-180"></a><a href="usecases/tr/astra-63-180.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-55-0-card-826e90b31b2003deac.gif" alt="Kırmızı yelkenli gemi" width="100%"></a><br><a href="https://x.com/vib3coded/status/2131563068262072526"><b>Kırmızı yelkenli gemi</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/tr/astra-63-180.md">Örneği aç 180</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-191"></a><a href="usecases/tr/astra-63-191.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-104-0-card-0ec2c3e21572f5d407.gif" alt="Hızlandırılmış modelleme · Blender" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131547081362100494"><b>Hızlandırılmış modelleme · Blender</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/tr/astra-63-191.md">Örneği aç 191</a></sub></td>
+<td width="33%" valign="top"><a id="case-198"></a><a href="usecases/tr/astra-63-198.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-135-0-card-02089e08879c199d0f.gif" alt="Vampir katedralleri · Minecraft · Neon" width="100%"></a><br><a href="https://x.com/jan_volad/status/2131540127071564158"><b>Vampir katedralleri · Minecraft · Neon</b></a><br><sub><a href="https://x.com/jan_volad">@jan_volad</a> · <a href="usecases/tr/astra-63-198.md">Örneği aç 198</a></sub></td>
+<td width="33%" valign="top"><a id="case-199"></a><a href="usecases/tr/astra-63-199.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-139-0-card-a84d57ee0d001864f6.gif" alt="Düşük poligonlu karakterler · Fable 5.2" width="100%"></a><br><a href="https://x.com/gamemangaanime/status/2131539601630347516"><b>Düşük poligonlu karakterler · Fable 5.2</b></a><br><sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · <a href="usecases/tr/astra-63-199.md">Örneği aç 199</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-200"></a><a href="usecases/tr/astra-63-200.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-144-0-card-006c187820dd21b70d.gif" alt="Mahallede ağaçlar ve ateş · Blender" width="100%"></a><br><a href="https://x.com/leodev/status/2131538684738421025"><b>Mahallede ağaçlar ve ateş · Blender</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/tr/astra-63-200.md">Örneği aç 200</a></sub></td>
+<td width="33%" valign="top"><a id="case-201"></a><a href="usecases/tr/astra-63-201.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-146-0-card-b3ee4ee3eef2204d43.gif" alt="Eski Yaz Sarayı · Blender" width="100%"></a><br><a href="https://x.com/shenfanlaogou/status/2131538187952771177"><b>Eski Yaz Sarayı · Blender</b></a><br><sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · <a href="usecases/tr/astra-63-201.md">Örneği aç 201</a></sub></td>
+<td width="33%" valign="top"><a id="case-204"></a><a href="usecases/tr/astra-63-204.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-153-0-card-b5d7f47fc9ab7ab5ed.gif" alt="Sokaktan şehir · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131537082774700214"><b>Sokaktan şehir · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/tr/astra-63-204.md">Örneği aç 204</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-207"></a><a href="usecases/tr/astra-63-207.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-160-0-card-807a0f9cdc78bd1d68.gif" alt="Yel değirmeni adaları · Fable 5.2 · xHigh" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131535538561655168"><b>Yel değirmeni adaları · Fable 5.2 · xHigh</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/tr/astra-63-207.md">Örneği aç 207</a></sub></td>
+<td width="33%" valign="top"><a id="case-209"></a><a href="usecases/tr/astra-63-209.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-172-0-card-0f572b5b4eefd7002e.gif" alt="Yol testi · Uno Mille · 1996" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131534226776285560"><b>Yol testi · Uno Mille · 1996</b></a><br><sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · <a href="usecases/tr/astra-63-209.md">Örneği aç 209</a></sub></td>
+<td width="33%" valign="top"><a id="case-210"></a><a href="usecases/tr/astra-63-210.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-173-0-card-d47f50f7fe2664b7ea.gif" alt="Londra gezisi · Conway Hall" width="100%"></a><br><a href="https://x.com/Psythor/status/2131533997901517224"><b>Londra gezisi · Conway Hall</b></a><br><sub><a href="https://x.com/Psythor">@Psythor</a> · <a href="usecases/tr/astra-63-210.md">Örneği aç 210</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-212"></a><a href="usecases/tr/astra-63-212.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-183-0-card-b6784707eeef6662e6.gif" alt="Korku karakteri · UEFN" width="100%"></a><br><a href="https://x.com/MoralzzX/status/2131531594741542978"><b>Korku karakteri · UEFN</b></a><br><sub><a href="https://x.com/MoralzzX">@MoralzzX</a> · <a href="usecases/tr/astra-63-212.md">Örneği aç 212</a></sub></td>
+<td width="33%" valign="top"><a id="case-214"></a><a href="usecases/tr/astra-63-214.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-185-0-card-db2f3818c88e28c03c.gif" alt="Eklentiyle avatar · VRM · Codex" width="100%"></a><br><a href="https://x.com/hajimetwi3/status/2131531270819844483"><b>Eklentiyle avatar · VRM · Codex</b></a><br><sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · <a href="usecases/tr/astra-63-214.md">Örneği aç 214</a></sub></td>
+<td width="33%" valign="top"><a id="case-215"></a><a href="usecases/tr/astra-63-215.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-187-0-card-f6bd20d5f650f085ed.gif" alt="Piksel katmanlı model · Porsche 930" width="100%"></a><br><a href="https://x.com/dwhitedesign/status/2131530777359700018"><b>Piksel katmanlı model · Porsche 930</b></a><br><sub><a href="https://x.com/dwhitedesign">@dwhitedesign</a> · <a href="usecases/tr/astra-63-215.md">Örneği aç 215</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-218"></a><a href="usecases/tr/astra-63-218.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-194-0-5f0687f9f6949e057a.jpg" alt="Louvre Piramidi · Blender · Codex" width="100%"></a><br><a href="https://x.com/Xiemaimai610/status/2131529880357790135"><b>Louvre Piramidi · Blender · Codex</b></a><br><sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · <a href="usecases/tr/astra-63-218.md">Örneği aç 218</a></sub></td>
+<td width="33%" valign="top"><a id="case-222"></a><a href="usecases/tr/astra-63-222.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-206-0-card-9845667c9eed7aee3a.gif" alt="Müzikli serbest sahne · Bryce" width="100%"></a><br><a href="https://x.com/pleometric/status/2131527191280107545"><b>Müzikli serbest sahne · Bryce</b></a><br><sub><a href="https://x.com/pleometric">@pleometric</a> · <a href="usecases/tr/astra-63-222.md">Örneği aç 222</a></sub></td>
+<td width="33%" valign="top"><a id="case-233"></a><a href="usecases/tr/astra-63-233.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-235-0-card-7736e72d54712f7da3.gif" alt="Karakter oranları · Blender · Fable 5.2" width="100%"></a><br><a href="https://x.com/0xCodder/status/2131522915979894810"><b>Karakter oranları · Blender · Fable 5.2</b></a><br><sub><a href="https://x.com/0xCodder">@0xCodder</a> · <a href="usecases/tr/astra-63-233.md">Örneği aç 233</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-242"></a><a href="usecases/tr/astra-63-242.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-270-0-card-a6019487e6c5c6137c.gif" alt="Kulübe sahnesi · Viral Cottage" width="100%"></a><br><a href="https://x.com/GrulkeLamonte/status/2131518756811604112"><b>Kulübe sahnesi · Viral Cottage</b></a><br><sub><a href="https://x.com/GrulkeLamonte">@GrulkeLamonte</a> · <a href="usecases/tr/astra-63-242.md">Örneği aç 242</a></sub></td>
+<td width="33%" valign="top"><a id="case-243"></a><a href="usecases/tr/astra-63-243.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-274-0-72c9f0c88154a9c02a.jpg" alt="Görselden karakter · Blender" width="100%"></a><br><a href="https://x.com/flowersslop/status/2131517689004757108"><b>Görselden karakter · Blender</b></a><br><sub><a href="https://x.com/flowersslop">@flowersslop</a> · <a href="usecases/tr/astra-63-243.md">Örneği aç 243</a></sub></td>
+<td width="33%" valign="top"><a id="case-248"></a><a href="usecases/tr/astra-63-248.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-292-0-card-82a47fb1e86d1f0b8d.gif" alt="Referansa ek ayrıntılar · Blender" width="100%"></a><br><a href="https://x.com/hiyouwhatsapp/status/2131515514157679082"><b>Referansa ek ayrıntılar · Blender</b></a><br><sub><a href="https://x.com/hiyouwhatsapp">@hiyouwhatsapp</a> · <a href="usecases/tr/astra-63-248.md">Örneği aç 248</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-249"></a><a href="usecases/tr/astra-63-249.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-293-0-card-3ffa53c6b617af5800.gif" alt="Minyatür Kartaca kuşatması" width="100%"></a><br><a href="https://x.com/cbot_build/status/2131515350026260753"><b>Minyatür Kartaca kuşatması</b></a><br><sub><a href="https://x.com/cbot_build">@cbot_build</a> · <a href="usecases/tr/astra-63-249.md">Örneği aç 249</a></sub></td>
+<td width="33%" valign="top"><a id="case-250"></a><a href="usecases/tr/astra-63-250.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-302-2-card-309abbac0fa16fd650.gif" alt="Görselden etkileşimli sahne · Three.js" width="100%"></a><br><a href="https://x.com/alina_aalx/status/2131513993315406069"><b>Görselden etkileşimli sahne · Three.js</b></a><br><sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · <a href="usecases/tr/astra-63-250.md">Örneği aç 250</a></sub></td>
+<td width="33%" valign="top"><a id="case-260"></a><a href="usecases/tr/astra-63-260.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-340-0-card-13d25dcd424615c6ff.gif" alt="Tiranozor modelleri · 6.2 · 6.3 · Fable 5.2" width="100%"></a><br><a href="https://x.com/luckeyfaraday/status/2131509497407426881"><b>Tiranozor modelleri · 6.2 · 6.3 · Fable 5.2</b></a><br><sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · <a href="usecases/tr/astra-63-260.md">Örneği aç 260</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-265"></a><a href="usecases/tr/astra-63-265.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-354-0-card-aca0bb49f019acbf32.gif" alt="Korsan gemisi modeli · Blender" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131506959748657193"><b>Korsan gemisi modeli · Blender</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/tr/astra-63-265.md">Örneği aç 265</a></sub></td>
+<td width="33%" valign="top"><a id="case-267"></a><a href="usecases/tr/astra-63-267.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-365-0-card-d0e6b5d3912288cb13.gif" alt="Işıkla beliren kasaba · Rose Window" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2131505461593792514"><b>Işıkla beliren kasaba · Rose Window</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="usecases/tr/astra-63-267.md">Örneği aç 267</a></sub></td>
+<td width="33%" valign="top"><a id="case-270"></a><a href="usecases/tr/astra-63-270.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-369-0-card-b0b00718d981334444.gif" alt="Tarayıcıda Nürnberg Noel pazarı" width="100%"></a><br><a href="https://x.com/FlorianGallwitz/status/2131504954884112869"><b>Tarayıcıda Nürnberg Noel pazarı</b></a><br><sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · <a href="usecases/tr/astra-63-270.md">Örneği aç 270</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-273"></a><a href="usecases/tr/astra-63-273.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-374-0-card-3d635fdce44b218d18.gif" alt="Üç boyutlu Manhattan · Venice" width="100%"></a><br><a href="https://x.com/VeniceAI/status/2131504339529384133"><b>Üç boyutlu Manhattan · Venice</b></a><br><sub><a href="https://x.com/VeniceAI">@VeniceAI</a> · <a href="usecases/tr/astra-63-273.md">Örneği aç 273</a></sub></td>
+<td width="33%" valign="top"><a id="case-274"></a><a href="usecases/tr/astra-63-274.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-375-0-card-39d103e1166cfd40f8.gif" alt="Gece kalesi testi" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2131504258235445485"><b>Gece kalesi testi</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="usecases/tr/astra-63-274.md">Örneği aç 274</a></sub></td>
+<td width="33%" valign="top"><a id="case-277"></a><a href="usecases/tr/astra-63-277.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-380-0-card-10f2595b6b7ada8466.gif" alt="Buz katedralleri · Fable 5.2" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2131503961979212154"><b>Buz katedralleri · Fable 5.2</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/tr/astra-63-277.md">Örneği aç 277</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-285"></a><a href="usecases/tr/astra-63-285.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-411-0-card-0afe8d798d9a68d05f.gif" alt="Tel kafesten son kareye · Blender" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131500862757560344"><b>Tel kafesten son kareye · Blender</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/tr/astra-63-285.md">Örneği aç 285</a></sub></td>
+<td width="33%" valign="top"><a id="case-290"></a><a href="usecases/tr/astra-63-290.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-419-0-card-b9b7b4e041072399fd.gif" alt="Uçak modelleme testi · Boeing · xHigh" width="100%"></a><br><a href="https://x.com/victormustar/status/2131499445204513063"><b>Uçak modelleme testi · Boeing · xHigh</b></a><br><sub><a href="https://x.com/victormustar">@victormustar</a> · <a href="usecases/tr/astra-63-290.md">Örneği aç 290</a></sub></td>
+<td width="33%" valign="top"><a id="case-292"></a><a href="usecases/tr/astra-63-292.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-422-0-card-4b15778c83270974e4.gif" alt="Kodla Zhuangzi" width="100%"></a><br><a href="https://x.com/lanshu/status/2131498828822085869"><b>Kodla Zhuangzi</b></a><br><sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="usecases/tr/astra-63-292.md">Örneği aç 292</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-294"></a><a href="usecases/tr/astra-63-294.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-433-0-8dfac3a283fcda9df1.jpg" alt="Çizme karşılaştırması · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/keegabit/status/2131497613820055870"><b>Çizme karşılaştırması · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/keegabit">@keegabit</a> · <a href="usecases/tr/astra-63-294.md">Örneği aç 294</a></sub></td>
+<td width="33%" valign="top"><a id="case-296"></a><a href="usecases/tr/astra-63-296.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-440-0-card-2adf4c91c2f26adee9.gif" alt="Cam havuz karşılaştırması · Fable 5.2" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131496869192769783"><b>Cam havuz karşılaştırması · Fable 5.2</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/tr/astra-63-296.md">Örneği aç 296</a></sub></td>
+<td width="33%" valign="top"><a id="case-302"></a><a href="usecases/tr/astra-63-302.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-462-0-card-a0088ac4c80ca309ac.gif" alt="İki solarpunk şehri · Fable 5.2" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2131494399662084114"><b>İki solarpunk şehri · Fable 5.2</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/tr/astra-63-302.md">Örneği aç 302</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-305"></a><a href="usecases/tr/astra-63-305.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-468-0-card-b9f51e218af371a7b9.gif" alt="Mekanik kelebekler · xHigh / Max" width="100%"></a><br><a href="https://x.com/DFintelligence/status/2131494040843493852"><b>Mekanik kelebekler · xHigh / Max</b></a><br><sub><a href="https://x.com/DFintelligence">@DFintelligence</a> · <a href="usecases/tr/astra-63-305.md">Örneği aç 305</a></sub></td>
+<td width="33%" valign="top"><a id="case-318"></a><a href="usecases/tr/astra-63-318.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-347-0-card-ce78f8d7a6b42ca33b.gif" alt="Yörüngeden Dünya · Three.js" width="100%"></a><br><a href="https://x.com/camperaigg/status/2131507834009584072"><b>Yörüngeden Dünya · Three.js</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="usecases/tr/astra-63-318.md">Örneği aç 318</a></sub></td>
+<td width="33%" valign="top"><a id="case-319"></a><a href="usecases/tr/astra-63-319.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-373-0-05d303e75bfc9bb084.jpg" alt="Minyatür oda kesiti · Blender" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131504503262261437"><b>Minyatür oda kesiti · Blender</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/tr/astra-63-319.md">Örneği aç 319</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-323"></a><a href="usecases/tr/astra-63-323.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-300-0-card-7289120c9b6aca17e8.gif" alt="Yüzey çalışması · Three.js" width="100%"></a><br><a href="https://x.com/farzyness/status/2131514683064807466"><b>Yüzey çalışması · Three.js</b></a><br><sub><a href="https://x.com/farzyness">@farzyness</a> · <a href="usecases/tr/astra-63-323.md">Örneği aç 323</a></sub></td>
+<td width="33%" valign="top"><a id="case-324"></a><a href="usecases/tr/astra-63-324.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-11-0-card-da6b22e1b32bf015b8.gif" alt="Aynı yüzün iki modeli · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2131579793409745298"><b>Aynı yüzün iki modeli · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/tr/astra-63-324.md">Örneği aç 324</a></sub></td>
+<td width="33%" valign="top"><a id="case-325"></a><a href="usecases/tr/astra-63-325.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-92-0-card-cda6f304780aa48ede.gif" alt="Hamamın yeniden kurulması · Sutro Baths" width="100%"></a><br><a href="https://x.com/0xJokker/status/2131550921586778121"><b>Hamamın yeniden kurulması · Sutro Baths</b></a><br><sub><a href="https://x.com/0xJokker">@0xJokker</a> · <a href="usecases/tr/astra-63-325.md">Örneği aç 325</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-334"></a><a href="usecases/tr/astra-63-334.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-271-0-card-02f0c12fbe06ed3e37.gif" alt="Modelleme ve işleme süresi · Blender · 16 + 20 min" width="100%"></a><br><a href="https://x.com/argofowl/status/2131518117188919803"><b>Modelleme ve işleme süresi · Blender · 16 + 20 min</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/tr/astra-63-334.md">Örneği aç 334</a></sub></td>
+<td width="33%" valign="top"><a id="case-347"></a><a href="usecases/tr/astra-63-347.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-312-0-card-2176bc114df6037c53.gif" alt="Tek denemede 3B sahne · Blender" width="100%"></a><br><a href="https://x.com/AI_masaou/status/2131512759380828499"><b>Tek denemede 3B sahne · Blender</b></a><br><sub><a href="https://x.com/AI_masaou">@AI_masaou</a> · <a href="usecases/tr/astra-63-347.md">Örneği aç 347</a></sub></td>
+<td width="33%" valign="top"><a id="case-349"></a><a href="usecases/tr/astra-63-349.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-474-0-card-fe2447145bca4777b2.gif" alt="Tarihî kuşatmanın 3B tasviri" width="100%"></a><br><a href="https://x.com/dpkomiseri/status/2131493726673424559"><b>Tarihî kuşatmanın 3B tasviri</b></a><br><sub><a href="https://x.com/dpkomiseri">@dpkomiseri</a> · <a href="usecases/tr/astra-63-349.md">Örneği aç 349</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-354"></a><a href="usecases/tr/astra-63-354.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-63-0-card-2fa10a7c53c10e11bb.gif" alt="Paris çatıları · GPT Image" width="100%"></a><br><a href="https://x.com/leodev/status/2131561469754192173"><b>Paris çatıları · GPT Image</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/tr/astra-63-354.md">Örneği aç 354</a></sub></td>
+<td width="33%" valign="top"><a id="case-358"></a><a href="usecases/tr/astra-63-358.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-147-0-card-7174b784f10e800166.gif" alt="Fıskiyedeki balina · Granary Square" width="100%"></a><br><a href="https://x.com/SamuelAlbanie/status/2131538096718332321"><b>Fıskiyedeki balina · Granary Square</b></a><br><sub><a href="https://x.com/SamuelAlbanie">@SamuelAlbanie</a> · <a href="usecases/tr/astra-63-358.md">Örneği aç 358</a></sub></td>
+<td width="33%" valign="top"><a id="case-360"></a><a href="usecases/tr/astra-63-360.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-167-0-card-32524099a894559fe0.gif" alt="Fırtınada tekne ve kayalıklar · Blender · 23 s" width="100%"></a><br><a href="https://x.com/0xDeniAi/status/2131534554733093182"><b>Fırtınada tekne ve kayalıklar · Blender · 23 s</b></a><br><sub><a href="https://x.com/0xDeniAi">@0xDeniAi</a> · <a href="usecases/tr/astra-63-360.md">Örneği aç 360</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-361"></a><a href="usecases/tr/astra-63-361.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-186-0-card-e348931a8eae4e7818.gif" alt="Serbest kameralı çatı sahnesi · Three.js" width="100%"></a><br><a href="https://x.com/rpnickson/status/2131531185922687160"><b>Serbest kameralı çatı sahnesi · Three.js</b></a><br><sub><a href="https://x.com/rpnickson">@rpnickson</a> · <a href="usecases/tr/astra-63-361.md">Örneği aç 361</a></sub></td>
+<td width="33%" valign="top"><a id="case-367"></a><a href="usecases/tr/astra-63-367.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-262-0-card-ad0ceef0977e305770.gif" alt="Ada kalesini adım adım geliştirme · Three.js" width="100%"></a><br><a href="https://x.com/ZryMiller/status/2131519443230663107"><b>Ada kalesini adım adım geliştirme · Three.js</b></a><br><sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · <a href="usecases/tr/astra-63-367.md">Örneği aç 367</a></sub></td>
+<td width="33%" valign="top"><a id="case-370"></a><a href="usecases/tr/astra-63-370.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-298-0-card-4039eb36c8d6779556.gif" alt="Referanssız hayal dünyası · Blender" width="100%"></a><br><a href="https://x.com/julianwhatif/status/2131514770813751784"><b>Referanssız hayal dünyası · Blender</b></a><br><sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · <a href="usecases/tr/astra-63-370.md">Örneği aç 370</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-376"></a><a href="usecases/tr/astra-63-376.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-423-0-card-86b1a5f3cb10702bab.gif" alt="Dünyanın merkezini hayal etmek" width="100%"></a><br><a href="https://x.com/TedSpare/status/2131498788670050444"><b>Dünyanın merkezini hayal etmek</b></a><br><sub><a href="https://x.com/TedSpare">@TedSpare</a> · <a href="usecases/tr/astra-63-376.md">Örneği aç 376</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-film"></a>
+## 🎬 6.3 · Animasyon ve kamera
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="usecases/tr/astra-63-145.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-151-0-card-f4f2d315b3622d1000.gif" alt="Orman yolunda sürüş · 40 s" width="100%"></a><br><a href="https://x.com/dkundel/status/2131537806073684464"><b>Orman yolunda sürüş · 40 s</b></a><br><sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="usecases/tr/astra-63-145.md">Örneği aç 145</a></sub></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="usecases/tr/astra-63-146.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-203-0-card-8c792bc707516f747e.gif" alt="Manuel kamera · 3D" width="100%"></a><br><a href="https://x.com/skirano/status/2131528006225084892"><b>Manuel kamera · 3D</b></a><br><sub><a href="https://x.com/skirano">@skirano</a> · <a href="usecases/tr/astra-63-146.md">Örneği aç 146</a></sub></td>
+<td width="33%" valign="top"><a id="case-152"></a><a href="usecases/tr/astra-63-152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-7-0-card-d6173765e91431ae43.gif" alt="Avatarın gelişimi · 1 → 4" width="100%"></a><br><a href="https://x.com/mreflow/status/2131583102275444892"><b>Avatarın gelişimi · 1 → 4</b></a><br><sub><a href="https://x.com/mreflow">@mreflow</a> · <a href="usecases/tr/astra-63-152.md">Örneği aç 152</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-157"></a><a href="usecases/tr/astra-63-157.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-26-0-card-e9c7d24c925469714f.gif" alt="Takip animasyonu · Unity · Pokémon Black" width="100%"></a><br><a href="https://x.com/JasonTurco/status/2131574932144521678"><b>Takip animasyonu · Unity · Pokémon Black</b></a><br><sub><a href="https://x.com/JasonTurco">@JasonTurco</a> · <a href="usecases/tr/astra-63-157.md">Örneği aç 157</a></sub></td>
+<td width="33%" valign="top"><a id="case-158"></a><a href="usecases/tr/astra-63-158.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-35-0-card-b0097c2651f338dc05.gif" alt="Çip fabrikası turu · TSMC · Blender" width="100%"></a><br><a href="https://x.com/0interestrates/status/2131570192144908325"><b>Çip fabrikası turu · TSMC · Blender</b></a><br><sub><a href="https://x.com/0interestrates">@0interestrates</a> · <a href="usecases/tr/astra-63-158.md">Örneği aç 158</a></sub></td>
+<td width="33%" valign="top"><a id="case-169"></a><a href="usecases/tr/astra-63-169.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-14-0-card-3c5f17f0acdf642b19.gif" alt="19 işlenmiş plan · C++" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131579293029597259"><b>19 işlenmiş plan · C++</b></a><br><sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="usecases/tr/astra-63-169.md">Örneği aç 169</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-185"></a><a href="usecases/tr/astra-63-185.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-65-0-card-469e487ddbdbf89e3a.gif" alt="Kumda titreşimler · Higgsfield" width="100%"></a><br><a href="https://x.com/axultan/status/2131560837458596236"><b>Kumda titreşimler · Higgsfield</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="usecases/tr/astra-63-185.md">Örneği aç 185</a></sub></td>
+<td width="33%" valign="top"><a id="case-186"></a><a href="usecases/tr/astra-63-186.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-79-0-card-f6b867f255a85d51e5.gif" alt="Kodla şehir filmi · 10 s" width="100%"></a><br><a href="https://x.com/UniverseIce/status/2131554583587729475"><b>Kodla şehir filmi · 10 s</b></a><br><sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="usecases/tr/astra-63-186.md">Örneği aç 186</a></sub></td>
+<td width="33%" valign="top"><a id="case-194"></a><a href="usecases/tr/astra-63-194.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-110-0-card-ee15fa1905ac877109.gif" alt="Su kenarında karakter · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131546833864610236"><b>Su kenarında karakter · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/tr/astra-63-194.md">Örneği aç 194</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-206"></a><a href="usecases/tr/astra-63-206.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-158-0-card-8ce66012b8a6649e74.gif" alt="Müzik kutusu ve efektler · Blender MCP" width="100%"></a><br><a href="https://x.com/hayashimon1/status/2131535987293728953"><b>Müzik kutusu ve efektler · Blender MCP</b></a><br><sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · <a href="usecases/tr/astra-63-206.md">Örneği aç 206</a></sub></td>
+<td width="33%" valign="top"><a id="case-216"></a><a href="usecases/tr/astra-63-216.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-188-0-card-c0435b8c898d8dd4f9.gif" alt="Çöp adam dansı" width="100%"></a><br><a href="https://x.com/miyayu_jp/status/2131530719952576700"><b>Çöp adam dansı</b></a><br><sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · <a href="usecases/tr/astra-63-216.md">Örneği aç 216</a></sub></td>
+<td width="33%" valign="top"><a id="case-219"></a><a href="usecases/tr/astra-63-219.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-196-0-card-14882afb329b6a02d9.gif" alt="Müzikli San Francisco uçuşu · Blender · Strudel" width="100%"></a><br><a href="https://x.com/jake11moran/status/2131529562748227820"><b>Müzikli San Francisco uçuşu · Blender · Strudel</b></a><br><sub><a href="https://x.com/jake11moran">@jake11moran</a> · <a href="usecases/tr/astra-63-219.md">Örneği aç 219</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-231"></a><a href="usecases/tr/astra-63-231.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-233-0-card-542e959edb360ae128.gif" alt="Bir cümle, dört duygu" width="100%"></a><br><a href="https://x.com/craigsdennis/status/2131523524737286512"><b>Bir cümle, dört duygu</b></a><br><sub><a href="https://x.com/craigsdennis">@craigsdennis</a> · <a href="usecases/tr/astra-63-231.md">Örneği aç 231</a></sub></td>
+<td width="33%" valign="top"><a id="case-235"></a><a href="usecases/tr/astra-63-235.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-245-0-card-2c2f47a21e625a2e03.gif" alt="Çizimden mekanik kuşa" width="100%"></a><br><a href="https://x.com/gizakdag/status/2131522144416764387"><b>Çizimden mekanik kuşa</b></a><br><sub><a href="https://x.com/gizakdag">@gizakdag</a> · <a href="usecases/tr/astra-63-235.md">Örneği aç 235</a></sub></td>
+<td width="33%" valign="top"><a id="case-238"></a><a href="usecases/tr/astra-63-238.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-254-0-card-3b291e30bddf23e062.gif" alt="Köprüde ışık ve yansıma · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131520535398076718"><b>Köprüde ışık ve yansıma · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/tr/astra-63-238.md">Örneği aç 238</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-240"></a><a href="usecases/tr/astra-63-240.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-263-0-card-f348d8337873821d3c.gif" alt="Kodla mürekkep ejderhası" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2131519395314925694"><b>Kodla mürekkep ejderhası</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/tr/astra-63-240.md">Örneği aç 240</a></sub></td>
+<td width="33%" valign="top"><a id="case-244"></a><a href="usecases/tr/astra-63-244.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-275-0-card-cbc834a84a7d1761ea.gif" alt="Topun rakete teması · Higgsfield" width="100%"></a><br><a href="https://x.com/axultan/status/2131517420846424520"><b>Topun rakete teması · Higgsfield</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="usecases/tr/astra-63-244.md">Örneği aç 244</a></sub></td>
+<td width="33%" valign="top"><a id="case-253"></a><a href="usecases/tr/astra-63-253.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-313-0-card-738c903590b158b91e.gif" alt="Bisikletli pelikanın zaman yolculuğu" width="100%"></a><br><a href="https://x.com/lanshu/status/2131512729165017433"><b>Bisikletli pelikanın zaman yolculuğu</b></a><br><sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="usecases/tr/astra-63-253.md">Örneği aç 253</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-254"></a><a href="usecases/tr/astra-63-254.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-314-0-card-13d28974bd87d3d917.gif" alt="Kinetik kum testi · xHigh" width="100%"></a><br><a href="https://x.com/ivanfioravanti/status/2131512567596192180"><b>Kinetik kum testi · xHigh</b></a><br><sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · <a href="usecases/tr/astra-63-254.md">Örneği aç 254</a></sub></td>
+<td width="33%" valign="top"><a id="case-262"></a><a href="usecases/tr/astra-63-262.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-344-0-card-621e4246b45053aa60.gif" alt="Uzay istasyonunda uçuş · Three.js" width="100%"></a><br><a href="https://x.com/notjazii/status/2131508389771460956"><b>Uzay istasyonunda uçuş · Three.js</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/tr/astra-63-262.md">Örneği aç 262</a></sub></td>
+<td width="33%" valign="top"><a id="case-264"></a><a href="usecases/tr/astra-63-264.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-351-0-card-337a59af549902c73d.gif" alt="Durunca kaybolan kurt" width="100%"></a><br><a href="https://x.com/alina_aalx/status/2131507408254169238"><b>Durunca kaybolan kurt</b></a><br><sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · <a href="usecases/tr/astra-63-264.md">Örneği aç 264</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-276"></a><a href="usecases/tr/astra-63-276.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-379-0-card-0ab4894da843ea4fa8.gif" alt="Robot el karşılaştırması · Blender · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/AmirMushich/status/2131503993704816766"><b>Robot el karşılaştırması · Blender · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="usecases/tr/astra-63-276.md">Örneği aç 276</a></sub></td>
+<td width="33%" valign="top"><a id="case-282"></a><a href="usecases/tr/astra-63-282.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-406-0-card-9eb8c0ebeb3472e0d4.gif" alt="200 jelibon ayı birleşiyor" width="100%"></a><br><a href="https://x.com/0xRhinoX/status/2131500967778553909"><b>200 jelibon ayı birleşiyor</b></a><br><sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · <a href="usecases/tr/astra-63-282.md">Örneği aç 282</a></sub></td>
+<td width="33%" valign="top"><a id="case-283"></a><a href="usecases/tr/astra-63-283.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-409-0-card-9f7a740b952f2d19ff.gif" alt="Sanal golden retriever" width="100%"></a><br><a href="https://x.com/scottstts/status/2131500873498972455"><b>Sanal golden retriever</b></a><br><sub><a href="https://x.com/scottstts">@scottstts</a> · <a href="usecases/tr/astra-63-283.md">Örneği aç 283</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-293"></a><a href="usecases/tr/astra-63-293.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-431-0-card-adf343dc2d70307492.gif" alt="Kil animasyonu · Blender" width="100%"></a><br><a href="https://x.com/ChrisGPT/status/2131497771006046484"><b>Kil animasyonu · Blender</b></a><br><sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="usecases/tr/astra-63-293.md">Örneği aç 293</a></sub></td>
+<td width="33%" valign="top"><a id="case-297"></a><a href="usecases/tr/astra-63-297.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-442-0-card-ea374bbe3c33564366.gif" alt="Ata binen pelikan" width="100%"></a><br><a href="https://x.com/AnikaCodes/status/2131496466455871739"><b>Ata binen pelikan</b></a><br><sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <a href="usecases/tr/astra-63-297.md">Örneği aç 297</a></sub></td>
+<td width="33%" valign="top"><a id="case-301"></a><a href="usecases/tr/astra-63-301.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-461-0-card-455b21389d6e250960.gif" alt="Lav canavarı ve sentetik ses" width="100%"></a><br><a href="https://x.com/TimJayas/status/2131494412199104667"><b>Lav canavarı ve sentetik ses</b></a><br><sub><a href="https://x.com/TimJayas">@TimJayas</a> · <a href="usecases/tr/astra-63-301.md">Örneği aç 301</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-307"></a><a href="usecases/tr/astra-63-307.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-478-0-card-f4bc7c5bf7449e3149.gif" alt="On ajanla yarış filmi · F1 · GPU" width="100%"></a><br><a href="https://x.com/leodev/status/2131493545710162018"><b>On ajanla yarış filmi · F1 · GPU</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/tr/astra-63-307.md">Örneği aç 307</a></sub></td>
+<td width="33%" valign="top"><a id="case-308"></a><a href="usecases/tr/astra-63-308.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-479-0-card-8344987f0b15ec23d5.gif" alt="Kodla robot savaşı · xHigh · 45 s" width="100%"></a><br><a href="https://x.com/AiBattle_/status/2131493531911090261"><b>Kodla robot savaşı · xHigh · 45 s</b></a><br><sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · <a href="usecases/tr/astra-63-308.md">Örneği aç 308</a></sub></td>
+<td width="33%" valign="top"><a id="case-309"></a><a href="usecases/tr/astra-63-309.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-482-0-card-642175881fb71626ad.gif" alt="Çöp adam dövüşü · Fable 5.2" width="100%"></a><br><a href="https://x.com/DanielZambrini/status/2131493396325773423"><b>Çöp adam dövüşü · Fable 5.2</b></a><br><sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · <a href="usecases/tr/astra-63-309.md">Örneği aç 309</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-313"></a><a href="usecases/tr/astra-63-313.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-101-0-card-2812e48b4190a8e44a.gif" alt="Oyun karakteri iskeleti · fal MCP · Blender" width="100%"></a><br><a href="https://x.com/fal/status/2131547952401309803"><b>Oyun karakteri iskeleti · fal MCP · Blender</b></a><br><sub><a href="https://x.com/fal">@fal</a> · <a href="usecases/tr/astra-63-313.md">Örneği aç 313</a></sub></td>
+<td width="33%" valign="top"><a id="case-321"></a><a href="usecases/tr/astra-63-321.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-56-0-card-42512312704dcca666.gif" alt="Bağışıklık hücresi ve bakteri" width="100%"></a><br><a href="https://x.com/UniverseIce/status/2131562578136662109"><b>Bağışıklık hücresi ve bakteri</b></a><br><sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="usecases/tr/astra-63-321.md">Örneği aç 321</a></sub></td>
+<td width="33%" valign="top"><a id="case-322"></a><a href="usecases/tr/astra-63-322.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-116-0-card-40d57a07e2202aec38.gif" alt="Yağmurlu sokak · Blender" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131544224730611876"><b>Yağmurlu sokak · Blender</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/tr/astra-63-322.md">Örneği aç 322</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-326"></a><a href="usecases/tr/astra-63-326.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-21-0-card-5d680b327859a39e56.gif" alt="Kodla aksiyon sahnesi · Higgsfield" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2131575686003560886"><b>Kodla aksiyon sahnesi · Higgsfield</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/tr/astra-63-326.md">Örneği aç 326</a></sub></td>
+<td width="33%" valign="top"><a id="case-336"></a><a href="usecases/tr/astra-63-336.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-321-0-card-c7fa9651f524f7b0a7.gif" alt="Kodla kamera hareketi · Higgsfield" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2131512002866717117"><b>Kodla kamera hareketi · Higgsfield</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/tr/astra-63-336.md">Örneği aç 336</a></sub></td>
+<td width="33%" valign="top"><a id="case-338"></a><a href="usecases/tr/astra-63-338.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-337-0-card-d2cf1f05089602f838.gif" alt="Kısa selam filmi" width="100%"></a><br><a href="https://x.com/gabrielchua/status/2131510090822029437"><b>Kısa selam filmi</b></a><br><sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="usecases/tr/astra-63-338.md">Örneği aç 338</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-350"></a><a href="usecases/tr/astra-63-350.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-453-0-card-d5e4b6ef8a95d5d406.gif" alt="Açık kaynaklı yapay zekâ filmi" width="100%"></a><br><a href="https://x.com/BasedTorba/status/2131495222588706823"><b>Açık kaynaklı yapay zekâ filmi</b></a><br><sub><a href="https://x.com/BasedTorba">@BasedTorba</a> · <a href="usecases/tr/astra-63-350.md">Örneği aç 350</a></sub></td>
+<td width="33%" valign="top"><a id="case-351"></a><a href="usecases/tr/astra-63-351.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-15-0-card-08b03c1b3c890368e8.gif" alt="İspanyolca uzay bölümü" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131578706250391674"><b>İspanyolca uzay bölümü</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/tr/astra-63-351.md">Örneği aç 351</a></sub></td>
+<td width="33%" valign="top"><a id="case-352"></a><a href="usecases/tr/astra-63-352.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-22-0-card-ac5bbb947c7f4987f4.gif" alt="Animasyondan kodla efekt · Tripo" width="100%"></a><br><a href="https://x.com/GamefxAI/status/2131575678143221822"><b>Animasyondan kodla efekt · Tripo</b></a><br><sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · <a href="usecases/tr/astra-63-352.md">Örneği aç 352</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-353"></a><a href="usecases/tr/astra-63-353.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-28-0-card-91b569cc0ae483b5a1.gif" alt="Şüpheciler için kısa film" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131574080411161073"><b>Şüpheciler için kısa film</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/tr/astra-63-353.md">Örneği aç 353</a></sub></td>
+<td width="33%" valign="top"><a id="case-355"></a><a href="usecases/tr/astra-63-355.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-69-0-card-edd2db777e163e75bd.gif" alt="Kişisel video avatarı" width="100%"></a><br><a href="https://x.com/gabrielbuzziv/status/2131559255035797821"><b>Kişisel video avatarı</b></a><br><sub><a href="https://x.com/gabrielbuzziv">@gabrielbuzziv</a> · <a href="usecases/tr/astra-63-355.md">Örneği aç 355</a></sub></td>
+<td width="33%" valign="top"><a id="case-357"></a><a href="usecases/tr/astra-63-357.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-132-0-card-bf454d1f3b49400187.gif" alt="Noktalarla yıl özeti · Blender" width="100%"></a><br><a href="https://x.com/Safinazelhadry/status/2131540408186638582"><b>Noktalarla yıl özeti · Blender</b></a><br><sub><a href="https://x.com/Safinazelhadry">@Safinazelhadry</a> · <a href="usecases/tr/astra-63-357.md">Örneği aç 357</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-359"></a><a href="usecases/tr/astra-63-359.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-157-0-card-42e57e0303550fab2a.gif" alt="Uzay asansörü çekimi · Blender" width="100%"></a><br><a href="https://x.com/Khazix0918/status/2131536108823662964"><b>Uzay asansörü çekimi · Blender</b></a><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · <a href="usecases/tr/astra-63-359.md">Örneği aç 359</a></sub></td>
+<td width="33%" valign="top"><a id="case-362"></a><a href="usecases/tr/astra-63-362.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-195-0-card-59668bfec4c91164fc.gif" alt="İki hareketli grafik · 2 × 14 s" width="100%"></a><br><a href="https://x.com/midori_tatsuta/status/2131529582683795481"><b>İki hareketli grafik · 2 × 14 s</b></a><br><sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · <a href="usecases/tr/astra-63-362.md">Örneği aç 362</a></sub></td>
+<td width="33%" valign="top"><a id="case-368"></a><a href="usecases/tr/astra-63-368.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-276-0-card-84ce1a7eaa305454a9.gif" alt="Yerel içerikle piyano filmi" width="100%"></a><br><a href="https://x.com/rvm0n_/status/2131517376009298160"><b>Yerel içerikle piyano filmi</b></a><br><sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · <a href="usecases/tr/astra-63-368.md">Örneği aç 368</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-369"></a><a href="usecases/tr/astra-63-369.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-287-0-card-81d791ccf699295327.gif" alt="Serbest istemde su motifi" width="100%"></a><br><a href="https://x.com/pleometric/status/2131516183631495586"><b>Serbest istemde su motifi</b></a><br><sub><a href="https://x.com/pleometric">@pleometric</a> · <a href="usecases/tr/astra-63-369.md">Örneği aç 369</a></sub></td>
+<td width="33%" valign="top"><a id="case-371"></a><a href="usecases/tr/astra-63-371.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-318-1-card-eff0b5f8d94ebdbdbc.gif" alt="Çok açılı uçak ve izi" width="100%"></a><br><a href="https://x.com/yassineyousfi_/status/2131512217782919305"><b>Çok açılı uçak ve izi</b></a><br><sub><a href="https://x.com/yassineyousfi_">@yassineyousfi_</a> · <a href="usecases/tr/astra-63-371.md">Örneği aç 371</a></sub></td>
+<td width="33%" valign="top"><a id="case-378"></a><a href="usecases/tr/astra-63-378.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-475-0-card-fa94a3d553107563ee.gif" alt="Görsel üretici olmadan tutulma · 3D" width="100%"></a><br><a href="https://x.com/kdnbmb/status/2131493724316213388"><b>Görsel üretici olmadan tutulma · 3D</b></a><br><sub><a href="https://x.com/kdnbmb">@kdnbmb</a> · <a href="usecases/tr/astra-63-378.md">Örneği aç 378</a></sub></td>
+</tr>
+</table>
+
+<a id="astra-63-cut"></a>
+## 🎬 6.3 · Kurgu ve anlatım
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-150"></a><a href="usecases/tr/astra-63-150.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-94-0-card-e3acab0831cd22f2ab.gif" alt="Dikey soğuk kahve reklamı · 15 s" width="100%"></a><br><a href="https://x.com/shenfanlaogou/status/2131550071242281022"><b>Dikey soğuk kahve reklamı · 15 s</b></a><br><sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · <a href="usecases/tr/astra-63-150.md">Örneği aç 150</a></sub></td>
+<td width="33%" valign="top"><a id="case-156"></a><a href="usecases/tr/astra-63-156.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-19-0-card-0199094ead5c329c1a.gif" alt="Örneğe göre dans kurgusu · YouTube" width="100%"></a><br><a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><b>Örneğe göre dans kurgusu · YouTube</b></a><br><sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · <a href="usecases/tr/astra-63-156.md">Örneği aç 156</a></sub></td>
+<td width="33%" valign="top"><a id="case-163"></a><a href="usecases/tr/astra-63-163.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-226-0-card-7e4781d1288c710152.gif" alt="Maç anlatımı · Street Fighter 6" width="100%"></a><br><a href="https://x.com/gamemangaanime/status/2131524861654876578"><b>Maç anlatımı · Street Fighter 6</b></a><br><sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · <a href="usecases/tr/astra-63-163.md">Örneği aç 163</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-166"></a><a href="usecases/tr/astra-63-166.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-343-0-card-fad73fe7f6d8e8b7cf.gif" alt="Sumo anlatımı" width="100%"></a><br><a href="https://x.com/ctgptlb/status/2131508442670227759"><b>Sumo anlatımı</b></a><br><sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · <a href="usecases/tr/astra-63-166.md">Örneği aç 166</a></sub></td>
+<td width="33%" valign="top"><a id="case-170"></a><a href="usecases/tr/astra-63-170.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-16-0-card-d8abe78ccd75568d94.gif" alt="İkinci oturumda kurgu eleştirisi · Astra × 2" width="100%"></a><br><a href="https://x.com/adonis_singh/status/2131578534569152544"><b>İkinci oturumda kurgu eleştirisi · Astra × 2</b></a><br><sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · <a href="usecases/tr/astra-63-170.md">Örneği aç 170</a></sub></td>
+<td width="33%" valign="top"><a id="case-171"></a><a href="usecases/tr/astra-63-171.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-18-0-card-80554d3d81b0bb4eb3.gif" alt="Sözler, yönetim ve kurgu · ACE-Music · GPT Image · MiniMax H3" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2131577262441115891"><b>Sözler, yönetim ve kurgu · ACE-Music · GPT Image · MiniMax H3</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="usecases/tr/astra-63-171.md">Örneği aç 171</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-176"></a><a href="usecases/tr/astra-63-176.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-43-0-card-f043b4ef0a953e47d9.gif" alt="Grafiklerle gol analizi · Mbappé · Konsa" width="100%"></a><br><a href="https://x.com/TrungTPhan/status/2131568160235302977"><b>Grafiklerle gol analizi · Mbappé · Konsa</b></a><br><sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · <a href="usecases/tr/astra-63-176.md">Örneği aç 176</a></sub></td>
+<td width="33%" valign="top"><a id="case-183"></a><a href="usecases/tr/astra-63-183.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-59-0-card-d445476bc8ac12079e.gif" alt="Futbol işaretleri ve puanları" width="100%"></a><br><a href="https://x.com/TqMiracle18260/status/2131562369449161098"><b>Futbol işaretleri ve puanları</b></a><br><sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · <a href="usecases/tr/astra-63-183.md">Örneği aç 183</a></sub></td>
+<td width="33%" valign="top"><a id="case-187"></a><a href="usecases/tr/astra-63-187.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-80-0-card-a474f3b484a7b6d574.gif" alt="Japonca telaffuz düzeltmesi" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131554277118370124"><b>Japonca telaffuz düzeltmesi</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/tr/astra-63-187.md">Örneği aç 187</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-189"></a><a href="usecases/tr/astra-63-189.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-85-0-card-ce7c363147a910c4d8.gif" alt="Manga açılışı" width="100%"></a><br><a href="https://x.com/studiomasakaki/status/2131552933556977959"><b>Manga açılışı</b></a><br><sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · <a href="usecases/tr/astra-63-189.md">Örneği aç 189</a></sub></td>
+<td width="33%" valign="top"><a id="case-192"></a><a href="usecases/tr/astra-63-192.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-107-0-card-ff470ad9b5023d58c8.gif" alt="Tanıtım videosu · YMM4 · MCP" width="100%"></a><br><a href="https://x.com/manju_summoner/status/2131546948188659731"><b>Tanıtım videosu · YMM4 · MCP</b></a><br><sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · <a href="usecases/tr/astra-63-192.md">Örneği aç 192</a></sub></td>
+<td width="33%" valign="top"><a id="case-196"></a><a href="usecases/tr/astra-63-196.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-121-0-card-93710c4c3f6c1e46db.gif" alt="Prosedürel tanıtım · 30 s" width="100%"></a><br><a href="https://x.com/de_nier_ai/status/2131543331243208716"><b>Prosedürel tanıtım · 30 s</b></a><br><sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · <a href="usecases/tr/astra-63-196.md">Örneği aç 196</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-197"></a><a href="usecases/tr/astra-63-197.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-129-0-card-c4be038679904050be.gif" alt="İlk denemenin kamera arkası" width="100%"></a><br><a href="https://x.com/petergostev/status/2131540796348231787"><b>İlk denemenin kamera arkası</b></a><br><sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="usecases/tr/astra-63-197.md">Örneği aç 197</a></sub></td>
+<td width="33%" valign="top"><a id="case-205"></a><a href="usecases/tr/astra-63-205.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-156-0-card-a3c82a1c64dccc3187.gif" alt="Tek denemede reklam · 3DAIStudio" width="100%"></a><br><a href="https://x.com/CreatedByJannn/status/2131536828914352253"><b>Tek denemede reklam · 3DAIStudio</b></a><br><sub><a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · <a href="usecases/tr/astra-63-205.md">Örneği aç 205</a></sub></td>
+<td width="33%" valign="top"><a id="case-211"></a><a href="usecases/tr/astra-63-211.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-177-0-card-4006956d14b164a497.gif" alt="Video açıklamaları · Orca" width="100%"></a><br><a href="https://x.com/orca_build/status/2131533376985411757"><b>Video açıklamaları · Orca</b></a><br><sub><a href="https://x.com/orca_build">@orca_build</a> · <a href="usecases/tr/astra-63-211.md">Örneği aç 211</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-220"></a><a href="usecases/tr/astra-63-220.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-198-0-card-b454261e82693e26fd.gif" alt="Modelin kendini tanıtması · OpenAI" width="100%"></a><br><a href="https://x.com/blueemi99/status/2131528665959731204"><b>Modelin kendini tanıtması · OpenAI</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="usecases/tr/astra-63-220.md">Örneği aç 220</a></sub></td>
+<td width="33%" valign="top"><a id="case-221"></a><a href="usecases/tr/astra-63-221.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-202-0-card-a2ae0eced7c7b910ac.gif" alt="Taktik gol analizi · Santa Fe · DIM" width="100%"></a><br><a href="https://x.com/alarcon7a/status/2131528082326516021"><b>Taktik gol analizi · Santa Fe · DIM</b></a><br><sub><a href="https://x.com/alarcon7a">@alarcon7a</a> · <a href="usecases/tr/astra-63-221.md">Örneği aç 221</a></sub></td>
+<td width="33%" valign="top"><a id="case-225"></a><a href="usecases/tr/astra-63-225.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-211-0-card-a7416b3d3c59f4fa1e.gif" alt="Ritim oyununda el çekimi" width="100%"></a><br><a href="https://x.com/Ya8328/status/2131526707152928920"><b>Ritim oyununda el çekimi</b></a><br><sub><a href="https://x.com/Ya8328">@Ya8328</a> · <a href="usecases/tr/astra-63-225.md">Örneği aç 225</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-228"></a><a href="usecases/tr/astra-63-228.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-227-0-card-669d41cea09993357f.gif" alt="Sayfadan fragmana" width="100%"></a><br><a href="https://x.com/quintanilha/status/2131524827253293117"><b>Sayfadan fragmana</b></a><br><sub><a href="https://x.com/quintanilha">@quintanilha</a> · <a href="usecases/tr/astra-63-228.md">Örneği aç 228</a></sub></td>
+<td width="33%" valign="top"><a id="case-234"></a><a href="usecases/tr/astra-63-234.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-238-0-card-b3716b93f9e3a4b517.gif" alt="Maçı kazandıran sayı" width="100%"></a><br><a href="https://x.com/TheDocNFL/status/2131522787684876403"><b>Maçı kazandıran sayı</b></a><br><sub><a href="https://x.com/TheDocNFL">@TheDocNFL</a> · <a href="usecases/tr/astra-63-234.md">Örneği aç 234</a></sub></td>
+<td width="33%" valign="top"><a id="case-236"></a><a href="usecases/tr/astra-63-236.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-250-0-card-10caa9363b9cca765f.gif" alt="Final golü · Táchira · Carabobo" width="100%"></a><br><a href="https://x.com/HenryGBC/status/2131521451140542770"><b>Final golü · Táchira · Carabobo</b></a><br><sub><a href="https://x.com/HenryGBC">@HenryGBC</a> · <a href="usecases/tr/astra-63-236.md">Örneği aç 236</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-239"></a><a href="usecases/tr/astra-63-239.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-258-0-card-3cd864197c00cbaf29.gif" alt="Stil denemesi · Frutiger Aero" width="100%"></a><br><a href="https://x.com/ratwell/status/2131519813650419865"><b>Stil denemesi · Frutiger Aero</b></a><br><sub><a href="https://x.com/ratwell">@ratwell</a> · <a href="usecases/tr/astra-63-239.md">Örneği aç 239</a></sub></td>
+<td width="33%" valign="top"><a id="case-241"></a><a href="usecases/tr/astra-63-241.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-266-0-card-3ac7a8c7b569e0a9bc.gif" alt="Kurgu maliyeti karşılaştırması · Fable" width="100%"></a><br><a href="https://x.com/ben_corde/status/2131519199625568544"><b>Kurgu maliyeti karşılaştırması · Fable</b></a><br><sub><a href="https://x.com/ben_corde">@ben_corde</a> · <a href="usecases/tr/astra-63-241.md">Örneği aç 241</a></sub></td>
+<td width="33%" valign="top"><a id="case-251"></a><a href="usecases/tr/astra-63-251.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-306-0-card-816743dbfee7ebfebd.gif" alt="İki lansman videosu · Devin · Neon" width="100%"></a><br><a href="https://x.com/samyok/status/2131513339679588546"><b>İki lansman videosu · Devin · Neon</b></a><br><sub><a href="https://x.com/samyok">@samyok</a> · <a href="usecases/tr/astra-63-251.md">Örneği aç 251</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-252"></a><a href="usecases/tr/astra-63-252.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-311-0-card-efda9e473b64c187cb.gif" alt="Kalıcı mod tanıtımı · Codex" width="100%"></a><br><a href="https://x.com/LexnLin/status/2131512792993943833"><b>Kalıcı mod tanıtımı · Codex</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="usecases/tr/astra-63-252.md">Örneği aç 252</a></sub></td>
+<td width="33%" valign="top"><a id="case-255"></a><a href="usecases/tr/astra-63-255.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-316-0-card-26f3c3a11b1dee180b.gif" alt="Bayrak futbolu özeti" width="100%"></a><br><a href="https://x.com/toyotamasan/status/2131512331918258258"><b>Bayrak futbolu özeti</b></a><br><sub><a href="https://x.com/toyotamasan">@toyotamasan</a> · <a href="usecases/tr/astra-63-255.md">Örneği aç 255</a></sub></td>
+<td width="33%" valign="top"><a id="case-263"></a><a href="usecases/tr/astra-63-263.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-345-0-card-eadaa4e27acb932ac7.gif" alt="Telefon ve kamera kurgusu · iPhone" width="100%"></a><br><a href="https://x.com/nevmed/status/2131508198003646879"><b>Telefon ve kamera kurgusu · iPhone</b></a><br><sub><a href="https://x.com/nevmed">@nevmed</a> · <a href="usecases/tr/astra-63-263.md">Örneği aç 263</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-284"></a><a href="usecases/tr/astra-63-284.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-410-0-card-a86c3a676f20dd1a36.gif" alt="Ürün filmi · Tuwa" width="100%"></a><br><a href="https://x.com/turingou/status/2131500866461147342"><b>Ürün filmi · Tuwa</b></a><br><sub><a href="https://x.com/turingou">@turingou</a> · <a href="usecases/tr/astra-63-284.md">Örneği aç 284</a></sub></td>
+<td width="33%" valign="top"><a id="case-289"></a><a href="usecases/tr/astra-63-289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-417-0-card-0316307f1b21fa363b.gif" alt="Kendi anlatımıyla kısa film" width="100%"></a><br><a href="https://x.com/alexgetmancom/status/2131500103261384898"><b>Kendi anlatımıyla kısa film</b></a><br><sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · <a href="usecases/tr/astra-63-289.md">Örneği aç 289</a></sub></td>
+<td width="33%" valign="top"><a id="case-300"></a><a href="usecases/tr/astra-63-300.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-456-0-card-003c0a135eb8537435.gif" alt="Serbest görsel işitsel kısa film · 15 s" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131495016312799453"><b>Serbest görsel işitsel kısa film · 15 s</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/tr/astra-63-300.md">Örneği aç 300</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-311"></a><a href="usecases/tr/astra-63-311.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-492-0-card-65ae571765d66b16bf.gif" alt="Kodla müzikli tanıtım · 30 s" width="100%"></a><br><a href="https://x.com/jun1228909/status/2131492617477411045"><b>Kodla müzikli tanıtım · 30 s</b></a><br><sub><a href="https://x.com/jun1228909">@jun1228909</a> · <a href="usecases/tr/astra-63-311.md">Örneği aç 311</a></sub></td>
+<td width="33%" valign="top"><a id="case-315"></a><a href="usecases/tr/astra-63-315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-171-0-card-c891472938e01e1d52.gif" alt="Tartışmadan fragman · YouTube" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131534311429964147"><b>Tartışmadan fragman · YouTube</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/tr/astra-63-315.md">Örneği aç 315</a></sub></td>
+<td width="33%" valign="top"><a id="case-317"></a><a href="usecases/tr/astra-63-317.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-328-0-card-f0c76d3d4e599abed1.gif" alt="Sorulardan anlatım filmi · fframes" width="100%"></a><br><a href="https://x.com/0xfflock/status/2131511433167016234"><b>Sorulardan anlatım filmi · fframes</b></a><br><sub><a href="https://x.com/0xfflock">@0xfflock</a> · <a href="usecases/tr/astra-63-317.md">Örneği aç 317</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-328"></a><a href="usecases/tr/astra-63-328.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-113-0-card-7fc4cd346996b01aa8.gif" alt="Selamlamayı değiştirme" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131546300198129710"><b>Selamlamayı değiştirme</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/tr/astra-63-328.md">Örneği aç 328</a></sub></td>
+<td width="33%" valign="top"><a id="case-330"></a><a href="usecases/tr/astra-63-330.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-165-0-card-a6379e30ee60bde582.gif" alt="Arşivde hareket eşleştirme · Edge City" width="100%"></a><br><a href="https://x.com/timourxyz/status/2131535063884218515"><b>Arşivde hareket eşleştirme · Edge City</b></a><br><sub><a href="https://x.com/timourxyz">@timourxyz</a> · <a href="usecases/tr/astra-63-330.md">Örneği aç 330</a></sub></td>
+<td width="33%" valign="top"><a id="case-335"></a><a href="usecases/tr/astra-63-335.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-303-0-card-bbdc86a1d8a148e92e.gif" alt="İlk tepkilere müzik · Python" width="100%"></a><br><a href="https://x.com/argofowl/status/2131513920863232005"><b>İlk tepkilere müzik · Python</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/tr/astra-63-335.md">Örneği aç 335</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-341"></a><a href="usecases/tr/astra-63-341.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-405-0-card-92830aa4ef756e6a01.gif" alt="Hayali gazoz ve mağaza" width="100%"></a><br><a href="https://x.com/gregisenberg/status/2131501087408407006"><b>Hayali gazoz ve mağaza</b></a><br><sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · <a href="usecases/tr/astra-63-341.md">Örneği aç 341</a></sub></td>
+<td width="33%" valign="top"><a id="case-344"></a><a href="usecases/tr/astra-63-344.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-78-0-card-b1fbfab765a5d185bb.gif" alt="Balinalar neden sık görülüyor · ElevenLabs" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131554630609821895"><b>Balinalar neden sık görülüyor · ElevenLabs</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/tr/astra-63-344.md">Örneği aç 344</a></sub></td>
+<td width="33%" valign="top"><a id="case-348"></a><a href="usecases/tr/astra-63-348.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-355-0-card-56b366247576389277.gif" alt="Kurgu zaman çizelgesi · DaVinci Resolve · MCP" width="100%"></a><br><a href="https://x.com/ForwardEditor/status/2131506886113427584"><b>Kurgu zaman çizelgesi · DaVinci Resolve · MCP</b></a><br><sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · <a href="usecases/tr/astra-63-348.md">Örneği aç 348</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-374"></a><a href="usecases/tr/astra-63-374.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-356-0-card-8e01558dca709a96ef.gif" alt="Hayatta kalma öyküsüne seslendirme · Juliane Koepcke" width="100%"></a><br><a href="https://x.com/devpedrolive/status/2131506479937343527"><b>Hayatta kalma öyküsüne seslendirme · Juliane Koepcke</b></a><br><sub><a href="https://x.com/devpedrolive">@devpedrolive</a> · <a href="usecases/tr/astra-63-374.md">Örneği aç 374</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-build"></a>
+## 🎬 6.3 · Kod ve mühendislik
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-151"></a><a href="usecases/tr/astra-63-151.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-489-0-card-6840348c2e4485748a.gif" alt="Assembly gösterimi · ARM · M5 · 64 KiB" width="100%"></a><br><a href="https://x.com/0x00B1/status/2131492760255369600"><b>Assembly gösterimi · ARM · M5 · 64 KiB</b></a><br><sub><a href="https://x.com/0x00B1">@0x00B1</a> · <a href="usecases/tr/astra-63-151.md">Örneği aç 151</a></sub></td>
+<td width="33%" valign="top"><a id="case-173"></a><a href="usecases/tr/astra-63-173.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-33-0-card-120deaddab4358f320.gif" alt="Bitki örtüsü düzenleyicisi · Three.js" width="100%"></a><br><a href="https://x.com/SamGCoder/status/2131571758138605893"><b>Bitki örtüsü düzenleyicisi · Three.js</b></a><br><sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · <a href="usecases/tr/astra-63-173.md">Örneği aç 173</a></sub></td>
+<td width="33%" valign="top"><a id="case-177"></a><a href="usecases/tr/astra-63-177.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-51-0-card-370c3a7c1dafae3e3e.gif" alt="Bellek yönlendirme karşılaştırması · DDR · Fable 5.2" width="100%"></a><br><a href="https://x.com/seveibar/status/2131565328648073414"><b>Bellek yönlendirme karşılaştırması · DDR · Fable 5.2</b></a><br><sub><a href="https://x.com/seveibar">@seveibar</a> · <a href="usecases/tr/astra-63-177.md">Örneği aç 177</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-193"></a><a href="usecases/tr/astra-63-193.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-108-0-card-e83b3cb47d6bc44ea0.gif" alt="Robot testi · AtlasCode" width="100%"></a><br><a href="https://x.com/bercankilic/status/2131546881125658958"><b>Robot testi · AtlasCode</b></a><br><sub><a href="https://x.com/bercankilic">@bercankilic</a> · <a href="usecases/tr/astra-63-193.md">Örneği aç 193</a></sub></td>
+<td width="33%" valign="top"><a id="case-202"></a><a href="usecases/tr/astra-63-202.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-150-0-card-a108173e094f4bcf1e.gif" alt="İki kart düzeni · KiCad · Fable 5.2" width="100%"></a><br><a href="https://x.com/Michaelskywal/status/2131537854820188383"><b>İki kart düzeni · KiCad · Fable 5.2</b></a><br><sub><a href="https://x.com/Michaelskywal">@Michaelskywal</a> · <a href="usecases/tr/astra-63-202.md">Örneği aç 202</a></sub></td>
+<td width="33%" valign="top"><a id="case-203"></a><a href="usecases/tr/astra-63-203.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-152-0-card-4a078c00a3bc9b64ce.gif" alt="Bilimkurgu kısa filmi · JavaScript" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2131537596882825381"><b>Bilimkurgu kısa filmi · JavaScript</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="usecases/tr/astra-63-203.md">Örneği aç 203</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-227"></a><a href="usecases/tr/astra-63-227.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-224-0-card-fe5f35c05cdf1826bc.gif" alt="Oda çözme testi · Sokoban · 66/66" width="100%"></a><br><a href="https://x.com/banteg/status/2131525062448853061"><b>Oda çözme testi · Sokoban · 66/66</b></a><br><sub><a href="https://x.com/banteg">@banteg</a> · <a href="usecases/tr/astra-63-227.md">Örneği aç 227</a></sub></td>
+<td width="33%" valign="top"><a id="case-259"></a><a href="usecases/tr/astra-63-259.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-339-0-card-7547893a9e04665bf4.gif" alt="Minyatür dünya · 4 KiB" width="100%"></a><br><a href="https://x.com/janekm/status/2131509568417284606"><b>Minyatür dünya · 4 KiB</b></a><br><sub><a href="https://x.com/janekm">@janekm</a> · <a href="usecases/tr/astra-63-259.md">Örneği aç 259</a></sub></td>
+<td width="33%" valign="top"><a id="case-269"></a><a href="usecases/tr/astra-63-269.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-367-0-340234ccd0b2cdea19.jpg" alt="İki depoda 105 hata" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2131505229463961958"><b>İki depoda 105 hata</b></a><br><sub><a href="https://x.com/PawelHuryn">@PawelHuryn</a> · <a href="usecases/tr/astra-63-269.md">Örneği aç 269</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-286"></a><a href="usecases/tr/astra-63-286.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-412-0-card-6fe16e6169734b35ce.gif" alt="Minyatür bisiklet sahnesi · 4091 B" width="100%"></a><br><a href="https://x.com/janekm/status/2131500507428524121"><b>Minyatür bisiklet sahnesi · 4091 B</b></a><br><sub><a href="https://x.com/janekm">@janekm</a> · <a href="usecases/tr/astra-63-286.md">Örneği aç 286</a></sub></td>
+<td width="33%" valign="top"><a id="case-314"></a><a href="usecases/tr/astra-63-314.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-149-0-87932ccd0ecd93ed59.jpg" alt="Araç hataları ve tüketim · ts-bench" width="100%"></a><br><a href="https://x.com/gosrum/status/2131537891973361674"><b>Araç hataları ve tüketim · ts-bench</b></a><br><sub><a href="https://x.com/gosrum">@gosrum</a> · <a href="usecases/tr/astra-63-314.md">Örneği aç 314</a></sub></td>
+<td width="33%" valign="top"><a id="case-329"></a><a href="usecases/tr/astra-63-329.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-133-0-card-5385d48370e44bc55b.gif" alt="3B kart ve yarış testi · Fable 5.2" width="100%"></a><br><a href="https://x.com/edteamlat/status/2131540307271622991"><b>3B kart ve yarış testi · Fable 5.2</b></a><br><sub><a href="https://x.com/edteamlat">@edteamlat</a> · <a href="usecases/tr/astra-63-329.md">Örneği aç 329</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-339"></a><a href="usecases/tr/astra-63-339.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-348-0-2cd47cc195112a1129.jpg" alt="Saksonya diplomatik mektupları · 1841–1843" width="100%"></a><br><a href="https://x.com/deredleritt3r/status/2131507816342966685"><b>Saksonya diplomatik mektupları · 1841–1843</b></a><br><sub><a href="https://x.com/deredleritt3r">@deredleritt3r</a> · <a href="usecases/tr/astra-63-339.md">Örneği aç 339</a></sub></td>
+<td width="33%" valign="top"><a id="case-363"></a><a href="usecases/tr/astra-63-363.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-212-0-card-dce6e3e9052507e51a.gif" alt="Animasyonla kent öyküsü · C++" width="100%"></a><br><a href="https://x.com/petergostev/status/2131526550495588660"><b>Animasyonla kent öyküsü · C++</b></a><br><sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="usecases/tr/astra-63-363.md">Örneği aç 363</a></sub></td>
+<td width="33%" valign="top"><a id="case-372"></a><a href="usecases/tr/astra-63-372.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-322-0-card-6d94448158105a4de0.gif" alt="Işık şeritleri önünde karakter · C++" width="100%"></a><br><a href="https://x.com/henriqueim0veis/status/2131511995111199081"><b>Işık şeritleri önünde karakter · C++</b></a><br><sub><a href="https://x.com/henriqueim0veis">@henriqueim0veis</a> · <a href="usecases/tr/astra-63-372.md">Örneği aç 372</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-373"></a><a href="usecases/tr/astra-63-373.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-349-0-card-a5e93009673117418d.gif" alt="Basketbol sahnesi süre ve maliyet · 6.3 ↔ 6.2" width="100%"></a><br><a href="https://x.com/vib3coded/status/2131507606032433619"><b>Basketbol sahnesi süre ve maliyet · 6.3 ↔ 6.2</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/tr/astra-63-373.md">Örneği aç 373</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-visual"></a>
+## 🎬 6.3 · Çizim ve arayüzler
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-154"></a><a href="usecases/tr/astra-63-154.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-9-0-card-e12e3c258884374c2d.gif" alt="Fişlerden dijital gardırop · Gmail + Instagram" width="100%"></a><br><a href="https://x.com/ashebytes/status/2131582293676335490"><b>Fişlerden dijital gardırop · Gmail + Instagram</b></a><br><sub><a href="https://x.com/ashebytes">@ashebytes</a> · <a href="usecases/tr/astra-63-154.md">Örneği aç 154</a></sub></td>
+<td width="33%" valign="top"><a id="case-179"></a><a href="usecases/tr/astra-63-179.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-54-0-2a1b34bef5ae837b1a.jpg" alt="Ressam ve eleştirmen · The First Bell · Opus 5.5" width="100%"></a><br><a href="https://x.com/aliceisplaying/status/2131563407320977875"><b>Ressam ve eleştirmen · The First Bell · Opus 5.5</b></a><br><sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · <a href="usecases/tr/astra-63-179.md">Örneği aç 179</a></sub></td>
+<td width="33%" valign="top"><a id="case-182"></a><a href="usecases/tr/astra-63-182.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-58-0-92e2d5dbdaff2c8d5b.jpg" alt="Pembe çizim karşılaştırması · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/airi_desigh7/status/2131562440861102480"><b>Pembe çizim karşılaştırması · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/airi_desigh7">@airi_desigh7</a> · <a href="usecases/tr/astra-63-182.md">Örneği aç 182</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-190"></a><a href="usecases/tr/astra-63-190.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-86-0-dda7fd48405c0bdeed.jpg" alt="Çiçekli yol · The Long Way Home" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131552303694135547"><b>Çiçekli yol · The Long Way Home</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/tr/astra-63-190.md">Örneği aç 190</a></sub></td>
+<td width="33%" valign="top"><a id="case-208"></a><a href="usecases/tr/astra-63-208.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-161-0-2b2dab6d00d27de8c2.jpg" alt="Dört karelik vektör çizgi roman" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131535355296043231"><b>Dört karelik vektör çizgi roman</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/tr/astra-63-208.md">Örneği aç 208</a></sub></td>
+<td width="33%" valign="top"><a id="case-217"></a><a href="usecases/tr/astra-63-217.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-193-0-card-ba203cea76c923e62c.gif" alt="Kişisel bilgisayar geçmişi · 1997 →" width="100%"></a><br><a href="https://x.com/fkadev/status/2131529917980377485"><b>Kişisel bilgisayar geçmişi · 1997 →</b></a><br><sub><a href="https://x.com/fkadev">@fkadev</a> · <a href="usecases/tr/astra-63-217.md">Örneği aç 217</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-223"></a><a href="usecases/tr/astra-63-223.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-207-0-d8795049c1d4f8cdf8.jpg" alt="Üç video katmanı · Opus 5.5 · Neon" width="100%"></a><br><a href="https://x.com/atmoio/status/2131527110569419021"><b>Üç video katmanı · Opus 5.5 · Neon</b></a><br><sub><a href="https://x.com/atmoio">@atmoio</a> · <a href="usecases/tr/astra-63-223.md">Örneği aç 223</a></sub></td>
+<td width="33%" valign="top"><a id="case-229"></a><a href="usecases/tr/astra-63-229.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-230-0-card-abd82a6e828fcf262e.gif" alt="Temalı daktilo ve bulut kaydı" width="100%"></a><br><a href="https://x.com/clairevo/status/2131523754757083497"><b>Temalı daktilo ve bulut kaydı</b></a><br><sub><a href="https://x.com/clairevo">@clairevo</a> · <a href="usecases/tr/astra-63-229.md">Örneği aç 229</a></sub></td>
+<td width="33%" valign="top"><a id="case-230"></a><a href="usecases/tr/astra-63-230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-231-0-card-fdf3d924c6297f2a98.gif" alt="Sekiz web tasarımı" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131523629599068393"><b>Sekiz web tasarımı</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/tr/astra-63-230.md">Örneği aç 230</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-237"></a><a href="usecases/tr/astra-63-237.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-251-0-card-3bcd9e5aa11f985416.gif" alt="Fırça darbesiyle yağlı boya" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131520787115049238"><b>Fırça darbesiyle yağlı boya</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/tr/astra-63-237.md">Örneği aç 237</a></sub></td>
+<td width="33%" valign="top"><a id="case-245"></a><a href="usecases/tr/astra-63-245.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-278-0-ca29eae21695864681.jpg" alt="Uygulama değişimi" width="100%"></a><br><a href="https://x.com/mikepat711/status/2131517274280378416"><b>Uygulama değişimi</b></a><br><sub><a href="https://x.com/mikepat711">@mikepat711</a> · <a href="usecases/tr/astra-63-245.md">Örneği aç 245</a></sub></td>
+<td width="33%" valign="top"><a id="case-256"></a><a href="usecases/tr/astra-63-256.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-320-0-5413915d322f03203d.jpg" alt="Pastel ve tebeşir benzetimi · JavaScript · Carry Me Home" width="100%"></a><br><a href="https://x.com/YanqingCheng/status/2131512005773480075"><b>Pastel ve tebeşir benzetimi · JavaScript · Carry Me Home</b></a><br><sub><a href="https://x.com/YanqingCheng">@YanqingCheng</a> · <a href="usecases/tr/astra-63-256.md">Örneği aç 256</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-261"></a><a href="usecases/tr/astra-63-261.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-342-0-d62b31b4ce150926c7.jpg" alt="Kodla patates ambalajı" width="100%"></a><br><a href="https://x.com/argofowl/status/2131509298048217098"><b>Kodla patates ambalajı</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/tr/astra-63-261.md">Örneği aç 261</a></sub></td>
+<td width="33%" valign="top"><a id="case-266"></a><a href="usecases/tr/astra-63-266.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-363-0-44afbd013a03bb1492.jpg" alt="Voksel nehir töreni · Varanasi · Ganga Aarti" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131505761985736807"><b>Voksel nehir töreni · Varanasi · Ganga Aarti</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/tr/astra-63-266.md">Örneği aç 266</a></sub></td>
+<td width="33%" valign="top"><a id="case-268"></a><a href="usecases/tr/astra-63-268.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-366-0-card-54dabebbc1c83e2ade.gif" alt="Sohbetten kişisel site" width="100%"></a><br><a href="https://x.com/arihantbansal/status/2131505336616108124"><b>Sohbetten kişisel site</b></a><br><sub><a href="https://x.com/arihantbansal">@arihantbansal</a> · <a href="usecases/tr/astra-63-268.md">Örneği aç 268</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-271"></a><a href="usecases/tr/astra-63-271.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-371-0-card-e521c166dd4c0df5a1.gif" alt="Voksel şelale · Jewel Changi" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131504703234338879"><b>Voksel şelale · Jewel Changi</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/tr/astra-63-271.md">Örneği aç 271</a></sub></td>
+<td width="33%" valign="top"><a id="case-295"></a><a href="usecases/tr/astra-63-295.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-434-0-59dbd5c475313dd8e6.jpg" alt="Pelikanda örtüşme hatası · xHigh / Max" width="100%"></a><br><a href="https://x.com/simonw/status/2131497608992678109"><b>Pelikanda örtüşme hatası · xHigh / Max</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="usecases/tr/astra-63-295.md">Örneği aç 295</a></sub></td>
+<td width="33%" valign="top"><a id="case-298"></a><a href="usecases/tr/astra-63-298.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-450-0-a41b42a900b9acd591.jpg" alt="Denetim tasarımı · SVG · Stations · Icon Composer" width="100%"></a><br><a href="https://x.com/rudrank/status/2131495395687838040"><b>Denetim tasarımı · SVG · Stations · Icon Composer</b></a><br><sub><a href="https://x.com/rudrank">@rudrank</a> · <a href="usecases/tr/astra-63-298.md">Örneği aç 298</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-299"></a><a href="usecases/tr/astra-63-299.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-452-0-df9f16f503494ef3b2.jpg" alt="Tanıtım sayfası değişimi" width="100%"></a><br><a href="https://x.com/zwb44/status/2131495228951482872"><b>Tanıtım sayfası değişimi</b></a><br><sub><a href="https://x.com/zwb44">@zwb44</a> · <a href="usecases/tr/astra-63-299.md">Örneği aç 299</a></sub></td>
+<td width="33%" valign="top"><a id="case-303"></a><a href="usecases/tr/astra-63-303.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-466-0-card-6d8cd927c4dbfacac1.gif" alt="Fareyle çizilen Londra · Microsoft Paint" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2131494081184567652"><b>Fareyle çizilen Londra · Microsoft Paint</b></a><br><sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · <a href="usecases/tr/astra-63-303.md">Örneği aç 303</a></sub></td>
+<td width="33%" valign="top"><a id="case-312"></a><a href="usecases/tr/astra-63-312.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-493-0-9cb4debf63f16728d8.jpg" alt="Aracın yan görünüşü · SVG · BMW M4 CS" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131492567904817646"><b>Aracın yan görünüşü · SVG · BMW M4 CS</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/tr/astra-63-312.md">Örneği aç 312</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-327"></a><a href="usecases/tr/astra-63-327.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-46-0-card-320ffe3f43beb0388f.gif" alt="Serbest otoportre" width="100%"></a><br><a href="https://x.com/VoidStateKate/status/2131566776139890869"><b>Serbest otoportre</b></a><br><sub><a href="https://x.com/VoidStateKate">@VoidStateKate</a> · <a href="usecases/tr/astra-63-327.md">Örneği aç 327</a></sub></td>
+<td width="33%" valign="top"><a id="case-333"></a><a href="usecases/tr/astra-63-333.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-247-0-card-aee2b3e76dd8eeffbc.gif" alt="Arayüz karşılaştırması · Fable 5.2 ↔ Astra" width="100%"></a><br><a href="https://x.com/developedbyed/status/2131521902963220822"><b>Arayüz karşılaştırması · Fable 5.2 ↔ Astra</b></a><br><sub><a href="https://x.com/developedbyed">@developedbyed</a> · <a href="usecases/tr/astra-63-333.md">Örneği aç 333</a></sub></td>
+<td width="33%" valign="top"><a id="case-343"></a><a href="usecases/tr/astra-63-343.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-480-0-93b50ad59cf30c7400.jpg" alt="İlk deneme ve referans · Fable 5.2" width="100%"></a><br><a href="https://x.com/PSDWizzard/status/2131493459848741249"><b>İlk deneme ve referans · Fable 5.2</b></a><br><sub><a href="https://x.com/PSDWizzard">@PSDWizzard</a> · <a href="usecases/tr/astra-63-343.md">Örneği aç 343</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-375"></a><a href="usecases/tr/astra-63-375.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-382-0-card-82130a287f5752b17e.gif" alt="Mobil taslak karşılaştırması · Fable" width="100%"></a><br><a href="https://x.com/jaimintf/status/2131503341771645090"><b>Mobil taslak karşılaştırması · Fable</b></a><br><sub><a href="https://x.com/jaimintf">@jaimintf</a> · <a href="usecases/tr/astra-63-375.md">Örneği aç 375</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-audio"></a>
+## 🎬 6.3 · Müzik ve ses
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-160"></a><a href="usecases/tr/astra-63-160.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-124-0-card-c1cf0b4c89817e783f.gif" alt="Örneklerle yeniden düzenleme · Daft Punk · One More Time" width="100%"></a><br><a href="https://x.com/_mnat_/status/2131543256177750305"><b>Örneklerle yeniden düzenleme · Daft Punk · One More Time</b></a><br><sub><a href="https://x.com/_mnat_">@_mnat_</a> · <a href="usecases/tr/astra-63-160.md">Örneği aç 160</a></sub></td>
+<td width="33%" valign="top"><a id="case-165"></a><a href="usecases/tr/astra-63-165.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-304-0-card-8ef672838a065c6a81.gif" alt="Açıklamalı gitar kaydı · Little Wing · 1969" width="100%"></a><br><a href="https://x.com/gakonst/status/2131513729556815971"><b>Açıklamalı gitar kaydı · Little Wing · 1969</b></a><br><sub><a href="https://x.com/gakonst">@gakonst</a> · <a href="usecases/tr/astra-63-165.md">Örneği aç 165</a></sub></td>
+<td width="33%" valign="top"><a id="case-172"></a><a href="usecases/tr/astra-63-172.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-20-0-card-8983948a9f1a44542c.gif" alt="Tür değişimi · Rush · Drum and Bass" width="100%"></a><br><a href="https://x.com/_mnat_/status/2131577159823294553"><b>Tür değişimi · Rush · Drum and Bass</b></a><br><sub><a href="https://x.com/_mnat_">@_mnat_</a> · <a href="usecases/tr/astra-63-172.md">Örneği aç 172</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-174"></a><a href="usecases/tr/astra-63-174.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-37-0-card-ff0b6df89d74a7be20.gif" alt="Piyano rulosunda beste" width="100%"></a><br><a href="https://x.com/sellandhold/status/2131569361093804378"><b>Piyano rulosunda beste</b></a><br><sub><a href="https://x.com/sellandhold">@sellandhold</a> · <a href="usecases/tr/astra-63-174.md">Örneği aç 174</a></sub></td>
+<td width="33%" valign="top"><a id="case-175"></a><a href="usecases/tr/astra-63-175.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-42-0-card-7134ee11837bbf404d.gif" alt="Şarkıya göre klip · Suno" width="100%"></a><br><a href="https://x.com/turingou/status/2131568180229456097"><b>Şarkıya göre klip · Suno</b></a><br><sub><a href="https://x.com/turingou">@turingou</a> · <a href="usecases/tr/astra-63-175.md">Örneği aç 175</a></sub></td>
+<td width="33%" valign="top"><a id="case-188"></a><a href="usecases/tr/astra-63-188.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-83-0-card-0b2c41f5d62a8ccb13.gif" alt="Dinleyerek beste" width="100%"></a><br><a href="https://x.com/maxxrubin_/status/2131553240227733796"><b>Dinleyerek beste</b></a><br><sub><a href="https://x.com/maxxrubin_">@maxxrubin_</a> · <a href="usecases/tr/astra-63-188.md">Örneği aç 188</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-195"></a><a href="usecases/tr/astra-63-195.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-117-0-card-e87fa789f08185b32e.gif" alt="Dersten gitar tabı" width="100%"></a><br><a href="https://x.com/LukeW/status/2131544195328512042"><b>Dersten gitar tabı</b></a><br><sub><a href="https://x.com/LukeW">@LukeW</a> · <a href="usecases/tr/astra-63-195.md">Örneği aç 195</a></sub></td>
+<td width="33%" valign="top"><a id="case-224"></a><a href="usecases/tr/astra-63-224.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-208-0-card-34bcc029f2bbac554e.gif" alt="Noktürn çeşitlemesi · Bach · BWV 639" width="100%"></a><br><a href="https://x.com/nihilunbounded/status/2131526955703124406"><b>Noktürn çeşitlemesi · Bach · BWV 639</b></a><br><sub><a href="https://x.com/nihilunbounded">@nihilunbounded</a> · <a href="usecases/tr/astra-63-224.md">Örneği aç 224</a></sub></td>
+<td width="33%" valign="top"><a id="case-226"></a><a href="usecases/tr/astra-63-226.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-217-0-card-55098b9f65f0116d6d.gif" alt="Fa diyez minör mazurka · F♯" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131526219766358397"><b>Fa diyez minör mazurka · F♯</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/tr/astra-63-226.md">Örneği aç 226</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-232"></a><a href="usecases/tr/astra-63-232.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-234-0-card-5322f8d8efdf668b18.gif" alt="Davul solosu dinleme" width="100%"></a><br><a href="https://x.com/jxnlco/status/2131523441056784524"><b>Davul solosu dinleme</b></a><br><sub><a href="https://x.com/jxnlco">@jxnlco</a> · <a href="usecases/tr/astra-63-232.md">Örneği aç 232</a></sub></td>
+<td width="33%" valign="top"><a id="case-272"></a><a href="usecases/tr/astra-63-272.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-372-0-card-0199381b1f34f9b34c.gif" alt="Kayıttan notaya · Fauré · Op. 17 No. 3" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131504597432946922"><b>Kayıttan notaya · Fauré · Op. 17 No. 3</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/tr/astra-63-272.md">Örneği aç 272</a></sub></td>
+<td width="33%" valign="top"><a id="case-280"></a><a href="usecases/tr/astra-63-280.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-403-0-card-3a7655a836c6c9162c.gif" alt="Re minör org fügü · LilyPond" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131501359803642098"><b>Re minör org fügü · LilyPond</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/tr/astra-63-280.md">Örneği aç 280</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-291"></a><a href="usecases/tr/astra-63-291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-420-0-card-46e9ac8f91e906709c.gif" alt="Melodiye göre kurgu · OpenAIDevs" width="100%"></a><br><a href="https://x.com/romainhuet/status/2131499393945899177"><b>Melodiye göre kurgu · OpenAIDevs</b></a><br><sub><a href="https://x.com/romainhuet">@romainhuet</a> · <a href="usecases/tr/astra-63-291.md">Örneği aç 291</a></sub></td>
+<td width="33%" valign="top"><a id="case-310"></a><a href="usecases/tr/astra-63-310.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-484-0-card-75d0c662a1622f9a18.gif" alt="Son balinanın senfonisi" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2131493135901765827"><b>Son balinanın senfonisi</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="usecases/tr/astra-63-310.md">Örneği aç 310</a></sub></td>
+<td width="33%" valign="top"><a id="case-316"></a><a href="usecases/tr/astra-63-316.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-221-0-card-8ba1093246c4898d36.gif" alt="Üç müzik deneyi · Suno" width="100%"></a><br><a href="https://x.com/minchoi/status/2131525452095230302"><b>Üç müzik deneyi · Suno</b></a><br><sub><a href="https://x.com/minchoi">@minchoi</a> · <a href="usecases/tr/astra-63-316.md">Örneği aç 316</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-332"></a><a href="usecases/tr/astra-63-332.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-209-0-dfb3b23831965caa1f.jpg" alt="Tür ve çalgı analizi" width="100%"></a><br><a href="https://x.com/Masimo_Blue/status/2131526945485840883"><b>Tür ve çalgı analizi</b></a><br><sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · <a href="usecases/tr/astra-63-332.md">Örneği aç 332</a></sub></td>
+<td width="33%" valign="top"><a id="case-337"></a><a href="usecases/tr/astra-63-337.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-332-0-card-fdd96a3ad9021deaa9.gif" alt="144 ölçülük piyano sonatı" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2131510792445206581"><b>144 ölçülük piyano sonatı</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="usecases/tr/astra-63-337.md">Örneği aç 337</a></sub></td>
+<td width="33%" valign="top"><a id="case-340"></a><a href="usecases/tr/astra-63-340.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-397-0-card-05929589e040b185a4.gif" alt="Serbest müzik klibi · NereoMCP" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131501783684182393"><b>Serbest müzik klibi · NereoMCP</b></a><br><sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="usecases/tr/astra-63-340.md">Örneği aç 340</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-342"></a><a href="usecases/tr/astra-63-342.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-451-0-card-cf36cce1af5efcd292.gif" alt="İnsanlık temalı şarkı · SunoMCP" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131495293971832968"><b>İnsanlık temalı şarkı · SunoMCP</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/tr/astra-63-342.md">Örneği aç 342</a></sub></td>
+<td width="33%" valign="top"><a id="case-345"></a><a href="usecases/tr/astra-63-345.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-215-0-card-e591816e140f0cc066.gif" alt="Serbest beste" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131526410712006656"><b>Serbest beste</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/tr/astra-63-345.md">Örneği aç 345</a></sub></td>
+<td width="33%" valign="top"><a id="case-356"></a><a href="usecases/tr/astra-63-356.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-125-0-card-3109117fa003cebfae.gif" alt="Sol minör konçerto" width="100%"></a><br><a href="https://x.com/itsobinnasworld/status/2131543116591288594"><b>Sol minör konçerto</b></a><br><sub><a href="https://x.com/itsobinnasworld">@itsobinnasworld</a> · <a href="usecases/tr/astra-63-356.md">Örneği aç 356</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-365"></a><a href="usecases/tr/astra-63-365.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-241-0-card-d8de90b5d8f72dc291.gif" alt="Tek denemede dubstep" width="100%"></a><br><a href="https://x.com/julianallchin/status/2131522474248642570"><b>Tek denemede dubstep</b></a><br><sub><a href="https://x.com/julianallchin">@julianallchin</a> · <a href="usecases/tr/astra-63-365.md">Örneği aç 365</a></sub></td>
+<td width="33%" valign="top"><a id="case-377"></a><a href="usecases/tr/astra-63-377.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-464-0-card-c77076f90f8bba9200.gif" alt="Tanıtım şarkısı ve kodlu klip · Suno" width="100%"></a><br><a href="https://x.com/omercoskun_tech/status/2131494247194906949"><b>Tanıtım şarkısı ve kodlu klip · Suno</b></a><br><sub><a href="https://x.com/omercoskun_tech">@omercoskun_tech</a> · <a href="usecases/tr/astra-63-377.md">Örneği aç 377</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-3d-animation"></a>
+## 🎬 6.2 · 3B ve animasyon
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-136"></a><a href="usecases/tr/astra-62-136.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-136-0-card-a900445e942df4e0db.gif" alt="Farklı maliyetlerle iki animasyonlu koi havuzu" width="100%"></a><br><a href="https://x.com/vib3coded/status/2124612292490752267"><b>Farklı maliyetlerle iki animasyonlu koi havuzu</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/tr/astra-62-136.md">Örneği aç 136</a></sub></td>
+<td width="33%" valign="top"><a id="case-137"></a><a href="usecases/tr/astra-62-137.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-137-0-card-a564e4690249a73eef.gif" alt="Üç model Space Train isteğini canlandırıyor" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124600807123288538"><b>Üç model Space Train isteğini canlandırıyor</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/tr/astra-62-137.md">Örneği aç 137</a></sub></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="usecases/tr/astra-62-139.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-139-0-card-5c4758b6acfece57a3.gif" alt="Extra High düzeyinde iki Eyfel Kulesi uçuşu" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124540409242071503"><b>Extra High düzeyinde iki Eyfel Kulesi uçuşu</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/tr/astra-62-139.md">Örneği aç 139</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="usecases/tr/astra-62-140.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-140-0-card-a48a49cf28822f142b.gif" alt="Yüzen adalarda iki piksel tarzı padel kortu" width="100%"></a><br><a href="https://x.com/vib3coded/status/2124529713125187838"><b>Yüzen adalarda iki piksel tarzı padel kortu</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/tr/astra-62-140.md">Örneği aç 140</a></sub></td>
+<td width="33%" valign="top"><a id="case-127"></a><a href="usecases/tr/astra-62-127.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-127-0-card-2df33c1b998c2070f3.gif" alt="Dört model Alpine Gold uçuşunu canlandırıyor" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124238419140444661"><b>Dört model Alpine Gold uçuşunu canlandırıyor</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/tr/astra-62-127.md">Örneği aç 127</a></sub></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="usecases/tr/astra-62-128.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-128-0-card-1bcf995fc152a80551.gif" alt="Three.js ile yapılan dört Eyfel Kulesi sahnesi" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2124203254011854973"><b>Three.js ile yapılan dört Eyfel Kulesi sahnesi</b></a><br><sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · <a href="usecases/tr/astra-62-128.md">Örneği aç 128</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-129"></a><a href="usecases/tr/astra-62-129.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-129-0-card-03acc7cda2b46c510e.gif" alt="Blender köy varlıklarını geliştirmek ve canlandırmak" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124186601118990667"><b>Blender köy varlıklarını geliştirmek ve canlandırmak</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-62-129.md">Örneği aç 129</a></sub></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="usecases/tr/astra-62-130.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-130-0-card-680ed44ebbbf7efd4b.gif" alt="Aynı istekten iki volkanik kıyı" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124178021154431319"><b>Aynı istekten iki volkanik kıyı</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/tr/astra-62-130.md">Örneği aç 130</a></sub></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="usecases/tr/astra-62-131.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-131-0-card-5ee537310be3bc8a39.gif" alt="Frenlemede tanker çalkalanmasını görselleştirmek" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124171631320875451"><b>Frenlemede tanker çalkalanmasını görselleştirmek</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-62-131.md">Örneği aç 131</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-132"></a><a href="usecases/tr/astra-62-132.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-132-0-card-0756667274dfa8f072.gif" alt="Python kontrollü Blender kısasında küçük kâşifler" width="100%"></a><br><a href="https://x.com/dingchilling/status/2124166516476461488"><b>Python kontrollü Blender kısasında küçük kâşifler</b></a><br><sub><a href="https://x.com/dingchilling">@dingchilling</a> · <a href="usecases/tr/astra-62-132.md">Örneği aç 132</a></sub></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="usecases/tr/astra-62-135.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-135-0-card-debf261283b6043de9.gif" alt="Dağ sırtında kodla işlenmiş orman yangını" width="100%"></a><br><a href="https://x.com/diegocabezas01/status/2124125928640885180"><b>Dağ sırtında kodla işlenmiş orman yangını</b></a><br><sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · <a href="usecases/tr/astra-62-135.md">Örneği aç 135</a></sub></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="usecases/tr/astra-62-075.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-75-0-card-db5aa592e6eb1f0523.gif" alt="Durgun suya yansıyan ay ışığındaki köy" width="100%"></a><br><a href="https://x.com/vib3coded/status/2123907432334217548"><b>Durgun suya yansıyan ay ışığındaki köy</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/tr/astra-62-075.md">Örneği aç 75</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="usecases/tr/astra-62-076.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-76-0-card-59c46e05ee3d5fd332.gif" alt="Bora Bora üzerinde dört deniz uçağı inişi" width="100%"></a><br><a href="https://x.com/eliadele/status/2123878763624857693"><b>Bora Bora üzerinde dört deniz uçağı inişi</b></a><br><sub><a href="https://x.com/eliadele">@eliadele</a> · <a href="usecases/tr/astra-62-076.md">Örneği aç 76</a></sub></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="usecases/tr/astra-62-077.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-77-0-card-771b210f874e0457c2.gif" alt="İki robot kol kutudan nesneleri çıkarıyor" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2123866468156854664"><b>İki robot kol kutudan nesneleri çıkarıyor</b></a><br><sub><a href="https://x.com/ArtificialAnlys">@ArtificialAnlys</a> · <a href="usecases/tr/astra-62-077.md">Örneği aç 77</a></sub></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="usecases/tr/astra-62-080.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-80-0-card-0fae27700d7448f481.gif" alt="Katmanlarla kurulan yüzen New York dioraması" width="100%"></a><br><a href="https://x.com/semichenkko/status/2123837890182414567"><b>Katmanlarla kurulan yüzen New York dioraması</b></a><br><sub><a href="https://x.com/semichenkko">@semichenkko</a> · <a href="usecases/tr/astra-62-080.md">Örneği aç 80</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="usecases/tr/astra-62-082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-82-0-card-52d8864fbc46c87e23.gif" alt="Tek istemden iki kış kalesi" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2123815633347543159"><b>Tek istemden iki kış kalesi</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/tr/astra-62-082.md">Örneği aç 82</a></sub></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="usecases/tr/astra-62-083.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-83-0-card-d4412a03e20d192e67.gif" alt="MuJoCo’da Jenga çöküşünü kalibre etmek" width="100%"></a><br><a href="https://x.com/withplayground/status/2123807543462117768"><b>MuJoCo’da Jenga çöküşünü kalibre etmek</b></a><br><sub><a href="https://x.com/withplayground">@withplayground</a> · <a href="usecases/tr/astra-62-083.md">Örneği aç 83</a></sub></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="usecases/tr/astra-62-085.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-85-0-card-24837690baaa08ee09.gif" alt="Okyanus referansından Three.js sahnesine" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2123797090274885924"><b>Okyanus referansından Three.js sahnesine</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-62-085.md">Örneği aç 85</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-92"></a><a href="usecases/tr/astra-62-092.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-92-0-card-fe8bf2337435c744fb.gif" alt="Blender ve Three.js ile karlı gözlemevi" width="100%"></a><br><a href="https://x.com/givros/status/2123763298839806347"><b>Blender ve Three.js ile karlı gözlemevi</b></a><br><sub><a href="https://x.com/givros">@givros</a> · <a href="usecases/tr/astra-62-092.md">Örneği aç 92</a></sub></td>
+<td width="33%" valign="top"><a id="case-94"></a><a href="usecases/tr/astra-62-094.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-94-0-card-16c20680c0fdcd5cde.gif" alt="Blender’da üç yağmurlu Kyoto sokağı" width="100%"></a><br><a href="https://x.com/mizugame_22/status/2123756243827486822"><b>Blender’da üç yağmurlu Kyoto sokağı</b></a><br><sub><a href="https://x.com/mizugame_22">@mizugame_22</a> · <a href="usecases/tr/astra-62-094.md">Örneği aç 94</a></sub></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="usecases/tr/astra-62-095.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-95-0-card-a1f91b5fea9fea51aa.gif" alt="Aynı Dünya yörüngesinde dört uzay gemisi" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2123752557503775111"><b>Aynı Dünya yörüngesinde dört uzay gemisi</b></a><br><sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · <a href="usecases/tr/astra-62-095.md">Örneği aç 95</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-99"></a><a href="usecases/tr/astra-62-099.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-99-0-card-d355b7c51f5e604abd.gif" alt="Ortak referanslardan iki karakter modeli" width="100%"></a><br><a href="https://x.com/noclipepe/status/2123720356930224464"><b>Ortak referanslardan iki karakter modeli</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/tr/astra-62-099.md">Örneği aç 99</a></sub></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="usecases/tr/astra-62-100.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-100-0-card-a24ad97f5ba1ceae6c.gif" alt="Robot referansı tarayıcı 3B modeline dönüşüyor" width="100%"></a><br><a href="https://x.com/ouchi/status/2123707803932274901"><b>Robot referansı tarayıcı 3B modeline dönüşüyor</b></a><br><sub><a href="https://x.com/ouchi">@ouchi</a> · <a href="usecases/tr/astra-62-100.md">Örneği aç 100</a></sub></td>
+<td width="33%" valign="top"><a id="case-105"></a><a href="usecases/tr/astra-62-105.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-105-0-card-0b5f6fe44c6af2c8d8.gif" alt="Blender’da ayrıştırılmış PC montajı" width="100%"></a><br><a href="https://x.com/aijoey/status/2123684286318669976"><b>Blender’da ayrıştırılmış PC montajı</b></a><br><sub><a href="https://x.com/aijoey">@aijoey</a> · <a href="usecases/tr/astra-62-105.md">Örneği aç 105</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-107"></a><a href="usecases/tr/astra-62-107.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-107-0-card-8909cbd1b999534ce6.gif" alt="Şelale fotoğrafı Vision Pro sahnesine dönüşüyor" width="100%"></a><br><a href="https://x.com/xbh_artist/status/2123680650628649116"><b>Şelale fotoğrafı Vision Pro sahnesine dönüşüyor</b></a><br><sub><a href="https://x.com/xbh_artist">@xbh_artist</a> · <a href="usecases/tr/astra-62-107.md">Örneği aç 107</a></sub></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="usecases/tr/astra-62-110.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-110-0-card-37c01de1c92dbdd58e.gif" alt="Three.js ile Kyoto’da iki şafak yürüyüşü" width="100%"></a><br><a href="https://x.com/teddyaisi/status/2123627618146959641"><b>Three.js ile Kyoto’da iki şafak yürüyüşü</b></a><br><sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · <a href="usecases/tr/astra-62-110.md">Örneği aç 110</a></sub></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="usecases/tr/astra-62-113.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-113-0-card-58557f5162ebc48c01.gif" alt="Yavru kedi kodla işlenmiş odayı keşfediyor" width="100%"></a><br><a href="https://x.com/rockeymen/status/2123605250825486383"><b>Yavru kedi kodla işlenmiş odayı keşfediyor</b></a><br><sub><a href="https://x.com/rockeymen">@rockeymen</a> · <a href="usecases/tr/astra-62-113.md">Örneği aç 113</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-116"></a><a href="usecases/tr/astra-62-116.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-116-0-card-7cd4eae47f3cbaab60.gif" alt="Three.js sahneleri Seedance videosuyla karşılaştırılıyor" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2123581865965855205"><b>Three.js sahneleri Seedance videosuyla karşılaştırılıyor</b></a><br><sub><a href="https://x.com/ArtificialAnlys">@ArtificialAnlys</a> · <a href="usecases/tr/astra-62-116.md">Örneği aç 116</a></sub></td>
+<td width="33%" valign="top"><a id="case-117"></a><a href="usecases/tr/astra-62-117.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-117-0-card-47189463090d36851d.gif" alt="Astra kiralık GPU’da Blender ejderhası işliyor" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2123572605516964080"><b>Astra kiralık GPU’da Blender ejderhası işliyor</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-62-117.md">Örneği aç 117</a></sub></td>
+<td width="33%" valign="top"><a id="case-118"></a><a href="usecases/tr/astra-62-118.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-118-0-card-14bb250b56f55bb234.gif" alt="Yakından canlandırılan büyük güve" width="100%"></a><br><a href="https://x.com/lemomo_ai/status/2123569820105162899"><b>Yakından canlandırılan büyük güve</b></a><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · <a href="usecases/tr/astra-62-118.md">Örneği aç 118</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-119"></a><a href="usecases/tr/astra-62-119.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-119-0-card-1c19c7b90eb92127c4.gif" alt="Three.js içinde kurgusal fırlatma animasyonu" width="100%"></a><br><a href="https://x.com/zavrenn/status/2123566988148846777"><b>Three.js içinde kurgusal fırlatma animasyonu</b></a><br><sub><a href="https://x.com/zavrenn">@zavrenn</a> · <a href="usecases/tr/astra-62-119.md">Örneği aç 119</a></sub></td>
+<td width="33%" valign="top"><a id="case-120"></a><a href="usecases/tr/astra-62-120.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-120-0-card-de7ea235632ab79928.gif" alt="Bir karakter kediyi gözleriyle takip ediyor" width="100%"></a><br><a href="https://x.com/ShadeLurk/status/2123542270381293970"><b>Bir karakter kediyi gözleriyle takip ediyor</b></a><br><sub><a href="https://x.com/ShadeLurk">@ShadeLurk</a> · <a href="usecases/tr/astra-62-120.md">Örneği aç 120</a></sub></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="usecases/tr/astra-62-122.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-122-0-card-cd5e9ba4d0f90898c2.gif" alt="İki model bir manzara serisini canlandırıyor" width="100%"></a><br><a href="https://x.com/codewithjerry01/status/2123535538317594832"><b>İki model bir manzara serisini canlandırıyor</b></a><br><sub><a href="https://x.com/codewithjerry01">@codewithjerry01</a> · <a href="usecases/tr/astra-62-122.md">Örneği aç 122</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-123"></a><a href="usecases/tr/astra-62-123.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-123-0-card-e80267300ab8b5b961.gif" alt="Dört model açık alanda atları canlandırıyor" width="100%"></a><br><a href="https://x.com/jony_palino/status/2123521701891748223"><b>Dört model açık alanda atları canlandırıyor</b></a><br><sub><a href="https://x.com/jony_palino">@jony_palino</a> · <a href="usecases/tr/astra-62-123.md">Örneği aç 123</a></sub></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="usecases/tr/astra-62-124.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-124-1-card-b1cb9086af3b640bac.gif" alt="3B karakter için saç fiziği" width="100%"></a><br><a href="https://x.com/ryanflorence/status/2123521045105975357"><b>3B karakter için saç fiziği</b></a><br><sub><a href="https://x.com/ryanflorence">@ryanflorence</a> · <a href="usecases/tr/astra-62-124.md">Örneği aç 124</a></sub></td>
+<td width="33%" valign="top"><a id="case-125"></a><a href="usecases/tr/astra-62-125.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-125-0-card-1090d26536b5ceb135.gif" alt="Tek denemelik üç yüzen ada yapımı" width="100%"></a><br><a href="https://x.com/0xShoopy/status/2123518721981374468"><b>Tek denemelik üç yüzen ada yapımı</b></a><br><sub><a href="https://x.com/0xShoopy">@0xShoopy</a> · <a href="usecases/tr/astra-62-125.md">Örneği aç 125</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-63"></a><a href="usecases/tr/astra-62-063.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-63-0-card-fd76df129f3620e2ea.gif" alt="Dört model birbirine geçen dişlileri canlandırıyor" width="100%"></a><br><a href="https://x.com/SPAC89/status/2123171830739632189"><b>Dört model birbirine geçen dişlileri canlandırıyor</b></a><br><sub><a href="https://x.com/SPAC89">@SPAC89</a> · <a href="usecases/tr/astra-62-063.md">Örneği aç 63</a></sub></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="usecases/tr/astra-62-065.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-65-0-card-1802b0b15c214527d9.gif" alt="İki mimari taşıyıcı sistem çalışması" width="100%"></a><br><a href="https://x.com/ivanainai/status/2123160875611623711"><b>İki mimari taşıyıcı sistem çalışması</b></a><br><sub><a href="https://x.com/ivanainai">@ivanainai</a> · <a href="usecases/tr/astra-62-065.md">Örneği aç 65</a></sub></td>
+<td width="33%" valign="top"><a id="case-70"></a><a href="usecases/tr/astra-62-070.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-70-0-card-84aab6f92480e3f892.gif" alt="macOS için moleküler konformer görüntüleyici" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2123140175807304163"><b>macOS için moleküler konformer görüntüleyici</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/tr/astra-62-070.md">Örneği aç 70</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-71"></a><a href="usecases/tr/astra-62-071.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-71-0-card-4969359c3886fb5e95.gif" alt="Godot’ta göz kırpan bekleme animasyonu" width="100%"></a><br><a href="https://x.com/soya_da_yoot/status/2123137245607555293"><b>Godot’ta göz kırpan bekleme animasyonu</b></a><br><sub><a href="https://x.com/soya_da_yoot">@soya_da_yoot</a> · <a href="usecases/tr/astra-62-071.md">Örneği aç 71</a></sub></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="usecases/tr/astra-62-072.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-72-0-card-0ce607e8d3a383c802.gif" alt="Three.js içinde etkileşimli yelkenliler" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2123135975308038590"><b>Three.js içinde etkileşimli yelkenliler</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/tr/astra-62-072.md">Örneği aç 72</a></sub></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="usecases/tr/astra-62-037.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-37-1-card-6f8ec11094391470a1.gif" alt="İndirilen hazır varlıkla oluşturulan bir T-Rex" width="100%"></a><br><a href="https://x.com/luckeyfaraday/status/2122854206709051691"><b>İndirilen hazır varlıkla oluşturulan bir T-Rex</b></a><br><sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · <a href="usecases/tr/astra-62-037.md">Örneği aç 37</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-38"></a><a href="usecases/tr/astra-62-038.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-38-0-card-081330afa4908a9002.gif" alt="Tek model çağrısıyla basketbolcuların pozları" width="100%"></a><br><a href="https://x.com/skalskip92/status/2122847867782009063"><b>Tek model çağrısıyla basketbolcuların pozları</b></a><br><sub><a href="https://x.com/skalskip92">@skalskip92</a> · <a href="usecases/tr/astra-62-038.md">Örneği aç 38</a></sub></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="usecases/tr/astra-62-040.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-40-0-card-9fbd99ff2bc5a7c7dd.gif" alt="LIBERO denemelerinde robot manipülasyon kodu" width="100%"></a><br><a href="https://x.com/withplayground/status/2122844707474522616"><b>LIBERO denemelerinde robot manipülasyon kodu</b></a><br><sub><a href="https://x.com/withplayground">@withplayground</a> · <a href="usecases/tr/astra-62-040.md">Örneği aç 40</a></sub></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="usecases/tr/astra-62-041.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-41-0-card-e080b05c9753b7386f.gif" alt="Farklı yineleme bütçeleriyle otomobil modelleri" width="100%"></a><br><a href="https://x.com/ZryMiller/status/2122841159739580651"><b>Farklı yineleme bütçeleriyle otomobil modelleri</b></a><br><sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · <a href="usecases/tr/astra-62-041.md">Örneği aç 41</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="usecases/tr/astra-62-043.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-43-0-card-d67748eb4a08a11e2d.gif" alt="Blender’da yapılmış oyuncak kovboy filmi" width="100%"></a><br><a href="https://x.com/ChrisGPT/status/2122837291874070590"><b>Blender’da yapılmış oyuncak kovboy filmi</b></a><br><sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="usecases/tr/astra-62-043.md">Örneği aç 43</a></sub></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="usecases/tr/astra-62-047.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-47-0-card-46eb2fa2a85d501239.gif" alt="Birbirine kenetli iki pençe parçasını ayırma" width="100%"></a><br><a href="https://x.com/PhysAIAnalysis/status/2122830478663434403"><b>Birbirine kenetli iki pençe parçasını ayırma</b></a><br><sub><a href="https://x.com/PhysAIAnalysis">@PhysAIAnalysis</a> · <a href="usecases/tr/astra-62-047.md">Örneği aç 47</a></sub></td>
+<td width="33%" valign="top"><a id="case-49"></a><a href="usecases/tr/astra-62-049.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg" alt="Karışık model etiketleriyle yirmi voksel sahnesi" width="100%"></a><br><a href="https://x.com/voxelbench/status/2122829449330667636"><b>Karışık model etiketleriyle yirmi voksel sahnesi</b></a><br><sub><a href="https://x.com/voxelbench">@voxelbench</a> · <a href="usecases/tr/astra-62-049.md">Örneği aç 49</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-53"></a><a href="usecases/tr/astra-62-053.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-53-0-card-fbca0d28503c56b214.gif" alt="Yonkers New York üzerinde bir mecha dönüşüyor" width="100%"></a><br><a href="https://x.com/simonw/status/2122822310428279136"><b>Yonkers New York üzerinde bir mecha dönüşüyor</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="usecases/tr/astra-62-053.md">Örneği aç 53</a></sub></td>
+<td width="33%" valign="top"><a id="case-1"></a><a href="usecases/tr/astra-62-001.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-1-0-card-d4231269cf1db13010.gif" alt="3B helikopter sahneleri" width="100%"></a><br><a href="https://x.com/SadAlbert10/status/2116957078694817873"><b>3B helikopter sahneleri</b></a><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · <a href="usecases/tr/astra-62-001.md">Örneği aç 1</a></sub></td>
+<td width="33%" valign="top"><a id="case-4"></a><a href="usecases/tr/astra-62-004.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-4-0-card-5dfd2366bab064fd9b.gif" alt="Dikey döngüde bisiklet süren pelikan" width="100%"></a><br><a href="https://x.com/FiniYang/status/2116856735390683281"><b>Dikey döngüde bisiklet süren pelikan</b></a><br><sub><a href="https://x.com/FiniYang">@FiniYang</a> · <a href="usecases/tr/astra-62-004.md">Örneği aç 4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-6"></a><a href="usecases/tr/astra-62-006.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-6-0-card-7e6a56c2e5e9a4e0e5.gif" alt="Coastal Cruise: 3B bir pelikan bisikletçi" width="100%"></a><br><a href="https://x.com/leo114119/status/2116800709006147761"><b>Coastal Cruise: 3B bir pelikan bisikletçi</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-006.md">Örneği aç 6</a></sub></td>
+<td width="33%" valign="top"><a id="case-7"></a><a href="usecases/tr/astra-62-007.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-7-0-card-c9e242847681c0f3af.gif" alt="The Pelican Cyclist: resimli bir sahil gezisi" width="100%"></a><br><a href="https://x.com/leo114119/status/2116799581912809500"><b>The Pelican Cyclist: resimli bir sahil gezisi</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-007.md">Örneği aç 7</a></sub></td>
+<td width="33%" valign="top"><a id="case-15"></a><a href="usecases/tr/astra-62-015.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-15-0-card-70f76ce8d731e9c54c.gif" alt="Kıyıdaki pelikanın animasyonu ve sabit görseli" width="100%"></a><br><a href="https://x.com/hakmgpt/status/2117644908722835749"><b>Kıyıdaki pelikanın animasyonu ve sabit görseli</b></a><br><sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · <a href="usecases/tr/astra-62-015.md">Örneği aç 15</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-24"></a><a href="usecases/tr/astra-62-024.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg" alt="Kıyıdaki pelikanların SVG karşılaştırması" width="100%"></a><br><a href="https://x.com/leo114119/status/2118711360687370622"><b>Kıyıdaki pelikanların SVG karşılaştırması</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-024.md">Örneği aç 24</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-illustration"></a>
+## 🎬 6.2 · İllüstrasyon
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-138"></a><a href="usecases/tr/astra-62-138.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg" alt="Desenli balık sürüsü resmi" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2124573385485152312"><b>Desenli balık sürüsü resmi</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/tr/astra-62-138.md">Örneği aç 138</a></sub></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="usecases/tr/astra-62-084.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg" alt="Fuji Dağı ve kodla yapılan dört dağ sahnesi" width="100%"></a><br><a href="https://x.com/notjazii/status/2123797532757389487"><b>Fuji Dağı ve kodla yapılan dört dağ sahnesi</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/tr/astra-62-084.md">Örneği aç 84</a></sub></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="usecases/tr/astra-62-102.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg" alt="Üç tren kompartımanı çizimi" width="100%"></a><br><a href="https://x.com/dken_w/status/2123697313868591219"><b>Üç tren kompartımanı çizimi</b></a><br><sub><a href="https://x.com/dken_w">@dken_w</a> · <a href="usecases/tr/astra-62-102.md">Örneği aç 102</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="usecases/tr/astra-62-108.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png" alt="Nilüfer fotoğrafı Monet tarzı etütlere dönüşüyor" width="100%"></a><br><a href="https://x.com/wenwen11703261/status/2123665297773338890"><b>Nilüfer fotoğrafı Monet tarzı etütlere dönüşüyor</b></a><br><sub><a href="https://x.com/wenwen11703261">@wenwen11703261</a> · <a href="usecases/tr/astra-62-108.md">Örneği aç 108</a></sub></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="usecases/tr/astra-62-109.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg" alt="Ortak kemerden görünen yedi kod çizimi" width="100%"></a><br><a href="https://x.com/dingchilling/status/2123653695141564431"><b>Ortak kemerden görünen yedi kod çizimi</b></a><br><sub><a href="https://x.com/dingchilling">@dingchilling</a> · <a href="usecases/tr/astra-62-109.md">Örneği aç 109</a></sub></td>
+<td width="33%" valign="top"><a id="case-42"></a><a href="usecases/tr/astra-62-042.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg" alt="Model nesilleri arasında TikZ tekboynuz çizimi" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2122836282875523449"><b>Model nesilleri arasında TikZ tekboynuz çizimi</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/tr/astra-62-042.md">Örneği aç 42</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="usecases/tr/astra-62-052.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg" alt="Kıyaslama tablosu yanında Wojak 3D örnekleri" width="100%"></a><br><a href="https://x.com/lukaspet/status/2122823744691515729"><b>Kıyaslama tablosu yanında Wojak 3D örnekleri</b></a><br><sub><a href="https://x.com/lukaspet">@lukaspet</a> · <a href="usecases/tr/astra-62-052.md">Örneği aç 52</a></sub></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="usecases/tr/astra-62-056.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png" alt="Beş akıl yürütme düzeyinde pelikan SVG’leri" width="100%"></a><br><a href="https://gist.github.com/simonw/fe836e13c90c00233c9e9e499a941805"><b>Beş akıl yürütme düzeyinde pelikan SVG’leri</b></a><br><sub><a href="https://github.com/simonw">@simonw</a> · <a href="usecases/tr/astra-62-056.md">Örneği aç 56</a></sub></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="usecases/tr/astra-62-057.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png" alt="Masa tenisi oynayan hamsterların SVG karşılaştırması" width="100%"></a><br><a href="https://aibenchy.com/compare/openai-gpt-6-2-astra-max/openai-gpt-6-2-sol-max#showcases"><b>Masa tenisi oynayan hamsterların SVG karşılaştırması</b></a><br><sub><a href="https://news.ycombinator.com/user?id=XCSme">@XCSme</a> · <a href="usecases/tr/astra-62-057.md">Örneği aç 57</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-2"></a><a href="usecases/tr/astra-62-002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg" alt="Gerçekçi PS5 kumandası SVG’si" width="100%"></a><br><a href="https://x.com/SadAlbert10/status/2116897424564515104"><b>Gerçekçi PS5 kumandası SVG’si</b></a><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · <a href="usecases/tr/astra-62-002.md">Örneği aç 2</a></sub></td>
+<td width="33%" valign="top"><a id="case-11"></a><a href="usecases/tr/astra-62-011.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg" alt="Dört PS5 kumandası karşılaştırması" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2117596659215417399"><b>Dört PS5 kumandası karşılaştırması</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/tr/astra-62-011.md">Örneği aç 11</a></sub></td>
+<td width="33%" valign="top"><a id="case-12"></a><a href="usecases/tr/astra-62-012.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg" alt="Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması" width="100%"></a><br><a href="https://linux.do/t/topic/3117060"><b>Gitarın üzerindeki Hitori Gotoh çizimlerinin SVG karşılaştırması</b></a><br><sub><a href="https://linux.do/t/topic/3117060">@nelia</a> · <a href="usecases/tr/astra-62-012.md">Örneği aç 12</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-16"></a><a href="usecases/tr/astra-62-016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg" alt="SVG biçiminde bir Minecraft manzarası" width="100%"></a><br><a href="https://x.com/FixlationAI/status/2117646465325527064"><b>SVG biçiminde bir Minecraft manzarası</b></a><br><sub><a href="https://x.com/FixlationAI">@FixlationAI</a> · <a href="usecases/tr/astra-62-016.md">Örneği aç 16</a></sub></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="usecases/tr/astra-62-021.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg" alt="SVG biçiminde bir Pokémon savaş sahnesi" width="100%"></a><br><a href="https://x.com/mirochill/status/2117994297186226593"><b>SVG biçiminde bir Pokémon savaş sahnesi</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/tr/astra-62-021.md">Örneği aç 21</a></sub></td>
+<td width="33%" valign="top"><a id="case-25"></a><a href="usecases/tr/astra-62-025.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg" alt="Cam görünümlü mekanik tavus kuşlarının karşılaştırması" width="100%"></a><br><a href="https://x.com/leo114119/status/2118715056070467912"><b>Cam görünümlü mekanik tavus kuşlarının karşılaştırması</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-025.md">Örneği aç 25</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-26"></a><a href="usecases/tr/astra-62-026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg" alt="Bulutların üzerinde bir ejderha şehri" width="100%"></a><br><a href="https://x.com/leo114119/status/2118731885371150821"><b>Bulutların üzerinde bir ejderha şehri</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-026.md">Örneği aç 26</a></sub></td>
+<td width="33%" valign="top"><a id="case-28"></a><a href="usecases/tr/astra-62-028.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg" alt="Saat mekanizmasının patlatılmış görünümlerinin karşılaştırması" width="100%"></a><br><a href="https://x.com/leo114119/status/2118856012274749530"><b>Saat mekanizmasının patlatılmış görünümlerinin karşılaştırması</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-028.md">Örneği aç 28</a></sub></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="usecases/tr/astra-62-029.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg" alt="Çin zodyağının resimli ızgarası" width="100%"></a><br><a href="https://x.com/leo114119/status/2118871556000776276"><b>Çin zodyağının resimli ızgarası</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-029.md">Örneği aç 29</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="usecases/tr/astra-62-030.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg" alt="Kelebek koleksiyonu vitrinlerinin karşılaştırması" width="100%"></a><br><a href="https://x.com/leo114119/status/2118887410272440412"><b>Kelebek koleksiyonu vitrinlerinin karşılaştırması</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-030.md">Örneği aç 30</a></sub></td>
+<td width="33%" valign="top"><a id="case-33"></a><a href="usecases/tr/astra-62-033.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg" alt="Bisiklet süren pelikanların iki gerçekçi illüstrasyonu" width="100%"></a><br><a href="https://x.com/Mashiro_0619/status/2119369786513821916"><b>Bisiklet süren pelikanların iki gerçekçi illüstrasyonu</b></a><br><sub><a href="https://x.com/Mashiro_0619">@Mashiro_0619</a> · <a href="usecases/tr/astra-62-033.md">Örneği aç 33</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-games-scenes"></a>
+## 🎬 6.2 · Oyunlar ve sahneler
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-141"></a><a href="usecases/tr/astra-62-141.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-141-0-card-2a925ab9c7fad7daf9.gif" alt="High düzeyindeki satranç maçını Neon kazanıyor" width="100%"></a><br><a href="https://x.com/kamkmgamer/status/2124507083165073805"><b>High düzeyindeki satranç maçını Neon kazanıyor</b></a><br><sub><a href="https://x.com/kamkmgamer">@kamkmgamer</a> · <a href="usecases/tr/astra-62-141.md">Örneği aç 141</a></sub></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="usecases/tr/astra-62-133.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-133-0-card-081bb3f774a0ac95a0.gif" alt="Deniz fırtınasında yük gemisini keşfetmek" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124154102661722370"><b>Deniz fırtınasında yük gemisini keşfetmek</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/tr/astra-62-133.md">Örneği aç 133</a></sub></td>
+<td width="33%" valign="top"><a id="case-78"></a><a href="usecases/tr/astra-62-078.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-78-0-card-c2b6e577a62f8b98d7.gif" alt="Birkaç film ortamını kapsayan bir oyun" width="100%"></a><br><a href="https://x.com/noclipepe/status/2123858223778423081"><b>Birkaç film ortamını kapsayan bir oyun</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/tr/astra-62-078.md">Örneği aç 78</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-81"></a><a href="usecases/tr/astra-62-081.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-81-0-card-ec3fedceb4f894470d.gif" alt="Alaska dağlarında uçurulabilir deniz uçağı" width="100%"></a><br><a href="https://x.com/LuminaBench/status/2123833392386957812"><b>Alaska dağlarında uçurulabilir deniz uçağı</b></a><br><sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · <a href="usecases/tr/astra-62-081.md">Örneği aç 81</a></sub></td>
+<td width="33%" valign="top"><a id="case-86"></a><a href="usecases/tr/astra-62-086.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-86-0-card-2458cfe6e6d324ed15.gif" alt="Pocket City ile keşfedilebilir çizilmiş sokak köşeleri" width="100%"></a><br><a href="https://x.com/Aprilzz423/status/2123788440714260673"><b>Pocket City ile keşfedilebilir çizilmiş sokak köşeleri</b></a><br><sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · <a href="usecases/tr/astra-62-086.md">Örneği aç 86</a></sub></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="usecases/tr/astra-62-087.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-87-0-card-deab7b3c1fcdee0195.gif" alt="Üç model bir ralli sahnesi kuruyor" width="100%"></a><br><a href="https://x.com/ivanainai/status/2123787634787098976"><b>Üç model bir ralli sahnesi kuruyor</b></a><br><sub><a href="https://x.com/ivanainai">@ivanainai</a> · <a href="usecases/tr/astra-62-087.md">Örneği aç 87</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="usecases/tr/astra-62-088.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-88-0-card-4511520d01f990fe4b.gif" alt="Chrome ve WebGPU ile Tachyon Sprint" width="100%"></a><br><a href="https://x.com/_satyam_ai/status/2123787482747764918"><b>Chrome ve WebGPU ile Tachyon Sprint</b></a><br><sub><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · <a href="usecases/tr/astra-62-088.md">Örneği aç 88</a></sub></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="usecases/tr/astra-62-089.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-89-0-card-09b906e911ed0d6263.gif" alt="Hangardan çıkışlı uzay savaşı oyunu" width="100%"></a><br><a href="https://x.com/loktar00/status/2123778891642998857"><b>Hangardan çıkışlı uzay savaşı oyunu</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="usecases/tr/astra-62-089.md">Örneği aç 89</a></sub></td>
+<td width="33%" valign="top"><a id="case-90"></a><a href="usecases/tr/astra-62-090.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-90-0-card-9eda25b425cedc7881.gif" alt="Bir resim oynanabilir Godot bölümüne dönüşüyor" width="100%"></a><br><a href="https://x.com/thomas_guilcher/status/2123774006683709684"><b>Bir resim oynanabilir Godot bölümüne dönüşüyor</b></a><br><sub><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · <a href="usecases/tr/astra-62-090.md">Örneği aç 90</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-91"></a><a href="usecases/tr/astra-62-091.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-91-0-card-63f1100afc087686d2.gif" alt="En yüksek akıl yürütmede iki blok oyunu" width="100%"></a><br><a href="https://x.com/notjazii/status/2123771548142305667"><b>En yüksek akıl yürütmede iki blok oyunu</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/tr/astra-62-091.md">Örneği aç 91</a></sub></td>
+<td width="33%" valign="top"><a id="case-93"></a><a href="usecases/tr/astra-62-093.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-93-0-card-cfce014c53e98a7a20.gif" alt="Astra ve Gemini Neon satranç oynuyor" width="100%"></a><br><a href="https://x.com/Leapofcode/status/2123757501531476294"><b>Astra ve Gemini Neon satranç oynuyor</b></a><br><sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · <a href="usecases/tr/astra-62-093.md">Örneği aç 93</a></sub></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="usecases/tr/astra-62-097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-97-0-card-56ea9afc4b5cbdf201.gif" alt="Sonic Unleashed içinde özel bölüm" width="100%"></a><br><a href="https://x.com/patchzyy/status/2123752217018569032"><b>Sonic Unleashed içinde özel bölüm</b></a><br><sub><a href="https://x.com/patchzyy">@patchzyy</a> · <a href="usecases/tr/astra-62-097.md">Örneği aç 97</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-101"></a><a href="usecases/tr/astra-62-101.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg" alt="Astra bir oyunun animasyonuna danışmanlık yapıyor" width="100%"></a><br><a href="https://x.com/Capetlevrai/status/2123704355153129960"><b>Astra bir oyunun animasyonuna danışmanlık yapıyor</b></a><br><sub><a href="https://x.com/Capetlevrai">@Capetlevrai</a> · <a href="usecases/tr/astra-62-101.md">Örneği aç 101</a></sub></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="usecases/tr/astra-62-103.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-103-0-card-31fff75f5c207df048.gif" alt="Tek denemelik iki uçak görevi yorumu" width="100%"></a><br><a href="https://x.com/askKlaus/status/2123693176162595179"><b>Tek denemelik iki uçak görevi yorumu</b></a><br><sub><a href="https://x.com/askKlaus">@askKlaus</a> · <a href="usecases/tr/astra-62-103.md">Örneği aç 103</a></sub></td>
+<td width="33%" valign="top"><a id="case-104"></a><a href="usecases/tr/astra-62-104.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-104-0-card-f415ff4dbfe812de25.gif" alt="Aynı Meshy varlıklarıyla iki sokak yarışçısı" width="100%"></a><br><a href="https://x.com/MeshyAI/status/2123687796154200495"><b>Aynı Meshy varlıklarıyla iki sokak yarışçısı</b></a><br><sub><a href="https://x.com/MeshyAI">@MeshyAI</a> · <a href="usecases/tr/astra-62-104.md">Örneği aç 104</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="usecases/tr/astra-62-114.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-114-0-card-65772ec5b9a3579474.gif" alt="Modeller arasında geliştirilen açık dünya sürüş prototipi" width="100%"></a><br><a href="https://x.com/rubenssoto_ai/status/2123604745571164180"><b>Modeller arasında geliştirilen açık dünya sürüş prototipi</b></a><br><sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · <a href="usecases/tr/astra-62-114.md">Örneği aç 114</a></sub></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="usecases/tr/astra-62-121.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-121-0-card-9a6b2a6a348ac32aa1.gif" alt="Orman üzerinde yangın söndürme uçağı oyunu" width="100%"></a><br><a href="https://x.com/loktar00/status/2123541074232901885"><b>Orman üzerinde yangın söndürme uçağı oyunu</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="usecases/tr/astra-62-121.md">Örneği aç 121</a></sub></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="usecases/tr/astra-62-126.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-126-0-card-4c3e1f7b9dffba79cd.gif" alt="Tek denemelik Mars yaşam alanı kıyaslaması" width="100%"></a><br><a href="https://x.com/anshuc/status/2123517628258058470"><b>Tek denemelik Mars yaşam alanı kıyaslaması</b></a><br><sub><a href="https://x.com/anshuc">@anshuc</a> · <a href="usecases/tr/astra-62-126.md">Örneği aç 126</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-62"></a><a href="usecases/tr/astra-62-062.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-62-0-card-1cffd59f6594a4e3e8.gif" alt="Tek HTML dosyasında Alp helikopter oyunu" width="100%"></a><br><a href="https://x.com/vib3coded/status/2123173597661233427"><b>Tek HTML dosyasında Alp helikopter oyunu</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/tr/astra-62-062.md">Örneği aç 62</a></sub></td>
+<td width="33%" valign="top"><a id="case-73"></a><a href="usecases/tr/astra-62-073.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-73-0-card-8e17efafe45aba9fe6.gif" alt="Astra ve Fable arasında tek satranç oyunu" width="100%"></a><br><a href="https://x.com/Leapofcode/status/2123078382628000098"><b>Astra ve Fable arasında tek satranç oyunu</b></a><br><sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · <a href="usecases/tr/astra-62-073.md">Örneği aç 73</a></sub></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="usecases/tr/astra-62-074.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-74-0-card-2372c75b975f1e1677.gif" alt="Gece-gündüz döngülü voksel kale oyunu" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2123058963197362606"><b>Gece-gündüz döngülü voksel kale oyunu</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/tr/astra-62-074.md">Örneği aç 74</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="usecases/tr/astra-62-039.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-39-0-card-8771b435f187fe1f9a.gif" alt="Bir ek istekle genişletilen Babylon.js zindanı" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2122846010367934819"><b>Bir ek istekle genişletilen Babylon.js zindanı</b></a><br><sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · <a href="usecases/tr/astra-62-039.md">Örneği aç 39</a></sub></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="usecases/tr/astra-62-044.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-44-0-card-43e93086b58ab80aea.gif" alt="Ortak istekten piksel tarzı uçuş oyunları" width="100%"></a><br><a href="https://x.com/Densitylucky/status/2122834417647513702"><b>Ortak istekten piksel tarzı uçuş oyunları</b></a><br><sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · <a href="usecases/tr/astra-62-044.md">Örneği aç 44</a></sub></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="usecases/tr/astra-62-050.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-50-0-card-27025ca98fd7811338.gif" alt="Denizaltı oyununda Atlantis’i keşfetmek" width="100%"></a><br><a href="https://github.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases/blob/d8ec7a764108948fbdeabb86238c7cc2e0ea3515/README.md#case-50"><b>Denizaltı oyununda Atlantis’i keşfetmek</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/tr/astra-62-050.md">Örneği aç 50</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-54"></a><a href="usecases/tr/astra-62-054.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png" alt="PacBench’te tek sayfalık Pac-Man yeniden yapımı" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50537602"><b>PacBench’te tek sayfalık Pac-Man yeniden yapımı</b></a><br><sub><a href="https://news.ycombinator.com/user?id=thefourthchime">@thefourthchime</a> · <a href="usecases/tr/astra-62-054.md">Örneği aç 54</a></sub></td>
+<td width="33%" valign="top"><a id="case-55"></a><a href="usecases/tr/astra-62-055.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png" alt="Bölüm düzenleyicili AX Ball oyunu" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50537589"><b>Bölüm düzenleyicili AX Ball oyunu</b></a><br><sub><a href="https://news.ycombinator.com/user?id=goyozi">@goyozi</a> · <a href="usecases/tr/astra-62-055.md">Örneği aç 55</a></sub></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="usecases/tr/astra-62-059.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png" alt="Tarayıcıda Meridian Sound Racing" width="100%"></a><br><a href="https://meridian-futuristic-race.openai.chatgpt.site/"><b>Tarayıcıda Meridian Sound Racing</b></a><br><sub><a href="https://openai.com/">@OpenAI</a> · <a href="usecases/tr/astra-62-059.md">Örneği aç 59</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-5"></a><a href="usecases/tr/astra-62-005.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-5-0-card-88e812e6e1d3188b2c.gif" alt="Yarı açık dünyalı bir 3B RPG" width="100%"></a><br><a href="https://x.com/FiniYang/status/2116886715596243396"><b>Yarı açık dünyalı bir 3B RPG</b></a><br><sub><a href="https://x.com/FiniYang">@FiniYang</a> · <a href="usecases/tr/astra-62-005.md">Örneği aç 5</a></sub></td>
+<td width="33%" valign="top"><a id="case-8"></a><a href="usecases/tr/astra-62-008.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-8-0-card-6f97f12812b4e72095.gif" alt="Piksel sanatıyla fantastik bir Japon şehri" width="100%"></a><br><a href="https://x.com/notjazii/status/2117323835364245744"><b>Piksel sanatıyla fantastik bir Japon şehri</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/tr/astra-62-008.md">Örneği aç 8</a></sub></td>
+<td width="33%" valign="top"><a id="case-10"></a><a href="usecases/tr/astra-62-010.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-10-0-card-9d72343dd045e31b77.gif" alt="Dört model açık dünya RPG’si oluşturuyor" width="100%"></a><br><a href="https://x.com/noclipepe/status/2117222592536789149"><b>Dört model açık dünya RPG’si oluşturuyor</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/tr/astra-62-010.md">Örneği aç 10</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-14"></a><a href="usecases/tr/astra-62-014.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-14-0-card-0998c5ca618ddec7a5.gif" alt="Bulutların üzerinde uçan bir yaratık" width="100%"></a><br><a href="https://x.com/AI_Screening/status/2117614469442588847"><b>Bulutların üzerinde uçan bir yaratık</b></a><br><sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <a href="usecases/tr/astra-62-014.md">Örneği aç 14</a></sub></td>
+<td width="33%" valign="top"><a id="case-19"></a><a href="usecases/tr/astra-62-019.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-19-0-card-7b11f30168f54aa1e1.gif" alt="Root oyun ortamı demosu" width="100%"></a><br><a href="https://x.com/mirochill/status/2117967584108708169"><b>Root oyun ortamı demosu</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/tr/astra-62-019.md">Örneği aç 19</a></sub></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="usecases/tr/astra-62-020.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-20-0-card-ccdead013fb5e9b250.gif" alt="Ruby Kart tarayıcı yarış oyunu" width="100%"></a><br><a href="https://x.com/N1n3VASthR33H/status/2117988488041890064"><b>Ruby Kart tarayıcı yarış oyunu</b></a><br><sub><a href="https://x.com/N1n3VASthR33H">@N1n3VASthR33H</a> · <a href="usecases/tr/astra-62-020.md">Örneği aç 20</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-23"></a><a href="usecases/tr/astra-62-023.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-23-0-card-d4e8e7af6a25e57c0b.gif" alt="Hatch Panic! hayatta kalma oyunu prototipi" width="100%"></a><br><a href="https://x.com/mirochill/status/2118069196449833414"><b>Hatch Panic! hayatta kalma oyunu prototipi</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/tr/astra-62-023.md">Örneği aç 23</a></sub></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="usecases/tr/astra-62-035.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-35-0-card-a2d11ae5199b31f961.gif" alt="Stellaris’ten esinlenen gezegen arayüzlerinin karşılaştırması" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2119666983272882237"><b>Stellaris’ten esinlenen gezegen arayüzlerinin karşılaştırması</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/tr/astra-62-035.md">Örneği aç 35</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-front-end-motion"></a>
+## 🎬 6.2 · Ön yüz ve hareket
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="usecases/tr/astra-62-134.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-134-0-card-7319be6d32af401426.gif" alt="Spotify temalı hareketli grafik demosu" width="100%"></a><br><a href="https://x.com/DesignSorceress/status/2124139597986677083"><b>Spotify temalı hareketli grafik demosu</b></a><br><sub><a href="https://x.com/DesignSorceress">@DesignSorceress</a> · <a href="usecases/tr/astra-62-134.md">Örneği aç 134</a></sub></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="usecases/tr/astra-62-079.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-79-0-card-77aa89110e4eee416a.gif" alt="Nerdearla konuşmasına animasyonlu giriş" width="100%"></a><br><a href="https://x.com/victornunez/status/2123851782249906511"><b>Nerdearla konuşmasına animasyonlu giriş</b></a><br><sub><a href="https://x.com/victornunez">@victornunez</a> · <a href="usecases/tr/astra-62-079.md">Örneği aç 79</a></sub></td>
+<td width="33%" valign="top"><a id="case-96"></a><a href="usecases/tr/astra-62-096.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-96-0-card-41dc9ba7819cf90095.gif" alt="Örümcek bakışı istenen açıyı kaçırıyor" width="100%"></a><br><a href="https://x.com/itssotsot/status/2123752414679334944"><b>Örümcek bakışı istenen açıyı kaçırıyor</b></a><br><sub><a href="https://x.com/itssotsot">@itssotsot</a> · <a href="usecases/tr/astra-62-096.md">Örneği aç 96</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-98"></a><a href="usecases/tr/astra-62-098.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-98-0-card-38b67ecd920448b069.gif" alt="Tek istekten iki kurt-leopar dönüşümü" width="100%"></a><br><a href="https://x.com/kinderlayer/status/2123742786096632076"><b>Tek istekten iki kurt-leopar dönüşümü</b></a><br><sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · <a href="usecases/tr/astra-62-098.md">Örneği aç 98</a></sub></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="usecases/tr/astra-62-106.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-106-0-card-6267ded29707cbe70d.gif" alt="Dada esinli animasyonlu kâğıt kolajı" width="100%"></a><br><a href="https://x.com/Leviwoyun/status/2123681305951187449"><b>Dada esinli animasyonlu kâğıt kolajı</b></a><br><sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · <a href="usecases/tr/astra-62-106.md">Örneği aç 106</a></sub></td>
+<td width="33%" valign="top"><a id="case-111"></a><a href="usecases/tr/astra-62-111.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-111-0-card-a2cabc4c312e4d0742.gif" alt="OpenMotion’da drone yarışı şablonunu yeniden kurmak" width="100%"></a><br><a href="https://x.com/Leviwoyun/status/2123622476160868724"><b>OpenMotion’da drone yarışı şablonunu yeniden kurmak</b></a><br><sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · <a href="usecases/tr/astra-62-111.md">Örneği aç 111</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="usecases/tr/astra-62-112.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-112-1-card-8a973f1061c63774b6.gif" alt="Astra ile planlanan erik çiçeği vinyeti" width="100%"></a><br><a href="https://x.com/superfang119/status/2123608080781099337"><b>Astra ile planlanan erik çiçeği vinyeti</b></a><br><sub><a href="https://x.com/superfang119">@superfang119</a> · <a href="usecases/tr/astra-62-112.md">Örneği aç 112</a></sub></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="usecases/tr/astra-62-115.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-115-0-card-6dfec68f9b17e68144.gif" alt="Gerçek çekime eklenen animasyonlu karakterler" width="100%"></a><br><a href="https://x.com/samyamiam/status/2123593275844293039"><b>Gerçek çekime eklenen animasyonlu karakterler</b></a><br><sub><a href="https://x.com/samyamiam">@samyamiam</a> · <a href="usecases/tr/astra-62-115.md">Örneği aç 115</a></sub></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="usecases/tr/astra-62-060.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png" alt="Frontier Observatory zaman çizelgesi paneli" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50553966"><b>Frontier Observatory zaman çizelgesi paneli</b></a><br><sub><a href="https://news.ycombinator.com/user?id=mnhcorp">@mnhcorp</a> · <a href="usecases/tr/astra-62-060.md">Örneği aç 60</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="usecases/tr/astra-62-061.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-61-0-card-73c372f37e71708fd9.gif" alt="Kiraz çiçeklerini yan yana çizmek" width="100%"></a><br><a href="https://x.com/nicochristie/status/2123185990923874325"><b>Kiraz çiçeklerini yan yana çizmek</b></a><br><sub><a href="https://x.com/nicochristie">@nicochristie</a> · <a href="usecases/tr/astra-62-061.md">Örneği aç 61</a></sub></td>
+<td width="33%" valign="top"><a id="case-64"></a><a href="usecases/tr/astra-62-064.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-64-0-card-c0ce7e599eaf78f4fb.gif" alt="New York pizzacısı için dört açılış sayfası" width="100%"></a><br><a href="https://x.com/eliadele/status/2123162596790718674"><b>New York pizzacısı için dört açılış sayfası</b></a><br><sub><a href="https://x.com/eliadele">@eliadele</a> · <a href="usecases/tr/astra-62-064.md">Örneği aç 64</a></sub></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="usecases/tr/astra-62-066.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-66-0-card-106172e8d8d2dfaa5f.gif" alt="Kodla işlenen Yosemite Firefall sahnesi" width="100%"></a><br><a href="https://x.com/LexnLin/status/2123156510339465525"><b>Kodla işlenen Yosemite Firefall sahnesi</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="usecases/tr/astra-62-066.md">Örneği aç 66</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="usecases/tr/astra-62-067.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-67-0-card-f5faebdc404352e6ff.gif" alt="Piyano rulosu editöründe sıralanmış bir şarkı" width="100%"></a><br><a href="https://x.com/aisearchio/status/2123150416448020698"><b>Piyano rulosu editöründe sıralanmış bir şarkı</b></a><br><sub><a href="https://x.com/aisearchio">@aisearchio</a> · <a href="usecases/tr/astra-62-067.md">Örneği aç 67</a></sub></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="usecases/tr/astra-62-068.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-68-0-card-a400243a7a696f3bbd.gif" alt="Akıllı ev panelinde bozulma dalgaları" width="100%"></a><br><a href="https://x.com/JamesC_Alpha/status/2123143524530913734"><b>Akıllı ev panelinde bozulma dalgaları</b></a><br><sub><a href="https://x.com/JamesC_Alpha">@JamesC_Alpha</a> · <a href="usecases/tr/astra-62-068.md">Örneği aç 68</a></sub></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="usecases/tr/astra-62-069.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-69-0-card-c8e97bc78d18f09040.gif" alt="Game Boy kasaba teması ve nota videosu" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2123140487368642799"><b>Game Boy kasaba teması ve nota videosu</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/tr/astra-62-069.md">Örneği aç 69</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-45"></a><a href="usecases/tr/astra-62-045.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-45-0-card-2a96b4e1d70112e880.gif" alt="Animasyonlu yüklemeli tarayıcı CD müzik kutusu" width="100%"></a><br><a href="https://x.com/ShadeLurk/status/2122831337321349384"><b>Animasyonlu yüklemeli tarayıcı CD müzik kutusu</b></a><br><sub><a href="https://x.com/ShadeLurk">@ShadeLurk</a> · <a href="usecases/tr/astra-62-045.md">Örneği aç 45</a></sub></td>
+<td width="33%" valign="top"><a id="case-46"></a><a href="usecases/tr/astra-62-046.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-46-0-card-36320f3777481be25b.gif" alt="Bir içerik videosundan üç ürün reklamı" width="100%"></a><br><a href="https://x.com/magnific/status/2122830927332258093"><b>Bir içerik videosundan üç ürün reklamı</b></a><br><sub><a href="https://x.com/magnific">@magnific</a> · <a href="usecases/tr/astra-62-046.md">Örneği aç 46</a></sub></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="usecases/tr/astra-62-048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-48-4-card-fcf69bc0406456110c.gif" alt="Fütüristik giysi tasarımları ve iki reklam yorumu" width="100%"></a><br><a href="https://x.com/Masimo_Blue/status/2122829067238178940"><b>Fütüristik giysi tasarımları ve iki reklam yorumu</b></a><br><sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · <a href="usecases/tr/astra-62-048.md">Örneği aç 48</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-51"></a><a href="usecases/tr/astra-62-051.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-51-0-card-8eaf5b3b1a8db7757a.gif" alt="Animasyonlu okyanus dalgalarında korsan gemisi" width="100%"></a><br><a href="https://x.com/Da7_Tech/status/2122826218764439645"><b>Animasyonlu okyanus dalgalarında korsan gemisi</b></a><br><sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · <a href="usecases/tr/astra-62-051.md">Örneği aç 51</a></sub></td>
+<td width="33%" valign="top"><a id="case-58"></a><a href="usecases/tr/astra-62-058.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png" alt="Beş efor ayarında etkileşimli ramen sahneleri" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50536390"><b>Beş efor ayarında etkileşimli ramen sahneleri</b></a><br><sub><a href="https://github.com/stbenjam">@stbenjam</a> · <a href="usecases/tr/astra-62-058.md">Örneği aç 58</a></sub></td>
+<td width="33%" valign="top"><a id="case-3"></a><a href="usecases/tr/astra-62-003.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-3-0-card-328a7589877ebaaf9d.gif" alt="Elle çizilmiş bir ormanda uyanan robot" width="100%"></a><br><a href="https://x.com/leo114119/status/2117209849842761983"><b>Elle çizilmiş bir ormanda uyanan robot</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-003.md">Örneği aç 3</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-9"></a><a href="usecases/tr/astra-62-009.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-9-0-card-f6c20bd85abb4df30d.gif" alt="Animasyonlu bir model tanıtımı" width="100%"></a><br><a href="https://x.com/GulaGala001/status/2116921245296132479"><b>Animasyonlu bir model tanıtımı</b></a><br><sub><a href="https://x.com/GulaGala001">@GulaGala001</a> · <a href="usecases/tr/astra-62-009.md">Örneği aç 9</a></sub></td>
+<td width="33%" valign="top"><a id="case-13"></a><a href="usecases/tr/astra-62-013.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png" alt="The Snow Post etkileşimli istasyonu" width="100%"></a><br><a href="https://linux.do/t/topic/3117060#post_10"><b>The Snow Post etkileşimli istasyonu</b></a><br><sub><a href="https://linux.do/t/topic/3117060">@nelia</a> · <a href="usecases/tr/astra-62-013.md">Örneği aç 13</a></sub></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="usecases/tr/astra-62-017.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-17-0-card-e105e226238070bc36.gif" alt="Çin manzaraları ve mimarisi animasyonu" width="100%"></a><br><a href="https://x.com/YFeng2022/status/2117924044439712156"><b>Çin manzaraları ve mimarisi animasyonu</b></a><br><sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · <a href="usecases/tr/astra-62-017.md">Örneği aç 17</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-18"></a><a href="usecases/tr/astra-62-018.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-18-0-card-759df437ddde670677.gif" alt="The Kite That Pulled the Sky web animasyonu" width="100%"></a><br><a href="https://x.com/pankajkumar_dev/status/2117948791496032542"><b>The Kite That Pulled the Sky web animasyonu</b></a><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <a href="usecases/tr/astra-62-018.md">Örneği aç 18</a></sub></td>
+<td width="33%" valign="top"><a id="case-22"></a><a href="usecases/tr/astra-62-022.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-22-0-card-e28370663e52f86385.gif" alt="Yosunlu ormandaki robot animasyonlarının karşılaştırması" width="100%"></a><br><a href="https://x.com/YouArtStudio/status/2118023643393343757"><b>Yosunlu ormandaki robot animasyonlarının karşılaştırması</b></a><br><sub><a href="https://x.com/YouArtStudio">@YouArtStudio</a> · <a href="usecases/tr/astra-62-022.md">Örneği aç 22</a></sub></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="usecases/tr/astra-62-027.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg" alt="Elektrikli scooter süren papağan" width="100%"></a><br><a href="https://x.com/leo114119/status/2118846415845904510"><b>Elektrikli scooter süren papağan</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-027.md">Örneği aç 27</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-31"></a><a href="usecases/tr/astra-62-031.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-31-0-card-5fe670241dea666bca.gif" alt="Maymun Kral’ın uçak animasyonlarının karşılaştırması" width="100%"></a><br><a href="https://x.com/leo114119/status/2119212146970267749"><b>Maymun Kral’ın uçak animasyonlarının karşılaştırması</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/tr/astra-62-031.md">Örneği aç 31</a></sub></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="usecases/tr/astra-62-032.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-32-0-card-c69ff56e7fe30ef120.gif" alt="Kısa bir uzay gerilimi" width="100%"></a><br><a href="https://x.com/ATFANSEN/status/2119323025229410673"><b>Kısa bir uzay gerilimi</b></a><br><sub><a href="https://x.com/ATFANSEN">@ATFANSEN</a> · <a href="usecases/tr/astra-62-032.md">Örneği aç 32</a></sub></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="usecases/tr/astra-62-034.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-34-0-card-f690ae904b0877df1a.gif" alt="Sakuragaoka istasyonunda ışık çalışması" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2119445997193773129"><b>Sakuragaoka istasyonunda ışık çalışması</b></a><br><sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · <a href="usecases/tr/astra-62-034.md">Örneği aç 34</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="usecases/tr/astra-62-036.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-36-0-card-ff6aed2d69bbe3d76e.gif" alt="Gün doğumunda sudan sıçrayan balina" width="100%"></a><br><a href="https://x.com/twno1indiaa3/status/2119697671007146271"><b>Gün doğumunda sudan sıçrayan balina</b></a><br><sub><a href="https://x.com/twno1indiaa3">@twno1indiaa3</a> · <a href="usecases/tr/astra-62-036.md">Örneği aç 36</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 <a id="related-repositories"></a>
-## Related Repositories
+## İlgili Depolar
 
 | Depo | Keşfedin |
 |---|---|
@@ -2183,6 +794,6 @@ Type: Demo | Date: 2026-11-09
 <a id="acknowledge"></a>
 ## 🙏 Teşekkür
 
-[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
+[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/t/topic/3117060), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [@dreamwieber](https://x.com/dreamwieber), [@ghosttyped](https://x.com/ghosttyped), [@dkundel](https://x.com/dkundel), [@skirano](https://x.com/skirano), [@andreysuperior](https://x.com/andreysuperior), [@pter](https://x.com/pter), [@Dimillian](https://x.com/Dimillian), [@shenfanlaogou](https://x.com/shenfanlaogou), [@0x00B1](https://x.com/0x00B1), [@mreflow](https://x.com/mreflow), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@ashebytes](https://x.com/ashebytes), [@mattshumer_](https://x.com/mattshumer_), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@JasonTurco](https://x.com/JasonTurco), [@0interestrates](https://x.com/0interestrates), [@_mnat_](https://x.com/_mnat_), [@Khazix0918](https://x.com/Khazix0918), [@gamemangaanime](https://x.com/gamemangaanime), [@kimmonismus](https://x.com/kimmonismus), [@gakonst](https://x.com/gakonst), [@ctgptlb](https://x.com/ctgptlb), [@op7418](https://x.com/op7418), [@_MaxBlade](https://x.com/_MaxBlade), [@studio_yebisu](https://x.com/studio_yebisu), [@adonis_singh](https://x.com/adonis_singh), [@nemumusitocha](https://x.com/nemumusitocha), [@SamGCoder](https://x.com/SamGCoder), [@sellandhold](https://x.com/sellandhold), [@turingou](https://x.com/turingou), [@TrungTPhan](https://x.com/TrungTPhan), [@seveibar](https://x.com/seveibar), [@aliceisplaying](https://x.com/aliceisplaying), [@notf](https://x.com/notf), [@airi_desigh7](https://x.com/airi_desigh7), [@TqMiracle18260](https://x.com/TqMiracle18260), [@akakuma0219](https://x.com/akakuma0219), [@axultan](https://x.com/axultan), [@UniverseIce](https://x.com/UniverseIce), [@aigeboku](https://x.com/aigeboku), [@maxxrubin_](https://x.com/maxxrubin_), [@studiomasakaki](https://x.com/studiomasakaki), [@nayuengin](https://x.com/nayuengin), [@manju_summoner](https://x.com/manju_summoner), [@bercankilic](https://x.com/bercankilic), [@LukeW](https://x.com/LukeW), [@de_nier_ai](https://x.com/de_nier_ai), [@petergostev](https://x.com/petergostev), [@jan_volad](https://x.com/jan_volad), [@leodev](https://x.com/leodev), [@Michaelskywal](https://x.com/Michaelskywal), [@RezAIT00](https://x.com/RezAIT00), [@CreatedByJannn](https://x.com/CreatedByJannn), [@hayashimon1](https://x.com/hayashimon1), [@MrTacticalX](https://x.com/MrTacticalX), [@ViktorKav](https://x.com/ViktorKav), [@Psythor](https://x.com/Psythor), [@orca_build](https://x.com/orca_build), [@MoralzzX](https://x.com/MoralzzX), [@hajimetwi3](https://x.com/hajimetwi3), [@dwhitedesign](https://x.com/dwhitedesign), [@miyayu_jp](https://x.com/miyayu_jp), [@fkadev](https://x.com/fkadev), [@Xiemaimai610](https://x.com/Xiemaimai610), [@jake11moran](https://x.com/jake11moran), [@blueemi99](https://x.com/blueemi99), [@alarcon7a](https://x.com/alarcon7a), [@pleometric](https://x.com/pleometric), [@atmoio](https://x.com/atmoio), [@nihilunbounded](https://x.com/nihilunbounded), [@Ya8328](https://x.com/Ya8328), [@banteg](https://x.com/banteg), [@quintanilha](https://x.com/quintanilha), [@clairevo](https://x.com/clairevo), [@craigsdennis](https://x.com/craigsdennis), [@jxnlco](https://x.com/jxnlco), [@0xCodder](https://x.com/0xCodder), [@TheDocNFL](https://x.com/TheDocNFL), [@gizakdag](https://x.com/gizakdag), [@HenryGBC](https://x.com/HenryGBC), [@ratwell](https://x.com/ratwell), [@ben_corde](https://x.com/ben_corde), [@GrulkeLamonte](https://x.com/GrulkeLamonte), [@flowersslop](https://x.com/flowersslop), [@mikepat711](https://x.com/mikepat711), [@hiyouwhatsapp](https://x.com/hiyouwhatsapp), [@cbot_build](https://x.com/cbot_build), [@alina_aalx](https://x.com/alina_aalx), [@samyok](https://x.com/samyok), [@lanshu](https://x.com/lanshu), [@ivanfioravanti](https://x.com/ivanfioravanti), [@toyotamasan](https://x.com/toyotamasan), [@YanqingCheng](https://x.com/YanqingCheng), [@BLCNYY](https://x.com/BLCNYY), [@MohammedAshraf](https://x.com/MohammedAshraf), [@janekm](https://x.com/janekm), [@argofowl](https://x.com/argofowl), [@nevmed](https://x.com/nevmed), [@HarshithLucky3](https://x.com/HarshithLucky3), [@arihantbansal](https://x.com/arihantbansal), [@PawelHuryn](https://x.com/PawelHuryn), [@FlorianGallwitz](https://x.com/FlorianGallwitz), [@VeniceAI](https://x.com/VeniceAI), [@rpnickson](https://x.com/rpnickson), [@AmirMushich](https://x.com/AmirMushich), [@Avenoxai](https://x.com/Avenoxai), [@maxifirtman](https://x.com/maxifirtman), [@johnfurr538500](https://x.com/johnfurr538500), [@0xRhinoX](https://x.com/0xRhinoX), [@scottstts](https://x.com/scottstts), [@vi4m](https://x.com/vi4m), [@kodavid](https://x.com/kodavid), [@alexgetmancom](https://x.com/alexgetmancom), [@victormustar](https://x.com/victormustar), [@romainhuet](https://x.com/romainhuet), [@keegabit](https://x.com/keegabit), [@AnikaCodes](https://x.com/AnikaCodes), [@rudrank](https://x.com/rudrank), [@zwb44](https://x.com/zwb44), [@TimJayas](https://x.com/TimJayas), [@UFO2002616](https://x.com/UFO2002616), [@PrtkYdv](https://x.com/PrtkYdv), [@DFintelligence](https://x.com/DFintelligence), [@PixelLabAI](https://x.com/PixelLabAI), [@AiBattle_](https://x.com/AiBattle_), [@DanielZambrini](https://x.com/DanielZambrini), [@imjustnewatai](https://x.com/imjustnewatai), [@jun1228909](https://x.com/jun1228909), [@fal](https://x.com/fal), [@gosrum](https://x.com/gosrum), [@minchoi](https://x.com/minchoi), [@0xfflock](https://x.com/0xfflock), [@camperaigg](https://x.com/camperaigg), [@p_rabtsevich](https://x.com/p_rabtsevich), [@farzyness](https://x.com/farzyness), [@0xJokker](https://x.com/0xJokker), [@adilinthewild](https://x.com/adilinthewild), [@VoidStateKate](https://x.com/VoidStateKate), [@edteamlat](https://x.com/edteamlat), [@timourxyz](https://x.com/timourxyz), [@alexfredo87](https://x.com/alexfredo87), [@developedbyed](https://x.com/developedbyed), [@gabrielchua](https://x.com/gabrielchua), [@deredleritt3r](https://x.com/deredleritt3r), [@gregisenberg](https://x.com/gregisenberg), [@PSDWizzard](https://x.com/PSDWizzard), [@AI_masaou](https://x.com/AI_masaou), [@ForwardEditor](https://x.com/ForwardEditor), [@dpkomiseri](https://x.com/dpkomiseri), [@BasedTorba](https://x.com/BasedTorba), [@GamefxAI](https://x.com/GamefxAI), [@gabrielbuzziv](https://x.com/gabrielbuzziv), [@itsobinnasworld](https://x.com/itsobinnasworld), [@Safinazelhadry](https://x.com/Safinazelhadry), [@SamuelAlbanie](https://x.com/SamuelAlbanie), [@0xDeniAi](https://x.com/0xDeniAi), [@midori_tatsuta](https://x.com/midori_tatsuta), [@rehan_shei](https://x.com/rehan_shei), [@julianallchin](https://x.com/julianallchin), [@dom_scholz](https://x.com/dom_scholz), [@rvm0n_](https://x.com/rvm0n_), [@julianwhatif](https://x.com/julianwhatif), [@yassineyousfi_](https://x.com/yassineyousfi_), [@henriqueim0veis](https://x.com/henriqueim0veis), [@devpedrolive](https://x.com/devpedrolive), [@jaimintf](https://x.com/jaimintf), [@TedSpare](https://x.com/TedSpare), [@omercoskun_tech](https://x.com/omercoskun_tech), [@kdnbmb](https://x.com/kdnbmb), [@martin_casado](https://x.com/martin_casado)
 
 Bu demoları hazırlayan ve paylaşan herkese teşekkürler. Üçüncü taraf medyası özgün haklarını korur. Atıf düzeltmesi veya kaldırma talebi için ilgili kaynak bağlantısını içeren bir issue açın.

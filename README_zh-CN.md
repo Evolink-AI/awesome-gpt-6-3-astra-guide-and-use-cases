@@ -1,11 +1,11 @@
 <div align="center">
 
-<h1>GPT-6.2 Astra · 演示与使用案例</h1>
+<h1>GPT-6.3 Astra · 演示与使用案例</h1>
 
-<a href="https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=banner&utm_campaign=gpt-6-2-astra-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/banner-d7e110b5529b.png" alt="GPT-6.2 Astra — 演示与使用案例" width="760"></a>
+<a href="https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=banner&utm_campaign=gpt-6-3-astra-usecases&utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/banner-245003fb5448945961.png" alt="GPT-6.3 Astra — 演示与使用案例" width="760"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
-[![探索 EvoLink](https://img.shields.io/badge/Explore-EvoLink-111111)](https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=badge&utm_campaign=gpt-6-2-astra-usecases&utm_content=model_try)
+[![探索 EvoLink](https://img.shields.io/badge/Explore-EvoLink-111111)](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=landing_overview)
 
 [![English](https://img.shields.io/badge/English-2563eb)](README.md)
 [![Español](https://img.shields.io/badge/Espa%C3%B1ol-2563eb)](README_es.md)
@@ -23,14 +23,12 @@
 
 ## 🍌 简介
 
-来自创作者社区的 GPT-6.2 Astra 演示与使用案例集。
-
-**探索 3D 场景、动画、视觉设计和游戏中的真实输出。** 每个案例都链接到原始创作者，并将实用要点与已公开的演示配对呈现。
+从可玩世界、短片和工程测试了解 GPT-6.3 Astra。下方保留 GPT-6.2 Astra 案例。
 
 <a id="overview"></a>
 ## 📊 概览
 
-141 个案例 · 214 项演示视觉素材 · 4 类任务。已审阅资料中所有符合条件的演示均已收录；同一作品的转发归为一组。完整提示词并非收录的必要条件。
+- **379 个案例 · 497 项演示视觉素材 · 11 类任务**
 
 > [!NOTE]
 > 模型标签、耗时和对比观察均沿用所链接创作者的说法。
@@ -38,2142 +36,755 @@
 <a id="quick-start"></a>
 ## ⚡ 快速开始
 
-1. 从目录中选择一项任务。
-2. 点击预览观看演示，再打开案例标题查看原始背景。
-3. 有公开任务说明时可据此尝试，也可以将创意改编为自己的任务。
-
-[探索 EvoLink](https://evolink.ai/gpt-6-2-astra?utm_source=github&utm_medium=quickstart&utm_campaign=gpt-6-2-astra-usecases&utm_content=browser_try)
+1. 从[目录](#menu)选择分类。
+2. 点击预览查看案例说明和完整素材，点击标题打开原帖。
 
 <a id="menu"></a>
 ## 📑 目录
 
-| 案例 | 类别 | 展示内容 | 类型 |
-|---|---|---|---|
-| [136. 运行费用不同的两种锦鲤池动画](#case-136) | 3D 与动画 | 两座带标签、鱼和流动水面的池塘 | 评测 |
-| [137. 三个模型制作 Space Train 动画](#case-137) | 3D 与动画 | 三种带标签的未来列车 | 评测 |
-| [138. 带纹样的鱼群绘画](#case-138) | 插画 | 鱼群重叠、流水环绕的静态插画 | 演示 |
-| [139. Extra High Effort 下的两种埃菲尔铁塔飞越](#case-139) | 3D 与动画 | 同一地标的两种带标签航拍视角 | 评测 |
-| [140. 浮岛上的两种像素风板式网球场](#case-140) | 3D 与动画 | 两种带标签的浮岛板式网球场呈现 | 评测 |
-| [141. High 强度国际象棋对局由 Neon 获胜](#case-141) | 游戏与场景 | Astra 执白的对局录像 | 评测 |
-| [127. 四个模型制作 Alpine Gold 飞行动画](#case-127) | 3D 与动画 | 四段带标签的山间湖泊飞行 | 评测 |
-| [128. Three.js 制作的四种埃菲尔铁塔场景](#case-128) | 3D 与动画 | 同一地标的四种带标签渲染 | 评测 |
-| [129. 精修 Blender 村庄素材并制作动画](#case-129) | 3D 与动画 | Blender 素材图与村庄动画场景 | 演示 |
-| [130. 相同要求下的两种火山海岸](#case-130) | 3D 与动画 | 两种带标签且有熔岩流动的火山地景 | 评测 |
-| [131. 可视化制动时的罐车液体晃动](#case-131) | 3D 与动画 | 带加速度读数的液体罐车仿真 | 演示 |
-| [132. Python 驱动 Blender 短片中的小探险家](#case-132) | 3D 与动画 | 森林中的一组风格化角色 | 演示 |
-| [133. 在海洋风暴中探索货船](#case-133) | 游戏与场景 | 可调整海浪与灯光的第三人称船舶游戏 | 演示 |
-| [134. Spotify 主题动态图形演示](#case-134) | 前端与动态设计 | 动态专辑卡片与音乐发现结尾画面 | 演示 |
-| [135. 代码渲染的山脊野火](#case-135) | 3D 与动画 | 带烟雾与受光地形的夜景 | 演示 |
-| [75. 月光下倒映于静水中的村庄](#case-75) | 3D 与动画 | 大月亮下、水面上方的村庄 | 演示 |
-| [76. 波拉波拉岛上空的四种水上飞机降落](#case-76) | 3D 与动画 | 同一水上飞机要求下的四种输出 | 评测 |
-| [77. 双机械臂清理箱中物品](#case-77) | 3D 与动画 | 两段带模型标签的实体机器人执行过程 | 评测 |
-| [78. 横跨多个电影场景的游戏](#case-78) | 游戏与场景 | 包含多个电影主题环境的角色游戏 | 演示 |
-| [79. Nerdearla 演讲的动画开场](#case-79) | 前端与动态设计 | 以 Codexmaxxing 为标题的会议开场 | 演示 |
-| [80. 逐层构建的纽约悬浮微缩景观](#case-80) | 3D 与动画 | 精灵堆叠的街道与地下剖面 | 演示 |
-| [81. 阿拉斯加群山中的可驾驶水上飞机](#case-81) | 游戏与场景 | 山间湖泊场景中的水上飞机模拟器 | 演示 |
-| [82. 相同提示词下的两座冬日城堡](#case-82) | 3D 与动画 | 两座带标签、可见塔楼与内部的城堡 | 评测 |
-| [83. 在 MuJoCo 中校准叠叠乐倒塌](#case-83) | 3D 与动画 | 实拍视频与两座仿真积木塔并列 | 评测 |
-| [84. 富士山及另外四幅代码山景](#case-84) | 插画 | 五种山景构图与灯光处理 | 演示 |
-| [85. 将海洋参考图变成 Three.js 场景](#case-85) | 3D 与动画 | 动态海洋与配套参考图 | 演示 |
-| [86. 用 Pocket City 探索手绘街角](#case-86) | 游戏与场景 | 可旋转的微缩城市与地点细节 | 演示 |
-| [87. 三个模型构建拉力驾驶场景](#case-87) | 游戏与场景 | 三种带标签的驾驶场景与道路环境 | 评测 |
-| [88. 在 Chrome 中使用 WebGPU 运行 Tachyon Sprint](#case-88) | 游戏与场景 | WebGPU 赛车与公开构建版本 | 演示 |
-| [89. 从机库出发的太空战斗游戏](#case-89) | 游戏与场景 | 飞船、机库与战斗界面 | 演示 |
-| [90. 将绘画场景变成可玩的 Godot 关卡](#case-90) | 游戏与场景 | 包含提示词的 2.5D 环境教程 | 教程 |
-| [91. 最高推理强度下的两款方块建造游戏](#case-91) | 游戏与场景 | 相同提示词下的两款带标签方块世界 | 评测 |
-| [92. 用 Blender 和 Three.js 构建雪山天文台](#case-92) | 3D 与动画 | 俯视的天文台与山间道路 | 演示 |
-| [93. Astra 与 Gemini Neon 的国际象棋对局](#case-93) | 游戏与场景 | Astra 对 Neon 的对局录屏 | 评测 |
-| [94. Blender 渲染的三条雨夜京都小巷](#case-94) | 3D 与动画 | 三种带标签的夜间小巷渲染 | 评测 |
-| [95. 同一地球轨道中的四艘飞船](#case-95) | 3D 与动画 | 四种带标签的驾驶舱与轨道场景 | 评测 |
-| [96. 未符合所要求视点的蜘蛛视角](#case-96) | 前端与动态设计 | 地面高度的蜘蛛场景与视点偏差 | 局限 |
-| [97. Sonic Unleashed 中的自定义关卡](#case-97) | 游戏与场景 | 自定义关卡与作者试玩 | 评测 |
-| [98. 同一要求下的两种狼变雪豹动画](#case-98) | 前端与动态设计 | 两段带模型标签的动物变身视频 | 评测 |
-| [99. 相同参考下的两个角色模型](#case-99) | 3D 与动画 | 两个全身角色模型结果 | 评测 |
-| [100. 将机器人参考图变成浏览器三维模型](#case-100) | 3D 与动画 | 带纹理机器人与视觉设计图 | 演示 |
-| [101. Astra 为游戏动画提供建议](#case-101) | 游戏与场景 | 游戏项目中的第一人称动画测试 | 演示 |
-| [102. 三幅火车车厢插画](#case-102) | 插画 | 同一阳光车厢内部的三种呈现 | 评测 |
-| [103. 同一飞机任务的两种单次呈现](#case-103) | 游戏与场景 | 两种带标签的飞机任务场景 | 评测 |
-| [104. 使用相同 Meshy 素材的两款街头赛车](#case-104) | 游戏与场景 | 用相同 19 项素材制作的两款 Three.js 赛车 | 评测 |
-| [105. Blender 渲染的电脑爆炸装配动画](#case-105) | 3D 与动画 | 电脑与芯片拆解后重新组装 | 演示 |
-| [106. 达达主义风格的动态纸艺拼贴](#case-106) | 前端与动态设计 | 剪贴风格图形与动态音乐元素 | 演示 |
-| [107. 将瀑布照片变为 Vision Pro 场景](#case-107) | 3D 与动画 | 通向瀑布图像的混合现实门 | 演示 |
-| [108. 将睡莲照片改为莫奈风格系列](#case-108) | 插画 | 同一睡莲主题的十二幅绘画变体 | 演示 |
-| [109. 透过同一拱门的七幅代码插画](#case-109) | 插画 | 拱门框景中的七种色板与场景 | 演示 |
-| [110. Three.js 中两次京都黎明漫步](#case-110) | 3D 与动画 | 雨后京都的两条渲染路径 | 评测 |
-| [111. 在 OpenMotion 中复刻无人机竞速模板](#case-111) | 前端与动态设计 | 原模板与复刻的动态片段 | 演示 |
-| [112. Astra 构思的梅花人物短景](#case-112) | 前端与动态设计 | 静态图与十五秒人物短片 | 演示 |
-| [113. 小猫探索代码渲染的房间](#case-113) | 3D 与动画 | 渲染房间与小猫的短途冒险 | 演示 |
-| [114. 跨模型改进的开放世界驾驶原型](#case-114) | 游戏与场景 | 经第二个模型优化画面的驾驶原型 | 演示 |
-| [115. 在实拍视频中加入动画角色](#case-115) | 前端与动态设计 | 桌面视频中的动画微型角色 | 演示 |
-| [116. Three.js 场景与 Seedance 视频对比](#case-116) | 3D 与动画 | 代码控制的 Three.js 运镜与生成视频 | 评测 |
-| [117. Astra 在租用 GPU 上渲染 Blender 巨龙](#case-117) | 3D 与动画 | 巨龙短片与 GPU 渲染流程 | 演示 |
-| [118. 大型飞蛾的特写动画](#case-118) | 3D 与动画 | 飞蛾动作特写研究 | 演示 |
-| [119. Three.js 制作的虚构发射动画](#case-119) | 3D 与动画 | 微缩基地与发射动画 | 演示 |
-| [120. 角色用目光追随猫咪](#case-120) | 3D 与动画 | 角色场景中的视线与头部动作 | 演示 |
-| [121. 森林上空的飞机灭火游戏](#case-121) | 游戏与场景 | 水库附近的飞机与火线 | 演示 |
-| [122. 两个模型制作系列风景动画](#case-122) | 3D 与动画 | 两个模型的带标签风景片段 | 评测 |
-| [123. 四个模型制作旷野马匹动画](#case-123) | 3D 与动画 | 四种带模型标签的马匹动画 | 评测 |
-| [124. 三维角色的头发物理效果](#case-124) | 3D 与动画 | 头发控制与行走、战斗待机预览 | 演示 |
-| [125. 三种单次生成的浮岛场景](#case-125) | 3D 与动画 | 三个浮岛场景的日景与夜景 | 评测 |
-| [126. 单次生成的火星居住舱基准示例](#case-126) | 游戏与场景 | 相同要求对比中的火星居住舱场景 | 评测 |
-| [60. Frontier Observatory 时间线看板](#case-60) | 前端与动态设计 | 实验室产出图、筛选与归档导航 | 演示 |
-| [61. 并排绘制樱花场景](#case-61) | 前端与动态设计 | 协作式 JavaScript 绘画对比 | 评测 |
-| [62. 单个 HTML 文件中的阿尔卑斯直升机游戏](#case-62) | 游戏与场景 | 具有三种视角的阿尔卑斯飞行 | 演示 |
-| [63. 四个模型制作啮合齿轮动画](#case-63) | 3D 与动画 | 四组带标签的齿轮机构 | 评测 |
-| [64. 纽约披萨店的四种落地页](#case-64) | 前端与动态设计 | 同一虚构披萨店的四种页面呈现 | 评测 |
-| [65. 两种建筑框架设计](#case-65) | 3D 与动画 | Astra 与 Fable 的建筑框架渲染 | 评测 |
-| [66. 用代码呈现优胜美地火瀑布](#case-66) | 前端与动态设计 | 岩壁前颜色变化的瀑布 | 演示 |
-| [67. 钢琴卷帘编辑器中的编曲歌曲](#case-67) | 前端与动态设计 | 模型创作的歌曲及其编排 | 演示 |
-| [68. 智能家居面板中的扭曲波纹](#case-68) | 前端与动态设计 | 带参考驱动效果的控制面板 | 演示 |
-| [69. Game Boy 小镇主题曲与乐谱视频](#case-69) | 前端与动态设计 | 像素风画面与乐谱并列 | 演示 |
-| [70. macOS 分子构象查看器](#case-70) | 3D 与动画 | 交互式分子构象及应用控件 | 演示 |
-| [71. Godot 中会眨眼的待机动画](#case-71) | 3D 与动画 | 引擎场景中待机和眨眼的角色 | 演示 |
-| [72. Three.js 交互帆船](#case-72) | 3D 与动画 | 两艘带标签的 Three.js 帆船 | 评测 |
-| [73. Astra 与 Fable 的一局国际象棋](#case-73) | 游戏与场景 | 带两个模型标签的国际象棋对局录像 | 评测 |
-| [74. 具有昼夜循环的体素城堡游戏](#case-74) | 游戏与场景 | 具有城堡与飞行模式的体素世界 | 演示 |
-| [37. 下载现成素材得到的霸王龙结果](#case-37) | 3D 与动画 | 霸王龙成品及素材来源说明 | 局限 |
-| [38. 单次模型调用得到的篮球运动员姿态](#case-38) | 3D 与动画 | 叠加运动员骨架的篮球视频 | 演示 |
-| [39. 通过追问扩展的 Babylon.js 地牢](#case-39) | 游戏与场景 | 地牢、锻造区和魔像战斗 | 演示 |
-| [40. LIBERO 试验中的机器人操控代码](#case-40) | 3D 与动画 | 带标签的机器人操控仿真轨迹 | 评测 |
-| [41. 迭代预算不同的汽车模型](#case-41) | 3D 与动画 | 两辆带模型标签的白色跑车 | 评测 |
-| [42. 不同模型世代用 TikZ 绘制独角兽](#case-42) | 插画 | 同一 TikZ 要求下的两幅独角兽插画 | 评测 |
-| [43. 用 Blender 制作的牛仔玩具短片](#case-43) | 3D 与动画 | 两种带标签的牛仔玩具短片呈现 | 评测 |
-| [44. 相同要求下的像素风飞行游戏](#case-44) | 游戏与场景 | 带标签的飞行游戏视频及报告费用 | 评测 |
-| [45. 带装盘动画的浏览器 CD 点唱机](#case-45) | 前端与动态设计 | CD 机械臂、双播放台与选曲界面 | 演示 |
-| [46. 将一段创作者视频改为三种产品广告](#case-46) | 前端与动态设计 | 由多种工具协作完成的产品广告流程 | 教程 |
-| [47. 分离两个互相扣住的爪形部件](#case-47) | 3D 与动画 | 两段带标签的爪形部件操控过程 | 评测 |
-| [48. 未来感服装概念与两种广告呈现](#case-48) | 前端与动态设计 | 四张概念及上下文图与两段宣传视频 | 演示 |
-| [49. 模型标签混合的二十个体素场景](#case-49) | 3D 与动画 | 十七张标为 Astra、两张标为 Sol 和一张未标模型的场景 | 演示 |
-| [50. 在潜艇游戏中探索亚特兰蒂斯](#case-50) | 游戏与场景 | 两种带标签的水下探索游戏场景 | 评测 |
-| [51. 海浪中航行的海盗船动画](#case-51) | 前端与动态设计 | 帆船、夕阳与流动海面 | 演示 |
-| [52. 基准榜单旁的 Wojak 三维输出](#case-52) | 插画 | 排行榜及角色输出示例 | 评测 |
-| [53. 在纽约上方化为机甲的 Yonkers](#case-53) | 3D 与动画 | 两种带标签的机甲与地图动画 | 评测 |
-| [54. PacBench 的单页吃豆人复刻](#case-54) | 游戏与场景 | 吃豆人迷宫、操作方式与公开运行记录 | 评测 |
-| [55. 带关卡编辑器的 AX Ball 打砖块游戏](#case-55) | 游戏与场景 | 打砖块游戏、关卡编辑器及界面 | 演示 |
-| [56. 五档推理强度下的鹈鹕 SVG](#case-56) | 插画 | 从 low 到 max 的五幅鹈鹕 SVG 输出 | 评测 |
-| [57. 仓鼠打乒乓球的 SVG 对比](#case-57) | 插画 | 两幅带标签的仓鼠乒乓球 SVG | 评测 |
-| [58. 五档推理设置下的交互拉面场景](#case-58) | 前端与动态设计 | 五种交互拉面场景实现 | 评测 |
-| [59. Meridian Sound Racing 浏览器赛车](#case-59) | 游戏与场景 | 官方未来风赛车与选车界面 | 演示 |
-| [1. 3D 直升机场景](#case-1) | 3D 与动画 | 两个 Three.js 直升机场景 | 评测 |
-| [2. 写实 PS5 手柄 SVG](#case-2) | 插画 | 带明暗层次的手柄插画 | 演示 |
-| [3. 机器人在手绘森林中苏醒](#case-3) | 前端与动态设计 | 森林机器人场景与起飞动画 | 评测 |
-| [4. 鹈鹕骑车穿越垂直环道](#case-4) | 3D 与动画 | 垂直环形轨道上的自行车运动 | 演示 |
-| [5. 半开放世界 3D RPG](#case-5) | 游戏与场景 | 第三人称世界与游戏界面 | 演示 |
-| [6. Coastal Cruise：3D 鹈鹕骑行者](#case-6) | 3D 与动画 | 配有播放控件的 3D 场景 | 演示 |
-| [7. The Pelican Cyclist：插画风海滨骑行](#case-7) | 3D 与动画 | 手绘海滨动态习作 | 演示 |
-| [8. 像素艺术中的日式幻想城市](#case-8) | 游戏与场景 | 两座像素风滨水城市 | 评测 |
-| [9. 模型介绍动画](#case-9) | 前端与动态设计 | 抽象图形与字体动态设计 | 演示 |
-| [10. 四个模型构建开放世界 RPG](#case-10) | 游戏与场景 | 四个带模型标签的 RPG 场景方案 | 评测 |
-| [11. PS5 手柄四方对比](#case-11) | 插画 | 同一任务的四张带模型标签的手柄图 | 评测 |
-| [12. 后藤一里与吉他 SVG 对比](#case-12) | 插画 | 含有参考和无参考条件下的五个渲染结果 | 评测 |
-| [13. The Snow Post 互动车站](#case-13) | 前端与动态设计 | 可打开信件和切换镜头的雪夜车站 | 演示 |
-| [14. 云层上方飞行的生物](#case-14) | 游戏与场景 | 两段标注模型的 Arena 飞行场景 | 评测 |
-| [15. 海滨鹈鹕动画与静态图](#case-15) | 3D 与动画 | 一段海滨动画和一张静态图 | 评测 |
-| [16. Minecraft 风景 SVG](#case-16) | 插画 | 像素风景与物品栏 | 演示 |
-| [17. 中国山水与建筑动画](#case-17) | 前端与动态设计 | 水墨山水、园林亭台与建筑内景 | 演示 |
-| [18. 拉开天空的风筝](#case-18) | 前端与动态设计 | 红风筝拉开乌云，露出日出 | 演示 |
-| [19. Root 游戏场景演示](#case-19) | 游戏与场景 | 游戏场景与界面录像 | 演示 |
-| [20. Ruby Kart 浏览器赛车游戏](#case-20) | 游戏与场景 | 有赛道与菜单的 HTML 卡丁车游戏 | 演示 |
-| [21. 宝可梦战斗场景 SVG](#case-21) | 插画 | 三只生物组成的戏剧性战斗构图 | 演示 |
-| [22. 苔藓森林里的机器人动画对比](#case-22) | 前端与动态设计 | 新森林机器人片段与复用的对照片段 | 评测 |
-| [23. Hatch Panic 生存游戏原型](#case-23) | 游戏与场景 | 生存游戏菜单与游玩片段 | 演示 |
-| [24. 海滨鹈鹕 SVG 对比](#case-24) | 3D 与动画 | 同一任务下的鹈鹕布局与自行车造型 | 评测 |
-| [25. 玻璃质感机械孔雀对比](#case-25) | 插画 | 两种玻璃质感的孔雀展示 | 评测 |
-| [26. 云层之上的龙城](#case-26) | 插画 | 两组云端建筑与龙的场景 | 评测 |
-| [27. 鹦鹉骑电动滑板车](#case-27) | 前端与动态设计 | 网页中的海滨插画 | 演示 |
-| [28. 手表机芯爆炸图对比](#case-28) | 插画 | 两张分解展示手表零件的示意图 | 评测 |
-| [29. 十二生肖插画网格](#case-29) | 插画 | 十二种生肖动物的两种排列 | 评测 |
-| [30. 蝴蝶标本展示对比](#case-30) | 插画 | 两组装框的蝴蝶标本网格 | 评测 |
-| [31. 孙悟空驾驶飞机动画对比](#case-31) | 前端与动态设计 | 红色飞机与驾驶者的两种表现 | 评测 |
-| [32. 太空惊悚短片](#case-32) | 前端与动态设计 | 风格化驾驶舱与太空惊悚画面 | 演示 |
-| [33. 两张写实鹈鹕骑行插画](#case-33) | 插画 | 同一任务下未标注模型的鹈鹕图 | 评测 |
-| [34. 樱丘车站光照习作](#case-34) | 前端与动态设计 | 同一车站场景的多种光照方案 | 演示 |
-| [35. Stellaris 风格行星界面对比](#case-35) | 游戏与场景 | 两段带行星环的行星界面录像 | 评测 |
-| [36. 日出时鲸鱼跃出海面](#case-36) | 前端与动态设计 | 从小船过渡到鲸鱼跃水的竖屏动画 | 演示 |
-
-[概览](#overview) · [快速开始](#quick-start) · [相关仓库](#related-repositories) · [致谢](#acknowledge)
-
-## 🎬 社区演示
-
-<a id="case-136"></a>
-### 案例 136: [运行费用不同的两种锦鲤池动画](https://x.com/vib3coded/status/2124612292490752267) (作者 [@vib3coded](https://x.com/vib3coded))
-
-**比较两个场景如何用水面纹理、植物和鱼的运动，让小池塘显得鲜活。**
-
-创作者比较 ChatGPT-6.2 Astra 和 Claude Fable 5.2。帖子报告 Astra 耗时 28 分钟、费用 $8.71，Fable 为 16 分钟、$12.44。
-
-[![运行费用不同的两种锦鲤池动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-poster-15373fbc4243.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124612048092864513-e2a396f1cd1f.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-137"></a>
-### 案例 137: [三个模型制作 Space Train 动画](https://x.com/EnvolDev/status/2124600807123288538) (作者 [@EnvolDev](https://x.com/EnvolDev))
-
-**比较相同要求的三次运行中的列车设计、周围景观和镜头运动。**
-
-创作者称对 GPT-6.2 Astra、Fable 5.2 和 Opus 5.5 使用相同 Space Train 提示词。报告的运行时间与费用依次为 37m 19s 和 $6.74、1h 50m 58s 和 $72.12、1h 52m 56s 和 $23.46。
-
-[![三个模型制作 Space Train 动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-poster-8c34e61385c9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124592311917228032-2513333f389a.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-138"></a>
-### 案例 138: [带纹样的鱼群绘画](https://x.com/DeryaTR_/status/2124573385485152312) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
-
-**观察重复形态与色彩变化如何为鱼群营造动感。**
-
-创作者发布了一幅完成的插画，将其署名为“6.2 Astra Image 2.6”，但没有说明各自的制作职责。
-
-[![带纹样的鱼群绘画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg)
-
-Type: Demo | Date: 2026-11-22
-
----
-
-<a id="case-139"></a>
-### 案例 139: [Extra High Effort 下的两种埃菲尔铁塔飞越](https://x.com/EnvolDev/status/2124540409242071503) (作者 [@EnvolDev](https://x.com/EnvolDev))
-
-**比较各次飞越如何兼顾铁塔结构细节与周围城市。**
-
-创作者以 Extra High Effort 设置，让 GPT-6.2 Astra 和 Fable 5.2 使用相同埃菲尔铁塔提示词。报告的运行费用与时间为：Astra $7.73、38m 59s；Fable $59.97、1h 25m 43s。
-
-[![Extra High Effort 下的两种埃菲尔铁塔飞越](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-poster-0f5ba8179812.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124398105651208192-fbf9b6cf8ee9.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-140"></a>
-### 案例 140: [浮岛上的两种像素风板式网球场](https://x.com/vib3coded/status/2124529713125187838) (作者 [@vib3coded](https://x.com/vib3coded))
-
-**比较两个小型浮岛场景的色板与布局。**
-
-创作者比较 Claude Sonnet 5.5 和 GPT-6.2 Astra。来源报告 Sonnet 耗时 27 分钟、费用 $17.34，Astra 为 56 分钟、$14.68。
-
-[![浮岛上的两种像素风板式网球场](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-poster-b828361165ef.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124529630321246208-f3d6ad1d026f.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-141"></a>
-### 案例 141: [High 强度国际象棋对局由 Neon 获胜](https://x.com/kamkmgamer/status/2124507083165073805) (作者 [@kamkmgamer](https://x.com/kamkmgamer))
-
-**回看棋盘记录，检查影响这场比赛结果的走法。**
-
-录像将 GPT-6.2 Astra 标为白方，Gemini 4 Neon 标为黑方，两者均采用 High 推理强度。创作者报告本局由 Neon 获胜。
-
-[![High 强度国际象棋对局由 Neon 获胜](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-poster-d68988a67a00.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124506472759402496-31a255573965.mp4)
-
-Type: Evaluation | Date: 2026-11-22
-
----
-
-<a id="case-127"></a>
-### 案例 127: [四个模型制作 Alpine Gold 飞行动画](https://x.com/EnvolDev/status/2124238419140444661) (作者 [@EnvolDev](https://x.com/EnvolDev))
-
-**比较相同 Alpine Gold 要求在四次运行中如何体现为水面、地形与镜头运动。**
-
-创作者以相同要求，将 GPT-6.2 Astra 和 Fable 5.2 与 Gemini 4 Neon、Argon 4 比较。Astra 和 Fable 的运行结果也曾出现在作者此前的对比中。报告的时间与费用分别属于这些运行。
-
-[创作者此前的 Alpine Gold 对比](https://x.com/EnvolDev/status/2122803967272866254).
-
-[![四个模型制作 Alpine Gold 飞行动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-poster-7b7e9c3c0400.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124039369946460160-c98130ae5151.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-128"></a>
-### 案例 128: [Three.js 制作的四种埃菲尔铁塔场景](https://x.com/Bhavani_00007/status/2124203254011854973) (作者 [@Bhavani_00007](https://x.com/Bhavani_00007))
-
-**比较四种 Three.js 呈现中的铁塔轮廓、桁架与周边环境。**
-
-创作者要求 Gemini 4 Neon、GPT-6.2 Astra、GPT-6.2 Sol 和 Opus 5.5 用 Three.js 制作埃菲尔铁塔。一段视频将结果集中展示。
-
-[![Three.js 制作的四种埃菲尔铁塔场景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-poster-8c3d0b97c961.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124203061245792256-ee11cc01b612.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-129"></a>
-### 案例 129: [精修 Blender 村庄素材并制作动画](https://x.com/TokenGremlin/status/2124186601118990667) (作者 [@TokenGremlin](https://x.com/TokenGremlin))
-
-**结合素材图和动态视频，观察从建模到精修与动画的交接。**
-
-创作者称 GPT-6.2 Sol 在 Ultra 模式下用 Blender 建模，GPT-6.2 Astra 则精修细节并负责动画。流程使用 SVG & 3D Design 插件、视觉参考及多轮反馈。
-
-[SVG & 3D Design 插件](https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1).
-
-<table><thead><tr><th>村庄动画场景</th><th>Blender 素材图</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-7487fe42afa1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184319916744704-poster-79bed0296846.jpg" alt="村庄动画场景" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124184391035371521-f6756b33ffda.jpg" alt="Blender 素材图" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-130"></a>
-### 案例 130: [相同要求下的两种火山海岸](https://x.com/EnvolDev/status/2124178021154431319) (作者 [@EnvolDev](https://x.com/EnvolDev))
-
-**依据同一海岸要求，比较两次运行对熔岩运动、地形与光线的处理。**
-
-帖子展示 GPT-6.2 Astra 与 Fable 5.2 对同一 Black Coast Burns 提示词的输出。创作者报告此次比较中 Astra 耗时 43m 54s、费用 $10.19，Fable 为 2h 42m 27s、$41.11。
-
-[![相同要求下的两种火山海岸](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-poster-ddeb65d9c07a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124033107666034688-313a31b0e561.mp4)
-
-Type: Evaluation | Date: 2026-11-21
-
----
-
-<a id="case-131"></a>
-### 案例 131: [可视化制动时的罐车液体晃动](https://x.com/TokenGremlin/status/2124171631320875451) (作者 [@TokenGremlin](https://x.com/TokenGremlin))
-
-**切换液体，比较模拟罐车转弯和制动时的波浪变化。**
-
-创作者使用 Ultra 模式的 GPT-6.2 Astra，配合参考、Blender、Three.js 和 HTML。演示展示水、油和甘油的不同阻尼及加速度读数。作者报告离线 HTML 文件为 1.39 MB，并在集成 Intel UHD 显卡上运行。
-
-<table><thead><tr><th>罐车液体晃动仿真</th><th>配套罐车图片</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-b78b7ec6e596.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171547266912256-poster-3c7a43ed6234.jpg" alt="罐车液体晃动仿真" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124171626715488256-dcf6b7cca6d0.jpg" alt="配套罐车图片" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-132"></a>
-### 案例 132: [Python 驱动 Blender 短片中的小探险家](https://x.com/dingchilling/status/2124166516476461488) (作者 [@dingchilling](https://x.com/dingchilling))
-
-**观察同一森林场景如何调度多个动画角色。**
-
-创作者介绍了 T3 Code 中由 Python 驱动的 Blender 流程，将 Neon 列为协调者，并列出 Claude Opus 5.5 Medium 和 GPT-6.2 Astra Medium。帖子将它们介绍为同一短片的参与者。
-
-[![Python 驱动 Blender 短片中的小探险家](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-poster-1b6a17ed62f9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124163115042619392-e3201c1daeaf.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-133"></a>
-### 案例 133: [在海洋风暴中探索货船](https://x.com/TokenGremlin/status/2124154102661722370) (作者 [@TokenGremlin](https://x.com/TokenGremlin))
-
-**试玩浏览器版本，以第三人称探索货船并调整海浪或灯光。**
-
-创作者称可玩场景由 GPT-6.2 Astra 制作，Blender 素材被导入 Three.js 并打包为单个 HTML 文件。录屏从游戏中展示甲板和驾驶台，帖子链接了浏览器版本。
-
-[试玩浏览器版本](https://galewatch-atlantico.tokengremlin.chatgpt.site).
-
-<table><thead><tr><th>货船甲板与海浪</th><th>驾驶台视角</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-d37219a56375.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491407278080-poster-893f2a9d3cea.jpg" alt="货船甲板与海浪" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-80621e706dc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491424059392-poster-655d619b1a0c.jpg" alt="驾驶台视角" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>海面与灯光控制</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-9abee7b31b59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124152491432398849-poster-19b50942461b.jpg" alt="海面与灯光控制" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-134"></a>
-### 案例 134: [Spotify 主题动态图形演示](https://x.com/DesignSorceress/status/2124139597986677083) (作者 [@DesignSorceress](https://x.com/DesignSorceress))
-
-**观察移动的专辑卡片与色板变化如何串联一段音乐发现短片。**
-
-创作者将动态设计视频归属于 GPT-6.2 Astra。视频在音乐播放器界面、动态专辑封面与 Spotify 结尾画面之间切换。
-
-[![Spotify 主题动态图形演示](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-poster-2706797ab9f0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124139528453558272-b85393f7f08e.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-135"></a>
-### 案例 135: [代码渲染的山脊野火](https://x.com/diegocabezas01/status/2124125928640885180) (作者 [@diegocabezas01](https://x.com/diegocabezas01))
-
-**检查灯光、烟雾与运动如何表现山脊尺度。**
-
-创作者将场景标为 GPT-6.2 Astra Ultra。公开要求是通过代码生成独立 HTML 场景，不下载图片或三维模型，并提供鼠标和触控镜头操作。视频展示了生成的夜景。
-
-[![代码渲染的山脊野火](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-poster-48891251cf6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123946751421771776-bd319cbb9284.mp4)
-
-Type: Demo | Date: 2026-11-21
-
----
-
-<a id="case-75"></a>
-### 案例 75: [月光下倒映于静水中的村庄](https://x.com/vib3coded/status/2123907432334217548) (作者 [@vib3coded](https://x.com/vib3coded))
-
-**在风格化夜景中检查月亮、建筑和人物的倒影如何对齐。**
-
-创作者的视频将场景标为 GPT-6.2 Astra，展示了一座位于镜面般水面之上、看起来可供行走探索的村庄。作者报告此次构建耗时 22 分钟，费用为 $15.78。
-
-[![月光下倒映于静水中的村庄](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123907177018507264-poster-8b5915b5cb42.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123907177018507264-3cec25771a89.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-76"></a>
-### 案例 76: [波拉波拉岛上空的四种水上飞机降落](https://x.com/eliadele/status/2123878763624857693) (作者 [@eliadele](https://x.com/eliadele))
-
-**比较四个单文件场景如何处理相同的飞行、水面降落和乘客下机要求。**
-
-OutputBench 将结果标为 GPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2 和 Claude Opus 5.5。创作者报告 Astra 的 HTML 输出为 31.7 MB，并称其没有使用 Three.js。报告的构建时间与费用仅属于此次运行。
-
-[![波拉波拉岛上空的四种水上飞机降落](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123878694540419072-poster-3c30831d16e8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123878694540419072-67b50b3ed20b.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-77"></a>
-### 案例 77: [双机械臂清理箱中物品](https://x.com/ArtificialAnlys/status/2123866468156854664) (作者 [@ArtificialAnlys](https://x.com/ArtificialAnlys))
-
-**观察两个模型如何用机械臂完成相同清理任务，并比较指令数量。**
-
-Artificial Analysis 在 AA-Robotics v0.1 的箱子清理任务中并列展示 GPT-6.2 Astra 和 Claude Fable 5.2，并报告 Astra 在该任务中使用了 92 条机械臂指令。
-
-[![双机械臂清理箱中物品](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123856804627263488-poster-2bad71afd4cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123856804627263488-a148951ccf68.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-78"></a>
-### 案例 78: [横跨多个电影场景的游戏](https://x.com/noclipepe/status/2123858223778423081) (作者 [@noclipepe](https://x.com/noclipepe))
-
-**比较不同环境和服装线索如何在一个游戏中区分角色。**
-
-创作者提及 GPT-6.2 Astra 与 Claude Fable 5.2。视频展示 Casino Royale 场景及其他电影环境。帖子按模型报告构建费用，但没有拆分每个素材由哪个模型制作。
-
-[![横跨多个电影场景的游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123855457005531136-poster-e5a65763a696.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123855457005531136-2a967059fc14.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-79"></a>
-### 案例 79: [Nerdearla 演讲的动画开场](https://x.com/victornunez/status/2123851782249906511) (作者 [@victornunez](https://x.com/victornunez))
-
-**观察动态文字与少量插画如何引入技术演讲。**
-
-演讲者称 GPT-6.2 Astra 制作了 Nerdearla 演讲的开场。录屏展示西班牙语标题与动画视觉内容。
-
-[![Nerdearla 演讲的动画开场](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123851737052176385-poster-2742f66d4b73.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123851737052176385-21e6c4adabe8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-80"></a>
-### 案例 80: [逐层构建的纽约悬浮微缩景观](https://x.com/semichenkko/status/2123837890182414567) (作者 [@semichenkko](https://x.com/semichenkko))
-
-**沿着街道网格、出租车和天际线，观察分层微缩景观的构建过程。**
-
-创作者将动画归属于 GPT-6.2 Astra，并描述了从一个雕像部件到街道层道具，再到包含地下层的纽约悬浮场景的过程。
-
-[![逐层构建的纽约悬浮微缩景观](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123837704336994304-poster-f1d129334ff4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123837704336994304-ac5fa41b4ed7.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-81"></a>
-### 案例 81: [阿拉斯加群山中的可驾驶水上飞机](https://x.com/LuminaBench/status/2123833392386957812) (作者 [@LuminaBench](https://x.com/LuminaBench))
-
-**检查飞机与镜头控制是否让山间湖泊场景在飞行中保持清晰。**
-
-LuminaBench 将演示标为 GPT-6.2 Astra，并称水上飞机可驾驶。录屏展示山间湖泊前的飞机与飞行界面。
-
-[![阿拉斯加群山中的可驾驶水上飞机](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123832337444032512-poster-95c236530659.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123832337444032512-489e986fe614.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-82"></a>
-### 案例 82: [相同提示词下的两座冬日城堡](https://x.com/EnvolDev/status/2123815633347543159) (作者 [@EnvolDev](https://x.com/EnvolDev))
-
-**比较同一城堡的两次制作中的塔楼细节、灯光与可见内部。**
-
-创作者报告让 GPT-6.2 Astra 和 Claude Fable 5.2 分别单次制作冬日城堡。视频标出两者，帖子分别报告本次对比的构建耗时与费用。
-
-[![相同提示词下的两座冬日城堡](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123811012814180352-poster-e3ea5da5fb5b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123811012814180352-a3432100f89e.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-83"></a>
-### 案例 83: [在 MuJoCo 中校准叠叠乐倒塌](https://x.com/withplayground/status/2123807543462117768) (作者 [@withplayground](https://x.com/withplayground))
-
-**结合实拍与仿真视图，检查调参如何改变积木塔倒塌。**
-
-团队称 GPT-6.2 Astra 调整了 MuJoCo 重建的参数，报告其与实拍记录相差 0.33°。视频将实体倒塌与仿真重建并列。
-
-[![在 MuJoCo 中校准叠叠乐倒塌](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123807439707320320-poster-2f228274728a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123807439707320320-d8af440a22d7.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-84"></a>
-### 案例 84: [富士山及另外四幅代码山景](https://x.com/notjazii/status/2123797532757389487) (作者 [@notjazii](https://x.com/notjazii))
-
-**比较五种代码生成的视图如何处理积雪、倒影与纵深。**
-
-创作者将场景归属于 GPT-6.2 Astra，称每幅均单次尝试，没有参考或外部素材。五幅附图中包括湖面上方的富士山。
-
-<table><thead><tr><th>富士山</th><th>山景研究 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg" alt="富士山" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131761004544-7706dda84d56.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131761004544-7706dda84d56.jpg" alt="山景研究 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>山景研究 3</th><th>山景研究 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131815489537-a79031cc9b9b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131815489537-a79031cc9b9b.jpg" alt="山景研究 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797132444680192-b4074d52f001.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797132444680192-b4074d52f001.jpg" alt="山景研究 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>山景研究 5</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131878440960-298d6ebd4720.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797131878440960-298d6ebd4720.jpg" alt="山景研究 5" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-85"></a>
-### 案例 85: [将海洋参考图变成 Three.js 场景](https://x.com/TokenGremlin/status/2123797090274885924) (作者 [@TokenGremlin](https://x.com/TokenGremlin))
-
-**将参考图与运行场景并列，比较波形、色彩和透视。**
-
-创作者给 GPT-6.2 Astra 一张参考图，要求用 Three.js 制作单个 HTML 文件。帖子包含海洋动画和静态图，两者都有悬于波浪上方的白球。
-
-<table><thead><tr><th>Three.js 海洋动画</th><th>参考图像</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123795272635453440-661d1abef2f9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123795272635453440-poster-90f8120738ea.jpg" alt="Three.js 海洋动画" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797033358098433-a9bacf4d3fc3.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797033358098433-a9bacf4d3fc3.png" alt="参考图像" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-86"></a>
-### 案例 86: [用 Pocket City 探索手绘街角](https://x.com/Aprilzz423/status/2123788440714260673) (作者 [@Aprilzz423](https://x.com/Aprilzz423))
-
-**用熟悉的街角评估本地地图和季节细节能否体现在微缩场景中。**
-
-创作者称 Pocket City 由 Claude Fable 5.2 和 GPT-6.2 Astra 参与构建，使用 OpenStreetMap 测量数据，并描述了加入地点对应天气、季节和事件的做法。
-
-[![用 Pocket City 探索手绘街角](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123788215530508288-poster-6dd5aed6626c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123788215530508288-3019336544b9.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-87"></a>
-### 案例 87: [三个模型构建拉力驾驶场景](https://x.com/ivanainai/status/2123787634787098976) (作者 [@ivanainai](https://x.com/ivanainai))
-
-**比较三种代码构建版本的路边细节和车辆运动。**
-
-视频标为 Claude Opus 5.5、Gemini 4 Neon 和 GPT-6.2 Astra。创作者称输出使用代码且没有预制三维素材，并分别给出三次构建的估算 API 费用。
-
-[![三个模型构建拉力驾驶场景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123786637641465856-poster-3ccc80918ea7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123786637641465856-b688b2b82c9a.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-88"></a>
-### 案例 88: [在 Chrome 中使用 WebGPU 运行 Tachyon Sprint](https://x.com/_satyam_ai/status/2123787482747764918) (作者 [@_satyam_ai](https://x.com/_satyam_ai))
-
-**测试公开赛道版本，检查汽车素材、驾驶视角与启动速度。**
-
-创作者正在开发引擎，称大部分素材（包括汽车）由 Claude Fable 5.2 与 GPT-6.2 Astra 制作。帖子指定使用启用 GPU 加速的 Chrome，并提及初次加载和优化工作。
-
-[试玩浏览器版本](https://satyam-fp.github.io/race/v1/).
-
-[![在 Chrome 中使用 WebGPU 运行 Tachyon Sprint](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123785351915548672-poster-03a90e4033c5.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123785351915548672-aeb398b5cdd8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-89"></a>
-### 案例 89: [从机库出发的太空战斗游戏](https://x.com/loktar00/status/2123778891642998857) (作者 [@loktar00](https://x.com/loktar00))
-
-**检查太空游戏中的机库、飞行视角和战斗指示如何配合。**
-
-游戏录屏标为 GPT-6.2 Astra，展示飞船、带停机位标记的机库及屏幕上的飞行界面。
-
-[![从机库出发的太空战斗游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123658240625934336-poster-2461fd898139.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123658240625934336-f7f6e7893385.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-90"></a>
-### 案例 90: [将绘画场景变成可玩的 Godot 关卡](https://x.com/thomas_guilcher/status/2123774006683709684) (作者 [@thomas_guilcher](https://x.com/thomas_guilcher))
-
-**跟随教程，将绘画源素材变成可在 Godot 中行走的场景。**
-
-创作者在 Codex 中使用 GPT-6.2 Astra Max 与 ImageGen 制作 2.5D 环境。视频展示方法，并包含两个提示词。
-
-[Godot 环境 skill](https://github.com/Thmsglchr/godot-2-5d-environments).
-
-[![将绘画场景变成可玩的 Godot 关卡](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123773344352792576-poster-2a25a87c6d70.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123773344352792576-36f440091c07.mp4)
-
-Type: Tutorial | Date: 2026-11-20
-
----
-
-<a id="case-91"></a>
-### 案例 91: [最高推理强度下的两款方块建造游戏](https://x.com/notjazii/status/2123771548142305667) (作者 [@notjazii](https://x.com/notjazii))
-
-**在同一要求下比较世界覆盖范围与画面处理。**
-
-创作者报告以各自最高可用推理强度测试 GPT-6.2 Astra 和 Claude Fable 5.2。帖子称 Astra 增加了其他世界，并将这种扩展与 Fable 版本的画面比较。耗时与费用均为创作者的测量。
-
-[![最高推理强度下的两款方块建造游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123771114099027970-poster-50bcdb266fa4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123771114099027970-d9d1e40314c7.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-92"></a>
-### 案例 92: [用 Blender 和 Three.js 构建雪山天文台](https://x.com/givros/status/2123763298839806347) (作者 [@givros](https://x.com/givros))
-
-**观察地标、道路和周围地形如何确立关卡形态。**
-
-创作者将作品标为 GPT-6.2 Astra Ultra，并提及 Blender、Three.js 和自定义 skill。录屏展示雪山中的 Meridian Observatory。作者将潜在的射击游戏地图列为未来用途。
-
-[![用 Blender 和 Three.js 构建雪山天文台](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123669667164143616-poster-32ff17e3bba8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123669667164143616-01604ab782b4.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-93"></a>
-### 案例 93: [Astra 与 Gemini Neon 的国际象棋对局](https://x.com/Leapofcode/status/2123757501531476294) (作者 [@Leapofcode](https://x.com/Leapofcode))
-
-**回看单场对局，检查双方走法及作者报告的 token 用量。**
-
-来源记录 GPT-6.2 Astra 执白对阵 Gemini 4 Neon。创作者称 Astra 在 107 步后获胜，并分享了本局 token 数据。
-
-[![Astra 与 Gemini Neon 的国际象棋对局](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123757243657277440-poster-584f2ee050e0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123757243657277440-a9b885b8c116.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-94"></a>
-### 案例 94: [Blender 渲染的三条雨夜京都小巷](https://x.com/mizugame_22/status/2123756243827486822) (作者 [@mizugame_22](https://x.com/mizugame_22))
-
-**在相同一句话 Blender 要求下比较反射、湿路面与灯光。**
-
-创作者给 Claude Fable 5.2、GPT-6.2 Astra 和 Gemini 4 Neon 相同的京都小巷要求，称三者分别渲染修订了 37、29 和 25 次。外部素材来自 Poly Haven，采用 CC0，雨声为合成音频。
-
-[![Blender 渲染的三条雨夜京都小巷](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123756217856339968-poster-755187bb4797.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123756217856339968-952aba727f0f.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-95"></a>
-### 案例 95: [同一地球轨道中的四艘飞船](https://x.com/Lummox_eth/status/2123752557503775111) (作者 [@Lummox_eth](https://x.com/Lummox_eth))
-
-**在同一挑战下比较各版本如何组织驾驶舱、飞船与行星。**
-
-创作者展示 GPT-6.2 Astra、GPT-6 Astra、Claude Fable 5.2 和 Claude Opus 5.5。帖子列出四个示例各自的构建时间与费用。
-
-[![同一地球轨道中的四艘飞船](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752477862309888-poster-fb1b75d4f4b9.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752477862309888-47e76ac2849d.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-96"></a>
-### 案例 96: [未符合所要求视点的蜘蛛视角](https://x.com/itssotsot/status/2123752414679334944) (作者 [@itssotsot](https://x.com/itssotsot))
-
-**将渲染视点与所要求的多眼视角预期进行比较。**
-
-创作者要求 GPT-6.2 Astra 制作蜘蛛 POV 视频。预览从地面高度展示房间，作者称结果没有呈现所期待的蜘蛛八眼视角。
-
-[![未符合所要求视点的蜘蛛视角](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752109325611008-poster-cc2e7a186010.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123752109325611008-fbc9202d8805.mp4)
-
-Type: Limit | Date: 2026-11-20
-
----
-
-<a id="case-97"></a>
-### 案例 97: [Sonic Unleashed 中的自定义关卡](https://x.com/patchzyy/status/2123752217018569032) (作者 [@patchzyy](https://x.com/patchzyy))
-
-**结合制作者的批评性试玩说明，检查自定义路线和障碍。**
-
-创作者要求 GPT-6.2 Astra 在没有引导的情况下创建自定义关卡。录屏展示关卡在 Sonic Unleashed 中运行。作者认为它可以游玩，但作为自定义关卡表现较弱。
-
-[![Sonic Unleashed 中的自定义关卡](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123751068261552128-poster-178169248f6f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123751068261552128-a0445dadc6ac.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-98"></a>
-### 案例 98: [同一要求下的两种狼变雪豹动画](https://x.com/kinderlayer/status/2123742786096632076) (作者 [@kinderlayer](https://x.com/kinderlayer))
-
-**比较相同动作要求如何处理轮廓变化与节奏。**
-
-帖子将两个输出标为 Claude Fable 5.2 和 GPT-6.2 Astra，并描述了黑狼破冰而出、化为雪豹的共同提示词。
-
-[![同一要求下的两种狼变雪豹动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123742702470610944-poster-4f22a561f5c2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123742702470610944-2c3a819cf22d.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-99"></a>
-### 案例 99: [相同参考下的两个角色模型](https://x.com/noclipepe/status/2123720356930224464) (作者 [@noclipepe](https://x.com/noclipepe))
-
-**比较相同角色参考产生的比例、形状与纹理。**
-
-创作者展示 GTA 6 中 Mandy 的两种三维呈现，标签为 GPT-6.2 Astra 与 Claude Fable 5.2，并称两者收到相同提示词和参考。
-
-[![相同参考下的两个角色模型](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123720001379028992-poster-71f4c07b73df.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123720001379028992-4ba41c3b45e0.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-100"></a>
-### 案例 100: [将机器人参考图变成浏览器三维模型](https://x.com/ouchi/status/2123707803932274901) (作者 [@ouchi](https://x.com/ouchi))
-
-**将设计图与浏览器内运动的带纹理模型进行比较。**
-
-创作者用 GPT-6.2 Astra 测试图像转三维流程，并称已让其在浏览器中运行。帖子包含机器人在场景中运动的视频，以及展示视觉和纹理细节的设计图。
-
-<table><thead><tr><th>浏览器动画</th><th>机器人设计图</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123705173768122368-f561fa526faf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123705173768122368-poster-545dcc485ab7.jpg" alt="浏览器动画" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123706189297119232-9c3c265bf33e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123706189297119232-9c3c265bf33e.jpg" alt="机器人设计图" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-101"></a>
-### 案例 101: [Astra 为游戏动画提供建议](https://x.com/Capetlevrai/status/2123704355153129960) (作者 [@Capetlevrai](https://x.com/Capetlevrai))
-
-**观察创作者如何将主开发与动画建议分配给两个模型。**
-
-创作者使用 Claude Fable 5.2 负责主开发，GPT-6.2 Astra 担任顾问。帖子描述单次动画请求，并在项目的第一人称测试视角中展示结果。
-
-[![Astra 为游戏动画提供建议](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-102"></a>
-### 案例 102: [三幅火车车厢插画](https://x.com/dken_w/status/2123697313868591219) (作者 [@dken_w](https://x.com/dken_w))
-
-**直接比较插画，并结合作者对模型与人类偏好差异的描述。**
-
-创作者将图片标为 Claude Fable 5.2 xhigh、GPT-6.2 Astra xhigh 和 GPT-6.2 Astra max。三者使用相同要求；作者报告对 max 运行给予了少量引导。
-
-<table><thead><tr><th>Claude Fable 5.2 xhigh</th><th>GPT-6.2 Astra xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg" alt="Claude Fable 5.2 xhigh" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304410742784-5cf5c829152c.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304410742784-5cf5c829152c.jpg" alt="GPT-6.2 Astra xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304335220736-8e1748b48fae.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304335220736-8e1748b48fae.jpg" alt="GPT-6.2 Astra max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-103"></a>
-### 案例 103: [同一飞机任务的两种单次呈现](https://x.com/askKlaus/status/2123693176162595179) (作者 [@askKlaus](https://x.com/askKlaus))
-
-**比较同一游戏场景要求下的角色处理、灯光与最终环境。**
-
-创作者分别让 GPT-6.2 Astra 和 Gemini Neon 单次解读相同的 GTA 6 飞机任务要求。视频标出两种输出，作者报告耗时分别约 16 和 22 分钟。
-
-[![同一飞机任务的两种单次呈现](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123692883169427456-poster-60e1f3063866.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123692883169427456-eeb64ea4b9c2.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-104"></a>
-### 案例 104: [使用相同 Meshy 素材的两款街头赛车](https://x.com/MeshyAI/status/2123687796154200495) (作者 [@MeshyAI](https://x.com/MeshyAI))
-
-**保持要求和三维素材集不变，检查场景设计差异。**
-
-Meshy 给 Claude Fable 5.2 和 GPT-6.2 Astra 相同的 Three.js 街头赛车提示词及 19 项 Meshy 素材。测试每个模型仅允许生成一次，不进行网络搜索或代码编辑。
-
-[![使用相同 Meshy 素材的两款街头赛车](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123668358394683392-poster-97730eadf00a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123668358394683392-e734f340de41.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-105"></a>
-### 案例 105: [Blender 渲染的电脑爆炸装配动画](https://x.com/aijoey/status/2123684286318669976) (作者 [@aijoey](https://x.com/aijoey))
-
-**借助动画检查爆炸视图如何传达部件顺序及关系。**
-
-创作者提及 GPT-6.2 Astra 和 Blender。动画涉及机箱、散热器、主板与芯片，芯片也进一步分层展开。
-
-[![Blender 渲染的电脑爆炸装配动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123684189996298240-poster-ac319371f43a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123684189996298240-84a10f9675b8.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-106"></a>
-### 案例 106: [达达主义风格的动态纸艺拼贴](https://x.com/Leviwoyun/status/2123681305951187449) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
-
-**观察纸张纹理、文字与剪贴形状如何承载短动画。**
-
-创作者称测试了 GPT-6.2 Astra 的达达主义风格，并链接所用公开 skill。预览展示纸张纹理，以及乐谱旁的风格化乐手。
-
-[演示所用的 skill](https://github.com/lemomo-ai/lemo-opuscar).
-
-[![达达主义风格的动态纸艺拼贴](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123680714784972800-poster-2512353c3b3c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123680714784972800-49001bfc9723.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-107"></a>
-### 案例 107: [将瀑布照片变为 Vision Pro 场景](https://x.com/xbh_artist/status/2123680650628649116) (作者 [@xbh_artist](https://x.com/xbh_artist))
-
-**研究照片转场景流程时，区分空间转换、素材复用与观看交互。**
-
-创作者用 ML-SHARP 转换自己的 Seljalandsfoss 照片，用 GPT-6.2 Astra 编写 Vision Pro 交互，并复用一个由 Tripo 制作、经旋转的岩石。
-
-[![将瀑布照片变为 Vision Pro 场景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123675541492695040-poster-4fb3dd2a5df4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123675541492695040-3320e19b56d6.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-108"></a>
-### 案例 108: [将睡莲照片改为莫奈风格系列](https://x.com/wenwen11703261/status/2123665297773338890) (作者 [@wenwen11703261](https://x.com/wenwen11703261))
-
-**比较同一主题变体中的笔触、光线与色板变化。**
-
-创作者称四月拍摄了睡莲，并要求 GPT-6.2 Astra 以莫奈风格重新呈现该照片。帖子包含生成的系列图片。
-
-<table><thead><tr><th>睡莲研究 1</th><th>睡莲研究 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png" alt="睡莲研究 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664282902769664-2a02fcb010fc.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664282902769664-2a02fcb010fc.png" alt="睡莲研究 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>睡莲研究 3</th><th>睡莲研究 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664302435606528-f392875a263c.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664302435606528-f392875a263c.png" alt="睡莲研究 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664320961912832-68781ae65e56.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664320961912832-68781ae65e56.png" alt="睡莲研究 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>睡莲研究 5</th><th>睡莲研究 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664339588829184-ef0d7253b0e4.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664339588829184-ef0d7253b0e4.png" alt="睡莲研究 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664355623583744-f00cfac016e1.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664355623583744-f00cfac016e1.png" alt="睡莲研究 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>睡莲研究 7</th><th>睡莲研究 8</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664372899999745-a5f9a4d5032f.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664372899999745-a5f9a4d5032f.png" alt="睡莲研究 7" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664393422684160-ecfcbf888d72.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664393422684160-ecfcbf888d72.png" alt="睡莲研究 8" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>睡莲研究 9</th><th>睡莲研究 10</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664416294219776-3216d977bd79.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664416294219776-3216d977bd79.png" alt="睡莲研究 9" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664435629940736-15eb08e4da56.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664435629940736-15eb08e4da56.png" alt="睡莲研究 10" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>睡莲研究 11</th><th>睡莲研究 12</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664450637246464-ff45c7c4ad2e.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664450637246464-ff45c7c4ad2e.png" alt="睡莲研究 11" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664463664742400-bf34d46c0138.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664463664742400-bf34d46c0138.png" alt="睡莲研究 12" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-109"></a>
-### 案例 109: [透过同一拱门的七幅代码插画](https://x.com/dingchilling/status/2123653695141564431) (作者 [@dingchilling](https://x.com/dingchilling))
-
-**借助重复构图，观察系列代码插画中颜色与主体的变化。**
-
-创作者将多风格图片归属于 GPT-6.2 Astra，并称由代码制作。每张附图都透过拱门展示不同场景或处理。
-
-<table><thead><tr><th>拱门插画 1</th><th>拱门插画 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg" alt="拱门插画 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652607894056960-2f1aa20c9a21.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652607894056960-2f1aa20c9a21.jpg" alt="拱门插画 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>拱门插画 3</th><th>拱门插画 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606665056256-5dc78a0c9c04.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606665056256-5dc78a0c9c04.jpg" alt="拱门插画 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606694400000-fc0d662be0d6.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606694400000-fc0d662be0d6.jpg" alt="拱门插画 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>拱门插画 5</th><th>拱门插画 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606690299904-166f6d3f0ac1.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606690299904-166f6d3f0ac1.jpg" alt="拱门插画 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606677716992-1f4a6952d054.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606677716992-1f4a6952d054.jpg" alt="拱门插画 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>拱门插画 7</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606656696320-b60fa970a0a3.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652606656696320-b60fa970a0a3.jpg" alt="拱门插画 7" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-110"></a>
-### 案例 110: [Three.js 中两次京都黎明漫步](https://x.com/teddyaisi/status/2123627618146959641) (作者 [@teddyaisi](https://x.com/teddyaisi))
-
-**比较两个模型制作同一黎明漫步时的灯光与路径设计。**
-
-创作者将上方视频标为 GPT-6.2 Astra，下方标为 Gemini 4 Neon。要求在 20 秒 Three.js 漫步中呈现千本鸟居与岚山竹林。
-
-[![Three.js 中两次京都黎明漫步](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123627040813568000-poster-6539af395982.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123627040813568000-533499dd1423.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-111"></a>
-### 案例 111: [在 OpenMotion 中复刻无人机竞速模板](https://x.com/Leviwoyun/status/2123622476160868724) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
-
-**将复刻片段与原模板比较，观察两轮修改带来的改善。**
-
-创作者用 GPT-6.2 Astra high 测试开源 OpenMotion 项目的 AI Grand Prix 无人机竞速模板。并排录屏记录两轮修订后的结果。
-
-[![在 OpenMotion 中复刻无人机竞速模板](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123620702435872768-poster-6f3ad265f211.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123620702435872768-1e77e08568b7.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-112"></a>
-### 案例 112: [Astra 构思的梅花人物短景](https://x.com/superfang119/status/2123608080781099337) (作者 [@superfang119](https://x.com/superfang119))
-
-**对照静态图与成片时，区分概念构思与渲染环节。**
-
-创作者要求 GPT-6.2 Astra 构思人物，将场景描述为旅人因一朵飘落的梅花而停步。作者称十五秒视频由本地 MiniMax H3 渲染，并表示两个提示词均分享于回复中。
-
-<table><thead><tr><th>人物静态图</th><th>MiniMax H3 渲染的视频</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916209152001-0bbee0b5d360.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916209152001-0bbee0b5d360.jpg" alt="人物静态图" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916242784256-953fc751a3e3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123607916242784256-poster-76dd339e8f7f.jpg" alt="MiniMax H3 渲染的视频" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-113"></a>
-### 案例 113: [小猫探索代码渲染的房间](https://x.com/rockeymen/status/2123605250825486383) (作者 [@rockeymen](https://x.com/rockeymen))
-
-**检查小角色如何在三维房间场景中移动。**
-
-创作者称 GPT-6.2 Astra 构建了三维场景，并描述用代码渲染视频。片段展示小猫在有家具的房间内冒险。
-
-[![小猫探索代码渲染的房间](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123602208608690176-poster-ba1e502f7eb0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123602208608690176-6d17303a6166.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-114"></a>
-### 案例 114: [跨模型改进的开放世界驾驶原型](https://x.com/rubenssoto_ai/status/2123604745571164180) (作者 [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**观察从可玩汽车游戏原型到画面改进的模型交接。**
-
-创作者用 GPT-6.2 Astra 开始制作开放世界汽车游戏，随后要求 Claude Opus 5.5 改进画面。作品仍在制作中，作者报告至少用了十个提示词。
-
-[试玩已发布的浏览器版](https://horizon-run.rubenssoto2005.chatgpt.site/).
-
-[![跨模型改进的开放世界驾驶原型](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-poster-9552d8380ec0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123591513003212800-19d42737e58f.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-115"></a>
-### 案例 115: [在实拍视频中加入动画角色](https://x.com/samyamiam/status/2123593275844293039) (作者 [@samyamiam](https://x.com/samyamiam))
-
-**将生成的静态图与独立动画处理配合，检查新增人物如何融入镜头。**
-
-创作者描述先在 ChatGPT 中生成初始静态图，再要求 GPT-6.2 Astra 制作动画。公开视频展示角色被加入桌面周围的实拍画面。
-
-[![在实拍视频中加入动画角色](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123588252024328192-poster-98d967cbaf70.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123588252024328192-508732c0ed5a.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-116"></a>
-### 案例 116: [Three.js 场景与 Seedance 视频对比](https://x.com/ArtificialAnlys/status/2123581865965855205) (作者 [@ArtificialAnlys](https://x.com/ArtificialAnlys))
-
-**比较代码渲染与生成视频如何处理相同的镜头路线要求。**
-
-Artificial Analysis 展示 GPT-6.2 Astra 为悉尼歌剧院、手表爆炸图和巨龙场景编写 Three.js。Dreamina Seedance 2.5 收到文本镜头指令与路线参考图。两者均以 15 秒、1080p、24 fps 展示。
-
-[![Three.js 场景与 Seedance 视频对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123581196999475200-poster-361d733cb014.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123581196999475200-2b6c9773903c.mp4)
-
-Type: Evaluation | Date: 2026-11-20
-
----
-
-<a id="case-117"></a>
-### 案例 117: [Astra 在租用 GPU 上渲染 Blender 巨龙](https://x.com/TokenGremlin/status/2123572605516964080) (作者 [@TokenGremlin](https://x.com/TokenGremlin))
-
-**将渲染过程作为把已有 Blender 项目交给智能体配置 GPU 并导出的示例。**
-
-创作者称 Higgsfield Supercomputer 中的 GPT-6.2 Astra 在 NVIDIA L40S 上配置 OptiX，并渲染已有 Blender 项目。报告称该次会话约用 88 分钟，以 1920×804 渲染了 960 帧。
-
-[![Astra 在租用 GPU 上渲染 Blender 巨龙](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123555734533062656-poster-f3028f50a126.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123555734533062656-5bd123bb9579.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-118"></a>
-### 案例 118: [大型飞蛾的特写动画](https://x.com/lemomo_ai/status/2123569820105162899) (作者 [@lemomo_ai](https://x.com/lemomo_ai))
-
-**检查短昆虫动作研究中的翅膀节奏与细微身体运动。**
-
-创作者将视频标为 GPT-6.2 Astra High，展示一只运动中的大型飞蛾。
-
-[![大型飞蛾的特写动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123569653385756672-poster-529770d3f347.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123569653385756672-3730d65684ec.mp4)
-
-Type: Demo | Date: 2026-11-20
-
----
-
-<a id="case-119"></a>
-### 案例 119: [Three.js 制作的虚构发射动画](https://x.com/zavrenn/status/2123566988148846777) (作者 [@zavrenn](https://x.com/zavrenn))
-
-**检查微缩场景如何用几何体与镜头运动呈现发射过程。**
-
-创作者将 Three.js 场景归属于 GPT-6.2 Astra，并称未使用导入模型。录屏展示虚构发射过程，帖子链接了可探索的场景。
-
-[探索 Three.js 场景](https://worldframe.zavrenn.workers.dev).
-
-[![Three.js 制作的虚构发射动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123565693966733312-poster-46a3f850761a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123565693966733312-971a0dd5f771.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-120"></a>
-### 案例 120: [角色用目光追随猫咪](https://x.com/ShadeLurk/status/2123542270381293970) (作者 [@ShadeLurk](https://x.com/ShadeLurk))
-
-**比较细微的目光变化与猫移出视野时较大的转头动作。**
-
-创作者提及 Tripo 和 GPT-6.2 Astra，并引用 MetaHuman Animator Markerless Motion Capture、用于 UE 5.9 的 Kimodo 以及 blender-skills。视频展示风格化角色与猫互动。
-
-[![角色用目光追随猫咪](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123540959745257472-poster-ec2513b0c52d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123540959745257472-021bdb1710ef.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-121"></a>
-### 案例 121: [森林上空的飞机灭火游戏](https://x.com/loktar00/status/2123541074232901885) (作者 [@loktar00](https://x.com/loktar00))
-
-**观察机载视角和任务提示如何引导玩家在水域与森林火灾之间行动。**
-
-视频将作品标为 GPT-6.2 Astra，展示飞机飞越森林和湖泊，周围有正在燃烧的火线。作者将其介绍为灭火游戏。
-
-[![森林上空的飞机灭火游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123527155371958272-poster-af2b66a0652f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123527155371958272-ce34500615ad.mp4)
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-122"></a>
-### 案例 122: [两个模型制作系列风景动画](https://x.com/codewithjerry01/status/2123535538317594832) (作者 [@codewithjerry01](https://x.com/codewithjerry01))
-
-**比较每个风景的两个版本中的灯光与运动。**
-
-录屏在多段风景片段中将 Claude Fable 5.2 放在上方，GPT-6.2 Astra 放在下方。帖子列出模型，但没有提供运行设置或耗时细节。
-
-[![两个模型制作系列风景动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123535464544034817-poster-a73fc2132ba0.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123535464544034817-b6e58a8f93e0.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-123"></a>
-### 案例 123: [四个模型制作旷野马匹动画](https://x.com/jony_palino/status/2123521701891748223) (作者 [@jony_palino](https://x.com/jony_palino))
-
-**比较各版本如何表达马的步态、体重与户外灯光。**
-
-视频标为 GPT-6.2 Astra、GPT-6.2 Sol、Gemini 4 Neon 和 Claude Fable 5.2。四个画面分别呈现户外场景中的马。
-
-[![四个模型制作旷野马匹动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123519811388895232-poster-9685bf212f54.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123519811388895232-36ca6ae1a681.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-124"></a>
-### 案例 124: [三维角色的头发物理效果](https://x.com/ryanflorence/status/2123521045105975357) (作者 [@ryanflorence](https://x.com/ryanflorence))
-
-**结合设置图片和动作视频，检查头发在两种角色动画中的反应。**
-
-创作者要求为角色头发添加物理效果，随后将结果归功于 GPT-6.2 Astra。静态图展示多个视角的头发设置，视频则展示行走和战斗待机。
-
-<table><thead><tr><th>三个视角的头发设置</th><th>行走与战斗待机预览</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520274520027136-463c7b021ab0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520274520027136-463c7b021ab0.jpg" alt="三个视角的头发设置" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520741723480064-7b5ac4ccabd0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123520741723480064-poster-ce9ba80482a5.jpg" alt="行走与战斗待机预览" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-19
-
----
-
-<a id="case-125"></a>
-### 案例 125: [三种单次生成的浮岛场景](https://x.com/0xShoopy/status/2123518721981374468) (作者 [@0xShoopy](https://x.com/0xShoopy))
-
-**比较同样三个场景的白天和夜晚版本，观察更明显的灯光差异。**
-
-创作者称使用相同提示词，每种设置只尝试一次：GPT-6.2 Astra、Claude Fable 5.2，以及使用 Fable 顾问的 Claude Opus 5.5。帖子列出各次运行耗时与费用，视频将三种输出并列展示。
-
-[![三种单次生成的浮岛场景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517971037327361-poster-7e27baf7db87.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517971037327361-9b7656c668d0.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-126"></a>
-### 案例 126: [单次生成的火星居住舱基准示例](https://x.com/anshuc/status/2123517628258058470) (作者 [@anshuc](https://x.com/anshuc))
-
-**在比较 dream-loop 中相同要求下的运行之前，先检查居住舱场景。**
-
-创作者称多个模型收到了相同的单次火星居住舱任务。视频展示六个模型的对比，帖子链接带有模型标签的公开基准。
-
-[基准对比](https://dreambench.anshu.dev).
-
-[![单次生成的火星居住舱基准示例](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517504727449600-poster-7a6b7360c92f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123517504727449600-9c01502da96b.mp4)
-
-Type: Evaluation | Date: 2026-11-19
-
----
-
-<a id="case-60"></a>
-### 案例 60: [Frontier Observatory 时间线看板](https://news.ycombinator.com/item?id=50553966) (作者 [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp))
-
-**将研究监测要求转化为紧凑的交互看板。**
-
-mnhcorp 分享了 Frontier Observatory，用于按时间浏览前沿实验室的发布与研究。创作者称使用 GPT-6.2 Astra High，并描述了对最初公开要求的迭代。在线界面结合时间段选择、时间序列图、各实验室最新动态、筛选与归档导航。这是可检查的前端成果；收录事件和预测仍是项目自身的数据与估算，并非独立核实的实验室产出衡量。
-
-[查看已发布的看板](https://frontier-lab-observatory.lucentcarrot1.chatgpt.site/).
-
-[![Frontier Observatory 时间线看板](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-61"></a>
-### 案例 61: [并排绘制樱花场景](https://x.com/nicochristie/status/2123185990923874325) (作者 [@nicochristie](https://x.com/nicochristie))
-
-**比较两个模型如何逐笔构建同一个场景。**
-
-Nico Christie 在 Draw with Me 中展示两幅樱花场景，标签分别为 Claude Fable 5.2 和 GPT-6.2 Astra。录屏呈现了同一界面中不同的构图与绘制顺序。这是创作者的单个示例，没有受控的艺术质量评分。
-
-[![并排绘制樱花场景](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123185045305470976-poster-83a549c6f6b2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123185045305470976-29f433f6e329.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-62"></a>
-### 案例 62: [单个 HTML 文件中的阿尔卑斯直升机游戏](https://x.com/vib3coded/status/2123173597661233427) (作者 [@vib3coded](https://x.com/vib3coded))
-
-**在紧凑的浏览器游戏中检查飞行控制和视角切换。**
-
-创作者展示像素风直升机飞越阿尔卑斯山谷，并称单个 HTML 文件提供三种镜头视角。报告的 16 分钟和 $6.55 仅描述此次运行。
-
-[![单个 HTML 文件中的阿尔卑斯直升机游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123172517741297664-poster-046b00d42596.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123172517741297664-b3caa0da4462.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-63"></a>
-### 案例 63: [四个模型制作啮合齿轮动画](https://x.com/SPAC89/status/2123171830739632189) (作者 [@SPAC89](https://x.com/SPAC89))
-
-**先比较可见的齿轮布局和运动，再对费用作出判断。**
-
-创作者在同一录屏中展示 Gemini 4 Neon、Gemini 4 Carbon、GPT-6.2 Astra Max 和 GPT-6.2 Sol Max。四组机构采用不同的齿轮布局与细节。录屏支持在创作者所设条件下进行视觉比较。
-
-[![四个模型制作啮合齿轮动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123170788958171137-poster-04fb18026784.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123170788958171137-9d51b6b659ef.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-64"></a>
-### 案例 64: [纽约披萨店的四种落地页](https://x.com/eliadele/status/2123162596790718674) (作者 [@eliadele](https://x.com/eliadele))
-
-**给每个模型相同的简短要求，比较它们选择实现的交互。**
-
-OutputBench 展示了基于同一句话要求制作的四种虚构纽约披萨店页面。Astra 版本采用滚动字幕和单色城市风格。创作者报告此次运行费用为 $4.09。公开费用与设计仅描述录制的这次测试。
-
-[![纽约披萨店的四种落地页](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123162533758644224-poster-1c36c5408ded.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123162533758644224-b170fcab8a5c.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-65"></a>
-### 案例 65: [两种建筑框架设计](https://x.com/ivanainai/status/2123160875611623711) (作者 [@ivanainai](https://x.com/ivanainai))
-
-**检查成对输出中可见的结构细节。**
-
-来源展示了标为 Fable 5.2 和 Astra 6.2 的两幅建筑框架视图。附带的价格数字引用 Artificial Analysis 的数据。帖子没有报告制作这些渲染图的耗时或费用。
-
-[![两种建筑框架设计](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123160210030075904-poster-b8b2e5471d19.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123160210030075904-caff03a482bd.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-66"></a>
-### 案例 66: [用代码呈现优胜美地火瀑布](https://x.com/LexnLin/status/2123156510339465525) (作者 [@LexnLin](https://x.com/LexnLin))
-
-**观察灯光与流动瀑布如何表达一个短场景。**
-
-LexnLin 发布了瀑布沿岩壁流下的火瀑布动画，并将代码归属于 GPT-6.2 Astra。视频提供了可见结果，但作者没有公开完整要求或实现细节。
-
-[![用代码呈现优胜美地火瀑布](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123148879977668610-poster-8a08a19bec22.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123148879977668610-cd895c4e9c6d.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-67"></a>
-### 案例 67: [钢琴卷帘编辑器中的编曲歌曲](https://x.com/aisearchio/status/2123150416448020698) (作者 [@aisearchio](https://x.com/aisearchio))
-
-**结合声音、录屏中的音符与轨道编排进行检查。**
-
-AI Search 分享了一首归属于 GPT-6.2 Astra 的歌曲。视频在播放歌曲的同时展示多轨编排和钢琴卷帘音符。来源没有说明模型负责了制作流程中的哪些部分。
-
-[![钢琴卷帘编辑器中的编曲歌曲](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123150294356037633-poster-cf8c8ef0b5bb.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123150294356037633-4ec077feba6d.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-68"></a>
-### 案例 68: [智能家居面板中的扭曲波纹](https://x.com/JamesC_Alpha/status/2123143524530913734) (作者 [@JamesC_Alpha](https://x.com/JamesC_Alpha))
-
-**检查参考驱动的动画是否与周围控件协调。**
-
-JamesC_Alpha 分享了带波状扭曲效果的面板动画，并将其与 GPT-6.2 Astra 的参考驱动流程关联起来。视频在界面上下文中展示视觉效果，帖子还引导读者查看评论中的相关 skill。
-
-[![智能家居面板中的扭曲波纹](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123143475440787456-poster-ac0962416665.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123143475440787456-4f4d8d77e057.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-69"></a>
-### 案例 69: [Game Boy 小镇主题曲与乐谱视频](https://x.com/aug5thmusic/status/2123140487368642799) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
-
-**将芯片音乐要求与可视乐谱结合，便于听众检查声部。**
-
-作者分享了 GPT-6.2 Astra xhigh 示例，包含 LilyPond 作曲要求和单独的视频要求。录屏将像素小镇与乐谱并列。要求指定两件旋律乐器交织演奏，并遵守 Game Boy 音频限制。
-
-[![Game Boy 小镇主题曲与乐谱视频](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139516274003968-poster-3bbdd7bc1684.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139516274003968-42a255d65cf2.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-70"></a>
-### 案例 70: [macOS 分子构象查看器](https://x.com/DeryaTR_/status/2123140175807304163) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
-
-**检查科学查看器是否结合了导入、旋转和清晰控件。**
-
-Derya 分享了用 GPT-6.2 Astra 制作的 macOS 化学应用，演示显示和旋转分子构象。作者将旁白归功于 Higgsfield。视频展示了界面，但没有证明分析准确性。
-
-[![macOS 分子构象查看器](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139873272221696-poster-21eac403c7be.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123139873272221696-807df9200d14.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-71"></a>
-### 案例 71: [Godot 中会眨眼的待机动画](https://x.com/soya_da_yoot/status/2123137245607555293) (作者 [@soya_da_yoot](https://x.com/soya_da_yoot))
-
-**将角色导入游戏引擎后，预览细微的待机动作。**
-
-创作者称 GPT-6.2 Astra 制作了待机动画，并把角色移入 Godot 项目。视频展示了一个风格化人物站在简单场景中做出轻微动作，包括作者提到的眨眼。
-
-[![Godot 中会眨眼的待机动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123137010122584065-poster-bf795035d5f4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123137010122584065-aee4ec5a5942.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-72"></a>
-### 案例 72: [Three.js 交互帆船](https://x.com/marcthecreatorr/status/2123135975308038590) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**在相同建模要求下比较船体、船帆和灯光。**
-
-创作者分享 Astra 和 Opus 5.5 的帆船，称两者收到相同 Three.js 要求，没有追加提示词或手工修正。两次运行使用不同工具，耗时也不同。视频支持对两艘船进行视觉比较。
-
-[![Three.js 交互帆船](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123135680050085888-poster-1c911dd3358a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123135680050085888-bf9ca4eab721.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-73"></a>
-### 案例 73: [Astra 与 Fable 的一局国际象棋](https://x.com/Leapofcode/status/2123078382628000098) (作者 [@Leapofcode](https://x.com/Leapofcode))
-
-**先检查单场对局的走法和结果，再考虑概括结论。**
-
-Leapofcode 分享了 GPT-6.2 Astra 与 Claude Fable 5.2 的国际象棋对局。创作者称 Astra 在 71 步后获胜。单场对局不足以确立棋力排名。
-
-[![Astra 与 Fable 的一局国际象棋](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123078116801499137-poster-0398233cfd9d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123078116801499137-17b78c7589bb.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-74"></a>
-### 案例 74: [具有昼夜循环的体素城堡游戏](https://x.com/marcthecreatorr/status/2123058963197362606) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**将游戏环境功能与视频中展示的控制方式对照。**
-
-创作者展示了用 GPT-6.2 Astra xhigh 制作的体素沙盒，其中有城堡、灯笼、水车、昼夜循环和飞行模式。作者报告运行耗时 78 分钟，估算 API 费用约 $5.69。
-
-[![具有昼夜循环的体素城堡游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123058287004229632-poster-b2280028bcab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123058287004229632-5601d374166e.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-37"></a>
-### 案例 37: [下载现成素材得到的霸王龙结果](https://x.com/luckeyfaraday/status/2122854206709051691) (作者 [@luckeyfaraday](https://x.com/luckeyfaraday))
-
-**评估建模任务时，同时检查成品和素材来源。**
-
-作者分享了旋转的霸王龙视频和对话截图；截图说明 Astra 下载了现成的带动画模型，而非自行建模，并将 animalanimator.com 列为素材来源。这提醒读者区分素材组装与原创建模。帖子没有提供完整、可复现的指令记录。
-
-<table><thead><tr><th>图示 1</th><th>图示 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195858391040-3bc46739b1ed.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195858391040-3bc46739b1ed.jpg" alt="下载现成素材得到的霸王龙结果 — 图示 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195904581632-ad500c08062d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122854195904581632-poster-b6fad0683195.jpg" alt="下载现成素材得到的霸王龙结果 — 图示 2" width="360"></a></td></tr></tbody></table>
-
-Type: Limit | Date: 2026-11-18
-
----
-
-<a id="case-38"></a>
-### 案例 38: [单次模型调用得到的篮球运动员姿态](https://x.com/skalskip92/status/2122847867782009063) (作者 [@skalskip92](https://x.com/skalskip92))
-
-**用体育场景检查空间解读与姿态对齐。**
-
-Piotr Skalski 展示了叠加运动员骨架的篮球视频，并称三维姿态估计来自一次 GPT-6.2 Astra high API 调用。视频提供了可观察的对齐示例，但没有证明其在整个数据集上的准确率，也没有记录生产环境的跟踪流程。
-
-[![单次模型调用得到的篮球运动员姿态](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845931888336896-poster-d9ff3af854f1.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845931888336896-502028b390cf.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-39"></a>
-### 案例 39: [通过追问扩展的 Babylon.js 地牢](https://x.com/intheworldofai/status/2122846010367934819) (作者 [@intheworldofai](https://x.com/intheworldofai))
-
-**观察简短追问如何改变已有的浏览器游戏场景。**
-
-创作者先制作了 Minecraft Dungeons 风格的 Babylon.js RPG，随后要求改进。分享的视频展示了冰封锻造区、铁匠和大型魔像战斗。作者称两座地牢均可在单个 HTML 文件中离线运行，并将本次运行标为 Ultra Mode。这是迭代演示，没有提供受控对比。
-
-[![通过追问扩展的 Babylon.js 地牢](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845893455908865-poster-25a2d79f3f20.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122845893455908865-f0b001903b84.mp4)
-
-Type: Demo | Date: 2026-11-18
-
----
-
-<a id="case-40"></a>
-### 案例 40: [LIBERO 试验中的机器人操控代码](https://x.com/withplayground/status/2122844707474522616) (作者 [@withplayground](https://x.com/withplayground))
-
-**比较机器人控制输出时，分别保留各自的评估条件。**
-
-Playground 展示了带标签的机器人操控轨迹，并报告测试了在无法访问模拟器、示范或网络时编写的代码。发布者区分了神经网络方案与 Python 代码方案，称二者在 500 次 LIBERO 试验中的成功率分别为 79% 和 96.8%。这些是发布者的结果，并非独立复现的测量，也不能证明已部署到实体机器人。
-
-[![LIBERO 试验中的机器人操控代码](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122842367208075264-poster-a9d4e9a475f4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122842367208075264-06fcbd0e72d0.mp4)
-
-Type: Evaluation | Date: 2026-11-18
-
----
-
-<a id="case-41"></a>
-### 案例 41: [迭代预算不同的汽车模型](https://x.com/ZryMiller/status/2122841159739580651) (作者 [@ZryMiller](https://x.com/ZryMiller))
-
-**比较几何形状与细节，同时记录每个模型不同的投入时间。**
-
-ZryMiller 展示了分别标为 Astra 6.2 和 Fable 5.2 的两辆白色跑车。创作者称 Astra 用了约三小时，而 Fable 的作品已持续制作两天，并认为 Astra 模型细节较少。观看画面时应保留这种迭代预算差异；这不是同等预算测试。
-
-[![迭代预算不同的汽车模型](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122841072682573824-poster-a76b592b0e63.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122841072682573824-27a7f97b5057.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-42"></a>
-### 案例 42: [不同模型世代用 TikZ 绘制独角兽](https://x.com/Angaisb_/status/2122836282875523449) (作者 [@Angaisb_](https://x.com/Angaisb_))
-
-**用相同绘画要求比较可辨识的形状和视觉细节。**
-
-Angaisb_ 分享的原图在相同的 TikZ 独角兽绘画要求下，将 GPT-4 的简单粉色独角兽与 GPT-6.2 Astra 更精细的插画并列。它是公开的视觉示例，但没有展示完整生成记录，因此不应被解读为总体质量评分。
-
-[![不同模型世代用 TikZ 绘制独角兽](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-43"></a>
-### 案例 43: [用 Blender 制作的牛仔玩具短片](https://x.com/ChrisGPT/status/2122837291874070590) (作者 [@ChrisGPT](https://x.com/ChrisGPT))
-
-**用相同创作要求比较短片调度与角色动作。**
-
-ChrisGPT 分享了带标签的分屏牛仔玩具短片，称 GPT-6.2 Astra 与 Fable 5.2 收到了相同的十秒 Blender 创作要求。作者报告 Astra 耗时约两小时、生成约 60,000 tokens；Fable 则约二十小时、150,000–300,000 tokens。这些是创作者报告的运行数据，公开视频提供视觉对比。
-
-[![用 Blender 制作的牛仔玩具短片](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122837214916673536-poster-727538b72b7b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122837214916673536-da2cd6faa9e1.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-44"></a>
-### 案例 44: [相同要求下的像素风飞行游戏](https://x.com/Densitylucky/status/2122834417647513702) (作者 [@Densitylucky](https://x.com/Densitylucky))
-
-**保留创作者的费用标签，比较游戏呈现和运动效果。**
-
-Densitylucky 展示了分别归属于 Fable 5.2 和 GPT-6.2 Astra 的两款像素风飞行游戏，称两者使用相同提示词，费用分别为 $22.78 和约 $10.03。帖子还提到一个 143 KB 代码文件，并指向回复中的提示词与游戏链接。这些说法伴随录制的对比视频，并非已复现的基准测试。
-
-[![相同要求下的像素风飞行游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122804011715960832-poster-2c7efc75a6c7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122804011715960832-4aa208e66880.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-45"></a>
-### 案例 45: [带装盘动画的浏览器 CD 点唱机](https://x.com/ShadeLurk/status/2122831337321349384) (作者 [@ShadeLurk](https://x.com/ShadeLurk))
-
-**在一个交互页面中结合选曲、机械运动和音频播放。**
-
-ShadeLurk 的点唱机通过机械臂动画在唱片盒与双播放台之间移动 CD。作者介绍其使用 Web Audio 和 Canvas/WebGL，将五首歌曲嵌入单个 HTML 文件，并称回复中提供源码，供读者改编。录屏展示了界面和装盘过程；来源上下文提供了作者的复用说明。
-
-[![带装盘动画的浏览器 CD 点唱机](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122831048778432512-poster-ad656ceeaf63.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122831048778432512-b671cbfaded9.mp4)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-46"></a>
-### 案例 46: [将一段创作者视频改为三种产品广告](https://x.com/magnific/status/2122830927332258093) (作者 [@magnific](https://x.com/magnific))
-
-**区分智能体的流程编排与实际生成、编辑视频的媒体模型。**
-
-Magnific 展示了 Astra 辅助的 MCP 流程，将一段创作者视频制作成三种产品广告。后续帖子明确说明，基础视频由 Seedance 2.5 通过 Magnific MCP 生成，之后的处理使用 Magnific Illusion。Astra 负责协调流程。发布者在帖子串中提供提示词，因此本案例没有声称 Astra 直接合成视频帧。
-
-[阅读基础视频的生成设置](https://x.com/magnific/status/2122830970051240072).
-
-[![将一段创作者视频改为三种产品广告](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830897535926272-poster-b2000a997bd8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830897535926272-104445c4389c.mp4)
-
-Type: Tutorial | Date: 2026-11-17
-
----
-
-<a id="case-47"></a>
-### 案例 47: [分离两个互相扣住的爪形部件](https://x.com/PhysAIAnalysis/status/2122830478663434403) (作者 [@PhysAIAnalysis](https://x.com/PhysAIAnalysis))
-
-**检查仿真操控过程是否真正完成了几何目标。**
-
-Physical AI Analysis 并列展示了爪形部件分离任务。视频要求模型在不破坏任何部件的前提下分离互相扣住的两个部件。发布者称 Astra 将 interlock 指标降到零，而 Fable 5.2 仍处于锁定状态，并给出了耗时和费用。这些是该发布者特定设置下的结果，不代表通用物理推理排名。
-
-[![分离两个互相扣住的爪形部件](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830420450652160-poster-9e835ee2df7b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122830420450652160-3859bea86b4f.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-48"></a>
-### 案例 48: [未来感服装概念与两种广告呈现](https://x.com/Masimo_Blue/status/2122829067238178940) (作者 [@Masimo_Blue](https://x.com/Masimo_Blue))
-
-**观察一个视觉产品概念如何衍生为不同宣传方案。**
-
-Masimo_Blue 先发布归属于 GPT-6.2 Astra 的未来感内裤概念，随后引用该设计帖分享两段宣传视频。图片包含设计和对话上下文；视频采用不同字体、产品布景和灯光。作者也质疑尖锐金属配件的实用性。这些帖子没有完整交代渲染工具或制作流程。
-
-[查看两种宣传呈现](https://x.com/Masimo_Blue/status/2122829971660112029).
-
-<table><thead><tr><th>图示 1</th><th>图示 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288896000-63e2de62584b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288896000-63e2de62584b.jpg" alt="未来感服装概念与两种广告呈现 — 图示 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062339227649-28f334f041ec.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062339227649-28f334f041ec.jpg" alt="未来感服装概念与两种广告呈现 — 图示 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>图示 3</th><th>图示 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062318198784-bb9949078abf.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062318198784-bb9949078abf.jpg" alt="未来感服装概念与两种广告呈现 — 图示 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288941056-fe09897d873a.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829062288941056-fe09897d873a.jpg" alt="未来感服装概念与两种广告呈现 — 图示 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>图示 5</th><th>图示 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929415102464-91c555a9a21d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929415102464-poster-4849f6896d0a.jpg" alt="未来感服装概念与两种广告呈现 — 图示 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929369006080-c5a01b646e59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122829929369006080-poster-a2653c788379.jpg" alt="未来感服装概念与两种广告呈现 — 图示 6" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-49"></a>
-### 案例 49: [模型标签混合的二十个体素场景](https://x.com/voxelbench/status/2122829449330667636) (作者 [@voxelbench](https://x.com/voxelbench))
-
-**比较画廊时，同时核对图内模型标签与帖文说明。**
-
-VoxelBench 的帖文将这组二十张图归于 Astra，并提醒错误率异常高。但图内标签呈现了混合情况：十七张标为 GPT-6.2 Astra，两张标为 GPT-6.2 Sol，还有一张没有模型标签。这里按来源顺序完整保留二十张图，并明确标出这些差别。链接的失败报告与这些精选成功场景一并保留；这组画廊不能证明成功率。
-
-[阅读报告中的生成失败](https://x.com/voxelbench/status/2122778737959969177).
-
-<table><thead><tr><th>GPT-6.2 Astra · 1</th><th>GPT-6.2 Astra · 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190976-a197cd919d57.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190976-a197cd919d57.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 2" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 3</th><th>GPT-6.2 Astra · 4</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984141824-d9b790a4b3a7.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984141824-d9b790a4b3a7.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 3" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888975810560-b28967f83579.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888975810560-b28967f83579.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 4" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 5</th><th>GPT-6.2 Astra · 6</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888980017152-ef9efa130825.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888980017152-ef9efa130825.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 5" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828889038671872-19cdf09a3fb0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828889038671872-19cdf09a3fb0.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 6" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Sol · 7</th><th>GPT-6.2 Sol · 8</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888921300992-2f0d06286796.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888921300992-2f0d06286796.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Sol · 7" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888979951616-2711dacc6f53.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888979951616-2711dacc6f53.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Sol · 8" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>未标模型 · 9</th><th>GPT-6.2 Astra · 10</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888854183936-cfcf29f1cd1e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888854183936-cfcf29f1cd1e.jpg" alt="模型标签混合的二十个体素场景 — 未标模型 · 9" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888841613315-005e1ca7b001.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888841613315-005e1ca7b001.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 10" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 11</th><th>GPT-6.2 Astra · 12</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824819713-ad90bbab448e.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824819713-ad90bbab448e.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 11" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824782848-ff7cbce8062b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824782848-ff7cbce8062b.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 12" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 13</th><th>GPT-6.2 Astra · 14</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984211457-144a7c95c370.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984211457-144a7c95c370.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 13" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888904544256-5bf3a1bb3461.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888904544256-5bf3a1bb3461.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 14" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 15</th><th>GPT-6.2 Astra · 16</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888988434432-198f3d20da1a.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888988434432-198f3d20da1a.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 15" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824832000-029ca87ce81b.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888824832000-029ca87ce81b.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 16" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 17</th><th>GPT-6.2 Astra · 18</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888816443392-5c25a5a25b16.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888816443392-5c25a5a25b16.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 17" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888845832192-fdb202977df8.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888845832192-fdb202977df8.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 18" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · 19</th><th>GPT-6.2 Astra · 20</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888837365760-20c0d461ae97.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888837365760-20c0d461ae97.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 19" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888833183744-85b661c42342.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888833183744-85b661c42342.jpg" alt="模型标签混合的二十个体素场景 — GPT-6.2 Astra · 20" width="360"></a></td></tr></tbody></table>
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-50"></a>
-### 案例 50: [在潜艇游戏中探索亚特兰蒂斯](https://x.com/higgsfield_ai/status/2122827586162340173) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**按照视频中的模型标签比较水下导航场景。**
-
-Higgsfield 展示了归属于 GPT-6.2 Astra 和 Fable 5.2 的分屏游戏对比。潜艇在亚特兰蒂斯风格的水下环境中穿行，画面包含遗迹和游戏界面元素。发布者称作品由 Higgsfield 制作。视频支持场景呈现的视觉比较，但没有记录同等预算基准或全部中间过程。
-
-[![在潜艇游戏中探索亚特兰蒂斯](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122827515605729280-poster-e6514f6c3a4c.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122827515605729280-d2affd96bc04.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-51"></a>
-### 案例 51: [海浪中航行的海盗船动画](https://x.com/Da7_Tech/status/2122826218764439645) (作者 [@Da7_Tech](https://x.com/Da7_Tech))
-
-**在一个紧凑场景中检查水面、船帆与灯光运动的配合。**
-
-Da7_Tech 分享了一段带 GPT-6.2 Astra 标签的海盗船动画。视频展示了细节丰富的帆船、低悬的太阳和流动海水，并保留创作者水印。这是具体的场景动画示例；来源没有公开完整提示词、技术栈或生成记录。
-
-[![海浪中航行的海盗船动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122825729356300288-poster-9db563e047ae.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122825729356300288-be4d1a358b81.mp4)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-52"></a>
-### 案例 52: [基准榜单旁的 Wojak 三维输出](https://x.com/lukaspet/status/2122823744691515729) (作者 [@lukaspet](https://x.com/lukaspet))
-
-**将实际渲染结果与发布者的排名说法一起检查。**
-
-Lukas Peters 分享的 Wojak-Bench 3D 图表同时包含排行榜和可见的 Astra 角色输出。帖子称基准尚未饱和，并特别指出模型仍难以处理 Bike Brainlet Wojak。应借助画面检查这一失败边界，而不是把第一名的说法当作所有创作要求都已解决的证据。
-
-[![基准榜单旁的 Wojak 三维输出](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-53"></a>
-### 案例 53: [在纽约上方化为机甲的 Yonkers](https://x.com/simonw/status/2122822310428279136) (作者 [@simonw](https://x.com/simonw))
-
-**比较两个模型如何理解同一个基于地图的动画要求。**
-
-Simon Willison 分享了带标签的 Astra 与 Sol 结果：按照 Three.js 要求，Yonkers 站起化为机甲，利用 OpenStreetMap 数据在曼哈顿、皇后区和布鲁克林周围移动。并列视频展示了不同的机器人与地图处理方式。链接文章提供上下文；仅凭视频不能证明地理准确性或碰撞行为。
-
-[阅读对比文章](https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/).
-
-[![在纽约上方化为机甲的 Yonkers](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822265545125888-poster-4427e81cb48a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822265545125888-d31b1b651b7e.mp4)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-54"></a>
-### 案例 54: [PacBench 的单页吃豆人复刻](https://news.ycombinator.com/item?id=50537602) (作者 [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime))
-
-**在查看单次提示生成的游戏时，同时检查玩法规则和界面选择。**
-
-PacBench 作者链接了一款 GPT-6.2 Astra 吃豆人复刻，公开了请求与实际使用的模型 ID、high 推理强度、运行元数据和评分说明。游戏包含迷宫、计分板、幽灵名单和键盘控制。作者给出 92 分，并指出页面布局及橙色幽灵延迟出场等限制。评分和费用属于基准作者的测量；读者可通过在线游戏与运行记录自行检查。
-
-[打开游戏与运行记录](https://jonclegg.github.io/pacman-bakeoff/#gpt-6.2-astra).
-
-[![PacBench 的单页吃豆人复刻](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png)
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-55"></a>
-### 案例 55: [带关卡编辑器的 AX Ball 打砖块游戏](https://news.ycombinator.com/item?id=50537589) (作者 [@goyozi](https://news.ycombinator.com/user?id=goyozi))
-
-**借助熟悉的街机玩法，同时检查游戏画面、关卡工具和配套界面。**
-
-Goyozi 称自己制作 DX Ball 风格游戏来比较模型输出，并将 AX Ball 标为 Astra 6.2 的作品。公开页面提供十二关战役、关卡选择器、编辑器、本地最高分和道具说明，以及彩色打砖块画面。创作者另有 Sol、Fable 和 Opus 作品链接。本案例保留 Astra 作品及作者归属；帖子未给出受控评分协议或完整生成记录。
-
-[试玩 AX Ball](https://goyozi.github.io/ax-ball/).
-
-[![带关卡编辑器的 AX Ball 打砖块游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-56"></a>
-### 案例 56: [五档推理强度下的鹈鹕 SVG](https://gist.github.com/simonw/fe836e13c90c00233c9e9e499a941805) (作者 [@simonw](https://github.com/simonw))
-
-**比较五档推理设置对同一小型插画要求的解读。**
-
-Simon Willison 公开了生成骑自行车鹈鹕 SVG 的提示词，以及 GPT-6.2 Astra 在 low、medium、high、xhigh 和 max 推理强度下的原始响应。五幅插画的构图、自行车几何和角色处理各不相同。这里完整保留五种 Astra 输出，而非只选最喜欢的一幅。可打开原始 SVG 检查踏板位置和图层关系；这只是视觉对比，不能证明质量随强度稳定上升。
-
-[阅读创作者讨论](https://news.ycombinator.com/item?id=50535742).
-
-<table><thead><tr><th>GPT-6.2 Astra · low</th><th>GPT-6.2 Astra · medium</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png" alt="五档推理强度下的鹈鹕 SVG — GPT-6.2 Astra · low" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-1-f731156a4a29.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-1-f731156a4a29.png" alt="五档推理强度下的鹈鹕 SVG — GPT-6.2 Astra · medium" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · high</th><th>GPT-6.2 Astra · xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-2-00a13aae0af9.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-2-00a13aae0af9.png" alt="五档推理强度下的鹈鹕 SVG — GPT-6.2 Astra · high" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-3-e5fd8548f7e8.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-3-e5fd8548f7e8.png" alt="五档推理强度下的鹈鹕 SVG — GPT-6.2 Astra · xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-4-cb12b7f6a6f5.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-4-cb12b7f6a6f5.png" alt="五档推理强度下的鹈鹕 SVG — GPT-6.2 Astra · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-57"></a>
-### 案例 57: [仓鼠打乒乓球的 SVG 对比](https://aibenchy.com/compare/openai-gpt-6-2-astra-max/openai-gpt-6-2-sol-max#showcases) (作者 [@XCSme](https://news.ycombinator.com/user?id=XCSme))
-
-**用一条明确公开的提示词比较细致的 SVG 插画呈现。**
-
-AI BENCHY 将 GPT-6.2 Astra max 与 GPT-6.2 Sol max 并列，用同一提示词绘制打乒乓球的仓鼠。Astra 画面采用细致的场馆、带纹理的毛发与近距离球台视角；Sol 则使用较简单的角色和更正面的构图。两个 SVG 及其标签均完整保留。网站中的耗时和费用标签属于其特定运行，不能据此得出通用性能排名。
-
-[阅读创作者讨论](https://news.ycombinator.com/item?id=50537787).
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th><th>GPT-6.2 Sol · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png" alt="仓鼠打乒乓球的 SVG 对比 — GPT-6.2 Astra · max" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-1-b9f000af0420.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-1-b9f000af0420.png" alt="仓鼠打乒乓球的 SVG 对比 — GPT-6.2 Sol · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-58"></a>
-### 案例 58: [五档推理设置下的交互拉面场景](https://news.ycombinator.com/item?id=50536390) (作者 [@stbenjam](https://github.com/stbenjam))
-
-**比较同一无外部依赖场景要求的五种实现，观察细节与氛围。**
-
-Stephen Benjamin 的 Ramen Bench 要求生成单个 HTML 文件，内联 CSS 与 JavaScript，不使用外部素材，呈现热气腾腾的纯素拉面、自然运动和鼠标交互。五个公开的 GPT-6.2 Astra 作品通过 Harbor 在 Codex 中以 low、medium、high、xhigh 和 max 强度运行。运行清单链接 HTML 结果与记录，并区分标价估算费用和订阅收费。预览保留了全部五种场景；请打开原作检查要求中的运动与交互。
-
-[查看 Ramen Bench 及其共同提示词](https://bitbin.de/ramen-bench/).
-
-<table><thead><tr><th>GPT-6.2 Astra · low</th><th>GPT-6.2 Astra · medium</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png" alt="五档推理设置下的交互拉面场景 — GPT-6.2 Astra · low" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-1-37f6f8bf3e0d.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-1-37f6f8bf3e0d.png" alt="五档推理设置下的交互拉面场景 — GPT-6.2 Astra · medium" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · high</th><th>GPT-6.2 Astra · xhigh</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-2-31d0ce07fb69.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-2-31d0ce07fb69.png" alt="五档推理设置下的交互拉面场景 — GPT-6.2 Astra · high" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-3-194cd147469c.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-3-194cd147469c.png" alt="五档推理设置下的交互拉面场景 — GPT-6.2 Astra · xhigh" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6.2 Astra · max</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-4-3af87882fdad.png"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-4-3af87882fdad.png" alt="五档推理设置下的交互拉面场景 — GPT-6.2 Astra · max" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-17
-
----
-
-<a id="case-59"></a>
-### 案例 59: [Meridian Sound Racing 浏览器赛车](https://meridian-futuristic-race.openai.chatgpt.site/) (作者 [@OpenAI](https://openai.com/))
-
-**在官方交互式三维演示中检查选车与驾驶控制。**
-
-OpenAI 的 GPT-6.2 发布文章将 Meridian Sound Racing 介绍为由 GPT-6.2 Astra 构建、赛道穿过城市的可玩未来风赛车。在线页面首先展示选车界面，包含四个制造商、短程冲刺与 Grand Prix 赛事，以及键盘驾驶和加速控制。本预览记录已公开的浏览器作品，不将发布文章中的广泛能力主张视为独立测得的结果。
-
-[阅读官方演示背景](https://openai.com/index/introducing-gpt-6-2-astra-sol/).
-
-[阅读社区讨论](https://news.ycombinator.com/item?id=50535959).
-
-[![Meridian Sound Racing 浏览器赛车](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png)
-
-Type: Demo | Date: 2026-11-17
-
----
-
-<a id="case-1"></a>
-### 案例 1: [3D 直升机场景](https://x.com/SadAlbert10/status/2116957078694817873) (作者 [@SadAlbert10](https://x.com/SadAlbert10))
-
-**通过两个风格迥异的 Three.js 场景，探索程序化直升机建模。**
-
-SadAlbert10 要求使用 Three.js 制作一架写实的马里奥主题直升机，不使用现成模型。配对视频展示了两种不同的场景方案：机场视角与森林停机坪。来源将左侧结果标为 Astra 6/6.2，右侧标为 Opus 5.5。可以根据同一份任务说明比较直升机外形、环境与呈现方式，同时保持创作者给出的模型标签和排列顺序。
-
-[阅读创作者公开的任务说明](https://x.com/SadAlbert10/status/2116957078694817873).
-
-<table><thead><tr><th>Astra 6/6.2</th><th>Opus 5.5</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956217906257920-c27520c02f21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956217906257920-poster-e0ff39cdca51.jpg" alt="3D 直升机场景 — Astra 6/6.2" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956800599891968-38eaa970ca0d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116956800599891968-poster-19eb27d8989c.jpg" alt="3D 直升机场景 — Opus 5.5" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-01
-
----
-
-<a id="case-2"></a>
-### 案例 2: [写实 PS5 手柄 SVG](https://x.com/SadAlbert10/status/2116897424564515104) (作者 [@SadAlbert10](https://x.com/SadAlbert10))
-
-**用熟悉的产品检验造型、明暗和材质细节。**
-
-SadAlbert10 将一幅 PS5 手柄插画作为 SVG 结果展示，并称它在不提供参考图的情况下，一次尝试便完成。公开任务说明很简短：制作一个写实的 PS5 手柄。可见图像结合了白色外壳、深色中央握柄、熟悉的按键和柔和阴影。这个视觉设计案例适合用来观察可辨识的几何造型与产品细节；原帖提供了图像，以及作者对矢量输出的描述。
-
-[阅读创作者公开的任务说明](https://x.com/SadAlbert10/status/2116952001313661325).
-
-[![写实 PS5 手柄 SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-3"></a>
-### 案例 3: [机器人在手绘森林中苏醒](https://x.com/leo114119/status/2117209849842761983) (作者 [@leo114119](https://x.com/leo114119))
-
-**将详细的场景任务说明转化为一段短动画。**
-
-Leo 对比了古老机器人在森林中苏醒并起飞的动画，上方序列标为 Astra，下方标为 Fable 5.5。公开提示词要求手绘 2D 风格，并交付单个自包含 HTML 文件，同时明确了光照、动作与场面调度。来源注明 Fable 部分出自 Chetaslua，并将 Astra 结果描述为 6(6.2)。可以比较各段动画如何诠释相同的场景设定、剧情节点与视觉方向。
-
-[阅读创作者公开的任务说明](https://x.com/leo114119/status/2117210142869508421).
-
-[![机器人在手绘森林中苏醒](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117209138287558656-poster-aee2e0d96fc2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117209138287558656-3b96cdfd1225.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-4"></a>
-### 案例 4: [鹈鹕骑车穿越垂直环道](https://x.com/FiniYang/status/2116856735390683281) (作者 [@FiniYang](https://x.com/FiniYang))
-
-**将角色运动、自行车与循环的三维轨道结合起来。**
-
-FiniYang 的第一个演示把一只骑红色自行车的白鹈鹕放在海岸景色上方。轨道向上形成垂直环道，画面中骑行者在日食太阳的背景前倒悬，随后朝桥梁返回。这段视频适合观察角色姿态、自行车朝向、轨道几何与镜头构图如何共同发挥作用。同一环道作品的转发，以及后来采用分屏方式展示的对比，均与原作归为一组。
-
-[![鹈鹕骑车穿越垂直环道](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116856401951916032-poster-daaf3375c4f1.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116856401951916032-8c99df03c103.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-5"></a>
-### 案例 5: [半开放世界 3D RPG](https://x.com/FiniYang/status/2116886715596243396) (作者 [@FiniYang](https://x.com/FiniYang))
-
-**观察一个整合角色、环境与界面的小型游戏世界。**
-
-FiniYang 的第二个演示是一款半开放世界角色扮演游戏，创作者称其一次完成。视频展示了一名第三人称角色穿行于石质遗迹和植被之间，小地图、任务文字与动作图标围绕场景排列。这段视频将世界构建与游戏界面设计整合为一个可见成果。可前往原帖观看创作者的游戏演示，并把场景用作紧凑型 RPG 原型组件的参考。
-
-[![半开放世界 3D RPG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116861535880667136-poster-ccd84f6498ab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116861535880667136-a0de6d3c3f6e.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-6"></a>
-### 案例 6: [Coastal Cruise：3D 鹈鹕骑行者](https://x.com/leo114119/status/2116800709006147761) (作者 [@leo114119](https://x.com/leo114119))
-
-**在紧凑的场景播放器界面中呈现角色动画。**
-
-Leo 的 Coastal Cruise 页面展示了一只戴头盔的鹈鹕，骑着绿色自行车，位于海边和灯塔旁。场景下方设有播放与速度控件，让整个成果像一件小型互动展品。Leo 报告耗时约十一分钟。角色、自行车、海滨环境和页面布局，使这个 3D 示例区别于另一项手绘骑行习作。可以同时观察场景构图，以及播放器呈现动画的方式。
-
-[![Coastal Cruise：3D 鹈鹕骑行者](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116800020846669824-poster-750e21c97f32.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116800020846669824-f0382252a619.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-7"></a>
-### 案例 7: [The Pelican Cyclist：插画风海滨骑行](https://x.com/leo114119/status/2116799581912809500) (作者 [@leo114119](https://x.com/leo114119))
-
-**探索经典“鹈鹕骑自行车”任务的平面插画表现。**
-
-Leo 的另一项 Pelican Cyclist 示例采用手绘海滨场景，包含落日、灯塔和略带纹理的配色。插画下方设有暂停控件和播放速度选项。该作品的视觉语言与页面布局均不同于 Coastal Cruise，因此作为独立演示收录。可以用它比较：同一个熟悉题材，如何变成具有空间感的角色场景，或较为宁静的插画动态习作。
-
-[![The Pelican Cyclist：插画风海滨骑行](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116798977471660032-poster-2d19530df880.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116798977471660032-9cb6c115e357.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-8"></a>
-### 案例 8: [像素艺术中的日式幻想城市](https://x.com/notjazii/status/2117323835364245744) (作者 [@notjazii](https://x.com/notjazii))
-
-**对比两种对详细城市动画任务说明的诠释。**
-
-notjazii 分享了一张上下分屏 GIF，展示两座日式滨水城市，其中有城堡、桥梁、船只与月夜天空。上方面板标为 GPT-6.2 Astra，下方面板标为 GPT-6 Astra。创作者称两者使用相同提示词、各尝试一次，推理强度均设为 max。较新的运行由一位朋友在 Codex 中完成，较早的运行则使用 Devin。进行视觉比较时，应同时保留所用工具与操作者的这项差异。
-
-[阅读创作者公开的任务说明](https://x.com/notjazii/status/2117324134749536391).
-
-[![像素艺术中的日式幻想城市](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117322856392761346-poster-1f53380a2b4e.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117322856392761346-b4e4ea16dd58.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-9"></a>
-### 案例 9: [模型介绍动画](https://x.com/GulaGala001/status/2116921245296132479) (作者 [@GulaGala001](https://x.com/GulaGala001))
-
-**观察一段围绕抽象图像与字体设计展开的短动态设计作品。**
-
-GulaGala001 分享了一段 24 秒的介绍动画，并称其由 gpt-6.2-astra 制作。视频将带反射效果的抽象圆环与不断变化的介绍文字结合，其中包括显示 Every question 的画面。它将案例范围从游戏与角色场景扩展到紧凑的宣传动态作品。观看已发布视频时，可以关注中央图形、对比度与字体设计之间的关系；来源未说明具体实现或制作方法。
-
-[![模型介绍动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116920930513604608-poster-4475d740df48.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116920930513604608-6bd1bd586ff6.mp4)
-
-Type: Demo | Date: 2026-11-01
-
----
-
-<a id="case-10"></a>
-### 案例 10: [四个模型构建开放世界 RPG](https://x.com/noclipepe/status/2117222592536789149) (作者 [@noclipepe](https://x.com/noclipepe))
-
-**在同一个展示中比较四种游戏场景方案。**
-
-noclipepe 在一段对比视频中展示了四个 RPG 输出：GPT-6.2 Astra (?)、Fable 5.5 (routing)、Opus 5.5 和 Fable 5.1。发布者表示使用了共同提示词，并对比环境、光照和游戏演示方式。Astra 面板展示了明亮的遗迹与魔像场景。阅读比较时，应保留来源中的问号和 routing 标签。这段带 AI/ML API 品牌的视频包含发布者自己的评分，而非受控基准测试。
-
-[![四个模型构建开放世界 RPG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117218725535318017-poster-0b6e24e1c4cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117218725535318017-3d9decec517a.mp4)
-
-Type: Evaluation | Date: 2026-11-02
-
----
-
-<a id="case-11"></a>
-### 案例 11: [PS5 手柄四方对比](https://x.com/marcthecreatorr/status/2117596659215417399) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**比较四个结果的按键位置、比例和光照。**
-
-Marc 发布了四张 PS5 手柄结果，分别标注 Fable 5.5、GPT-6.2 Astra、Opus 5.5 和 GPT-6 Astra。共同的任务要求生成 SVG。右上方结果采用倾斜视角，与本合集早先的正面手柄不同。Marc 后来质疑 Astra 画面是否为纯 SVG，因此这张图适用于比较视觉呈现。
-
-[阅读创作者公开的任务说明](https://x.com/marcthecreatorr/status/2117596659215417399).
-
-[![PS5 手柄四方对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg)
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-12"></a>
-### 案例 12: [后藤一里与吉他 SVG 对比](https://linux.do/t/topic/3117060) (作者 [@nelia](https://linux.do/u/nelia))
-
-**比较同一插画任务时，将有参考与无参考的结果分开。**
-
-Nelia 要求不调用图像模型，制作后藤一里骑在吉他上的 SVG 插画。首帖展示了标注为 GPT-6.2 Astra 的无参考结果，以及 GPT-6 Astra 和 Opus 5.5 在有参考与无参考条件下的示例。运行条件不同，适合在参考条件相同的结果之间比较可见的插画表现。
-
-[阅读创作者公开的任务说明](https://linux.do/t/topic/3117060).
-
-<table><thead><tr><th>GPT-6.2 Astra · 无参考图</th><th>Opus 5.5 · 无参考图</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg" alt="后藤一里与吉他 SVG 对比 — GPT-6.2 Astra · 无参考图" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-2-6653b92c6da8.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-2-6653b92c6da8.jpg" alt="后藤一里与吉他 SVG 对比 — Opus 5.5 · 无参考图" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>Opus 5.5 Max · 有参考图</th><th>GPT-6 Astra · 无参考图</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-3-835157487535.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-3-835157487535.jpg" alt="后藤一里与吉他 SVG 对比 — Opus 5.5 Max · 有参考图" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-4-f6dfeeaf23c0.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-4-f6dfeeaf23c0.jpg" alt="后藤一里与吉他 SVG 对比 — GPT-6 Astra · 无参考图" width="360"></a></td></tr></tbody></table>
-
-<table><thead><tr><th>GPT-6 Astra · 有参考图</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-5-1fc92a043d16.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-5-1fc92a043d16.jpg" alt="后藤一里与吉他 SVG 对比 — GPT-6 Astra · 有参考图" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-13"></a>
-### 案例 13: [The Snow Post 互动车站](https://linux.do/t/topic/3117060#post_10) (作者 [@nelia](https://linux.do/u/nelia))
-
-**用可探索的场景将视觉氛围与小型叙事互动结合起来。**
-
-Nelia 链接了名为 The Snow Post 的在线 HTML 场景，并标注为 GPT-6.2 Astra 的输出。画面展示了雪夜中灯光温暖的车站，可以切换视角并打开一封信。案例收录的是公开演示的截图。创作者的回复也描述了这段 3D 雪景的任务说明。
-
-[阅读创作者公开的任务说明](https://linux.do/t/topic/3117060#post_10).
-
-[打开互动车站](https://yukino-snowletter-halt.atonelia.chatgpt.site/).
-
-[![The Snow Post 互动车站](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png)
-
-Type: Demo | Date: 2026-11-03
-
----
-
-<a id="case-14"></a>
-### 案例 14: [云层上方飞行的生物](https://x.com/AI_Screening/status/2117614469442588847) (作者 [@AI_Screening](https://x.com/AI_Screening))
-
-**对比两段飞行场景的轮廓、光照与镜头构图。**
-
-AI_Screening 发布了一段上下排列的 Arena 对比视频，分别标注 Gemini 4 Carbon checkpoint 和 GPT-6.2 Astra。上方场景以橙色太阳衬托深色飞行身影，下方以更宽的视角展示浅色云层和山脉。这段视频可用于比较两种呈现方式，来源未给出受控条件下的性能评分。
-
-[![云层上方飞行的生物](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117614345534488576-poster-e742bc1466cd.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117614345534488576-d2bac7ad0c70.mp4)
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-15"></a>
-### 案例 15: [海滨鹈鹕动画与静态图](https://x.com/hakmgpt/status/2117644908722835749) (作者 [@hakmgpt](https://x.com/hakmgpt))
-
-**沿用同一份海滨场景任务说明，对比动画与静态构图的表现。**
-
-hakmgpt 分享了名为 The Tidal Rider 的动画，以及另一张鹈鹕骑自行车的静态图。发布者表示，结果来自一位朋友，使用同一提示词，分别标注 GPT-6.2 Astra Xhigh 与 GPT-6 Astra max，并指出实际路由不确定。这组作品展示了同一任务下自行车造型、海岸线和鹈鹕身体比例的变化。两项结果采用了不同的推理设置。
-
-<table><thead><tr><th>动画</th><th>静态图</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853517369344-73b02afe11b4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853517369344-poster-8e32e31d82f1.jpg" alt="海滨鹈鹕动画与静态图 — 动画" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853521563648-edfca969747d.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117644853521563648-edfca969747d.jpg" alt="海滨鹈鹕动画与静态图 — 静态图" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-03
-
----
-
-<a id="case-16"></a>
-### 案例 16: [Minecraft 风景 SVG](https://x.com/FixlationAI/status/2117646465325527064) (作者 [@FixlationAI](https://x.com/FixlationAI))
-
-**选一个熟悉的游戏画面，观察矢量重制如何保留像素风细节。**
-
-FixlationAI 将这张图介绍为 GPT-6.2 Astra 对 Minecraft 游戏画面的 SVG 重制。画面可见方块地形、河流、村庄，以及前景的工具和物品栏。可以查看重制后保留了哪些特征。帖子展示的是渲染结果，仅凭图像无法判断 SVG 的结构。
-
-[![Minecraft 风景 SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg)
-
-Type: Demo | Date: 2026-11-03
-
----
-
-<a id="case-17"></a>
-### 案例 17: [中国山水与建筑动画](https://x.com/YFeng2022/status/2117924044439712156) (作者 [@YFeng2022](https://x.com/YFeng2022))
-
-**用统一的视觉主题串联较长动画中的山水、建筑和音乐。**
-
-YFeng2022 发布了约三分半钟的动画 Chinese Aesthetics，画面从水墨风山水转至园林亭台，再进入建筑内部。创作者称使用了 Three.js、TypeScript 和 Vite，未使用 3D 素材，音乐则用 Python 合成。帖子将本次运行标为 GPT6-PRO，并询问是否路由至 GPT-6.2 Astra。
-
-[![中国山水与建筑动画](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117922484657741824-poster-017d9025411b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117922484657741824-c1bb389e18ef.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-18"></a>
-### 案例 18: [拉开天空的风筝](https://x.com/pankajkumar_dev/status/2117948791496032542) (作者 [@pankajkumar_dev](https://x.com/pankajkumar_dev))
-
-**将一个视觉叙事节点做成动画网页，让转折清楚可见。**
-
-Pankaj Kumar 要求制作一个手绘动画网页：孩子放飞红风筝，风筝拉开乌云，露出日出。视频同时展示了风筝线、摇动的草和飞鸟，以及天空的变化。创作者还分享了项目源码，并提到后来对手部做过修正。
-
-[阅读创作者公开的任务说明](https://x.com/pankajkumar_dev/status/2117948791496032542).
-
-[查看项目源码](https://github.com/PankajKumardev/The-Kite-That-Pulled-the-Sky).
-
-[![拉开天空的风筝](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117947822310051840-poster-24dd2030b636.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117947822310051840-165bbde0aea5.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-19"></a>
-### 案例 19: [Root 游戏场景演示](https://x.com/mirochill/status/2117967584108708169) (作者 [@mirochill](https://x.com/mirochill))
-
-**观察游戏原型如何把环境细节和界面结合起来。**
-
-Mirochill 发布了标注 GPT Astra 6.2 Max 的 Root 演示。录像展示带有家具和游戏界面元素的房间。创作者讨论了视觉结果，并称界面简单。读者可以用视频比较场景细节与屏幕上的信息量。
-
-[![Root 游戏场景演示](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117967318160494593-poster-7962246667b7.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117967318160494593-b2fa275a855a.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-20"></a>
-### 案例 20: [Ruby Kart 浏览器赛车游戏](https://x.com/N1n3VASthR33H/status/2117988488041890064) (作者 [@N1n3VASthR33H](https://x.com/N1n3VASthR33H))
-
-**研究浏览器赛车原型如何组织比赛、赛道选择和界面。**
-
-N1n3VASthR33H 分享了 Ruby Kart，称用 GPT-6.2 Astra 测试路由经过多轮交互完成。原始视频展示了浏览器卡丁车游戏及其展示页面。创作者提供了 HTML 项目和可游玩的版本，并明确要求转载时注明来源。
-
-[查看 HTML 项目](https://github.com/vvvvvvvvvashhh/ruby-kart).
-
-[![Ruby Kart 浏览器赛车游戏](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117982148850544640-poster-406fd7fd7425.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117982148850544640-94d0e75c3551.mp4)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-21"></a>
-### 案例 21: [宝可梦战斗场景 SVG](https://x.com/mirochill/status/2117994297186226593) (作者 [@mirochill](https://x.com/mirochill))
-
-**观察矢量场景如何表现角色轮廓、空间层次和动作线条。**
-
-Mirochill 展示了宝可梦场景的 SVG 重制，并称未提供参考图。画面中，一只绿色生物位于两个对峙角色上方，水面、岩石和光照将各个轮廓区分开来。可见结果展示了构图方式。来源称其为 SVG，但未提供底层文件。
-
-[![宝可梦战斗场景 SVG](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg)
-
-Type: Demo | Date: 2026-11-04
-
----
-
-<a id="case-22"></a>
-### 案例 22: [苔藓森林里的机器人动画对比](https://x.com/YouArtStudio/status/2118023643393343757) (作者 [@YouArtStudio](https://x.com/YouArtStudio))
-
-**对比两段由代码生成的动画如何用轮廓、尺度与地景呈现机器人。**
-
-YouArtStudio 发布了一段上下拼接的视频，上方标为 GPT-6.2 Astra，下方标为 Fable 5.5，并称两段都由代码生成。上方片段展示了一台林地中的机器人，配有圆形头盔和琥珀色眼睛。下方片段复用了本合集此前森林对比中 Chetaslua 的 Fable 5.5 动画。上方片段是独立作品，视频未展示原始制作过程。
-
-[查看此前的森林对比](https://x.com/leo114119/status/2117209849842761983).
-
-[![苔藓森林里的机器人动画对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118023628117725184-poster-bcdcf77d0cab.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118023628117725184-a0e3fe8cc2f2.mp4)
-
-Type: Evaluation | Date: 2026-11-05
-
----
-
-<a id="case-23"></a>
-### 案例 23: [Hatch Panic 生存游戏原型](https://x.com/mirochill/status/2118069196449833414) (作者 [@mirochill](https://x.com/mirochill))
-
-**用生存游戏任务说明检验菜单、素材风格的一致性和玩法反馈。**
-
-Mirochill 分享了一款名为 Hatch Panic! 的 60 Seconds! 重制作品。录像展示了插画风标题画面与游戏界面。创作者称结果可能通过 GPT-6.2 Astra 路由生成，并讨论了生成的美术素材。来源未确认实际路由，也未量化改进程度。
-
-[![Hatch Panic 生存游戏原型](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118068136633135104-poster-8ec60b8574cf.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118068136633135104-fce022f42bed.mp4)
-
-Type: Demo | Date: 2026-11-05
-
----
-
-<a id="case-24"></a>
-### 案例 24: [海滨鹈鹕 SVG 对比](https://x.com/leo114119/status/2118711360687370622) (作者 [@leo114119](https://x.com/leo114119))
-
-**沿用同一份 SVG 动画任务说明，对比两项输出如何构成循环骑行动画。**
-
-Leo 分享了 ferret 的两项海滨鹈鹕作品。任务要求制作一个 HTML 页面，呈现鹈鹕骑自行车的 2D SVG 动画。上图标为 GPT-6 Astra，下图标为 GPT-6.2 Astra。可以比较画面中鹈鹕、自行车和海岸线的布局。附上的拼图是两个页面的静态预览。
-
-[阅读创作者公开的任务说明](https://x.com/leo114119/status/2118711360687370622).
-
-[查看 ferret（问心）的原始对比](https://linux.do/t/topic/3132699).
-
-[![海滨鹈鹕 SVG 对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-25"></a>
-### 案例 25: [玻璃质感机械孔雀对比](https://x.com/leo114119/status/2118715056070467912) (作者 [@leo114119](https://x.com/leo114119))
-
-**通过重复的羽毛造型和高光，对比两项结果如何表现玻璃质感。**
-
-Leo 分享了 ferret 的机械孔雀对比。上方 GPT-6 Astra 画面中的羽扇更平面。下方 GPT-6.2 Astra 画面中的羽毛分层、身体和底座有更明显的空间感。两张截图适合比较材质线索与构图，控件的实际表现无法从截图判断。
-
-[查看 ferret（问心）的原始对比](https://linux.do/t/topic/3132699).
-
-[![玻璃质感机械孔雀对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-26"></a>
-### 案例 26: [云层之上的龙城](https://x.com/leo114119/status/2118731885371150821) (作者 [@leo114119](https://x.com/leo114119))
-
-**对比同一幻想场景中两种方案的表面细节与空间层次。**
-
-Leo 分享了 ferret 的「云层之上的龙城」对比，上方标为 GPT-6 Astra，下方标为 GPT-6.2 Astra。两幅场景都在云层上方的建筑之间放置了一条长龙。下方画面的鳞片、头部细节和前景层次更加清晰。这些可见差异可用于设计对比，原始运行条件由 ferret 说明。
-
-[查看 ferret（问心）的原始对比](https://linux.do/t/topic/3132699).
-
-[![云层之上的龙城](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg)
-
-Type: Evaluation | Date: 2026-11-06
-
----
-
-<a id="case-27"></a>
-### 案例 27: [鹦鹉骑电动滑板车](https://x.com/leo114119/status/2118846415845904510) (作者 [@leo114119](https://x.com/leo114119))
-
-**用有趣的出行场景观察网页如何搭配插画和控件。**
-
-Leo 展示了一个海滨主题网页，画中鹦鹉骑着红色电动滑板车。骑行者位于海岸线和灯塔前，图像下方设有界面控件。帖子将这项结果描述为一次可能使用 GPT-6.2 Astra 的 Codex 测试。截图记录了网页的呈现效果。
-
-[![鹦鹉骑电动滑板车](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg)
-
-Type: Demo | Date: 2026-11-07
-
----
-
-<a id="case-28"></a>
-### 案例 28: [手表机芯爆炸图对比](https://x.com/leo114119/status/2118856012274749530) (作者 [@leo114119](https://x.com/leo114119))
-
-**对比爆炸图如何利用间距、深度和标注帮助读者查看零件。**
-
-Leo 分享了 ferret 的两种手表机芯爆炸图网页，上方标为 GPT-6 Astra，下方标为 GPT-6.2 Astra。两者都沿垂直方向分层展示零件。下方版本的表盘、齿轮形状和外壳之间对比更强。截图展示了示意图的呈现方式，未验证机械尺寸。
-
-[查看 ferret（问心）的原始对比](https://linux.do/t/topic/3132699).
-
-[![手表机芯爆炸图对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-29"></a>
-### 案例 29: [十二生肖插画网格](https://x.com/leo114119/status/2118871556000776276) (作者 [@leo114119](https://x.com/leo114119))
-
-**用一组固定题材对比布局与插画风格的一致性。**
-
-Leo 分享了 ferret 对两个十二生肖页面的比较。上方 GPT-6 Astra 页面上的动物画得更淡。下方 GPT-6.2 Astra 页面上的部分动物有更浓的阴影和更丰富的细节。可以比较十二种动物的排列，以及各页面内部的表现是否一致。
-
-[查看 ferret（问心）的原始对比](https://linux.do/t/topic/3132699).
-
-[![十二生肖插画网格](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-30"></a>
-### 案例 30: [蝴蝶标本展示对比](https://x.com/leo114119/status/2118887410272440412) (作者 [@leo114119](https://x.com/leo114119))
-
-**从留白、标注和色彩入手，对比标本陈列的视觉层次。**
-
-Leo 分享了 ferret 的蝴蝶标本盒页面，上方标为 GPT-6 Astra，下方标为 GPT-6.2 Astra。两者都采用带框网格。下方版本的翅膀姿态更加多样，也能看到文字标注和阴影。两者并排有助于区分装饰性图片网格与呈现实物标本盒观感的设计。
-
-[查看 ferret（问心）的原始对比](https://linux.do/t/topic/3132699).
-
-[![蝴蝶标本展示对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg)
-
-Type: Evaluation | Date: 2026-11-07
-
----
-
-<a id="case-31"></a>
-### 案例 31: [孙悟空驾驶飞机动画对比](https://x.com/leo114119/status/2119212146970267749) (作者 [@leo114119](https://x.com/leo114119))
-
-**对比同一飞行场景在两个版本中的角色表现与镜头安排。**
-
-Leo 分享了一段孙悟空驾驶红色飞机的合成视频。上半部分标为 GPT-6.2 Astra，在地景上方展示了圆润的角色与立体飞机。下半部分标为 GPT-6 Astra，采用更平面的插画手法。合成视频保留发布者的标签和排列顺序。
-
-[![孙悟空驾驶飞机动画对比](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119212087851225088-poster-ddfddf30bb2a.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119212087851225088-4161c8a02a23.mp4)
-
-Type: Evaluation | Date: 2026-11-08
-
----
-
-<a id="case-32"></a>
-### 案例 32: [太空惊悚短片](https://x.com/ATFANSEN/status/2119323025229410673) (作者 [@ATFANSEN](https://x.com/ATFANSEN))
-
-**比较叙事短片时，分别观察镜头构图与节奏。**
-
-ATFANSEN 回复了一条测试提示词的请求，并提供这段短片。UFO2002616 链接了同一段视频，称其来自一位朋友运行 GPT-6.2 Astra 的结果。画面包含风格化驾驶舱与戏剧性的太空影像。提示词作者分别评论了视觉细节和节奏，这些观感针对的是所分享的短片。
-
-[查看提示词作者对作品来源的说明](https://x.com/UFO2002616/status/2119344880115740709).
-
-[![太空惊悚短片](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119322919436484608-poster-a58b8c5be500.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119322919436484608-e7b0b2653a7e.mp4)
-
-Type: Demo | Date: 2026-11-08
-
----
-
-<a id="case-33"></a>
-### 案例 33: [两张写实鹈鹕骑行插画](https://x.com/Mashiro_0619/status/2119369786513821916) (作者 [@Mashiro_0619](https://x.com/Mashiro_0619))
-
-**对比两张静态图中的羽毛、自行车造型与海滨光线。**
-
-Mashiro 发布了两张海滨鹈鹕插画，称 GPT-6.2 Astra 和 Fable 5.5 使用了同一提示词。一只鹈鹕的羽毛较深、光线较暖，另一只更白，背景是更清澈的蓝天。帖子邀请读者猜测各图对应的模型，因此对比保留原始图片顺序，模型对应关系留给读者判断。
-
-<table><thead><tr><th>结果 1</th><th>结果 2</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg" alt="两张写实鹈鹕骑行插画 — 结果 1" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369776367816704-70ba33013015.jpg"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369776367816704-70ba33013015.jpg" alt="两张写实鹈鹕骑行插画 — 结果 2" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-08
-
----
-
-<a id="case-34"></a>
-### 案例 34: [樱丘车站光照习作](https://x.com/NFT_Chen/status/2119445997193773129) (作者 [@NFT_Chen](https://x.com/NFT_Chen))
-
-**对比光照变化时招牌和场景中的小细节是否依然清晰。**
-
-NFT_Chen 发布了一段标注 GPT-6.2 Astra 的视频，展示街道及挂有「桜ヶ丘」招牌的车站。来源描述了从黄昏色调到粉紫夜色的三种光照处理。可借助可见的车站名和反复出现的前景细节，比较不同光照下的场景连续性。
-
-[![樱丘车站光照习作](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119444368012845056-poster-de4d6c90607d.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119444368012845056-ee64f913b52c.mp4)
-
-Type: Demo | Date: 2026-11-08
-
----
-
-<a id="case-35"></a>
-### 案例 35: [Stellaris 风格行星界面对比](https://x.com/j4kcdq/status/2119666983272882237) (作者 [@j4kcdq](https://x.com/j4kcdq))
-
-**对比两个原型如何结合行星渲染和清晰的界面控件。**
-
-j4kcdq 分享了两个 Stellaris 主题结果，称每个都在单轮交互中完成。来源将第一段录像标为 GPT-6.2 Astra，第二段标为 GPT-6 Astra。第一段仅展示一颗行星，适合对比这颗带行星环的行星如何呈现，以及光照和界面设计，其他行星或功能需另行观察。
-
-[阅读创作者公开的任务说明](https://x.com/j4kcdq/status/2119666983272882237).
-
-<table><thead><tr><th>GPT-6.2 Astra</th><th>GPT-6 Astra</th></tr></thead><tbody><tr><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666926402326528-81f6d792ecfb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666926402326528-poster-3bedb13f8283.jpg" alt="Stellaris 风格行星界面对比 — GPT-6.2 Astra" width="360"></a></td><td align="center"><a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666954751643648-d6f6a666e7b9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119666954751643648-poster-a84dc8f15c6c.jpg" alt="Stellaris 风格行星界面对比 — GPT-6 Astra" width="360"></a></td></tr></tbody></table>
-
-Type: Evaluation | Date: 2026-11-09
-
----
-
-<a id="case-36"></a>
-### 案例 36: [日出时鲸鱼跃出海面](https://x.com/twno1indiaa3/status/2119697671007146271) (作者 [@twno1indiaa3](https://x.com/twno1indiaa3))
-
-**用明确的时序和事件顺序描述一段短竖屏动画。**
-
-创作者发布了一段竖屏短片：黎明的海面上出现一艘小船，随后鲸鱼跃出水面，并出现彩虹。公开任务说明指定了跃起的时序和光线变化。所分享的视频总时长约 4.55 秒。创作者询问结果是否来自 GPT-6.2 Astra 路由。这段视频展示了画面顺序，模型归属仍是创作者提出的问题。
-
-[阅读创作者公开的任务说明](https://x.com/twno1indiaa3/status/2119697671007146271).
-
-[![日出时鲸鱼跃出海面](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119697636861386752-poster-aaeedf32e13f.jpg)](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119697636861386752-ad3e3804e9bc.mp4)
-
-Type: Demo | Date: 2026-11-09
-
----
+- [🎬 6.3 · 游戏与模拟](#astra-63-play) (31)
+- [🎬 6.3 · 三维场景与建模](#astra-63-world) (55)
+- [🎬 6.3 · 动画与镜头](#astra-63-film) (48)
+- [🎬 6.3 · 视频剪辑与解说](#astra-63-cut) (40)
+- [🎬 6.3 · 代码与工程](#astra-63-build) (16)
+- [🎬 6.3 · 插画与界面](#astra-63-visual) (25)
+- [🎬 6.3 · 音乐与声音](#astra-63-audio) (23)
+- [🎬 6.2 · 3D 与动画](#astra-62-3d-animation) (55)
+- [🎬 6.2 · 插画](#astra-62-illustration) (20)
+- [🎬 6.2 · 游戏与场景](#astra-62-games-scenes) (35)
+- [🎬 6.2 · 前端与动态设计](#astra-62-front-end-motion) (31)
+- [相关仓库](#related-repositories)
+- [快速开始](#quick-start)
+- [致谢](#acknowledge)
+
+<a id="astra-63-play"></a>
+## 🎬 6.3 · 游戏与模拟
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-142"></a><a href="usecases/zh-CN/astra-63-142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-6-0-card-6e4bbf8b180b10d41d.gif" alt="高楼人群模拟 · WebGPU" width="100%"></a><br><a href="https://x.com/dreamwieber/status/2131583766497996974"><b>高楼人群模拟 · WebGPU</b></a><br><sub><a href="https://x.com/dreamwieber">@dreamwieber</a> · <a href="usecases/zh-CN/astra-63-142.md">查看案例 142</a></sub></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="usecases/zh-CN/astra-63-143.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-84-0-card-87da145a240e207f88.gif" alt="单文件游戏世界 · HTML · ＜15 MB" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131553197080576035"><b>单文件游戏世界 · HTML · ＜15 MB</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-63-143.md">查看案例 143</a></sub></td>
+<td width="33%" valign="top"><a id="case-148"></a><a href="usecases/zh-CN/astra-63-148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-323-0-card-0dd0b36443c458e398.gif" alt="操控海洋生物 · 3D" width="100%"></a><br><a href="https://x.com/pter/status/2131511624758669562"><b>操控海洋生物 · 3D</b></a><br><sub><a href="https://x.com/pter">@pter</a> · <a href="usecases/zh-CN/astra-63-148.md">查看案例 148</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-149"></a><a href="usecases/zh-CN/astra-63-149.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-455-0-card-1e8f083cd8ec2083c4.gif" alt="自制引擎像素游戏 · RPG" width="100%"></a><br><a href="https://x.com/Dimillian/status/2131495034520297508"><b>自制引擎像素游戏 · RPG</b></a><br><sub><a href="https://x.com/Dimillian">@Dimillian</a> · <a href="usecases/zh-CN/astra-63-149.md">查看案例 149</a></sub></td>
+<td width="33%" valign="top"><a id="case-153"></a><a href="usecases/zh-CN/astra-63-153.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-3-0-card-f33c2f7ad19a49a077.gif" alt="键盘逃脱游戏 · fal" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2131588668800565550"><b>键盘逃脱游戏 · fal</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="usecases/zh-CN/astra-63-153.md">查看案例 153</a></sub></td>
+<td width="33%" valign="top"><a id="case-155"></a><a href="usecases/zh-CN/astra-63-155.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-12-0-card-020376fd3c34c7e777.gif" alt="邮轮地图 · Aftershock · Capsize" width="100%"></a><br><a href="https://x.com/mattshumer_/status/2131579748094501333"><b>邮轮地图 · Aftershock · Capsize</b></a><br><sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · <a href="usecases/zh-CN/astra-63-155.md">查看案例 155</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-159"></a><a href="usecases/zh-CN/astra-63-159.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-112-0-card-bbf4890a0dcf7a697c.gif" alt="风暴中的城市游戏 · Blender" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131546330287784256"><b>风暴中的城市游戏 · Blender</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-63-159.md">查看案例 159</a></sub></td>
+<td width="33%" valign="top"><a id="case-161"></a><a href="usecases/zh-CN/astra-63-161.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-143-0-card-96c3f0e737d97ec337.gif" alt="暗黑教堂角色扮演游戏 · Three.js" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2131539183445446770"><b>暗黑教堂角色扮演游戏 · Three.js</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-63-161.md">查看案例 161</a></sub></td>
+<td width="33%" valign="top"><a id="case-164"></a><a href="usecases/zh-CN/astra-63-164.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-236-0-card-5be985a9819fb1d87e.gif" alt="35 个模型组成的街区游戏 · Blender · Python · Three.js" width="100%"></a><br><a href="https://x.com/kimmonismus/status/2131522912675156443"><b>35 个模型组成的街区游戏 · Blender · Python · Three.js</b></a><br><sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="usecases/zh-CN/astra-63-164.md">查看案例 164</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-168"></a><a href="usecases/zh-CN/astra-63-168.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-10-0-card-2f6dc1ee159968b0d3.gif" alt="直播制作赛车游戏 · Unreal Engine 5.9" width="100%"></a><br><a href="https://x.com/_MaxBlade/status/2131582084250567106"><b>直播制作赛车游戏 · Unreal Engine 5.9</b></a><br><sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · <a href="usecases/zh-CN/astra-63-168.md">查看案例 168</a></sub></td>
+<td width="33%" valign="top"><a id="case-181"></a><a href="usecases/zh-CN/astra-63-181.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-57-0-card-74c61db732fcfb53cc.gif" alt="可破坏城市物理模拟 · Rust" width="100%"></a><br><a href="https://x.com/notf/status/2131562506388955328"><b>可破坏城市物理模拟 · Rust</b></a><br><sub><a href="https://x.com/notf">@notf</a> · <a href="usecases/zh-CN/astra-63-181.md">查看案例 181</a></sub></td>
+<td width="33%" valign="top"><a id="case-184"></a><a href="usecases/zh-CN/astra-63-184.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-60-0-card-16621848aa80c76f4d.gif" alt="海盗船游戏 · Three.js" width="100%"></a><br><a href="https://x.com/akakuma0219/status/2131561938668945746"><b>海盗船游戏 · Three.js</b></a><br><sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · <a href="usecases/zh-CN/astra-63-184.md">查看案例 184</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-213"></a><a href="usecases/zh-CN/astra-63-213.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-184-0-card-39ec173755f784a151.gif" alt="九十年代平台游戏 · Blender · Three.js" width="100%"></a><br><a href="https://x.com/kimmonismus/status/2131531545668182490"><b>九十年代平台游戏 · Blender · Three.js</b></a><br><sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · <a href="usecases/zh-CN/astra-63-213.md">查看案例 213</a></sub></td>
+<td width="33%" valign="top"><a id="case-246"></a><a href="usecases/zh-CN/astra-63-246.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-289-0-card-f538e2647b819fe977.gif" alt="复古平台游戏 · Amiga · Ion Strider" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2131516075418567002"><b>复古平台游戏 · Amiga · Ion Strider</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/zh-CN/astra-63-246.md">查看案例 246</a></sub></td>
+<td width="33%" valign="top"><a id="case-247"></a><a href="usecases/zh-CN/astra-63-247.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-291-0-card-67ecc552888d3b83e3.gif" alt="曼哈顿生存游戏 · Rust · Last Light" width="100%"></a><br><a href="https://x.com/notf/status/2131515537612214365"><b>曼哈顿生存游戏 · Rust · Last Light</b></a><br><sub><a href="https://x.com/notf">@notf</a> · <a href="usecases/zh-CN/astra-63-247.md">查看案例 247</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-257"></a><a href="usecases/zh-CN/astra-63-257.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-327-0-card-ac24a67d6b7d13c62a.gif" alt="开放世界猫咪模拟器" width="100%"></a><br><a href="https://x.com/BLCNYY/status/2131511491702518091"><b>开放世界猫咪模拟器</b></a><br><sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · <a href="usecases/zh-CN/astra-63-257.md">查看案例 257</a></sub></td>
+<td width="33%" valign="top"><a id="case-258"></a><a href="usecases/zh-CN/astra-63-258.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-336-0-card-badeb30d2ead360e37.gif" alt="升级首领战 · Three.js" width="100%"></a><br><a href="https://x.com/MohammedAshraf/status/2131510340601233874"><b>升级首领战 · Three.js</b></a><br><sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · <a href="usecases/zh-CN/astra-63-258.md">查看案例 258</a></sub></td>
+<td width="33%" valign="top"><a id="case-275"></a><a href="usecases/zh-CN/astra-63-275.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-378-0-card-bb77d1ebadd84597b1.gif" alt="高楼经营游戏 · SimTower" width="100%"></a><br><a href="https://x.com/rpnickson/status/2131504090370970072"><b>高楼经营游戏 · SimTower</b></a><br><sub><a href="https://x.com/rpnickson">@rpnickson</a> · <a href="usecases/zh-CN/astra-63-275.md">查看案例 275</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-278"></a><a href="usecases/zh-CN/astra-63-278.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-390-0-card-7533275d9ed5a96ff5.gif" alt="无外部定制素材的游戏 · Three.js · Ultracode" width="100%"></a><br><a href="https://x.com/Avenoxai/status/2131502600424149452"><b>无外部定制素材的游戏 · Three.js · Ultracode</b></a><br><sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · <a href="usecases/zh-CN/astra-63-278.md">查看案例 278</a></sub></td>
+<td width="33%" valign="top"><a id="case-279"></a><a href="usecases/zh-CN/astra-63-279.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-393-0-180263e80db563ec53.jpg" alt="八十年代街机纸牌 · Truco" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131502071002063281"><b>八十年代街机纸牌 · Truco</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/zh-CN/astra-63-279.md">查看案例 279</a></sub></td>
+<td width="33%" valign="top"><a id="case-281"></a><a href="usecases/zh-CN/astra-63-281.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-404-0-card-0ec82f27d8933c543d.gif" alt="两轮提示制作高尔夫游戏" width="100%"></a><br><a href="https://x.com/johnfurr538500/status/2131501203842371800"><b>两轮提示制作高尔夫游戏</b></a><br><sub><a href="https://x.com/johnfurr538500">@johnfurr538500</a> · <a href="usecases/zh-CN/astra-63-281.md">查看案例 281</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-287"></a><a href="usecases/zh-CN/astra-63-287.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-414-0-card-a9f4cff508cd5fee42.gif" alt="蜜蜂模拟器 · Three.js" width="100%"></a><br><a href="https://x.com/vi4m/status/2131500383638012031"><b>蜜蜂模拟器 · Three.js</b></a><br><sub><a href="https://x.com/vi4m">@vi4m</a> · <a href="usecases/zh-CN/astra-63-287.md">查看案例 287</a></sub></td>
+<td width="33%" valign="top"><a id="case-288"></a><a href="usecases/zh-CN/astra-63-288.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-416-0-card-ca0d45f6acd332f4a1.gif" alt="沙漠车队游戏" width="100%"></a><br><a href="https://x.com/kodavid/status/2131500124484653397"><b>沙漠车队游戏</b></a><br><sub><a href="https://x.com/kodavid">@kodavid</a> · <a href="usecases/zh-CN/astra-63-288.md">查看案例 288</a></sub></td>
+<td width="33%" valign="top"><a id="case-304"></a><a href="usecases/zh-CN/astra-63-304.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-467-0-card-77a839b1103a85daa1.gif" alt="真实地形载具切换游戏" width="100%"></a><br><a href="https://x.com/PrtkYdv/status/2131494080849072141"><b>真实地形载具切换游戏</b></a><br><sub><a href="https://x.com/PrtkYdv">@PrtkYdv</a> · <a href="usecases/zh-CN/astra-63-304.md">查看案例 304</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-306"></a><a href="usecases/zh-CN/astra-63-306.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-472-0-card-ba2f4d78c7a5b9ef96.gif" alt="水下首领战" width="100%"></a><br><a href="https://x.com/PixelLabAI/status/2131493969943220256"><b>水下首领战</b></a><br><sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · <a href="usecases/zh-CN/astra-63-306.md">查看案例 306</a></sub></td>
+<td width="33%" valign="top"><a id="case-320"></a><a href="usecases/zh-CN/astra-63-320.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-386-0-card-642c43c9bf9bfcecab.gif" alt="用生成图制作游戏原型 · Codex" width="100%"></a><br><a href="https://x.com/p_rabtsevich/status/2131502810151694730"><b>用生成图制作游戏原型 · Codex</b></a><br><sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · <a href="usecases/zh-CN/astra-63-320.md">查看案例 320</a></sub></td>
+<td width="33%" valign="top"><a id="case-331"></a><a href="usecases/zh-CN/astra-63-331.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-191-0-card-f76ded79bcaeb49d0b.gif" alt="复古街区探索 · Dreamcast" width="100%"></a><br><a href="https://x.com/alexfredo87/status/2131530143692636231"><b>复古街区探索 · Dreamcast</b></a><br><sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · <a href="usecases/zh-CN/astra-63-331.md">查看案例 331</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-346"></a><a href="usecases/zh-CN/astra-63-346.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-280-0-card-e753a22802c69d7d50.gif" alt="平板巨人追逐游戏 · iPad Pro" width="100%"></a><br><a href="https://x.com/hakmgpt/status/2131517044461838740"><b>平板巨人追逐游戏 · iPad Pro</b></a><br><sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · <a href="usecases/zh-CN/astra-63-346.md">查看案例 346</a></sub></td>
+<td width="33%" valign="top"><a id="case-364"></a><a href="usecases/zh-CN/astra-63-364.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-223-0-card-f4f6386668b5afebab.gif" alt="风车与传送门游戏" width="100%"></a><br><a href="https://x.com/rehan_shei/status/2131525096200437919"><b>风车与传送门游戏</b></a><br><sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · <a href="usecases/zh-CN/astra-63-364.md">查看案例 364</a></sub></td>
+<td width="33%" valign="top"><a id="case-366"></a><a href="usecases/zh-CN/astra-63-366.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-246-0-card-26ee475c0149d27b2e.gif" alt="浏览器实时水下场景 · Three.js" width="100%"></a><br><a href="https://x.com/dom_scholz/status/2131521935389712756"><b>浏览器实时水下场景 · Three.js</b></a><br><sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · <a href="usecases/zh-CN/astra-63-366.md">查看案例 366</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-379"></a><a href="usecases/zh-CN/astra-63-379.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-483-0-card-cb18dbf9e778b1daa0.gif" alt="给游戏地图新增住宅区 · Green Valley" width="100%"></a><br><a href="https://x.com/martin_casado/status/2131493341770772977"><b>给游戏地图新增住宅区 · Green Valley</b></a><br><sub><a href="https://x.com/martin_casado">@martin_casado</a> · <a href="usecases/zh-CN/astra-63-379.md">查看案例 379</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-world"></a>
+## 🎬 6.3 · 三维场景与建模
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-144"></a><a href="usecases/zh-CN/astra-63-144.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-118-0-card-3d833adc0c3bc3779f.gif" alt="照片变低多边形模型 · 5×" width="100%"></a><br><a href="https://x.com/ghosttyped/status/2131543893795639654"><b>照片变低多边形模型 · 5×</b></a><br><sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · <a href="usecases/zh-CN/astra-63-144.md">查看案例 144</a></sub></td>
+<td width="33%" valign="top"><a id="case-147"></a><a href="usecases/zh-CN/astra-63-147.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-305-0-card-d5da42842a127f9534.gif" alt="多视角雕塑上色 · Blender · 13×" width="100%"></a><br><a href="https://x.com/andreysuperior/status/2131513461654036866"><b>多视角雕塑上色 · Blender · 13×</b></a><br><sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · <a href="usecases/zh-CN/astra-63-147.md">查看案例 147</a></sub></td>
+<td width="33%" valign="top"><a id="case-162"></a><a href="usecases/zh-CN/astra-63-162.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-164-0-card-b67696b47b0fb47482.gif" alt="清明上河图漫游 · 3D" width="100%"></a><br><a href="https://x.com/Khazix0918/status/2131535183144996911"><b>清明上河图漫游 · 3D</b></a><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · <a href="usecases/zh-CN/astra-63-162.md">查看案例 162</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-167"></a><a href="usecases/zh-CN/astra-63-167.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-2-0-card-e45893815fc59fbd26.gif" alt="可交互中式梦境 · 3D" width="100%"></a><br><a href="https://x.com/op7418/status/2131590027503436112"><b>可交互中式梦境 · 3D</b></a><br><sub><a href="https://x.com/op7418">@op7418</a> · <a href="usecases/zh-CN/astra-63-167.md">查看案例 167</a></sub></td>
+<td width="33%" valign="top"><a id="case-178"></a><a href="usecases/zh-CN/astra-63-178.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-53-0-card-c1d0df9324489ab105.gif" alt="宇宙的十种尺度 · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131564077793358143"><b>宇宙的十种尺度 · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/zh-CN/astra-63-178.md">查看案例 178</a></sub></td>
+<td width="33%" valign="top"><a id="case-180"></a><a href="usecases/zh-CN/astra-63-180.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-55-0-card-826e90b31b2003deac.gif" alt="海上红帆船" width="100%"></a><br><a href="https://x.com/vib3coded/status/2131563068262072526"><b>海上红帆船</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/zh-CN/astra-63-180.md">查看案例 180</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-191"></a><a href="usecases/zh-CN/astra-63-191.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-104-0-card-0ec2c3e21572f5d407.gif" alt="建模延时摄影 · Blender" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131547081362100494"><b>建模延时摄影 · Blender</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/zh-CN/astra-63-191.md">查看案例 191</a></sub></td>
+<td width="33%" valign="top"><a id="case-198"></a><a href="usecases/zh-CN/astra-63-198.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-135-0-card-02089e08879c199d0f.gif" alt="吸血鬼教堂对比 · Minecraft · Neon" width="100%"></a><br><a href="https://x.com/jan_volad/status/2131540127071564158"><b>吸血鬼教堂对比 · Minecraft · Neon</b></a><br><sub><a href="https://x.com/jan_volad">@jan_volad</a> · <a href="usecases/zh-CN/astra-63-198.md">查看案例 198</a></sub></td>
+<td width="33%" valign="top"><a id="case-199"></a><a href="usecases/zh-CN/astra-63-199.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-139-0-card-a84d57ee0d001864f6.gif" alt="低多边形角色对比 · Fable 5.2" width="100%"></a><br><a href="https://x.com/gamemangaanime/status/2131539601630347516"><b>低多边形角色对比 · Fable 5.2</b></a><br><sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · <a href="usecases/zh-CN/astra-63-199.md">查看案例 199</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-200"></a><a href="usecases/zh-CN/astra-63-200.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-144-0-card-006c187820dd21b70d.gif" alt="街区树木与火焰 · Blender" width="100%"></a><br><a href="https://x.com/leodev/status/2131538684738421025"><b>街区树木与火焰 · Blender</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/zh-CN/astra-63-200.md">查看案例 200</a></sub></td>
+<td width="33%" valign="top"><a id="case-201"></a><a href="usecases/zh-CN/astra-63-201.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-146-0-card-b3ee4ee3eef2204d43.gif" alt="重现圆明园 · Blender" width="100%"></a><br><a href="https://x.com/shenfanlaogou/status/2131538187952771177"><b>重现圆明园 · Blender</b></a><br><sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · <a href="usecases/zh-CN/astra-63-201.md">查看案例 201</a></sub></td>
+<td width="33%" valign="top"><a id="case-204"></a><a href="usecases/zh-CN/astra-63-204.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-153-0-card-b5d7f47fc9ab7ab5ed.gif" alt="街区视角的城市 · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131537082774700214"><b>街区视角的城市 · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/zh-CN/astra-63-204.md">查看案例 204</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-207"></a><a href="usecases/zh-CN/astra-63-207.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-160-0-card-807a0f9cdc78bd1d68.gif" alt="风车岛对比 · Fable 5.2 · xHigh" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131535538561655168"><b>风车岛对比 · Fable 5.2 · xHigh</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/zh-CN/astra-63-207.md">查看案例 207</a></sub></td>
+<td width="33%" valign="top"><a id="case-209"></a><a href="usecases/zh-CN/astra-63-209.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-172-0-card-0f572b5b4eefd7002e.gif" alt="小车路测 · Uno Mille · 1996" width="100%"></a><br><a href="https://x.com/ViktorKav/status/2131534226776285560"><b>小车路测 · Uno Mille · 1996</b></a><br><sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · <a href="usecases/zh-CN/astra-63-209.md">查看案例 209</a></sub></td>
+<td width="33%" valign="top"><a id="case-210"></a><a href="usecases/zh-CN/astra-63-210.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-173-0-card-d47f50f7fe2664b7ea.gif" alt="伦敦建筑漫游 · Conway Hall" width="100%"></a><br><a href="https://x.com/Psythor/status/2131533997901517224"><b>伦敦建筑漫游 · Conway Hall</b></a><br><sub><a href="https://x.com/Psythor">@Psythor</a> · <a href="usecases/zh-CN/astra-63-210.md">查看案例 210</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-212"></a><a href="usecases/zh-CN/astra-63-212.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-183-0-card-b6784707eeef6662e6.gif" alt="恐怖地图角色 · UEFN" width="100%"></a><br><a href="https://x.com/MoralzzX/status/2131531594741542978"><b>恐怖地图角色 · UEFN</b></a><br><sub><a href="https://x.com/MoralzzX">@MoralzzX</a> · <a href="usecases/zh-CN/astra-63-212.md">查看案例 212</a></sub></td>
+<td width="33%" valign="top"><a id="case-214"></a><a href="usecases/zh-CN/astra-63-214.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-185-0-card-db2f3818c88e28c03c.gif" alt="设计插件生成虚拟形象 · VRM · Codex" width="100%"></a><br><a href="https://x.com/hajimetwi3/status/2131531270819844483"><b>设计插件生成虚拟形象 · VRM · Codex</b></a><br><sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · <a href="usecases/zh-CN/astra-63-214.md">查看案例 214</a></sub></td>
+<td width="33%" valign="top"><a id="case-215"></a><a href="usecases/zh-CN/astra-63-215.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-187-0-card-f6bd20d5f650f085ed.gif" alt="像素切片建模 · Porsche 930" width="100%"></a><br><a href="https://x.com/dwhitedesign/status/2131530777359700018"><b>像素切片建模 · Porsche 930</b></a><br><sub><a href="https://x.com/dwhitedesign">@dwhitedesign</a> · <a href="usecases/zh-CN/astra-63-215.md">查看案例 215</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-218"></a><a href="usecases/zh-CN/astra-63-218.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-194-0-5f0687f9f6949e057a.jpg" alt="卢浮宫金字塔 · Blender · Codex" width="100%"></a><br><a href="https://x.com/Xiemaimai610/status/2131529880357790135"><b>卢浮宫金字塔 · Blender · Codex</b></a><br><sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · <a href="usecases/zh-CN/astra-63-218.md">查看案例 218</a></sub></td>
+<td width="33%" valign="top"><a id="case-222"></a><a href="usecases/zh-CN/astra-63-222.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-206-0-card-9845667c9eed7aee3a.gif" alt="自由渲染与配乐 · Bryce" width="100%"></a><br><a href="https://x.com/pleometric/status/2131527191280107545"><b>自由渲染与配乐 · Bryce</b></a><br><sub><a href="https://x.com/pleometric">@pleometric</a> · <a href="usecases/zh-CN/astra-63-222.md">查看案例 222</a></sub></td>
+<td width="33%" valign="top"><a id="case-233"></a><a href="usecases/zh-CN/astra-63-233.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-235-0-card-7736e72d54712f7da3.gif" alt="同图角色比例对比 · Blender · Fable 5.2" width="100%"></a><br><a href="https://x.com/0xCodder/status/2131522915979894810"><b>同图角色比例对比 · Blender · Fable 5.2</b></a><br><sub><a href="https://x.com/0xCodder">@0xCodder</a> · <a href="usecases/zh-CN/astra-63-233.md">查看案例 233</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-242"></a><a href="usecases/zh-CN/astra-63-242.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-270-0-card-a6019487e6c5c6137c.gif" alt="小屋动态场景 · Viral Cottage" width="100%"></a><br><a href="https://x.com/GrulkeLamonte/status/2131518756811604112"><b>小屋动态场景 · Viral Cottage</b></a><br><sub><a href="https://x.com/GrulkeLamonte">@GrulkeLamonte</a> · <a href="usecases/zh-CN/astra-63-242.md">查看案例 242</a></sub></td>
+<td width="33%" valign="top"><a id="case-243"></a><a href="usecases/zh-CN/astra-63-243.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-274-0-72c9f0c88154a9c02a.jpg" alt="参考图人物建模 · Blender" width="100%"></a><br><a href="https://x.com/flowersslop/status/2131517689004757108"><b>参考图人物建模 · Blender</b></a><br><sub><a href="https://x.com/flowersslop">@flowersslop</a> · <a href="usecases/zh-CN/astra-63-243.md">查看案例 243</a></sub></td>
+<td width="33%" valign="top"><a id="case-248"></a><a href="usecases/zh-CN/astra-63-248.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-292-0-card-82a47fb1e86d1f0b8d.gif" alt="补充参考图外的角色细节 · Blender" width="100%"></a><br><a href="https://x.com/hiyouwhatsapp/status/2131515514157679082"><b>补充参考图外的角色细节 · Blender</b></a><br><sub><a href="https://x.com/hiyouwhatsapp">@hiyouwhatsapp</a> · <a href="usecases/zh-CN/astra-63-248.md">查看案例 248</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-249"></a><a href="usecases/zh-CN/astra-63-249.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-293-0-card-3ffa53c6b617af5800.gif" alt="微缩迦太基围城" width="100%"></a><br><a href="https://x.com/cbot_build/status/2131515350026260753"><b>微缩迦太基围城</b></a><br><sub><a href="https://x.com/cbot_build">@cbot_build</a> · <a href="usecases/zh-CN/astra-63-249.md">查看案例 249</a></sub></td>
+<td width="33%" valign="top"><a id="case-250"></a><a href="usecases/zh-CN/astra-63-250.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-302-2-card-309abbac0fa16fd650.gif" alt="参考图生成交互场景 · Three.js" width="100%"></a><br><a href="https://x.com/alina_aalx/status/2131513993315406069"><b>参考图生成交互场景 · Three.js</b></a><br><sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · <a href="usecases/zh-CN/astra-63-250.md">查看案例 250</a></sub></td>
+<td width="33%" valign="top"><a id="case-260"></a><a href="usecases/zh-CN/astra-63-260.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-340-0-card-13d25dcd424615c6ff.gif" alt="霸王龙建模对比 · 6.2 · 6.3 · Fable 5.2" width="100%"></a><br><a href="https://x.com/luckeyfaraday/status/2131509497407426881"><b>霸王龙建模对比 · 6.2 · 6.3 · Fable 5.2</b></a><br><sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · <a href="usecases/zh-CN/astra-63-260.md">查看案例 260</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-265"></a><a href="usecases/zh-CN/astra-63-265.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-354-0-card-aca0bb49f019acbf32.gif" alt="海盗船建模 · Blender" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131506959748657193"><b>海盗船建模 · Blender</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/zh-CN/astra-63-265.md">查看案例 265</a></sub></td>
+<td width="33%" valign="top"><a id="case-267"></a><a href="usecases/zh-CN/astra-63-267.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-365-0-card-d0e6b5d3912288cb13.gif" alt="光照显现小镇 · Rose Window" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2131505461593792514"><b>光照显现小镇 · Rose Window</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="usecases/zh-CN/astra-63-267.md">查看案例 267</a></sub></td>
+<td width="33%" valign="top"><a id="case-270"></a><a href="usecases/zh-CN/astra-63-270.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-369-0-card-b0b00718d981334444.gif" alt="浏览器里的纽伦堡圣诞市场" width="100%"></a><br><a href="https://x.com/FlorianGallwitz/status/2131504954884112869"><b>浏览器里的纽伦堡圣诞市场</b></a><br><sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · <a href="usecases/zh-CN/astra-63-270.md">查看案例 270</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-273"></a><a href="usecases/zh-CN/astra-63-273.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-374-0-card-3d635fdce44b218d18.gif" alt="曼哈顿三维模型 · Venice" width="100%"></a><br><a href="https://x.com/VeniceAI/status/2131504339529384133"><b>曼哈顿三维模型 · Venice</b></a><br><sub><a href="https://x.com/VeniceAI">@VeniceAI</a> · <a href="usecases/zh-CN/astra-63-273.md">查看案例 273</a></sub></td>
+<td width="33%" valign="top"><a id="case-274"></a><a href="usecases/zh-CN/astra-63-274.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-375-0-card-39d103e1166cfd40f8.gif" alt="夜间城堡测试" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2131504258235445485"><b>夜间城堡测试</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="usecases/zh-CN/astra-63-274.md">查看案例 274</a></sub></td>
+<td width="33%" valign="top"><a id="case-277"></a><a href="usecases/zh-CN/astra-63-277.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-380-0-card-10f2595b6b7ada8466.gif" alt="冰雪教堂对比 · Fable 5.2" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2131503961979212154"><b>冰雪教堂对比 · Fable 5.2</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/zh-CN/astra-63-277.md">查看案例 277</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-285"></a><a href="usecases/zh-CN/astra-63-285.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-411-0-card-0afe8d798d9a68d05f.gif" alt="线框到渲染成片 · Blender" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131500862757560344"><b>线框到渲染成片 · Blender</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/zh-CN/astra-63-285.md">查看案例 285</a></sub></td>
+<td width="33%" valign="top"><a id="case-290"></a><a href="usecases/zh-CN/astra-63-290.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-419-0-card-b9b7b4e041072399fd.gif" alt="飞机建模评测 · Boeing · xHigh" width="100%"></a><br><a href="https://x.com/victormustar/status/2131499445204513063"><b>飞机建模评测 · Boeing · xHigh</b></a><br><sub><a href="https://x.com/victormustar">@victormustar</a> · <a href="usecases/zh-CN/astra-63-290.md">查看案例 290</a></sub></td>
+<td width="33%" valign="top"><a id="case-292"></a><a href="usecases/zh-CN/astra-63-292.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-422-0-card-4b15778c83270974e4.gif" alt="用代码演绎庄子逍遥游" width="100%"></a><br><a href="https://x.com/lanshu/status/2131498828822085869"><b>用代码演绎庄子逍遥游</b></a><br><sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="usecases/zh-CN/astra-63-292.md">查看案例 292</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-294"></a><a href="usecases/zh-CN/astra-63-294.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-433-0-8dfac3a283fcda9df1.jpg" alt="靴子建模对比 · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/keegabit/status/2131497613820055870"><b>靴子建模对比 · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/keegabit">@keegabit</a> · <a href="usecases/zh-CN/astra-63-294.md">查看案例 294</a></sub></td>
+<td width="33%" valign="top"><a id="case-296"></a><a href="usecases/zh-CN/astra-63-296.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-440-0-card-2adf4c91c2f26adee9.gif" alt="玻璃泳池对比 · Fable 5.2" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131496869192769783"><b>玻璃泳池对比 · Fable 5.2</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/zh-CN/astra-63-296.md">查看案例 296</a></sub></td>
+<td width="33%" valign="top"><a id="case-302"></a><a href="usecases/zh-CN/astra-63-302.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-462-0-card-a0088ac4c80ca309ac.gif" alt="两座太阳朋克城市 · Fable 5.2" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2131494399662084114"><b>两座太阳朋克城市 · Fable 5.2</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/zh-CN/astra-63-302.md">查看案例 302</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-305"></a><a href="usecases/zh-CN/astra-63-305.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-468-0-card-b9f51e218af371a7b9.gif" alt="机械蝴蝶对比 · xHigh / Max" width="100%"></a><br><a href="https://x.com/DFintelligence/status/2131494040843493852"><b>机械蝴蝶对比 · xHigh / Max</b></a><br><sub><a href="https://x.com/DFintelligence">@DFintelligence</a> · <a href="usecases/zh-CN/astra-63-305.md">查看案例 305</a></sub></td>
+<td width="33%" valign="top"><a id="case-318"></a><a href="usecases/zh-CN/astra-63-318.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-347-0-card-ce78f8d7a6b42ca33b.gif" alt="地球轨道视角 · Three.js" width="100%"></a><br><a href="https://x.com/camperaigg/status/2131507834009584072"><b>地球轨道视角 · Three.js</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="usecases/zh-CN/astra-63-318.md">查看案例 318</a></sub></td>
+<td width="33%" valign="top"><a id="case-319"></a><a href="usecases/zh-CN/astra-63-319.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-373-0-05d303e75bfc9bb084.jpg" alt="迷你房间剖面 · Blender" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131504503262261437"><b>迷你房间剖面 · Blender</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/zh-CN/astra-63-319.md">查看案例 319</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-323"></a><a href="usecases/zh-CN/astra-63-323.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-300-0-card-7289120c9b6aca17e8.gif" alt="表面纹理习作 · Three.js" width="100%"></a><br><a href="https://x.com/farzyness/status/2131514683064807466"><b>表面纹理习作 · Three.js</b></a><br><sub><a href="https://x.com/farzyness">@farzyness</a> · <a href="usecases/zh-CN/astra-63-323.md">查看案例 323</a></sub></td>
+<td width="33%" valign="top"><a id="case-324"></a><a href="usecases/zh-CN/astra-63-324.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-11-0-card-da6b22e1b32bf015b8.gif" alt="同一人脸建模对比 · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2131579793409745298"><b>同一人脸建模对比 · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/zh-CN/astra-63-324.md">查看案例 324</a></sub></td>
+<td width="33%" valign="top"><a id="case-325"></a><a href="usecases/zh-CN/astra-63-325.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-92-0-card-cda6f304780aa48ede.gif" alt="重建旧金山浴场 · Sutro Baths" width="100%"></a><br><a href="https://x.com/0xJokker/status/2131550921586778121"><b>重建旧金山浴场 · Sutro Baths</b></a><br><sub><a href="https://x.com/0xJokker">@0xJokker</a> · <a href="usecases/zh-CN/astra-63-325.md">查看案例 325</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-334"></a><a href="usecases/zh-CN/astra-63-334.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-271-0-card-02f0c12fbe06ed3e37.gif" alt="分开计时建模与渲染 · Blender · 16 + 20 min" width="100%"></a><br><a href="https://x.com/argofowl/status/2131518117188919803"><b>分开计时建模与渲染 · Blender · 16 + 20 min</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/zh-CN/astra-63-334.md">查看案例 334</a></sub></td>
+<td width="33%" valign="top"><a id="case-347"></a><a href="usecases/zh-CN/astra-63-347.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-312-0-card-2176bc114df6037c53.gif" alt="单次三维场景制作 · Blender" width="100%"></a><br><a href="https://x.com/AI_masaou/status/2131512759380828499"><b>单次三维场景制作 · Blender</b></a><br><sub><a href="https://x.com/AI_masaou">@AI_masaou</a> · <a href="usecases/zh-CN/astra-63-347.md">查看案例 347</a></sub></td>
+<td width="33%" valign="top"><a id="case-349"></a><a href="usecases/zh-CN/astra-63-349.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-474-0-card-fe2447145bca4777b2.gif" alt="三维历史围城场景" width="100%"></a><br><a href="https://x.com/dpkomiseri/status/2131493726673424559"><b>三维历史围城场景</b></a><br><sub><a href="https://x.com/dpkomiseri">@dpkomiseri</a> · <a href="usecases/zh-CN/astra-63-349.md">查看案例 349</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-354"></a><a href="usecases/zh-CN/astra-63-354.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-63-0-card-2fa10a7c53c10e11bb.gif" alt="巴黎屋顶全景 · GPT Image" width="100%"></a><br><a href="https://x.com/leodev/status/2131561469754192173"><b>巴黎屋顶全景 · GPT Image</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/zh-CN/astra-63-354.md">查看案例 354</a></sub></td>
+<td width="33%" valign="top"><a id="case-358"></a><a href="usecases/zh-CN/astra-63-358.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-147-0-card-7174b784f10e800166.gif" alt="广场喷泉里的鲸鱼 · Granary Square" width="100%"></a><br><a href="https://x.com/SamuelAlbanie/status/2131538096718332321"><b>广场喷泉里的鲸鱼 · Granary Square</b></a><br><sub><a href="https://x.com/SamuelAlbanie">@SamuelAlbanie</a> · <a href="usecases/zh-CN/astra-63-358.md">查看案例 358</a></sub></td>
+<td width="33%" valign="top"><a id="case-360"></a><a href="usecases/zh-CN/astra-63-360.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-167-0-card-32524099a894559fe0.gif" alt="风暴中的小船与峭壁 · Blender · 23 s" width="100%"></a><br><a href="https://x.com/0xDeniAi/status/2131534554733093182"><b>风暴中的小船与峭壁 · Blender · 23 s</b></a><br><sub><a href="https://x.com/0xDeniAi">@0xDeniAi</a> · <a href="usecases/zh-CN/astra-63-360.md">查看案例 360</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-361"></a><a href="usecases/zh-CN/astra-63-361.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-186-0-card-e348931a8eae4e7818.gif" alt="自由视角屋顶重建 · Three.js" width="100%"></a><br><a href="https://x.com/rpnickson/status/2131531185922687160"><b>自由视角屋顶重建 · Three.js</b></a><br><sub><a href="https://x.com/rpnickson">@rpnickson</a> · <a href="usecases/zh-CN/astra-63-361.md">查看案例 361</a></sub></td>
+<td width="33%" valign="top"><a id="case-367"></a><a href="usecases/zh-CN/astra-63-367.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-262-0-card-ad0ceef0977e305770.gif" alt="逐轮细化水上城堡 · Three.js" width="100%"></a><br><a href="https://x.com/ZryMiller/status/2131519443230663107"><b>逐轮细化水上城堡 · Three.js</b></a><br><sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · <a href="usecases/zh-CN/astra-63-367.md">查看案例 367</a></sub></td>
+<td width="33%" valign="top"><a id="case-370"></a><a href="usecases/zh-CN/astra-63-370.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-298-0-card-4039eb36c8d6779556.gif" alt="无参考图的幻想世界 · Blender" width="100%"></a><br><a href="https://x.com/julianwhatif/status/2131514770813751784"><b>无参考图的幻想世界 · Blender</b></a><br><sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · <a href="usecases/zh-CN/astra-63-370.md">查看案例 370</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-376"></a><a href="usecases/zh-CN/astra-63-376.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-423-0-card-86b1a5f3cb10702bab.gif" alt="想象世界中心" width="100%"></a><br><a href="https://x.com/TedSpare/status/2131498788670050444"><b>想象世界中心</b></a><br><sub><a href="https://x.com/TedSpare">@TedSpare</a> · <a href="usecases/zh-CN/astra-63-376.md">查看案例 376</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-film"></a>
+## 🎬 6.3 · 动画与镜头
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-145"></a><a href="usecases/zh-CN/astra-63-145.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-151-0-card-f4f2d315b3622d1000.gif" alt="林间驾驶视角 · 40 s" width="100%"></a><br><a href="https://x.com/dkundel/status/2131537806073684464"><b>林间驾驶视角 · 40 s</b></a><br><sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="usecases/zh-CN/astra-63-145.md">查看案例 145</a></sub></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="usecases/zh-CN/astra-63-146.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-203-0-card-8c792bc707516f747e.gif" alt="手动相机取景 · 3D" width="100%"></a><br><a href="https://x.com/skirano/status/2131528006225084892"><b>手动相机取景 · 3D</b></a><br><sub><a href="https://x.com/skirano">@skirano</a> · <a href="usecases/zh-CN/astra-63-146.md">查看案例 146</a></sub></td>
+<td width="33%" valign="top"><a id="case-152"></a><a href="usecases/zh-CN/astra-63-152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-7-0-card-d6173765e91431ae43.gif" alt="人物动画迭代 · 1 → 4" width="100%"></a><br><a href="https://x.com/mreflow/status/2131583102275444892"><b>人物动画迭代 · 1 → 4</b></a><br><sub><a href="https://x.com/mreflow">@mreflow</a> · <a href="usecases/zh-CN/astra-63-152.md">查看案例 152</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-157"></a><a href="usecases/zh-CN/astra-63-157.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-26-0-card-e9c7d24c925469714f.gif" alt="伙伴跟随动画 · Unity · Pokémon Black" width="100%"></a><br><a href="https://x.com/JasonTurco/status/2131574932144521678"><b>伙伴跟随动画 · Unity · Pokémon Black</b></a><br><sub><a href="https://x.com/JasonTurco">@JasonTurco</a> · <a href="usecases/zh-CN/astra-63-157.md">查看案例 157</a></sub></td>
+<td width="33%" valign="top"><a id="case-158"></a><a href="usecases/zh-CN/astra-63-158.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-35-0-card-b0097c2651f338dc05.gif" alt="晶圆厂第一人称漫游 · TSMC · Blender" width="100%"></a><br><a href="https://x.com/0interestrates/status/2131570192144908325"><b>晶圆厂第一人称漫游 · TSMC · Blender</b></a><br><sub><a href="https://x.com/0interestrates">@0interestrates</a> · <a href="usecases/zh-CN/astra-63-158.md">查看案例 158</a></sub></td>
+<td width="33%" valign="top"><a id="case-169"></a><a href="usecases/zh-CN/astra-63-169.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-14-0-card-3c5f17f0acdf642b19.gif" alt="19 个纯渲染镜头 · C++" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131579293029597259"><b>19 个纯渲染镜头 · C++</b></a><br><sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="usecases/zh-CN/astra-63-169.md">查看案例 169</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-185"></a><a href="usecases/zh-CN/astra-63-185.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-65-0-card-469e487ddbdbf89e3a.gif" alt="用沙粒呈现振动 · Higgsfield" width="100%"></a><br><a href="https://x.com/axultan/status/2131560837458596236"><b>用沙粒呈现振动 · Higgsfield</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="usecases/zh-CN/astra-63-185.md">查看案例 185</a></sub></td>
+<td width="33%" valign="top"><a id="case-186"></a><a href="usecases/zh-CN/astra-63-186.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-79-0-card-f6b867f255a85d51e5.gif" alt="代码城市短片 · 10 s" width="100%"></a><br><a href="https://x.com/UniverseIce/status/2131554583587729475"><b>代码城市短片 · 10 s</b></a><br><sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="usecases/zh-CN/astra-63-186.md">查看案例 186</a></sub></td>
+<td width="33%" valign="top"><a id="case-194"></a><a href="usecases/zh-CN/astra-63-194.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-110-0-card-ee15fa1905ac877109.gif" alt="水边角色动画 · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131546833864610236"><b>水边角色动画 · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/zh-CN/astra-63-194.md">查看案例 194</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-206"></a><a href="usecases/zh-CN/astra-63-206.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-158-0-card-8ce66012b8a6649e74.gif" alt="点唱机动画与音效 · Blender MCP" width="100%"></a><br><a href="https://x.com/hayashimon1/status/2131535987293728953"><b>点唱机动画与音效 · Blender MCP</b></a><br><sub><a href="https://x.com/hayashimon1">@hayashimon1</a> · <a href="usecases/zh-CN/astra-63-206.md">查看案例 206</a></sub></td>
+<td width="33%" valign="top"><a id="case-216"></a><a href="usecases/zh-CN/astra-63-216.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-188-0-card-c0435b8c898d8dd4f9.gif" alt="舞蹈转火柴人动作" width="100%"></a><br><a href="https://x.com/miyayu_jp/status/2131530719952576700"><b>舞蹈转火柴人动作</b></a><br><sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · <a href="usecases/zh-CN/astra-63-216.md">查看案例 216</a></sub></td>
+<td width="33%" valign="top"><a id="case-219"></a><a href="usecases/zh-CN/astra-63-219.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-196-0-card-14882afb329b6a02d9.gif" alt="旧金山航拍与配乐 · Blender · Strudel" width="100%"></a><br><a href="https://x.com/jake11moran/status/2131529562748227820"><b>旧金山航拍与配乐 · Blender · Strudel</b></a><br><sub><a href="https://x.com/jake11moran">@jake11moran</a> · <a href="usecases/zh-CN/astra-63-219.md">查看案例 219</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-231"></a><a href="usecases/zh-CN/astra-63-231.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-233-0-card-542e959edb360ae128.gif" alt="一句话四种表情" width="100%"></a><br><a href="https://x.com/craigsdennis/status/2131523524737286512"><b>一句话四种表情</b></a><br><sub><a href="https://x.com/craigsdennis">@craigsdennis</a> · <a href="usecases/zh-CN/astra-63-231.md">查看案例 231</a></sub></td>
+<td width="33%" valign="top"><a id="case-235"></a><a href="usecases/zh-CN/astra-63-235.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-245-0-card-2c2f47a21e625a2e03.gif" alt="线稿变机械鸟动画" width="100%"></a><br><a href="https://x.com/gizakdag/status/2131522144416764387"><b>线稿变机械鸟动画</b></a><br><sub><a href="https://x.com/gizakdag">@gizakdag</a> · <a href="usecases/zh-CN/astra-63-235.md">查看案例 235</a></sub></td>
+<td width="33%" valign="top"><a id="case-238"></a><a href="usecases/zh-CN/astra-63-238.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-254-0-card-3b291e30bddf23e062.gif" alt="桥梁光照与反射 · Higgsfield" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2131520535398076718"><b>桥梁光照与反射 · Higgsfield</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/zh-CN/astra-63-238.md">查看案例 238</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-240"></a><a href="usecases/zh-CN/astra-63-240.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-263-0-card-f348d8337873821d3c.gif" alt="代码水墨龙" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2131519395314925694"><b>代码水墨龙</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/zh-CN/astra-63-240.md">查看案例 240</a></sub></td>
+<td width="33%" valign="top"><a id="case-244"></a><a href="usecases/zh-CN/astra-63-244.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-275-0-card-cbc834a84a7d1761ea.gif" alt="网球触网瞬间 · Higgsfield" width="100%"></a><br><a href="https://x.com/axultan/status/2131517420846424520"><b>网球触网瞬间 · Higgsfield</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="usecases/zh-CN/astra-63-244.md">查看案例 244</a></sub></td>
+<td width="33%" valign="top"><a id="case-253"></a><a href="usecases/zh-CN/astra-63-253.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-313-0-card-738c903590b158b91e.gif" alt="骑车鹈鹕穿越时空" width="100%"></a><br><a href="https://x.com/lanshu/status/2131512729165017433"><b>骑车鹈鹕穿越时空</b></a><br><sub><a href="https://x.com/lanshu">@lanshu</a> · <a href="usecases/zh-CN/astra-63-253.md">查看案例 253</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-254"></a><a href="usecases/zh-CN/astra-63-254.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-314-0-card-13d28974bd87d3d917.gif" alt="动力沙渲染测试 · xHigh" width="100%"></a><br><a href="https://x.com/ivanfioravanti/status/2131512567596192180"><b>动力沙渲染测试 · xHigh</b></a><br><sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · <a href="usecases/zh-CN/astra-63-254.md">查看案例 254</a></sub></td>
+<td width="33%" valign="top"><a id="case-262"></a><a href="usecases/zh-CN/astra-63-262.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-344-0-card-621e4246b45053aa60.gif" alt="穿越空间站 · Three.js" width="100%"></a><br><a href="https://x.com/notjazii/status/2131508389771460956"><b>穿越空间站 · Three.js</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/zh-CN/astra-63-262.md">查看案例 262</a></sub></td>
+<td width="33%" valign="top"><a id="case-264"></a><a href="usecases/zh-CN/astra-63-264.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-351-0-card-337a59af549902c73d.gif" alt="暂停就消失的狼" width="100%"></a><br><a href="https://x.com/alina_aalx/status/2131507408254169238"><b>暂停就消失的狼</b></a><br><sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · <a href="usecases/zh-CN/astra-63-264.md">查看案例 264</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-276"></a><a href="usecases/zh-CN/astra-63-276.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-379-0-card-0ab4894da843ea4fa8.gif" alt="机械手动画对比 · Blender · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/AmirMushich/status/2131503993704816766"><b>机械手动画对比 · Blender · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="usecases/zh-CN/astra-63-276.md">查看案例 276</a></sub></td>
+<td width="33%" valign="top"><a id="case-282"></a><a href="usecases/zh-CN/astra-63-282.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-406-0-card-9eb8c0ebeb3472e0d4.gif" alt="200 只软糖熊融为一体" width="100%"></a><br><a href="https://x.com/0xRhinoX/status/2131500967778553909"><b>200 只软糖熊融为一体</b></a><br><sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · <a href="usecases/zh-CN/astra-63-282.md">查看案例 282</a></sub></td>
+<td width="33%" valign="top"><a id="case-283"></a><a href="usecases/zh-CN/astra-63-283.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-409-0-card-9f7a740b952f2d19ff.gif" alt="虚拟金毛犬" width="100%"></a><br><a href="https://x.com/scottstts/status/2131500873498972455"><b>虚拟金毛犬</b></a><br><sub><a href="https://x.com/scottstts">@scottstts</a> · <a href="usecases/zh-CN/astra-63-283.md">查看案例 283</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-293"></a><a href="usecases/zh-CN/astra-63-293.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-431-0-card-adf343dc2d70307492.gif" alt="黏土定格动画 · Blender" width="100%"></a><br><a href="https://x.com/ChrisGPT/status/2131497771006046484"><b>黏土定格动画 · Blender</b></a><br><sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="usecases/zh-CN/astra-63-293.md">查看案例 293</a></sub></td>
+<td width="33%" valign="top"><a id="case-297"></a><a href="usecases/zh-CN/astra-63-297.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-442-0-card-ea374bbe3c33564366.gif" alt="骑马的鹈鹕" width="100%"></a><br><a href="https://x.com/AnikaCodes/status/2131496466455871739"><b>骑马的鹈鹕</b></a><br><sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <a href="usecases/zh-CN/astra-63-297.md">查看案例 297</a></sub></td>
+<td width="33%" valign="top"><a id="case-301"></a><a href="usecases/zh-CN/astra-63-301.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-461-0-card-455b21389d6e250960.gif" alt="岩浆怪物与合成音效" width="100%"></a><br><a href="https://x.com/TimJayas/status/2131494412199104667"><b>岩浆怪物与合成音效</b></a><br><sub><a href="https://x.com/TimJayas">@TimJayas</a> · <a href="usecases/zh-CN/astra-63-301.md">查看案例 301</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-307"></a><a href="usecases/zh-CN/astra-63-307.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-478-0-card-f4bc7c5bf7449e3149.gif" alt="十个智能体制作赛车短片 · F1 · GPU" width="100%"></a><br><a href="https://x.com/leodev/status/2131493545710162018"><b>十个智能体制作赛车短片 · F1 · GPU</b></a><br><sub><a href="https://x.com/leodev">@leodev</a> · <a href="usecases/zh-CN/astra-63-307.md">查看案例 307</a></sub></td>
+<td width="33%" valign="top"><a id="case-308"></a><a href="usecases/zh-CN/astra-63-308.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-479-0-card-8344987f0b15ec23d5.gif" alt="代码机甲战斗动画 · xHigh · 45 s" width="100%"></a><br><a href="https://x.com/AiBattle_/status/2131493531911090261"><b>代码机甲战斗动画 · xHigh · 45 s</b></a><br><sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · <a href="usecases/zh-CN/astra-63-308.md">查看案例 308</a></sub></td>
+<td width="33%" valign="top"><a id="case-309"></a><a href="usecases/zh-CN/astra-63-309.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-482-0-card-642175881fb71626ad.gif" alt="火柴人格斗对比 · Fable 5.2" width="100%"></a><br><a href="https://x.com/DanielZambrini/status/2131493396325773423"><b>火柴人格斗对比 · Fable 5.2</b></a><br><sub><a href="https://x.com/DanielZambrini">@DanielZambrini</a> · <a href="usecases/zh-CN/astra-63-309.md">查看案例 309</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-313"></a><a href="usecases/zh-CN/astra-63-313.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-101-0-card-2812e48b4190a8e44a.gif" alt="游戏角色绑定与动画 · fal MCP · Blender" width="100%"></a><br><a href="https://x.com/fal/status/2131547952401309803"><b>游戏角色绑定与动画 · fal MCP · Blender</b></a><br><sub><a href="https://x.com/fal">@fal</a> · <a href="usecases/zh-CN/astra-63-313.md">查看案例 313</a></sub></td>
+<td width="33%" valign="top"><a id="case-321"></a><a href="usecases/zh-CN/astra-63-321.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-56-0-card-42512312704dcca666.gif" alt="免疫细胞吞噬细菌" width="100%"></a><br><a href="https://x.com/UniverseIce/status/2131562578136662109"><b>免疫细胞吞噬细菌</b></a><br><sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · <a href="usecases/zh-CN/astra-63-321.md">查看案例 321</a></sub></td>
+<td width="33%" valign="top"><a id="case-322"></a><a href="usecases/zh-CN/astra-63-322.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-116-0-card-40d57a07e2202aec38.gif" alt="雨中街景镜头 · Blender" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131544224730611876"><b>雨中街景镜头 · Blender</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/zh-CN/astra-63-322.md">查看案例 322</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-326"></a><a href="usecases/zh-CN/astra-63-326.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-21-0-card-5d680b327859a39e56.gif" alt="用代码编排动作戏 · Higgsfield" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2131575686003560886"><b>用代码编排动作戏 · Higgsfield</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/zh-CN/astra-63-326.md">查看案例 326</a></sub></td>
+<td width="33%" valign="top"><a id="case-336"></a><a href="usecases/zh-CN/astra-63-336.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-321-0-card-c7fa9651f524f7b0a7.gif" alt="用代码制作运镜 · Higgsfield" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2131512002866717117"><b>用代码制作运镜 · Higgsfield</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/zh-CN/astra-63-336.md">查看案例 336</a></sub></td>
+<td width="33%" valign="top"><a id="case-338"></a><a href="usecases/zh-CN/astra-63-338.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-337-0-card-d2cf1f05089602f838.gif" alt="一句问候做成短片" width="100%"></a><br><a href="https://x.com/gabrielchua/status/2131510090822029437"><b>一句问候做成短片</b></a><br><sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · <a href="usecases/zh-CN/astra-63-338.md">查看案例 338</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-350"></a><a href="usecases/zh-CN/astra-63-350.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-453-0-card-d5e4b6ef8a95d5d406.gif" alt="开源人工智能主题短片" width="100%"></a><br><a href="https://x.com/BasedTorba/status/2131495222588706823"><b>开源人工智能主题短片</b></a><br><sub><a href="https://x.com/BasedTorba">@BasedTorba</a> · <a href="usecases/zh-CN/astra-63-350.md">查看案例 350</a></sub></td>
+<td width="33%" valign="top"><a id="case-351"></a><a href="usecases/zh-CN/astra-63-351.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-15-0-card-08b03c1b3c890368e8.gif" alt="西班牙语太空短剧" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131578706250391674"><b>西班牙语太空短剧</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/zh-CN/astra-63-351.md">查看案例 351</a></sub></td>
+<td width="33%" valign="top"><a id="case-352"></a><a href="usecases/zh-CN/astra-63-352.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-22-0-card-ac5bbb947c7f4987f4.gif" alt="参考动画转代码特效 · Tripo" width="100%"></a><br><a href="https://x.com/GamefxAI/status/2131575678143221822"><b>参考动画转代码特效 · Tripo</b></a><br><sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · <a href="usecases/zh-CN/astra-63-352.md">查看案例 352</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-353"></a><a href="usecases/zh-CN/astra-63-353.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-28-0-card-91b569cc0ae483b5a1.gif" alt="说服怀疑者的短片" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131574080411161073"><b>说服怀疑者的短片</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/zh-CN/astra-63-353.md">查看案例 353</a></sub></td>
+<td width="33%" valign="top"><a id="case-355"></a><a href="usecases/zh-CN/astra-63-355.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-69-0-card-edd2db777e163e75bd.gif" alt="个人视频分身" width="100%"></a><br><a href="https://x.com/gabrielbuzziv/status/2131559255035797821"><b>个人视频分身</b></a><br><sub><a href="https://x.com/gabrielbuzziv">@gabrielbuzziv</a> · <a href="usecases/zh-CN/astra-63-355.md">查看案例 355</a></sub></td>
+<td width="33%" valign="top"><a id="case-357"></a><a href="usecases/zh-CN/astra-63-357.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-132-0-card-bf454d1f3b49400187.gif" alt="圆点角色回顾年度事件 · Blender" width="100%"></a><br><a href="https://x.com/Safinazelhadry/status/2131540408186638582"><b>圆点角色回顾年度事件 · Blender</b></a><br><sub><a href="https://x.com/Safinazelhadry">@Safinazelhadry</a> · <a href="usecases/zh-CN/astra-63-357.md">查看案例 357</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-359"></a><a href="usecases/zh-CN/astra-63-359.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-157-0-card-42e57e0303550fab2a.gif" alt="太空电梯镜头 · Blender" width="100%"></a><br><a href="https://x.com/Khazix0918/status/2131536108823662964"><b>太空电梯镜头 · Blender</b></a><br><sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · <a href="usecases/zh-CN/astra-63-359.md">查看案例 359</a></sub></td>
+<td width="33%" valign="top"><a id="case-362"></a><a href="usecases/zh-CN/astra-63-362.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-195-0-card-59668bfec4c91164fc.gif" alt="两段动态图形 · 2 × 14 s" width="100%"></a><br><a href="https://x.com/midori_tatsuta/status/2131529582683795481"><b>两段动态图形 · 2 × 14 s</b></a><br><sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · <a href="usecases/zh-CN/astra-63-362.md">查看案例 362</a></sub></td>
+<td width="33%" valign="top"><a id="case-368"></a><a href="usecases/zh-CN/astra-63-368.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-276-0-card-84ce1a7eaa305454a9.gif" alt="本地素材与钢琴短片" width="100%"></a><br><a href="https://x.com/rvm0n_/status/2131517376009298160"><b>本地素材与钢琴短片</b></a><br><sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · <a href="usecases/zh-CN/astra-63-368.md">查看案例 368</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-369"></a><a href="usecases/zh-CN/astra-63-369.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-287-0-card-81d791ccf699295327.gif" alt="开放指令中的水元素" width="100%"></a><br><a href="https://x.com/pleometric/status/2131516183631495586"><b>开放指令中的水元素</b></a><br><sub><a href="https://x.com/pleometric">@pleometric</a> · <a href="usecases/zh-CN/astra-63-369.md">查看案例 369</a></sub></td>
+<td width="33%" valign="top"><a id="case-371"></a><a href="usecases/zh-CN/astra-63-371.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-318-1-card-eff0b5f8d94ebdbdbc.gif" alt="多视角飞机与尾迹" width="100%"></a><br><a href="https://x.com/yassineyousfi_/status/2131512217782919305"><b>多视角飞机与尾迹</b></a><br><sub><a href="https://x.com/yassineyousfi_">@yassineyousfi_</a> · <a href="usecases/zh-CN/astra-63-371.md">查看案例 371</a></sub></td>
+<td width="33%" valign="top"><a id="case-378"></a><a href="usecases/zh-CN/astra-63-378.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-475-0-card-fa94a3d553107563ee.gif" alt="限制图像工具的日食动画 · 3D" width="100%"></a><br><a href="https://x.com/kdnbmb/status/2131493724316213388"><b>限制图像工具的日食动画 · 3D</b></a><br><sub><a href="https://x.com/kdnbmb">@kdnbmb</a> · <a href="usecases/zh-CN/astra-63-378.md">查看案例 378</a></sub></td>
+</tr>
+</table>
+
+<a id="astra-63-cut"></a>
+## 🎬 6.3 · 视频剪辑与解说
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-150"></a><a href="usecases/zh-CN/astra-63-150.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-94-0-card-e3acab0831cd22f2ab.gif" alt="竖屏冰美式广告 · 15 s" width="100%"></a><br><a href="https://x.com/shenfanlaogou/status/2131550071242281022"><b>竖屏冰美式广告 · 15 s</b></a><br><sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · <a href="usecases/zh-CN/astra-63-150.md">查看案例 150</a></sub></td>
+<td width="33%" valign="top"><a id="case-156"></a><a href="usecases/zh-CN/astra-63-156.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-19-0-card-0199094ead5c329c1a.gif" alt="参考视频指导舞蹈剪辑 · YouTube" width="100%"></a><br><a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><b>参考视频指导舞蹈剪辑 · YouTube</b></a><br><sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · <a href="usecases/zh-CN/astra-63-156.md">查看案例 156</a></sub></td>
+<td width="33%" valign="top"><a id="case-163"></a><a href="usecases/zh-CN/astra-63-163.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-226-0-card-7e4781d1288c710152.gif" alt="格斗对局解说 · Street Fighter 6" width="100%"></a><br><a href="https://x.com/gamemangaanime/status/2131524861654876578"><b>格斗对局解说 · Street Fighter 6</b></a><br><sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · <a href="usecases/zh-CN/astra-63-163.md">查看案例 163</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-166"></a><a href="usecases/zh-CN/astra-63-166.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-343-0-card-fad73fe7f6d8e8b7cf.gif" alt="相扑比赛解说" width="100%"></a><br><a href="https://x.com/ctgptlb/status/2131508442670227759"><b>相扑比赛解说</b></a><br><sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · <a href="usecases/zh-CN/astra-63-166.md">查看案例 166</a></sub></td>
+<td width="33%" valign="top"><a id="case-170"></a><a href="usecases/zh-CN/astra-63-170.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-16-0-card-d8abe78ccd75568d94.gif" alt="另一个会话复审剪辑 · Astra × 2" width="100%"></a><br><a href="https://x.com/adonis_singh/status/2131578534569152544"><b>另一个会话复审剪辑 · Astra × 2</b></a><br><sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · <a href="usecases/zh-CN/astra-63-170.md">查看案例 170</a></sub></td>
+<td width="33%" valign="top"><a id="case-171"></a><a href="usecases/zh-CN/astra-63-171.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-18-0-card-80554d3d81b0bb4eb3.gif" alt="作词导演与剪辑 · ACE-Music · GPT Image · MiniMax H3" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2131577262441115891"><b>作词导演与剪辑 · ACE-Music · GPT Image · MiniMax H3</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="usecases/zh-CN/astra-63-171.md">查看案例 171</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-176"></a><a href="usecases/zh-CN/astra-63-176.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-43-0-card-f043b4ef0a953e47d9.gif" alt="图解进球过程 · Mbappé · Konsa" width="100%"></a><br><a href="https://x.com/TrungTPhan/status/2131568160235302977"><b>图解进球过程 · Mbappé · Konsa</b></a><br><sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · <a href="usecases/zh-CN/astra-63-176.md">查看案例 176</a></sub></td>
+<td width="33%" valign="top"><a id="case-183"></a><a href="usecases/zh-CN/astra-63-183.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-59-0-card-d445476bc8ac12079e.gif" alt="足球标注与评分" width="100%"></a><br><a href="https://x.com/TqMiracle18260/status/2131562369449161098"><b>足球标注与评分</b></a><br><sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · <a href="usecases/zh-CN/astra-63-183.md">查看案例 183</a></sub></td>
+<td width="33%" valign="top"><a id="case-187"></a><a href="usecases/zh-CN/astra-63-187.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-80-0-card-a474f3b484a7b6d574.gif" alt="修正日语发音" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131554277118370124"><b>修正日语发音</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/zh-CN/astra-63-187.md">查看案例 187</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-189"></a><a href="usecases/zh-CN/astra-63-189.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-85-0-card-ce7c363147a910c4d8.gif" alt="漫画片头动画" width="100%"></a><br><a href="https://x.com/studiomasakaki/status/2131552933556977959"><b>漫画片头动画</b></a><br><sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · <a href="usecases/zh-CN/astra-63-189.md">查看案例 189</a></sub></td>
+<td width="33%" valign="top"><a id="case-192"></a><a href="usecases/zh-CN/astra-63-192.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-107-0-card-ff470ad9b5023d58c8.gif" alt="自我介绍视频 · YMM4 · MCP" width="100%"></a><br><a href="https://x.com/manju_summoner/status/2131546948188659731"><b>自我介绍视频 · YMM4 · MCP</b></a><br><sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · <a href="usecases/zh-CN/astra-63-192.md">查看案例 192</a></sub></td>
+<td width="33%" valign="top"><a id="case-196"></a><a href="usecases/zh-CN/astra-63-196.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-121-0-card-93710c4c3f6c1e46db.gif" alt="程序生成宣传片 · 30 s" width="100%"></a><br><a href="https://x.com/de_nier_ai/status/2131543331243208716"><b>程序生成宣传片 · 30 s</b></a><br><sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · <a href="usecases/zh-CN/astra-63-196.md">查看案例 196</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-197"></a><a href="usecases/zh-CN/astra-63-197.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-129-0-card-c4be038679904050be.gif" alt="初体验视频花絮" width="100%"></a><br><a href="https://x.com/petergostev/status/2131540796348231787"><b>初体验视频花絮</b></a><br><sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="usecases/zh-CN/astra-63-197.md">查看案例 197</a></sub></td>
+<td width="33%" valign="top"><a id="case-205"></a><a href="usecases/zh-CN/astra-63-205.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-156-0-card-a3c82a1c64dccc3187.gif" alt="单轮产品广告 · 3DAIStudio" width="100%"></a><br><a href="https://x.com/CreatedByJannn/status/2131536828914352253"><b>单轮产品广告 · 3DAIStudio</b></a><br><sub><a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · <a href="usecases/zh-CN/astra-63-205.md">查看案例 205</a></sub></td>
+<td width="33%" valign="top"><a id="case-211"></a><a href="usecases/zh-CN/astra-63-211.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-177-0-card-4006956d14b164a497.gif" alt="视频标注功能演示 · Orca" width="100%"></a><br><a href="https://x.com/orca_build/status/2131533376985411757"><b>视频标注功能演示 · Orca</b></a><br><sub><a href="https://x.com/orca_build">@orca_build</a> · <a href="usecases/zh-CN/astra-63-211.md">查看案例 211</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-220"></a><a href="usecases/zh-CN/astra-63-220.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-198-0-card-b454261e82693e26fd.gif" alt="模型自我介绍短片 · OpenAI" width="100%"></a><br><a href="https://x.com/blueemi99/status/2131528665959731204"><b>模型自我介绍短片 · OpenAI</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="usecases/zh-CN/astra-63-220.md">查看案例 220</a></sub></td>
+<td width="33%" valign="top"><a id="case-221"></a><a href="usecases/zh-CN/astra-63-221.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-202-0-card-a2ae0eced7c7b910ac.gif" alt="进球战术标注 · Santa Fe · DIM" width="100%"></a><br><a href="https://x.com/alarcon7a/status/2131528082326516021"><b>进球战术标注 · Santa Fe · DIM</b></a><br><sub><a href="https://x.com/alarcon7a">@alarcon7a</a> · <a href="usecases/zh-CN/astra-63-221.md">查看案例 221</a></sub></td>
+<td width="33%" valign="top"><a id="case-225"></a><a href="usecases/zh-CN/astra-63-225.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-211-0-card-a7416b3d3c59f4fa1e.gif" alt="音游手部录像剪辑" width="100%"></a><br><a href="https://x.com/Ya8328/status/2131526707152928920"><b>音游手部录像剪辑</b></a><br><sub><a href="https://x.com/Ya8328">@Ya8328</a> · <a href="usecases/zh-CN/astra-63-225.md">查看案例 225</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-228"></a><a href="usecases/zh-CN/astra-63-228.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-227-0-card-669d41cea09993357f.gif" alt="落地页改版转预告片" width="100%"></a><br><a href="https://x.com/quintanilha/status/2131524827253293117"><b>落地页改版转预告片</b></a><br><sub><a href="https://x.com/quintanilha">@quintanilha</a> · <a href="usecases/zh-CN/astra-63-228.md">查看案例 228</a></sub></td>
+<td width="33%" valign="top"><a id="case-234"></a><a href="usecases/zh-CN/astra-63-234.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-238-0-card-b3716b93f9e3a4b517.gif" alt="制胜达阵解说" width="100%"></a><br><a href="https://x.com/TheDocNFL/status/2131522787684876403"><b>制胜达阵解说</b></a><br><sub><a href="https://x.com/TheDocNFL">@TheDocNFL</a> · <a href="usecases/zh-CN/astra-63-234.md">查看案例 234</a></sub></td>
+<td width="33%" valign="top"><a id="case-236"></a><a href="usecases/zh-CN/astra-63-236.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-250-0-card-10caa9363b9cca765f.gif" alt="决赛进球分析 · Táchira · Carabobo" width="100%"></a><br><a href="https://x.com/HenryGBC/status/2131521451140542770"><b>决赛进球分析 · Táchira · Carabobo</b></a><br><sub><a href="https://x.com/HenryGBC">@HenryGBC</a> · <a href="usecases/zh-CN/astra-63-236.md">查看案例 236</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-239"></a><a href="usecases/zh-CN/astra-63-239.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-258-0-card-3cd864197c00cbaf29.gif" alt="风格短片 · Frutiger Aero" width="100%"></a><br><a href="https://x.com/ratwell/status/2131519813650419865"><b>风格短片 · Frutiger Aero</b></a><br><sub><a href="https://x.com/ratwell">@ratwell</a> · <a href="usecases/zh-CN/astra-63-239.md">查看案例 239</a></sub></td>
+<td width="33%" valign="top"><a id="case-241"></a><a href="usecases/zh-CN/astra-63-241.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-266-0-card-3ac7a8c7b569e0a9bc.gif" alt="两次剪辑费用对比 · Fable" width="100%"></a><br><a href="https://x.com/ben_corde/status/2131519199625568544"><b>两次剪辑费用对比 · Fable</b></a><br><sub><a href="https://x.com/ben_corde">@ben_corde</a> · <a href="usecases/zh-CN/astra-63-241.md">查看案例 241</a></sub></td>
+<td width="33%" valign="top"><a id="case-251"></a><a href="usecases/zh-CN/astra-63-251.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-306-0-card-816743dbfee7ebfebd.gif" alt="两款产品发布视频 · Devin · Neon" width="100%"></a><br><a href="https://x.com/samyok/status/2131513339679588546"><b>两款产品发布视频 · Devin · Neon</b></a><br><sub><a href="https://x.com/samyok">@samyok</a> · <a href="usecases/zh-CN/astra-63-251.md">查看案例 251</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-252"></a><a href="usecases/zh-CN/astra-63-252.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-311-0-card-efda9e473b64c187cb.gif" alt="持续模式介绍 · Codex" width="100%"></a><br><a href="https://x.com/LexnLin/status/2131512792993943833"><b>持续模式介绍 · Codex</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="usecases/zh-CN/astra-63-252.md">查看案例 252</a></sub></td>
+<td width="33%" valign="top"><a id="case-255"></a><a href="usecases/zh-CN/astra-63-255.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-316-0-card-26f3c3a11b1dee180b.gif" alt="日美腰旗橄榄球集锦" width="100%"></a><br><a href="https://x.com/toyotamasan/status/2131512331918258258"><b>日美腰旗橄榄球集锦</b></a><br><sub><a href="https://x.com/toyotamasan">@toyotamasan</a> · <a href="usecases/zh-CN/astra-63-255.md">查看案例 255</a></sub></td>
+<td width="33%" valign="top"><a id="case-263"></a><a href="usecases/zh-CN/astra-63-263.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-345-0-card-eadaa4e27acb932ac7.gif" alt="手机与摄像头素材剪辑 · iPhone" width="100%"></a><br><a href="https://x.com/nevmed/status/2131508198003646879"><b>手机与摄像头素材剪辑 · iPhone</b></a><br><sub><a href="https://x.com/nevmed">@nevmed</a> · <a href="usecases/zh-CN/astra-63-263.md">查看案例 263</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-284"></a><a href="usecases/zh-CN/astra-63-284.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-410-0-card-a86c3a676f20dd1a36.gif" alt="产品短片 · Tuwa" width="100%"></a><br><a href="https://x.com/turingou/status/2131500866461147342"><b>产品短片 · Tuwa</b></a><br><sub><a href="https://x.com/turingou">@turingou</a> · <a href="usecases/zh-CN/astra-63-284.md">查看案例 284</a></sub></td>
+<td width="33%" valign="top"><a id="case-289"></a><a href="usecases/zh-CN/astra-63-289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-417-0-card-0316307f1b21fa363b.gif" alt="模型自述短片" width="100%"></a><br><a href="https://x.com/alexgetmancom/status/2131500103261384898"><b>模型自述短片</b></a><br><sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · <a href="usecases/zh-CN/astra-63-289.md">查看案例 289</a></sub></td>
+<td width="33%" valign="top"><a id="case-300"></a><a href="usecases/zh-CN/astra-63-300.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-456-0-card-003c0a135eb8537435.gif" alt="自由主题视听短片 · 15 s" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131495016312799453"><b>自由主题视听短片 · 15 s</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/zh-CN/astra-63-300.md">查看案例 300</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-311"></a><a href="usecases/zh-CN/astra-63-311.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-492-0-card-65ae571765d66b16bf.gif" alt="程序生成配乐宣传片 · 30 s" width="100%"></a><br><a href="https://x.com/jun1228909/status/2131492617477411045"><b>程序生成配乐宣传片 · 30 s</b></a><br><sub><a href="https://x.com/jun1228909">@jun1228909</a> · <a href="usecases/zh-CN/astra-63-311.md">查看案例 311</a></sub></td>
+<td width="33%" valign="top"><a id="case-315"></a><a href="usecases/zh-CN/astra-63-315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-171-0-card-c891472938e01e1d52.gif" alt="长辩论剪成预告片 · YouTube" width="100%"></a><br><a href="https://x.com/maxifirtman/status/2131534311429964147"><b>长辩论剪成预告片 · YouTube</b></a><br><sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · <a href="usecases/zh-CN/astra-63-315.md">查看案例 315</a></sub></td>
+<td width="33%" valign="top"><a id="case-317"></a><a href="usecases/zh-CN/astra-63-317.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-328-0-card-f0c76d3d4e599abed1.gif" alt="问题转讲解动画 · fframes" width="100%"></a><br><a href="https://x.com/0xfflock/status/2131511433167016234"><b>问题转讲解动画 · fframes</b></a><br><sub><a href="https://x.com/0xfflock">@0xfflock</a> · <a href="usecases/zh-CN/astra-63-317.md">查看案例 317</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-328"></a><a href="usecases/zh-CN/astra-63-328.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-113-0-card-7fc4cd346996b01aa8.gif" alt="替换口播开场白" width="100%"></a><br><a href="https://x.com/aigeboku/status/2131546300198129710"><b>替换口播开场白</b></a><br><sub><a href="https://x.com/aigeboku">@aigeboku</a> · <a href="usecases/zh-CN/astra-63-328.md">查看案例 328</a></sub></td>
+<td width="33%" valign="top"><a id="case-330"></a><a href="usecases/zh-CN/astra-63-330.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-165-0-card-a6379e30ee60bde582.gif" alt="用动作衔接档案镜头 · Edge City" width="100%"></a><br><a href="https://x.com/timourxyz/status/2131535063884218515"><b>用动作衔接档案镜头 · Edge City</b></a><br><sub><a href="https://x.com/timourxyz">@timourxyz</a> · <a href="usecases/zh-CN/astra-63-330.md">查看案例 330</a></sub></td>
+<td width="33%" valign="top"><a id="case-335"></a><a href="usecases/zh-CN/astra-63-335.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-303-0-card-bbdc86a1d8a148e92e.gif" alt="首日反应混剪与配乐 · Python" width="100%"></a><br><a href="https://x.com/argofowl/status/2131513920863232005"><b>首日反应混剪与配乐 · Python</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/zh-CN/astra-63-335.md">查看案例 335</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-341"></a><a href="usecases/zh-CN/astra-63-341.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-405-0-card-92830aa4ef756e6a01.gif" alt="虚构汽水包装与网店" width="100%"></a><br><a href="https://x.com/gregisenberg/status/2131501087408407006"><b>虚构汽水包装与网店</b></a><br><sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · <a href="usecases/zh-CN/astra-63-341.md">查看案例 341</a></sub></td>
+<td width="33%" valign="top"><a id="case-344"></a><a href="usecases/zh-CN/astra-63-344.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-78-0-card-b1fbfab765a5d185bb.gif" alt="鲸鱼为何频繁出镜 · ElevenLabs" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131554630609821895"><b>鲸鱼为何频繁出镜 · ElevenLabs</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/zh-CN/astra-63-344.md">查看案例 344</a></sub></td>
+<td width="33%" valign="top"><a id="case-348"></a><a href="usecases/zh-CN/astra-63-348.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-355-0-card-56b366247576389277.gif" alt="接入剪辑时间线 · DaVinci Resolve · MCP" width="100%"></a><br><a href="https://x.com/ForwardEditor/status/2131506886113427584"><b>接入剪辑时间线 · DaVinci Resolve · MCP</b></a><br><sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · <a href="usecases/zh-CN/astra-63-348.md">查看案例 348</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-374"></a><a href="usecases/zh-CN/astra-63-374.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-356-0-card-8e01558dca709a96ef.gif" alt="生还故事动画配乐与旁白 · Juliane Koepcke" width="100%"></a><br><a href="https://x.com/devpedrolive/status/2131506479937343527"><b>生还故事动画配乐与旁白 · Juliane Koepcke</b></a><br><sub><a href="https://x.com/devpedrolive">@devpedrolive</a> · <a href="usecases/zh-CN/astra-63-374.md">查看案例 374</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-build"></a>
+## 🎬 6.3 · 代码与工程
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-151"></a><a href="usecases/zh-CN/astra-63-151.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-489-0-card-6840348c2e4485748a.gif" alt="汇编演示 · ARM · M5 · 64 KiB" width="100%"></a><br><a href="https://x.com/0x00B1/status/2131492760255369600"><b>汇编演示 · ARM · M5 · 64 KiB</b></a><br><sub><a href="https://x.com/0x00B1">@0x00B1</a> · <a href="usecases/zh-CN/astra-63-151.md">查看案例 151</a></sub></td>
+<td width="33%" valign="top"><a id="case-173"></a><a href="usecases/zh-CN/astra-63-173.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-33-0-card-120deaddab4358f320.gif" alt="程序化植被编辑器 · Three.js" width="100%"></a><br><a href="https://x.com/SamGCoder/status/2131571758138605893"><b>程序化植被编辑器 · Three.js</b></a><br><sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · <a href="usecases/zh-CN/astra-63-173.md">查看案例 173</a></sub></td>
+<td width="33%" valign="top"><a id="case-177"></a><a href="usecases/zh-CN/astra-63-177.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-51-0-card-370c3a7c1dafae3e3e.gif" alt="内存布线对比 · DDR · Fable 5.2" width="100%"></a><br><a href="https://x.com/seveibar/status/2131565328648073414"><b>内存布线对比 · DDR · Fable 5.2</b></a><br><sub><a href="https://x.com/seveibar">@seveibar</a> · <a href="usecases/zh-CN/astra-63-177.md">查看案例 177</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-193"></a><a href="usecases/zh-CN/astra-63-193.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-108-0-card-e83b3cb47d6bc44ea0.gif" alt="机器人任务测试 · AtlasCode" width="100%"></a><br><a href="https://x.com/bercankilic/status/2131546881125658958"><b>机器人任务测试 · AtlasCode</b></a><br><sub><a href="https://x.com/bercankilic">@bercankilic</a> · <a href="usecases/zh-CN/astra-63-193.md">查看案例 193</a></sub></td>
+<td width="33%" valign="top"><a id="case-202"></a><a href="usecases/zh-CN/astra-63-202.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-150-0-card-a108173e094f4bcf1e.gif" alt="同一电路板的两种布局 · KiCad · Fable 5.2" width="100%"></a><br><a href="https://x.com/Michaelskywal/status/2131537854820188383"><b>同一电路板的两种布局 · KiCad · Fable 5.2</b></a><br><sub><a href="https://x.com/Michaelskywal">@Michaelskywal</a> · <a href="usecases/zh-CN/astra-63-202.md">查看案例 202</a></sub></td>
+<td width="33%" valign="top"><a id="case-203"></a><a href="usecases/zh-CN/astra-63-203.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-152-0-card-4a078c00a3bc9b64ce.gif" alt="科幻短片 · JavaScript" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2131537596882825381"><b>科幻短片 · JavaScript</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="usecases/zh-CN/astra-63-203.md">查看案例 203</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-227"></a><a href="usecases/zh-CN/astra-63-227.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-224-0-card-fe5f35c05cdf1826bc.gif" alt="推箱子解题测试 · Sokoban · 66/66" width="100%"></a><br><a href="https://x.com/banteg/status/2131525062448853061"><b>推箱子解题测试 · Sokoban · 66/66</b></a><br><sub><a href="https://x.com/banteg">@banteg</a> · <a href="usecases/zh-CN/astra-63-227.md">查看案例 227</a></sub></td>
+<td width="33%" valign="top"><a id="case-259"></a><a href="usecases/zh-CN/astra-63-259.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-339-0-card-7547893a9e04665bf4.gif" alt="地球图形演示 · 4 KiB" width="100%"></a><br><a href="https://x.com/janekm/status/2131509568417284606"><b>地球图形演示 · 4 KiB</b></a><br><sub><a href="https://x.com/janekm">@janekm</a> · <a href="usecases/zh-CN/astra-63-259.md">查看案例 259</a></sub></td>
+<td width="33%" valign="top"><a id="case-269"></a><a href="usecases/zh-CN/astra-63-269.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-367-0-340234ccd0b2cdea19.jpg" alt="两个仓库排查 105 个预埋错误" width="100%"></a><br><a href="https://x.com/PawelHuryn/status/2131505229463961958"><b>两个仓库排查 105 个预埋错误</b></a><br><sub><a href="https://x.com/PawelHuryn">@PawelHuryn</a> · <a href="usecases/zh-CN/astra-63-269.md">查看案例 269</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-286"></a><a href="usecases/zh-CN/astra-63-286.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-412-0-card-6fe16e6169734b35ce.gif" alt="微型骑行场景 · 4091 B" width="100%"></a><br><a href="https://x.com/janekm/status/2131500507428524121"><b>微型骑行场景 · 4091 B</b></a><br><sub><a href="https://x.com/janekm">@janekm</a> · <a href="usecases/zh-CN/astra-63-286.md">查看案例 286</a></sub></td>
+<td width="33%" valign="top"><a id="case-314"></a><a href="usecases/zh-CN/astra-63-314.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-149-0-87932ccd0ecd93ed59.jpg" alt="工具错误与用量评测 · ts-bench" width="100%"></a><br><a href="https://x.com/gosrum/status/2131537891973361674"><b>工具错误与用量评测 · ts-bench</b></a><br><sub><a href="https://x.com/gosrum">@gosrum</a> · <a href="usecases/zh-CN/astra-63-314.md">查看案例 314</a></sub></td>
+<td width="33%" valign="top"><a id="case-329"></a><a href="usecases/zh-CN/astra-63-329.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-133-0-card-5385d48370e44bc55b.gif" alt="立体卡片与赛车双测 · Fable 5.2" width="100%"></a><br><a href="https://x.com/edteamlat/status/2131540307271622991"><b>立体卡片与赛车双测 · Fable 5.2</b></a><br><sub><a href="https://x.com/edteamlat">@edteamlat</a> · <a href="usecases/zh-CN/astra-63-329.md">查看案例 329</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-339"></a><a href="usecases/zh-CN/astra-63-339.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-348-0-2cd47cc195112a1129.jpg" alt="解读萨克森外交信件 · 1841–1843" width="100%"></a><br><a href="https://x.com/deredleritt3r/status/2131507816342966685"><b>解读萨克森外交信件 · 1841–1843</b></a><br><sub><a href="https://x.com/deredleritt3r">@deredleritt3r</a> · <a href="usecases/zh-CN/astra-63-339.md">查看案例 339</a></sub></td>
+<td width="33%" valign="top"><a id="case-363"></a><a href="usecases/zh-CN/astra-63-363.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-212-0-card-dce6e3e9052507e51a.gif" alt="用城市动画叙事 · C++" width="100%"></a><br><a href="https://x.com/petergostev/status/2131526550495588660"><b>用城市动画叙事 · C++</b></a><br><sub><a href="https://x.com/petergostev">@petergostev</a> · <a href="usecases/zh-CN/astra-63-363.md">查看案例 363</a></sub></td>
+<td width="33%" valign="top"><a id="case-372"></a><a href="usecases/zh-CN/astra-63-372.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-322-0-card-6d94448158105a4de0.gif" alt="光带背景角色动画 · C++" width="100%"></a><br><a href="https://x.com/henriqueim0veis/status/2131511995111199081"><b>光带背景角色动画 · C++</b></a><br><sub><a href="https://x.com/henriqueim0veis">@henriqueim0veis</a> · <a href="usecases/zh-CN/astra-63-372.md">查看案例 372</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-373"></a><a href="usecases/zh-CN/astra-63-373.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-349-0-card-a5e93009673117418d.gif" alt="篮球场景耗时和费用对比 · 6.3 ↔ 6.2" width="100%"></a><br><a href="https://x.com/vib3coded/status/2131507606032433619"><b>篮球场景耗时和费用对比 · 6.3 ↔ 6.2</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/zh-CN/astra-63-373.md">查看案例 373</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-visual"></a>
+## 🎬 6.3 · 插画与界面
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-154"></a><a href="usecases/zh-CN/astra-63-154.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-9-0-card-e12e3c258884374c2d.gif" alt="收据生成数字衣橱 · Gmail + Instagram" width="100%"></a><br><a href="https://x.com/ashebytes/status/2131582293676335490"><b>收据生成数字衣橱 · Gmail + Instagram</b></a><br><sub><a href="https://x.com/ashebytes">@ashebytes</a> · <a href="usecases/zh-CN/astra-63-154.md">查看案例 154</a></sub></td>
+<td width="33%" valign="top"><a id="case-179"></a><a href="usecases/zh-CN/astra-63-179.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-54-0-2a1b34bef5ae837b1a.jpg" alt="画家与评论家分工 · The First Bell · Opus 5.5" width="100%"></a><br><a href="https://x.com/aliceisplaying/status/2131563407320977875"><b>画家与评论家分工 · The First Bell · Opus 5.5</b></a><br><sub><a href="https://x.com/aliceisplaying">@aliceisplaying</a> · <a href="usecases/zh-CN/astra-63-179.md">查看案例 179</a></sub></td>
+<td width="33%" valign="top"><a id="case-182"></a><a href="usecases/zh-CN/astra-63-182.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-58-0-92e2d5dbdaff2c8d5b.jpg" alt="粉色线稿卷曲对比 · 6.2 / 6.3" width="100%"></a><br><a href="https://x.com/airi_desigh7/status/2131562440861102480"><b>粉色线稿卷曲对比 · 6.2 / 6.3</b></a><br><sub><a href="https://x.com/airi_desigh7">@airi_desigh7</a> · <a href="usecases/zh-CN/astra-63-182.md">查看案例 182</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-190"></a><a href="usecases/zh-CN/astra-63-190.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-86-0-dda7fd48405c0bdeed.jpg" alt="花树间的小径 · The Long Way Home" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131552303694135547"><b>花树间的小径 · The Long Way Home</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/zh-CN/astra-63-190.md">查看案例 190</a></sub></td>
+<td width="33%" valign="top"><a id="case-208"></a><a href="usecases/zh-CN/astra-63-208.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-161-0-2b2dab6d00d27de8c2.jpg" alt="矢量四格漫画" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131535355296043231"><b>矢量四格漫画</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/zh-CN/astra-63-208.md">查看案例 208</a></sub></td>
+<td width="33%" valign="top"><a id="case-217"></a><a href="usecases/zh-CN/astra-63-217.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-193-0-card-ba203cea76c923e62c.gif" alt="个人网站里的电脑年表 · 1997 →" width="100%"></a><br><a href="https://x.com/fkadev/status/2131529917980377485"><b>个人网站里的电脑年表 · 1997 →</b></a><br><sub><a href="https://x.com/fkadev">@fkadev</a> · <a href="usecases/zh-CN/astra-63-217.md">查看案例 217</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-223"></a><a href="usecases/zh-CN/astra-63-223.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-207-0-d8795049c1d4f8cdf8.jpg" alt="三种视频叠层设计 · Opus 5.5 · Neon" width="100%"></a><br><a href="https://x.com/atmoio/status/2131527110569419021"><b>三种视频叠层设计 · Opus 5.5 · Neon</b></a><br><sub><a href="https://x.com/atmoio">@atmoio</a> · <a href="usecases/zh-CN/astra-63-223.md">查看案例 223</a></sub></td>
+<td width="33%" valign="top"><a id="case-229"></a><a href="usecases/zh-CN/astra-63-229.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-230-0-card-abd82a6e828fcf262e.gif" alt="节日打字机与云存档" width="100%"></a><br><a href="https://x.com/clairevo/status/2131523754757083497"><b>节日打字机与云存档</b></a><br><sub><a href="https://x.com/clairevo">@clairevo</a> · <a href="usecases/zh-CN/astra-63-229.md">查看案例 229</a></sub></td>
+<td width="33%" valign="top"><a id="case-230"></a><a href="usecases/zh-CN/astra-63-230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-231-0-card-fdf3d924c6297f2a98.gif" alt="八种网页设计" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131523629599068393"><b>八种网页设计</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/zh-CN/astra-63-230.md">查看案例 230</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-237"></a><a href="usecases/zh-CN/astra-63-237.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-251-0-card-3bcd9e5aa11f985416.gif" alt="逐笔绘制油画" width="100%"></a><br><a href="https://x.com/MrTacticalX/status/2131520787115049238"><b>逐笔绘制油画</b></a><br><sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · <a href="usecases/zh-CN/astra-63-237.md">查看案例 237</a></sub></td>
+<td width="33%" valign="top"><a id="case-245"></a><a href="usecases/zh-CN/astra-63-245.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-278-0-ca29eae21695864681.jpg" alt="个人应用改版前后" width="100%"></a><br><a href="https://x.com/mikepat711/status/2131517274280378416"><b>个人应用改版前后</b></a><br><sub><a href="https://x.com/mikepat711">@mikepat711</a> · <a href="usecases/zh-CN/astra-63-245.md">查看案例 245</a></sub></td>
+<td width="33%" valign="top"><a id="case-256"></a><a href="usecases/zh-CN/astra-63-256.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-320-0-5413915d322f03203d.jpg" alt="模拟粉彩与粉笔 · JavaScript · Carry Me Home" width="100%"></a><br><a href="https://x.com/YanqingCheng/status/2131512005773480075"><b>模拟粉彩与粉笔 · JavaScript · Carry Me Home</b></a><br><sub><a href="https://x.com/YanqingCheng">@YanqingCheng</a> · <a href="usecases/zh-CN/astra-63-256.md">查看案例 256</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-261"></a><a href="usecases/zh-CN/astra-63-261.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-342-0-d62b31b4ce150926c7.jpg" alt="用代码设计土豆包装" width="100%"></a><br><a href="https://x.com/argofowl/status/2131509298048217098"><b>用代码设计土豆包装</b></a><br><sub><a href="https://x.com/argofowl">@argofowl</a> · <a href="usecases/zh-CN/astra-63-261.md">查看案例 261</a></sub></td>
+<td width="33%" valign="top"><a id="case-266"></a><a href="usecases/zh-CN/astra-63-266.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-363-0-44afbd013a03bb1492.jpg" alt="体素河岸祭典 · Varanasi · Ganga Aarti" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131505761985736807"><b>体素河岸祭典 · Varanasi · Ganga Aarti</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/zh-CN/astra-63-266.md">查看案例 266</a></sub></td>
+<td width="33%" valign="top"><a id="case-268"></a><a href="usecases/zh-CN/astra-63-268.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-366-0-card-54dabebbc1c83e2ade.gif" alt="利用对话背景改版个人站" width="100%"></a><br><a href="https://x.com/arihantbansal/status/2131505336616108124"><b>利用对话背景改版个人站</b></a><br><sub><a href="https://x.com/arihantbansal">@arihantbansal</a> · <a href="usecases/zh-CN/astra-63-268.md">查看案例 268</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-271"></a><a href="usecases/zh-CN/astra-63-271.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-371-0-card-e521c166dd4c0df5a1.gif" alt="体素机场瀑布 · Jewel Changi" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131504703234338879"><b>体素机场瀑布 · Jewel Changi</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/zh-CN/astra-63-271.md">查看案例 271</a></sub></td>
+<td width="33%" valign="top"><a id="case-295"></a><a href="usecases/zh-CN/astra-63-295.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-434-0-59dbd5c475313dd8e6.jpg" alt="骑车鹈鹕的遮挡错误 · xHigh / Max" width="100%"></a><br><a href="https://x.com/simonw/status/2131497608992678109"><b>骑车鹈鹕的遮挡错误 · xHigh / Max</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="usecases/zh-CN/astra-63-295.md">查看案例 295</a></sub></td>
+<td width="33%" valign="top"><a id="case-298"></a><a href="usecases/zh-CN/astra-63-298.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-450-0-a41b42a900b9acd591.jpg" alt="界面控件设计 · SVG · Stations · Icon Composer" width="100%"></a><br><a href="https://x.com/rudrank/status/2131495395687838040"><b>界面控件设计 · SVG · Stations · Icon Composer</b></a><br><sub><a href="https://x.com/rudrank">@rudrank</a> · <a href="usecases/zh-CN/astra-63-298.md">查看案例 298</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-299"></a><a href="usecases/zh-CN/astra-63-299.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-452-0-df9f16f503494ef3b2.jpg" alt="落地页改版前后" width="100%"></a><br><a href="https://x.com/zwb44/status/2131495228951482872"><b>落地页改版前后</b></a><br><sub><a href="https://x.com/zwb44">@zwb44</a> · <a href="usecases/zh-CN/astra-63-299.md">查看案例 299</a></sub></td>
+<td width="33%" valign="top"><a id="case-303"></a><a href="usecases/zh-CN/astra-63-303.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-466-0-card-6d8cd927c4dbfacac1.gif" alt="鼠标绘制伦敦街头 · Microsoft Paint" width="100%"></a><br><a href="https://x.com/UFO2002616/status/2131494081184567652"><b>鼠标绘制伦敦街头 · Microsoft Paint</b></a><br><sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · <a href="usecases/zh-CN/astra-63-303.md">查看案例 303</a></sub></td>
+<td width="33%" valign="top"><a id="case-312"></a><a href="usecases/zh-CN/astra-63-312.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-493-0-9cb4debf63f16728d8.jpg" alt="汽车侧视图 · SVG · BMW M4 CS" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2131492567904817646"><b>汽车侧视图 · SVG · BMW M4 CS</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="usecases/zh-CN/astra-63-312.md">查看案例 312</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-327"></a><a href="usecases/zh-CN/astra-63-327.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-46-0-card-320ffe3f43beb0388f.gif" alt="自由命题自画像" width="100%"></a><br><a href="https://x.com/VoidStateKate/status/2131566776139890869"><b>自由命题自画像</b></a><br><sub><a href="https://x.com/VoidStateKate">@VoidStateKate</a> · <a href="usecases/zh-CN/astra-63-327.md">查看案例 327</a></sub></td>
+<td width="33%" valign="top"><a id="case-333"></a><a href="usecases/zh-CN/astra-63-333.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-247-0-card-aee2b3e76dd8eeffbc.gif" alt="左右对照界面设计 · Fable 5.2 ↔ Astra" width="100%"></a><br><a href="https://x.com/developedbyed/status/2131521902963220822"><b>左右对照界面设计 · Fable 5.2 ↔ Astra</b></a><br><sub><a href="https://x.com/developedbyed">@developedbyed</a> · <a href="usecases/zh-CN/astra-63-333.md">查看案例 333</a></sub></td>
+<td width="33%" valign="top"><a id="case-343"></a><a href="usecases/zh-CN/astra-63-343.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-480-0-93b50ad59cf30c7400.jpg" alt="对照概念图看首轮结果 · Fable 5.2" width="100%"></a><br><a href="https://x.com/PSDWizzard/status/2131493459848741249"><b>对照概念图看首轮结果 · Fable 5.2</b></a><br><sub><a href="https://x.com/PSDWizzard">@PSDWizzard</a> · <a href="usecases/zh-CN/astra-63-343.md">查看案例 343</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-375"></a><a href="usecases/zh-CN/astra-63-375.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-382-0-card-82130a287f5752b17e.gif" alt="手机界面首稿对比 · Fable" width="100%"></a><br><a href="https://x.com/jaimintf/status/2131503341771645090"><b>手机界面首稿对比 · Fable</b></a><br><sub><a href="https://x.com/jaimintf">@jaimintf</a> · <a href="usecases/zh-CN/astra-63-375.md">查看案例 375</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-63-audio"></a>
+## 🎬 6.3 · 音乐与声音
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-160"></a><a href="usecases/zh-CN/astra-63-160.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-124-0-card-c1cf0b4c89817e783f.gif" alt="网络采样重组 · Daft Punk · One More Time" width="100%"></a><br><a href="https://x.com/_mnat_/status/2131543256177750305"><b>网络采样重组 · Daft Punk · One More Time</b></a><br><sub><a href="https://x.com/_mnat_">@_mnat_</a> · <a href="usecases/zh-CN/astra-63-160.md">查看案例 160</a></sub></td>
+<td width="33%" valign="top"><a id="case-165"></a><a href="usecases/zh-CN/astra-63-165.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-304-0-card-8ef672838a065c6a81.gif" alt="吉他演奏注解 · Little Wing · 1969" width="100%"></a><br><a href="https://x.com/gakonst/status/2131513729556815971"><b>吉他演奏注解 · Little Wing · 1969</b></a><br><sub><a href="https://x.com/gakonst">@gakonst</a> · <a href="usecases/zh-CN/astra-63-165.md">查看案例 165</a></sub></td>
+<td width="33%" valign="top"><a id="case-172"></a><a href="usecases/zh-CN/astra-63-172.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-20-0-card-8983948a9f1a44542c.gif" alt="曲风改编 · Rush · Drum and Bass" width="100%"></a><br><a href="https://x.com/_mnat_/status/2131577159823294553"><b>曲风改编 · Rush · Drum and Bass</b></a><br><sub><a href="https://x.com/_mnat_">@_mnat_</a> · <a href="usecases/zh-CN/astra-63-172.md">查看案例 172</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-174"></a><a href="usecases/zh-CN/astra-63-174.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-37-0-card-ff0b6df89d74a7be20.gif" alt="钢琴卷帘作曲" width="100%"></a><br><a href="https://x.com/sellandhold/status/2131569361093804378"><b>钢琴卷帘作曲</b></a><br><sub><a href="https://x.com/sellandhold">@sellandhold</a> · <a href="usecases/zh-CN/astra-63-174.md">查看案例 174</a></sub></td>
+<td width="33%" valign="top"><a id="case-175"></a><a href="usecases/zh-CN/astra-63-175.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-42-0-card-7134ee11837bbf404d.gif" alt="跟随歌曲风格剪辑 · Suno" width="100%"></a><br><a href="https://x.com/turingou/status/2131568180229456097"><b>跟随歌曲风格剪辑 · Suno</b></a><br><sub><a href="https://x.com/turingou">@turingou</a> · <a href="usecases/zh-CN/astra-63-175.md">查看案例 175</a></sub></td>
+<td width="33%" valign="top"><a id="case-188"></a><a href="usecases/zh-CN/astra-63-188.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-83-0-card-0b2c41f5d62a8ccb13.gif" alt="回听后修改作曲" width="100%"></a><br><a href="https://x.com/maxxrubin_/status/2131553240227733796"><b>回听后修改作曲</b></a><br><sub><a href="https://x.com/maxxrubin_">@maxxrubin_</a> · <a href="usecases/zh-CN/astra-63-188.md">查看案例 188</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-195"></a><a href="usecases/zh-CN/astra-63-195.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-117-0-card-e87fa789f08185b32e.gif" alt="吉他课视频转指法谱" width="100%"></a><br><a href="https://x.com/LukeW/status/2131544195328512042"><b>吉他课视频转指法谱</b></a><br><sub><a href="https://x.com/LukeW">@LukeW</a> · <a href="usecases/zh-CN/astra-63-195.md">查看案例 195</a></sub></td>
+<td width="33%" valign="top"><a id="case-224"></a><a href="usecases/zh-CN/astra-63-224.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-208-0-card-34bcc029f2bbac554e.gif" alt="夜曲变奏 · Bach · BWV 639" width="100%"></a><br><a href="https://x.com/nihilunbounded/status/2131526955703124406"><b>夜曲变奏 · Bach · BWV 639</b></a><br><sub><a href="https://x.com/nihilunbounded">@nihilunbounded</a> · <a href="usecases/zh-CN/astra-63-224.md">查看案例 224</a></sub></td>
+<td width="33%" valign="top"><a id="case-226"></a><a href="usecases/zh-CN/astra-63-226.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-217-0-card-55098b9f65f0116d6d.gif" alt="升 F 小调玛祖卡 · F♯" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131526219766358397"><b>升 F 小调玛祖卡 · F♯</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/zh-CN/astra-63-226.md">查看案例 226</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-232"></a><a href="usecases/zh-CN/astra-63-232.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-234-0-card-5322f8d8efdf668b18.gif" alt="鼓独奏听辨" width="100%"></a><br><a href="https://x.com/jxnlco/status/2131523441056784524"><b>鼓独奏听辨</b></a><br><sub><a href="https://x.com/jxnlco">@jxnlco</a> · <a href="usecases/zh-CN/astra-63-232.md">查看案例 232</a></sub></td>
+<td width="33%" valign="top"><a id="case-272"></a><a href="usecases/zh-CN/astra-63-272.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-372-0-card-0199381b1f34f9b34c.gif" alt="从录音转写乐谱 · Fauré · Op. 17 No. 3" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131504597432946922"><b>从录音转写乐谱 · Fauré · Op. 17 No. 3</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/zh-CN/astra-63-272.md">查看案例 272</a></sub></td>
+<td width="33%" valign="top"><a id="case-280"></a><a href="usecases/zh-CN/astra-63-280.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-403-0-card-3a7655a836c6c9162c.gif" alt="D 小调管风琴赋格 · LilyPond" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2131501359803642098"><b>D 小调管风琴赋格 · LilyPond</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/zh-CN/astra-63-280.md">查看案例 280</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-291"></a><a href="usecases/zh-CN/astra-63-291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-420-0-card-46e9ac8f91e906709c.gif" alt="按旋律剪辑音乐视频 · OpenAIDevs" width="100%"></a><br><a href="https://x.com/romainhuet/status/2131499393945899177"><b>按旋律剪辑音乐视频 · OpenAIDevs</b></a><br><sub><a href="https://x.com/romainhuet">@romainhuet</a> · <a href="usecases/zh-CN/astra-63-291.md">查看案例 291</a></sub></td>
+<td width="33%" valign="top"><a id="case-310"></a><a href="usecases/zh-CN/astra-63-310.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-484-0-card-75d0c662a1622f9a18.gif" alt="最后一头鲸的交响曲" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2131493135901765827"><b>最后一头鲸的交响曲</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="usecases/zh-CN/astra-63-310.md">查看案例 310</a></sub></td>
+<td width="33%" valign="top"><a id="case-316"></a><a href="usecases/zh-CN/astra-63-316.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-221-0-card-8ba1093246c4898d36.gif" alt="三种音乐实验 · Suno" width="100%"></a><br><a href="https://x.com/minchoi/status/2131525452095230302"><b>三种音乐实验 · Suno</b></a><br><sub><a href="https://x.com/minchoi">@minchoi</a> · <a href="usecases/zh-CN/astra-63-316.md">查看案例 316</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-332"></a><a href="usecases/zh-CN/astra-63-332.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-209-0-dfb3b23831965caa1f.jpg" alt="听歌识别曲风与乐器" width="100%"></a><br><a href="https://x.com/Masimo_Blue/status/2131526945485840883"><b>听歌识别曲风与乐器</b></a><br><sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · <a href="usecases/zh-CN/astra-63-332.md">查看案例 332</a></sub></td>
+<td width="33%" valign="top"><a id="case-337"></a><a href="usecases/zh-CN/astra-63-337.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-332-0-card-fdd96a3ad9021deaa9.gif" alt="144小节钢琴奏鸣曲" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2131510792445206581"><b>144小节钢琴奏鸣曲</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="usecases/zh-CN/astra-63-337.md">查看案例 337</a></sub></td>
+<td width="33%" valign="top"><a id="case-340"></a><a href="usecases/zh-CN/astra-63-340.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-397-0-card-05929589e040b185a4.gif" alt="自由创作音乐录像 · NereoMCP" width="100%"></a><br><a href="https://x.com/studio_yebisu/status/2131501783684182393"><b>自由创作音乐录像 · NereoMCP</b></a><br><sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · <a href="usecases/zh-CN/astra-63-340.md">查看案例 340</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-342"></a><a href="usecases/zh-CN/astra-63-342.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-451-0-card-cf36cce1af5efcd292.gif" alt="人类主题歌曲选曲与剪辑 · SunoMCP" width="100%"></a><br><a href="https://x.com/nayuengin/status/2131495293971832968"><b>人类主题歌曲选曲与剪辑 · SunoMCP</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="usecases/zh-CN/astra-63-342.md">查看案例 342</a></sub></td>
+<td width="33%" valign="top"><a id="case-345"></a><a href="usecases/zh-CN/astra-63-345.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-215-0-card-e591816e140f0cc066.gif" alt="自由命题歌曲" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2131526410712006656"><b>自由命题歌曲</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/zh-CN/astra-63-345.md">查看案例 345</a></sub></td>
+<td width="33%" valign="top"><a id="case-356"></a><a href="usecases/zh-CN/astra-63-356.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-125-0-card-3109117fa003cebfae.gif" alt="G 小调协奏曲与独奏声部" width="100%"></a><br><a href="https://x.com/itsobinnasworld/status/2131543116591288594"><b>G 小调协奏曲与独奏声部</b></a><br><sub><a href="https://x.com/itsobinnasworld">@itsobinnasworld</a> · <a href="usecases/zh-CN/astra-63-356.md">查看案例 356</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-365"></a><a href="usecases/zh-CN/astra-63-365.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-241-0-card-d8de90b5d8f72dc291.gif" alt="单次生成低音舞曲" width="100%"></a><br><a href="https://x.com/julianallchin/status/2131522474248642570"><b>单次生成低音舞曲</b></a><br><sub><a href="https://x.com/julianallchin">@julianallchin</a> · <a href="usecases/zh-CN/astra-63-365.md">查看案例 365</a></sub></td>
+<td width="33%" valign="top"><a id="case-377"></a><a href="usecases/zh-CN/astra-63-377.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/x-464-0-card-c77076f90f8bba9200.gif" alt="自我介绍歌曲与代码影像 · Suno" width="100%"></a><br><a href="https://x.com/omercoskun_tech/status/2131494247194906949"><b>自我介绍歌曲与代码影像 · Suno</b></a><br><sub><a href="https://x.com/omercoskun_tech">@omercoskun_tech</a> · <a href="usecases/zh-CN/astra-63-377.md">查看案例 377</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-3d-animation"></a>
+## 🎬 6.2 · 3D 与动画
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-136"></a><a href="usecases/zh-CN/astra-62-136.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-136-0-card-a900445e942df4e0db.gif" alt="运行费用不同的两种锦鲤池动画" width="100%"></a><br><a href="https://x.com/vib3coded/status/2124612292490752267"><b>运行费用不同的两种锦鲤池动画</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/zh-CN/astra-62-136.md">查看案例 136</a></sub></td>
+<td width="33%" valign="top"><a id="case-137"></a><a href="usecases/zh-CN/astra-62-137.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-137-0-card-a564e4690249a73eef.gif" alt="三个模型制作 Space Train 动画" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124600807123288538"><b>三个模型制作 Space Train 动画</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/zh-CN/astra-62-137.md">查看案例 137</a></sub></td>
+<td width="33%" valign="top"><a id="case-139"></a><a href="usecases/zh-CN/astra-62-139.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-139-0-card-5c4758b6acfece57a3.gif" alt="Extra High Effort 下的两种埃菲尔铁塔飞越" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124540409242071503"><b>Extra High Effort 下的两种埃菲尔铁塔飞越</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/zh-CN/astra-62-139.md">查看案例 139</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="usecases/zh-CN/astra-62-140.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-140-0-card-a48a49cf28822f142b.gif" alt="浮岛上的两种像素风板式网球场" width="100%"></a><br><a href="https://x.com/vib3coded/status/2124529713125187838"><b>浮岛上的两种像素风板式网球场</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/zh-CN/astra-62-140.md">查看案例 140</a></sub></td>
+<td width="33%" valign="top"><a id="case-127"></a><a href="usecases/zh-CN/astra-62-127.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-127-0-card-2df33c1b998c2070f3.gif" alt="四个模型制作 Alpine Gold 飞行动画" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124238419140444661"><b>四个模型制作 Alpine Gold 飞行动画</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/zh-CN/astra-62-127.md">查看案例 127</a></sub></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="usecases/zh-CN/astra-62-128.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-128-0-card-1bcf995fc152a80551.gif" alt="Three.js 制作的四种埃菲尔铁塔场景" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2124203254011854973"><b>Three.js 制作的四种埃菲尔铁塔场景</b></a><br><sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · <a href="usecases/zh-CN/astra-62-128.md">查看案例 128</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-129"></a><a href="usecases/zh-CN/astra-62-129.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-129-0-card-03acc7cda2b46c510e.gif" alt="精修 Blender 村庄素材并制作动画" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124186601118990667"><b>精修 Blender 村庄素材并制作动画</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-62-129.md">查看案例 129</a></sub></td>
+<td width="33%" valign="top"><a id="case-130"></a><a href="usecases/zh-CN/astra-62-130.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-130-0-card-680ed44ebbbf7efd4b.gif" alt="相同要求下的两种火山海岸" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2124178021154431319"><b>相同要求下的两种火山海岸</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/zh-CN/astra-62-130.md">查看案例 130</a></sub></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="usecases/zh-CN/astra-62-131.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-131-0-card-5ee537310be3bc8a39.gif" alt="可视化制动时的罐车液体晃动" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124171631320875451"><b>可视化制动时的罐车液体晃动</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-62-131.md">查看案例 131</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-132"></a><a href="usecases/zh-CN/astra-62-132.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-132-0-card-0756667274dfa8f072.gif" alt="Python 驱动 Blender 短片中的小探险家" width="100%"></a><br><a href="https://x.com/dingchilling/status/2124166516476461488"><b>Python 驱动 Blender 短片中的小探险家</b></a><br><sub><a href="https://x.com/dingchilling">@dingchilling</a> · <a href="usecases/zh-CN/astra-62-132.md">查看案例 132</a></sub></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="usecases/zh-CN/astra-62-135.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-135-0-card-debf261283b6043de9.gif" alt="代码渲染的山脊野火" width="100%"></a><br><a href="https://x.com/diegocabezas01/status/2124125928640885180"><b>代码渲染的山脊野火</b></a><br><sub><a href="https://x.com/diegocabezas01">@diegocabezas01</a> · <a href="usecases/zh-CN/astra-62-135.md">查看案例 135</a></sub></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="usecases/zh-CN/astra-62-075.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-75-0-card-db5aa592e6eb1f0523.gif" alt="月光下倒映于静水中的村庄" width="100%"></a><br><a href="https://x.com/vib3coded/status/2123907432334217548"><b>月光下倒映于静水中的村庄</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/zh-CN/astra-62-075.md">查看案例 75</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="usecases/zh-CN/astra-62-076.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-76-0-card-59c46e05ee3d5fd332.gif" alt="波拉波拉岛上空的四种水上飞机降落" width="100%"></a><br><a href="https://x.com/eliadele/status/2123878763624857693"><b>波拉波拉岛上空的四种水上飞机降落</b></a><br><sub><a href="https://x.com/eliadele">@eliadele</a> · <a href="usecases/zh-CN/astra-62-076.md">查看案例 76</a></sub></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="usecases/zh-CN/astra-62-077.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-77-0-card-771b210f874e0457c2.gif" alt="双机械臂清理箱中物品" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2123866468156854664"><b>双机械臂清理箱中物品</b></a><br><sub><a href="https://x.com/ArtificialAnlys">@ArtificialAnlys</a> · <a href="usecases/zh-CN/astra-62-077.md">查看案例 77</a></sub></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="usecases/zh-CN/astra-62-080.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-80-0-card-0fae27700d7448f481.gif" alt="逐层构建的纽约悬浮微缩景观" width="100%"></a><br><a href="https://x.com/semichenkko/status/2123837890182414567"><b>逐层构建的纽约悬浮微缩景观</b></a><br><sub><a href="https://x.com/semichenkko">@semichenkko</a> · <a href="usecases/zh-CN/astra-62-080.md">查看案例 80</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-82"></a><a href="usecases/zh-CN/astra-62-082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-82-0-card-52d8864fbc46c87e23.gif" alt="相同提示词下的两座冬日城堡" width="100%"></a><br><a href="https://x.com/EnvolDev/status/2123815633347543159"><b>相同提示词下的两座冬日城堡</b></a><br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="usecases/zh-CN/astra-62-082.md">查看案例 82</a></sub></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="usecases/zh-CN/astra-62-083.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-83-0-card-d4412a03e20d192e67.gif" alt="在 MuJoCo 中校准叠叠乐倒塌" width="100%"></a><br><a href="https://x.com/withplayground/status/2123807543462117768"><b>在 MuJoCo 中校准叠叠乐倒塌</b></a><br><sub><a href="https://x.com/withplayground">@withplayground</a> · <a href="usecases/zh-CN/astra-62-083.md">查看案例 83</a></sub></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="usecases/zh-CN/astra-62-085.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-85-0-card-24837690baaa08ee09.gif" alt="将海洋参考图变成 Three.js 场景" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2123797090274885924"><b>将海洋参考图变成 Three.js 场景</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-62-085.md">查看案例 85</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-92"></a><a href="usecases/zh-CN/astra-62-092.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-92-0-card-fe8bf2337435c744fb.gif" alt="用 Blender 和 Three.js 构建雪山天文台" width="100%"></a><br><a href="https://x.com/givros/status/2123763298839806347"><b>用 Blender 和 Three.js 构建雪山天文台</b></a><br><sub><a href="https://x.com/givros">@givros</a> · <a href="usecases/zh-CN/astra-62-092.md">查看案例 92</a></sub></td>
+<td width="33%" valign="top"><a id="case-94"></a><a href="usecases/zh-CN/astra-62-094.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-94-0-card-16c20680c0fdcd5cde.gif" alt="Blender 渲染的三条雨夜京都小巷" width="100%"></a><br><a href="https://x.com/mizugame_22/status/2123756243827486822"><b>Blender 渲染的三条雨夜京都小巷</b></a><br><sub><a href="https://x.com/mizugame_22">@mizugame_22</a> · <a href="usecases/zh-CN/astra-62-094.md">查看案例 94</a></sub></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="usecases/zh-CN/astra-62-095.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-95-0-card-a1f91b5fea9fea51aa.gif" alt="同一地球轨道中的四艘飞船" width="100%"></a><br><a href="https://x.com/Lummox_eth/status/2123752557503775111"><b>同一地球轨道中的四艘飞船</b></a><br><sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · <a href="usecases/zh-CN/astra-62-095.md">查看案例 95</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-99"></a><a href="usecases/zh-CN/astra-62-099.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-99-0-card-d355b7c51f5e604abd.gif" alt="相同参考下的两个角色模型" width="100%"></a><br><a href="https://x.com/noclipepe/status/2123720356930224464"><b>相同参考下的两个角色模型</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/zh-CN/astra-62-099.md">查看案例 99</a></sub></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="usecases/zh-CN/astra-62-100.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-100-0-card-a24ad97f5ba1ceae6c.gif" alt="将机器人参考图变成浏览器三维模型" width="100%"></a><br><a href="https://x.com/ouchi/status/2123707803932274901"><b>将机器人参考图变成浏览器三维模型</b></a><br><sub><a href="https://x.com/ouchi">@ouchi</a> · <a href="usecases/zh-CN/astra-62-100.md">查看案例 100</a></sub></td>
+<td width="33%" valign="top"><a id="case-105"></a><a href="usecases/zh-CN/astra-62-105.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-105-0-card-0b5f6fe44c6af2c8d8.gif" alt="Blender 渲染的电脑爆炸装配动画" width="100%"></a><br><a href="https://x.com/aijoey/status/2123684286318669976"><b>Blender 渲染的电脑爆炸装配动画</b></a><br><sub><a href="https://x.com/aijoey">@aijoey</a> · <a href="usecases/zh-CN/astra-62-105.md">查看案例 105</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-107"></a><a href="usecases/zh-CN/astra-62-107.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-107-0-card-8909cbd1b999534ce6.gif" alt="将瀑布照片变为 Vision Pro 场景" width="100%"></a><br><a href="https://x.com/xbh_artist/status/2123680650628649116"><b>将瀑布照片变为 Vision Pro 场景</b></a><br><sub><a href="https://x.com/xbh_artist">@xbh_artist</a> · <a href="usecases/zh-CN/astra-62-107.md">查看案例 107</a></sub></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="usecases/zh-CN/astra-62-110.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-110-0-card-37c01de1c92dbdd58e.gif" alt="Three.js 中两次京都黎明漫步" width="100%"></a><br><a href="https://x.com/teddyaisi/status/2123627618146959641"><b>Three.js 中两次京都黎明漫步</b></a><br><sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · <a href="usecases/zh-CN/astra-62-110.md">查看案例 110</a></sub></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="usecases/zh-CN/astra-62-113.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-113-0-card-58557f5162ebc48c01.gif" alt="小猫探索代码渲染的房间" width="100%"></a><br><a href="https://x.com/rockeymen/status/2123605250825486383"><b>小猫探索代码渲染的房间</b></a><br><sub><a href="https://x.com/rockeymen">@rockeymen</a> · <a href="usecases/zh-CN/astra-62-113.md">查看案例 113</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-116"></a><a href="usecases/zh-CN/astra-62-116.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-116-0-card-7cd4eae47f3cbaab60.gif" alt="Three.js 场景与 Seedance 视频对比" width="100%"></a><br><a href="https://x.com/ArtificialAnlys/status/2123581865965855205"><b>Three.js 场景与 Seedance 视频对比</b></a><br><sub><a href="https://x.com/ArtificialAnlys">@ArtificialAnlys</a> · <a href="usecases/zh-CN/astra-62-116.md">查看案例 116</a></sub></td>
+<td width="33%" valign="top"><a id="case-117"></a><a href="usecases/zh-CN/astra-62-117.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-117-0-card-47189463090d36851d.gif" alt="Astra 在租用 GPU 上渲染 Blender 巨龙" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2123572605516964080"><b>Astra 在租用 GPU 上渲染 Blender 巨龙</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-62-117.md">查看案例 117</a></sub></td>
+<td width="33%" valign="top"><a id="case-118"></a><a href="usecases/zh-CN/astra-62-118.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-118-0-card-14bb250b56f55bb234.gif" alt="大型飞蛾的特写动画" width="100%"></a><br><a href="https://x.com/lemomo_ai/status/2123569820105162899"><b>大型飞蛾的特写动画</b></a><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · <a href="usecases/zh-CN/astra-62-118.md">查看案例 118</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-119"></a><a href="usecases/zh-CN/astra-62-119.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-119-0-card-1c19c7b90eb92127c4.gif" alt="Three.js 制作的虚构发射动画" width="100%"></a><br><a href="https://x.com/zavrenn/status/2123566988148846777"><b>Three.js 制作的虚构发射动画</b></a><br><sub><a href="https://x.com/zavrenn">@zavrenn</a> · <a href="usecases/zh-CN/astra-62-119.md">查看案例 119</a></sub></td>
+<td width="33%" valign="top"><a id="case-120"></a><a href="usecases/zh-CN/astra-62-120.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-120-0-card-de7ea235632ab79928.gif" alt="角色用目光追随猫咪" width="100%"></a><br><a href="https://x.com/ShadeLurk/status/2123542270381293970"><b>角色用目光追随猫咪</b></a><br><sub><a href="https://x.com/ShadeLurk">@ShadeLurk</a> · <a href="usecases/zh-CN/astra-62-120.md">查看案例 120</a></sub></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="usecases/zh-CN/astra-62-122.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-122-0-card-cd5e9ba4d0f90898c2.gif" alt="两个模型制作系列风景动画" width="100%"></a><br><a href="https://x.com/codewithjerry01/status/2123535538317594832"><b>两个模型制作系列风景动画</b></a><br><sub><a href="https://x.com/codewithjerry01">@codewithjerry01</a> · <a href="usecases/zh-CN/astra-62-122.md">查看案例 122</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-123"></a><a href="usecases/zh-CN/astra-62-123.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-123-0-card-e80267300ab8b5b961.gif" alt="四个模型制作旷野马匹动画" width="100%"></a><br><a href="https://x.com/jony_palino/status/2123521701891748223"><b>四个模型制作旷野马匹动画</b></a><br><sub><a href="https://x.com/jony_palino">@jony_palino</a> · <a href="usecases/zh-CN/astra-62-123.md">查看案例 123</a></sub></td>
+<td width="33%" valign="top"><a id="case-124"></a><a href="usecases/zh-CN/astra-62-124.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-124-1-card-b1cb9086af3b640bac.gif" alt="三维角色的头发物理效果" width="100%"></a><br><a href="https://x.com/ryanflorence/status/2123521045105975357"><b>三维角色的头发物理效果</b></a><br><sub><a href="https://x.com/ryanflorence">@ryanflorence</a> · <a href="usecases/zh-CN/astra-62-124.md">查看案例 124</a></sub></td>
+<td width="33%" valign="top"><a id="case-125"></a><a href="usecases/zh-CN/astra-62-125.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-125-0-card-1090d26536b5ceb135.gif" alt="三种单次生成的浮岛场景" width="100%"></a><br><a href="https://x.com/0xShoopy/status/2123518721981374468"><b>三种单次生成的浮岛场景</b></a><br><sub><a href="https://x.com/0xShoopy">@0xShoopy</a> · <a href="usecases/zh-CN/astra-62-125.md">查看案例 125</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-63"></a><a href="usecases/zh-CN/astra-62-063.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-63-0-card-fd76df129f3620e2ea.gif" alt="四个模型制作啮合齿轮动画" width="100%"></a><br><a href="https://x.com/SPAC89/status/2123171830739632189"><b>四个模型制作啮合齿轮动画</b></a><br><sub><a href="https://x.com/SPAC89">@SPAC89</a> · <a href="usecases/zh-CN/astra-62-063.md">查看案例 63</a></sub></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="usecases/zh-CN/astra-62-065.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-65-0-card-1802b0b15c214527d9.gif" alt="两种建筑框架设计" width="100%"></a><br><a href="https://x.com/ivanainai/status/2123160875611623711"><b>两种建筑框架设计</b></a><br><sub><a href="https://x.com/ivanainai">@ivanainai</a> · <a href="usecases/zh-CN/astra-62-065.md">查看案例 65</a></sub></td>
+<td width="33%" valign="top"><a id="case-70"></a><a href="usecases/zh-CN/astra-62-070.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-70-0-card-84aab6f92480e3f892.gif" alt="macOS 分子构象查看器" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2123140175807304163"><b>macOS 分子构象查看器</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/zh-CN/astra-62-070.md">查看案例 70</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-71"></a><a href="usecases/zh-CN/astra-62-071.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-71-0-card-4969359c3886fb5e95.gif" alt="Godot 中会眨眼的待机动画" width="100%"></a><br><a href="https://x.com/soya_da_yoot/status/2123137245607555293"><b>Godot 中会眨眼的待机动画</b></a><br><sub><a href="https://x.com/soya_da_yoot">@soya_da_yoot</a> · <a href="usecases/zh-CN/astra-62-071.md">查看案例 71</a></sub></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="usecases/zh-CN/astra-62-072.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-72-0-card-0ce607e8d3a383c802.gif" alt="Three.js 交互帆船" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2123135975308038590"><b>Three.js 交互帆船</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/zh-CN/astra-62-072.md">查看案例 72</a></sub></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="usecases/zh-CN/astra-62-037.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-37-1-card-6f8ec11094391470a1.gif" alt="下载现成素材得到的霸王龙结果" width="100%"></a><br><a href="https://x.com/luckeyfaraday/status/2122854206709051691"><b>下载现成素材得到的霸王龙结果</b></a><br><sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · <a href="usecases/zh-CN/astra-62-037.md">查看案例 37</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-38"></a><a href="usecases/zh-CN/astra-62-038.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-38-0-card-081330afa4908a9002.gif" alt="单次模型调用得到的篮球运动员姿态" width="100%"></a><br><a href="https://x.com/skalskip92/status/2122847867782009063"><b>单次模型调用得到的篮球运动员姿态</b></a><br><sub><a href="https://x.com/skalskip92">@skalskip92</a> · <a href="usecases/zh-CN/astra-62-038.md">查看案例 38</a></sub></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="usecases/zh-CN/astra-62-040.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-40-0-card-9fbd99ff2bc5a7c7dd.gif" alt="LIBERO 试验中的机器人操控代码" width="100%"></a><br><a href="https://x.com/withplayground/status/2122844707474522616"><b>LIBERO 试验中的机器人操控代码</b></a><br><sub><a href="https://x.com/withplayground">@withplayground</a> · <a href="usecases/zh-CN/astra-62-040.md">查看案例 40</a></sub></td>
+<td width="33%" valign="top"><a id="case-41"></a><a href="usecases/zh-CN/astra-62-041.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-41-0-card-e080b05c9753b7386f.gif" alt="迭代预算不同的汽车模型" width="100%"></a><br><a href="https://x.com/ZryMiller/status/2122841159739580651"><b>迭代预算不同的汽车模型</b></a><br><sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · <a href="usecases/zh-CN/astra-62-041.md">查看案例 41</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="usecases/zh-CN/astra-62-043.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-43-0-card-d67748eb4a08a11e2d.gif" alt="用 Blender 制作的牛仔玩具短片" width="100%"></a><br><a href="https://x.com/ChrisGPT/status/2122837291874070590"><b>用 Blender 制作的牛仔玩具短片</b></a><br><sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · <a href="usecases/zh-CN/astra-62-043.md">查看案例 43</a></sub></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="usecases/zh-CN/astra-62-047.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-47-0-card-46eb2fa2a85d501239.gif" alt="分离两个互相扣住的爪形部件" width="100%"></a><br><a href="https://x.com/PhysAIAnalysis/status/2122830478663434403"><b>分离两个互相扣住的爪形部件</b></a><br><sub><a href="https://x.com/PhysAIAnalysis">@PhysAIAnalysis</a> · <a href="usecases/zh-CN/astra-62-047.md">查看案例 47</a></sub></td>
+<td width="33%" valign="top"><a id="case-49"></a><a href="usecases/zh-CN/astra-62-049.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122828888984190977-c95c0845ed46.jpg" alt="模型标签混合的二十个体素场景" width="100%"></a><br><a href="https://x.com/voxelbench/status/2122829449330667636"><b>模型标签混合的二十个体素场景</b></a><br><sub><a href="https://x.com/voxelbench">@voxelbench</a> · <a href="usecases/zh-CN/astra-62-049.md">查看案例 49</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-53"></a><a href="usecases/zh-CN/astra-62-053.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-53-0-card-fbca0d28503c56b214.gif" alt="在纽约上方化为机甲的 Yonkers" width="100%"></a><br><a href="https://x.com/simonw/status/2122822310428279136"><b>在纽约上方化为机甲的 Yonkers</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="usecases/zh-CN/astra-62-053.md">查看案例 53</a></sub></td>
+<td width="33%" valign="top"><a id="case-1"></a><a href="usecases/zh-CN/astra-62-001.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-1-0-card-d4231269cf1db13010.gif" alt="3D 直升机场景" width="100%"></a><br><a href="https://x.com/SadAlbert10/status/2116957078694817873"><b>3D 直升机场景</b></a><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · <a href="usecases/zh-CN/astra-62-001.md">查看案例 1</a></sub></td>
+<td width="33%" valign="top"><a id="case-4"></a><a href="usecases/zh-CN/astra-62-004.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-4-0-card-5dfd2366bab064fd9b.gif" alt="鹈鹕骑车穿越垂直环道" width="100%"></a><br><a href="https://x.com/FiniYang/status/2116856735390683281"><b>鹈鹕骑车穿越垂直环道</b></a><br><sub><a href="https://x.com/FiniYang">@FiniYang</a> · <a href="usecases/zh-CN/astra-62-004.md">查看案例 4</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-6"></a><a href="usecases/zh-CN/astra-62-006.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-6-0-card-7e6a56c2e5e9a4e0e5.gif" alt="Coastal Cruise：3D 鹈鹕骑行者" width="100%"></a><br><a href="https://x.com/leo114119/status/2116800709006147761"><b>Coastal Cruise：3D 鹈鹕骑行者</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-006.md">查看案例 6</a></sub></td>
+<td width="33%" valign="top"><a id="case-7"></a><a href="usecases/zh-CN/astra-62-007.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-7-0-card-c9e242847681c0f3af.gif" alt="The Pelican Cyclist：插画风海滨骑行" width="100%"></a><br><a href="https://x.com/leo114119/status/2116799581912809500"><b>The Pelican Cyclist：插画风海滨骑行</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-007.md">查看案例 7</a></sub></td>
+<td width="33%" valign="top"><a id="case-15"></a><a href="usecases/zh-CN/astra-62-015.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-15-0-card-70f76ce8d731e9c54c.gif" alt="海滨鹈鹕动画与静态图" width="100%"></a><br><a href="https://x.com/hakmgpt/status/2117644908722835749"><b>海滨鹈鹕动画与静态图</b></a><br><sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · <a href="usecases/zh-CN/astra-62-015.md">查看案例 15</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-24"></a><a href="usecases/zh-CN/astra-62-024.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118711291347095552-551badeb988e.jpg" alt="海滨鹈鹕 SVG 对比" width="100%"></a><br><a href="https://x.com/leo114119/status/2118711360687370622"><b>海滨鹈鹕 SVG 对比</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-024.md">查看案例 24</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-illustration"></a>
+## 🎬 6.2 · 插画
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-138"></a><a href="usecases/zh-CN/astra-62-138.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2124573346952069120-a0fa9719342d.jpg" alt="带纹样的鱼群绘画" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2124573385485152312"><b>带纹样的鱼群绘画</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="usecases/zh-CN/astra-62-138.md">查看案例 138</a></sub></td>
+<td width="33%" valign="top"><a id="case-84"></a><a href="usecases/zh-CN/astra-62-084.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123797069169410048-c6120b48f047.jpg" alt="富士山及另外四幅代码山景" width="100%"></a><br><a href="https://x.com/notjazii/status/2123797532757389487"><b>富士山及另外四幅代码山景</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/zh-CN/astra-62-084.md">查看案例 84</a></sub></td>
+<td width="33%" valign="top"><a id="case-102"></a><a href="usecases/zh-CN/astra-62-102.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123697304372998145-5e41ac934e78.jpg" alt="三幅火车车厢插画" width="100%"></a><br><a href="https://x.com/dken_w/status/2123697313868591219"><b>三幅火车车厢插画</b></a><br><sub><a href="https://x.com/dken_w">@dken_w</a> · <a href="usecases/zh-CN/astra-62-102.md">查看案例 102</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="usecases/zh-CN/astra-62-108.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123664262698815488-dce3fd5e098d.png" alt="将睡莲照片改为莫奈风格系列" width="100%"></a><br><a href="https://x.com/wenwen11703261/status/2123665297773338890"><b>将睡莲照片改为莫奈风格系列</b></a><br><sub><a href="https://x.com/wenwen11703261">@wenwen11703261</a> · <a href="usecases/zh-CN/astra-62-108.md">查看案例 108</a></sub></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="usecases/zh-CN/astra-62-109.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123652608179240960-068fb62f6b94.jpg" alt="透过同一拱门的七幅代码插画" width="100%"></a><br><a href="https://x.com/dingchilling/status/2123653695141564431"><b>透过同一拱门的七幅代码插画</b></a><br><sub><a href="https://x.com/dingchilling">@dingchilling</a> · <a href="usecases/zh-CN/astra-62-109.md">查看案例 109</a></sub></td>
+<td width="33%" valign="top"><a id="case-42"></a><a href="usecases/zh-CN/astra-62-042.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122836253536141312-1bcd09c6e022.jpg" alt="不同模型世代用 TikZ 绘制独角兽" width="100%"></a><br><a href="https://x.com/Angaisb_/status/2122836282875523449"><b>不同模型世代用 TikZ 绘制独角兽</b></a><br><sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · <a href="usecases/zh-CN/astra-62-042.md">查看案例 42</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="usecases/zh-CN/astra-62-052.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2122822417311735808-a203ec6ae451.jpg" alt="基准榜单旁的 Wojak 三维输出" width="100%"></a><br><a href="https://x.com/lukaspet/status/2122823744691515729"><b>基准榜单旁的 Wojak 三维输出</b></a><br><sub><a href="https://x.com/lukaspet">@lukaspet</a> · <a href="usecases/zh-CN/astra-62-052.md">查看案例 52</a></sub></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="usecases/zh-CN/astra-62-056.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535742-0-259423021937.png" alt="五档推理强度下的鹈鹕 SVG" width="100%"></a><br><a href="https://gist.github.com/simonw/fe836e13c90c00233c9e9e499a941805"><b>五档推理强度下的鹈鹕 SVG</b></a><br><sub><a href="https://github.com/simonw">@simonw</a> · <a href="usecases/zh-CN/astra-62-056.md">查看案例 56</a></sub></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="usecases/zh-CN/astra-62-057.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537787-0-f41a80e93a2a.png" alt="仓鼠打乒乓球的 SVG 对比" width="100%"></a><br><a href="https://aibenchy.com/compare/openai-gpt-6-2-astra-max/openai-gpt-6-2-sol-max#showcases"><b>仓鼠打乒乓球的 SVG 对比</b></a><br><sub><a href="https://news.ycombinator.com/user?id=XCSme">@XCSme</a> · <a href="usecases/zh-CN/astra-62-057.md">查看案例 57</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-2"></a><a href="usecases/zh-CN/astra-62-002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2116897103519858688-179eb8110ba4.jpg" alt="写实 PS5 手柄 SVG" width="100%"></a><br><a href="https://x.com/SadAlbert10/status/2116897424564515104"><b>写实 PS5 手柄 SVG</b></a><br><sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · <a href="usecases/zh-CN/astra-62-002.md">查看案例 2</a></sub></td>
+<td width="33%" valign="top"><a id="case-11"></a><a href="usecases/zh-CN/astra-62-011.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117596647832055808-c30d3bb840db.jpg" alt="PS5 手柄四方对比" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2117596659215417399"><b>PS5 手柄四方对比</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/zh-CN/astra-62-011.md">查看案例 11</a></sub></td>
+<td width="33%" valign="top"><a id="case-12"></a><a href="usecases/zh-CN/astra-62-012.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-1-93c7b2f5e828.jpg" alt="后藤一里与吉他 SVG 对比" width="100%"></a><br><a href="https://linux.do/t/topic/3117060"><b>后藤一里与吉他 SVG 对比</b></a><br><sub><a href="https://linux.do/t/topic/3117060">@nelia</a> · <a href="usecases/zh-CN/astra-62-012.md">查看案例 12</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-16"></a><a href="usecases/zh-CN/astra-62-016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117638117188329472-d9e7e80957b2.jpg" alt="Minecraft 风景 SVG" width="100%"></a><br><a href="https://x.com/FixlationAI/status/2117646465325527064"><b>Minecraft 风景 SVG</b></a><br><sub><a href="https://x.com/FixlationAI">@FixlationAI</a> · <a href="usecases/zh-CN/astra-62-016.md">查看案例 16</a></sub></td>
+<td width="33%" valign="top"><a id="case-21"></a><a href="usecases/zh-CN/astra-62-021.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2117993619818782720-26c81e422dd3.jpg" alt="宝可梦战斗场景 SVG" width="100%"></a><br><a href="https://x.com/mirochill/status/2117994297186226593"><b>宝可梦战斗场景 SVG</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/zh-CN/astra-62-021.md">查看案例 21</a></sub></td>
+<td width="33%" valign="top"><a id="case-25"></a><a href="usecases/zh-CN/astra-62-025.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118715028719439872-c8f5ebd4d7b3.jpg" alt="玻璃质感机械孔雀对比" width="100%"></a><br><a href="https://x.com/leo114119/status/2118715056070467912"><b>玻璃质感机械孔雀对比</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-025.md">查看案例 25</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-26"></a><a href="usecases/zh-CN/astra-62-026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118716715051999233-1a5d766e0e37.jpg" alt="云层之上的龙城" width="100%"></a><br><a href="https://x.com/leo114119/status/2118731885371150821"><b>云层之上的龙城</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-026.md">查看案例 26</a></sub></td>
+<td width="33%" valign="top"><a id="case-28"></a><a href="usecases/zh-CN/astra-62-028.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118855536057753600-9ac05d51778b.jpg" alt="手表机芯爆炸图对比" width="100%"></a><br><a href="https://x.com/leo114119/status/2118856012274749530"><b>手表机芯爆炸图对比</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-028.md">查看案例 28</a></sub></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="usecases/zh-CN/astra-62-029.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118856377263128576-385c6a679645.jpg" alt="十二生肖插画网格" width="100%"></a><br><a href="https://x.com/leo114119/status/2118871556000776276"><b>十二生肖插画网格</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-029.md">查看案例 29</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-30"></a><a href="usecases/zh-CN/astra-62-030.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118857009642524672-ea2007cc79a8.jpg" alt="蝴蝶标本展示对比" width="100%"></a><br><a href="https://x.com/leo114119/status/2118887410272440412"><b>蝴蝶标本展示对比</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-030.md">查看案例 30</a></sub></td>
+<td width="33%" valign="top"><a id="case-33"></a><a href="usecases/zh-CN/astra-62-033.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2119369766368587776-d31a11bb145f.jpg" alt="两张写实鹈鹕骑行插画" width="100%"></a><br><a href="https://x.com/Mashiro_0619/status/2119369786513821916"><b>两张写实鹈鹕骑行插画</b></a><br><sub><a href="https://x.com/Mashiro_0619">@Mashiro_0619</a> · <a href="usecases/zh-CN/astra-62-033.md">查看案例 33</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-games-scenes"></a>
+## 🎬 6.2 · 游戏与场景
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-141"></a><a href="usecases/zh-CN/astra-62-141.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-141-0-card-2a925ab9c7fad7daf9.gif" alt="High 强度国际象棋对局由 Neon 获胜" width="100%"></a><br><a href="https://x.com/kamkmgamer/status/2124507083165073805"><b>High 强度国际象棋对局由 Neon 获胜</b></a><br><sub><a href="https://x.com/kamkmgamer">@kamkmgamer</a> · <a href="usecases/zh-CN/astra-62-141.md">查看案例 141</a></sub></td>
+<td width="33%" valign="top"><a id="case-133"></a><a href="usecases/zh-CN/astra-62-133.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-133-0-card-081bb3f774a0ac95a0.gif" alt="在海洋风暴中探索货船" width="100%"></a><br><a href="https://x.com/TokenGremlin/status/2124154102661722370"><b>在海洋风暴中探索货船</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="usecases/zh-CN/astra-62-133.md">查看案例 133</a></sub></td>
+<td width="33%" valign="top"><a id="case-78"></a><a href="usecases/zh-CN/astra-62-078.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-78-0-card-c2b6e577a62f8b98d7.gif" alt="横跨多个电影场景的游戏" width="100%"></a><br><a href="https://x.com/noclipepe/status/2123858223778423081"><b>横跨多个电影场景的游戏</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/zh-CN/astra-62-078.md">查看案例 78</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-81"></a><a href="usecases/zh-CN/astra-62-081.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-81-0-card-ec3fedceb4f894470d.gif" alt="阿拉斯加群山中的可驾驶水上飞机" width="100%"></a><br><a href="https://x.com/LuminaBench/status/2123833392386957812"><b>阿拉斯加群山中的可驾驶水上飞机</b></a><br><sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · <a href="usecases/zh-CN/astra-62-081.md">查看案例 81</a></sub></td>
+<td width="33%" valign="top"><a id="case-86"></a><a href="usecases/zh-CN/astra-62-086.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-86-0-card-2458cfe6e6d324ed15.gif" alt="用 Pocket City 探索手绘街角" width="100%"></a><br><a href="https://x.com/Aprilzz423/status/2123788440714260673"><b>用 Pocket City 探索手绘街角</b></a><br><sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · <a href="usecases/zh-CN/astra-62-086.md">查看案例 86</a></sub></td>
+<td width="33%" valign="top"><a id="case-87"></a><a href="usecases/zh-CN/astra-62-087.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-87-0-card-deab7b3c1fcdee0195.gif" alt="三个模型构建拉力驾驶场景" width="100%"></a><br><a href="https://x.com/ivanainai/status/2123787634787098976"><b>三个模型构建拉力驾驶场景</b></a><br><sub><a href="https://x.com/ivanainai">@ivanainai</a> · <a href="usecases/zh-CN/astra-62-087.md">查看案例 87</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-88"></a><a href="usecases/zh-CN/astra-62-088.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-88-0-card-4511520d01f990fe4b.gif" alt="在 Chrome 中使用 WebGPU 运行 Tachyon Sprint" width="100%"></a><br><a href="https://x.com/_satyam_ai/status/2123787482747764918"><b>在 Chrome 中使用 WebGPU 运行 Tachyon Sprint</b></a><br><sub><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · <a href="usecases/zh-CN/astra-62-088.md">查看案例 88</a></sub></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="usecases/zh-CN/astra-62-089.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-89-0-card-09b906e911ed0d6263.gif" alt="从机库出发的太空战斗游戏" width="100%"></a><br><a href="https://x.com/loktar00/status/2123778891642998857"><b>从机库出发的太空战斗游戏</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="usecases/zh-CN/astra-62-089.md">查看案例 89</a></sub></td>
+<td width="33%" valign="top"><a id="case-90"></a><a href="usecases/zh-CN/astra-62-090.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-90-0-card-9eda25b425cedc7881.gif" alt="将绘画场景变成可玩的 Godot 关卡" width="100%"></a><br><a href="https://x.com/thomas_guilcher/status/2123774006683709684"><b>将绘画场景变成可玩的 Godot 关卡</b></a><br><sub><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · <a href="usecases/zh-CN/astra-62-090.md">查看案例 90</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-91"></a><a href="usecases/zh-CN/astra-62-091.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-91-0-card-63f1100afc087686d2.gif" alt="最高推理强度下的两款方块建造游戏" width="100%"></a><br><a href="https://x.com/notjazii/status/2123771548142305667"><b>最高推理强度下的两款方块建造游戏</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/zh-CN/astra-62-091.md">查看案例 91</a></sub></td>
+<td width="33%" valign="top"><a id="case-93"></a><a href="usecases/zh-CN/astra-62-093.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-93-0-card-cfce014c53e98a7a20.gif" alt="Astra 与 Gemini Neon 的国际象棋对局" width="100%"></a><br><a href="https://x.com/Leapofcode/status/2123757501531476294"><b>Astra 与 Gemini Neon 的国际象棋对局</b></a><br><sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · <a href="usecases/zh-CN/astra-62-093.md">查看案例 93</a></sub></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="usecases/zh-CN/astra-62-097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-97-0-card-56ea9afc4b5cbdf201.gif" alt="Sonic Unleashed 中的自定义关卡" width="100%"></a><br><a href="https://x.com/patchzyy/status/2123752217018569032"><b>Sonic Unleashed 中的自定义关卡</b></a><br><sub><a href="https://x.com/patchzyy">@patchzyy</a> · <a href="usecases/zh-CN/astra-62-097.md">查看案例 97</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-101"></a><a href="usecases/zh-CN/astra-62-101.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2123704304444043264-6a47500a6182.jpg" alt="Astra 为游戏动画提供建议" width="100%"></a><br><a href="https://x.com/Capetlevrai/status/2123704355153129960"><b>Astra 为游戏动画提供建议</b></a><br><sub><a href="https://x.com/Capetlevrai">@Capetlevrai</a> · <a href="usecases/zh-CN/astra-62-101.md">查看案例 101</a></sub></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="usecases/zh-CN/astra-62-103.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-103-0-card-31fff75f5c207df048.gif" alt="同一飞机任务的两种单次呈现" width="100%"></a><br><a href="https://x.com/askKlaus/status/2123693176162595179"><b>同一飞机任务的两种单次呈现</b></a><br><sub><a href="https://x.com/askKlaus">@askKlaus</a> · <a href="usecases/zh-CN/astra-62-103.md">查看案例 103</a></sub></td>
+<td width="33%" valign="top"><a id="case-104"></a><a href="usecases/zh-CN/astra-62-104.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-104-0-card-f415ff4dbfe812de25.gif" alt="使用相同 Meshy 素材的两款街头赛车" width="100%"></a><br><a href="https://x.com/MeshyAI/status/2123687796154200495"><b>使用相同 Meshy 素材的两款街头赛车</b></a><br><sub><a href="https://x.com/MeshyAI">@MeshyAI</a> · <a href="usecases/zh-CN/astra-62-104.md">查看案例 104</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="usecases/zh-CN/astra-62-114.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-114-0-card-65772ec5b9a3579474.gif" alt="跨模型改进的开放世界驾驶原型" width="100%"></a><br><a href="https://x.com/rubenssoto_ai/status/2123604745571164180"><b>跨模型改进的开放世界驾驶原型</b></a><br><sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · <a href="usecases/zh-CN/astra-62-114.md">查看案例 114</a></sub></td>
+<td width="33%" valign="top"><a id="case-121"></a><a href="usecases/zh-CN/astra-62-121.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-121-0-card-9a6b2a6a348ac32aa1.gif" alt="森林上空的飞机灭火游戏" width="100%"></a><br><a href="https://x.com/loktar00/status/2123541074232901885"><b>森林上空的飞机灭火游戏</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="usecases/zh-CN/astra-62-121.md">查看案例 121</a></sub></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="usecases/zh-CN/astra-62-126.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-126-0-card-4c3e1f7b9dffba79cd.gif" alt="单次生成的火星居住舱基准示例" width="100%"></a><br><a href="https://x.com/anshuc/status/2123517628258058470"><b>单次生成的火星居住舱基准示例</b></a><br><sub><a href="https://x.com/anshuc">@anshuc</a> · <a href="usecases/zh-CN/astra-62-126.md">查看案例 126</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-62"></a><a href="usecases/zh-CN/astra-62-062.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-62-0-card-1cffd59f6594a4e3e8.gif" alt="单个 HTML 文件中的阿尔卑斯直升机游戏" width="100%"></a><br><a href="https://x.com/vib3coded/status/2123173597661233427"><b>单个 HTML 文件中的阿尔卑斯直升机游戏</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="usecases/zh-CN/astra-62-062.md">查看案例 62</a></sub></td>
+<td width="33%" valign="top"><a id="case-73"></a><a href="usecases/zh-CN/astra-62-073.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-73-0-card-8e17efafe45aba9fe6.gif" alt="Astra 与 Fable 的一局国际象棋" width="100%"></a><br><a href="https://x.com/Leapofcode/status/2123078382628000098"><b>Astra 与 Fable 的一局国际象棋</b></a><br><sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · <a href="usecases/zh-CN/astra-62-073.md">查看案例 73</a></sub></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="usecases/zh-CN/astra-62-074.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-74-0-card-2372c75b975f1e1677.gif" alt="具有昼夜循环的体素城堡游戏" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2123058963197362606"><b>具有昼夜循环的体素城堡游戏</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="usecases/zh-CN/astra-62-074.md">查看案例 74</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-39"></a><a href="usecases/zh-CN/astra-62-039.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-39-0-card-8771b435f187fe1f9a.gif" alt="通过追问扩展的 Babylon.js 地牢" width="100%"></a><br><a href="https://x.com/intheworldofai/status/2122846010367934819"><b>通过追问扩展的 Babylon.js 地牢</b></a><br><sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · <a href="usecases/zh-CN/astra-62-039.md">查看案例 39</a></sub></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="usecases/zh-CN/astra-62-044.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-44-0-card-43e93086b58ab80aea.gif" alt="相同要求下的像素风飞行游戏" width="100%"></a><br><a href="https://x.com/Densitylucky/status/2122834417647513702"><b>相同要求下的像素风飞行游戏</b></a><br><sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · <a href="usecases/zh-CN/astra-62-044.md">查看案例 44</a></sub></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="usecases/zh-CN/astra-62-050.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-50-0-card-27025ca98fd7811338.gif" alt="在潜艇游戏中探索亚特兰蒂斯" width="100%"></a><br><a href="https://github.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases/blob/d8ec7a764108948fbdeabb86238c7cc2e0ea3515/README.md#case-50"><b>在潜艇游戏中探索亚特兰蒂斯</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="usecases/zh-CN/astra-62-050.md">查看案例 50</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-54"></a><a href="usecases/zh-CN/astra-62-054.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537602-0-8ff45937d98b.png" alt="PacBench 的单页吃豆人复刻" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50537602"><b>PacBench 的单页吃豆人复刻</b></a><br><sub><a href="https://news.ycombinator.com/user?id=thefourthchime">@thefourthchime</a> · <a href="usecases/zh-CN/astra-62-054.md">查看案例 54</a></sub></td>
+<td width="33%" valign="top"><a id="case-55"></a><a href="usecases/zh-CN/astra-62-055.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50537589-0-9fef713b9d7d.png" alt="带关卡编辑器的 AX Ball 打砖块游戏" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50537589"><b>带关卡编辑器的 AX Ball 打砖块游戏</b></a><br><sub><a href="https://news.ycombinator.com/user?id=goyozi">@goyozi</a> · <a href="usecases/zh-CN/astra-62-055.md">查看案例 55</a></sub></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="usecases/zh-CN/astra-62-059.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50535959-0-8abecabad1c5.png" alt="Meridian Sound Racing 浏览器赛车" width="100%"></a><br><a href="https://meridian-futuristic-race.openai.chatgpt.site/"><b>Meridian Sound Racing 浏览器赛车</b></a><br><sub><a href="https://openai.com/">@OpenAI</a> · <a href="usecases/zh-CN/astra-62-059.md">查看案例 59</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-5"></a><a href="usecases/zh-CN/astra-62-005.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-5-0-card-88e812e6e1d3188b2c.gif" alt="半开放世界 3D RPG" width="100%"></a><br><a href="https://x.com/FiniYang/status/2116886715596243396"><b>半开放世界 3D RPG</b></a><br><sub><a href="https://x.com/FiniYang">@FiniYang</a> · <a href="usecases/zh-CN/astra-62-005.md">查看案例 5</a></sub></td>
+<td width="33%" valign="top"><a id="case-8"></a><a href="usecases/zh-CN/astra-62-008.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-8-0-card-6f97f12812b4e72095.gif" alt="像素艺术中的日式幻想城市" width="100%"></a><br><a href="https://x.com/notjazii/status/2117323835364245744"><b>像素艺术中的日式幻想城市</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="usecases/zh-CN/astra-62-008.md">查看案例 8</a></sub></td>
+<td width="33%" valign="top"><a id="case-10"></a><a href="usecases/zh-CN/astra-62-010.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-10-0-card-9d72343dd045e31b77.gif" alt="四个模型构建开放世界 RPG" width="100%"></a><br><a href="https://x.com/noclipepe/status/2117222592536789149"><b>四个模型构建开放世界 RPG</b></a><br><sub><a href="https://x.com/noclipepe">@noclipepe</a> · <a href="usecases/zh-CN/astra-62-010.md">查看案例 10</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-14"></a><a href="usecases/zh-CN/astra-62-014.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-14-0-card-0998c5ca618ddec7a5.gif" alt="云层上方飞行的生物" width="100%"></a><br><a href="https://x.com/AI_Screening/status/2117614469442588847"><b>云层上方飞行的生物</b></a><br><sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <a href="usecases/zh-CN/astra-62-014.md">查看案例 14</a></sub></td>
+<td width="33%" valign="top"><a id="case-19"></a><a href="usecases/zh-CN/astra-62-019.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-19-0-card-7b11f30168f54aa1e1.gif" alt="Root 游戏场景演示" width="100%"></a><br><a href="https://x.com/mirochill/status/2117967584108708169"><b>Root 游戏场景演示</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/zh-CN/astra-62-019.md">查看案例 19</a></sub></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="usecases/zh-CN/astra-62-020.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-20-0-card-ccdead013fb5e9b250.gif" alt="Ruby Kart 浏览器赛车游戏" width="100%"></a><br><a href="https://x.com/N1n3VASthR33H/status/2117988488041890064"><b>Ruby Kart 浏览器赛车游戏</b></a><br><sub><a href="https://x.com/N1n3VASthR33H">@N1n3VASthR33H</a> · <a href="usecases/zh-CN/astra-62-020.md">查看案例 20</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-23"></a><a href="usecases/zh-CN/astra-62-023.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-23-0-card-d4e8e7af6a25e57c0b.gif" alt="Hatch Panic 生存游戏原型" width="100%"></a><br><a href="https://x.com/mirochill/status/2118069196449833414"><b>Hatch Panic 生存游戏原型</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="usecases/zh-CN/astra-62-023.md">查看案例 23</a></sub></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="usecases/zh-CN/astra-62-035.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-35-0-card-a2d11ae5199b31f961.gif" alt="Stellaris 风格行星界面对比" width="100%"></a><br><a href="https://x.com/j4kcdq/status/2119666983272882237"><b>Stellaris 风格行星界面对比</b></a><br><sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · <a href="usecases/zh-CN/astra-62-035.md">查看案例 35</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
+
+<a id="astra-62-front-end-motion"></a>
+## 🎬 6.2 · 前端与动态设计
+
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-134"></a><a href="usecases/zh-CN/astra-62-134.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-134-0-card-7319be6d32af401426.gif" alt="Spotify 主题动态图形演示" width="100%"></a><br><a href="https://x.com/DesignSorceress/status/2124139597986677083"><b>Spotify 主题动态图形演示</b></a><br><sub><a href="https://x.com/DesignSorceress">@DesignSorceress</a> · <a href="usecases/zh-CN/astra-62-134.md">查看案例 134</a></sub></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="usecases/zh-CN/astra-62-079.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-79-0-card-77aa89110e4eee416a.gif" alt="Nerdearla 演讲的动画开场" width="100%"></a><br><a href="https://x.com/victornunez/status/2123851782249906511"><b>Nerdearla 演讲的动画开场</b></a><br><sub><a href="https://x.com/victornunez">@victornunez</a> · <a href="usecases/zh-CN/astra-62-079.md">查看案例 79</a></sub></td>
+<td width="33%" valign="top"><a id="case-96"></a><a href="usecases/zh-CN/astra-62-096.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-96-0-card-41dc9ba7819cf90095.gif" alt="未符合所要求视点的蜘蛛视角" width="100%"></a><br><a href="https://x.com/itssotsot/status/2123752414679334944"><b>未符合所要求视点的蜘蛛视角</b></a><br><sub><a href="https://x.com/itssotsot">@itssotsot</a> · <a href="usecases/zh-CN/astra-62-096.md">查看案例 96</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-98"></a><a href="usecases/zh-CN/astra-62-098.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-98-0-card-38b67ecd920448b069.gif" alt="同一要求下的两种狼变雪豹动画" width="100%"></a><br><a href="https://x.com/kinderlayer/status/2123742786096632076"><b>同一要求下的两种狼变雪豹动画</b></a><br><sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · <a href="usecases/zh-CN/astra-62-098.md">查看案例 98</a></sub></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="usecases/zh-CN/astra-62-106.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-106-0-card-6267ded29707cbe70d.gif" alt="达达主义风格的动态纸艺拼贴" width="100%"></a><br><a href="https://x.com/Leviwoyun/status/2123681305951187449"><b>达达主义风格的动态纸艺拼贴</b></a><br><sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · <a href="usecases/zh-CN/astra-62-106.md">查看案例 106</a></sub></td>
+<td width="33%" valign="top"><a id="case-111"></a><a href="usecases/zh-CN/astra-62-111.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-111-0-card-a2cabc4c312e4d0742.gif" alt="在 OpenMotion 中复刻无人机竞速模板" width="100%"></a><br><a href="https://x.com/Leviwoyun/status/2123622476160868724"><b>在 OpenMotion 中复刻无人机竞速模板</b></a><br><sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · <a href="usecases/zh-CN/astra-62-111.md">查看案例 111</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-112"></a><a href="usecases/zh-CN/astra-62-112.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-112-1-card-8a973f1061c63774b6.gif" alt="Astra 构思的梅花人物短景" width="100%"></a><br><a href="https://x.com/superfang119/status/2123608080781099337"><b>Astra 构思的梅花人物短景</b></a><br><sub><a href="https://x.com/superfang119">@superfang119</a> · <a href="usecases/zh-CN/astra-62-112.md">查看案例 112</a></sub></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="usecases/zh-CN/astra-62-115.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-115-0-card-6dfec68f9b17e68144.gif" alt="在实拍视频中加入动画角色" width="100%"></a><br><a href="https://x.com/samyamiam/status/2123593275844293039"><b>在实拍视频中加入动画角色</b></a><br><sub><a href="https://x.com/samyamiam">@samyamiam</a> · <a href="usecases/zh-CN/astra-62-115.md">查看案例 115</a></sub></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="usecases/zh-CN/astra-62-060.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50553966-1-d66115401633.png" alt="Frontier Observatory 时间线看板" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50553966"><b>Frontier Observatory 时间线看板</b></a><br><sub><a href="https://news.ycombinator.com/user?id=mnhcorp">@mnhcorp</a> · <a href="usecases/zh-CN/astra-62-060.md">查看案例 60</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="usecases/zh-CN/astra-62-061.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-61-0-card-73c372f37e71708fd9.gif" alt="并排绘制樱花场景" width="100%"></a><br><a href="https://x.com/nicochristie/status/2123185990923874325"><b>并排绘制樱花场景</b></a><br><sub><a href="https://x.com/nicochristie">@nicochristie</a> · <a href="usecases/zh-CN/astra-62-061.md">查看案例 61</a></sub></td>
+<td width="33%" valign="top"><a id="case-64"></a><a href="usecases/zh-CN/astra-62-064.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-64-0-card-c0ce7e599eaf78f4fb.gif" alt="纽约披萨店的四种落地页" width="100%"></a><br><a href="https://x.com/eliadele/status/2123162596790718674"><b>纽约披萨店的四种落地页</b></a><br><sub><a href="https://x.com/eliadele">@eliadele</a> · <a href="usecases/zh-CN/astra-62-064.md">查看案例 64</a></sub></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="usecases/zh-CN/astra-62-066.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-66-0-card-106172e8d8d2dfaa5f.gif" alt="用代码呈现优胜美地火瀑布" width="100%"></a><br><a href="https://x.com/LexnLin/status/2123156510339465525"><b>用代码呈现优胜美地火瀑布</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="usecases/zh-CN/astra-62-066.md">查看案例 66</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="usecases/zh-CN/astra-62-067.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-67-0-card-f5faebdc404352e6ff.gif" alt="钢琴卷帘编辑器中的编曲歌曲" width="100%"></a><br><a href="https://x.com/aisearchio/status/2123150416448020698"><b>钢琴卷帘编辑器中的编曲歌曲</b></a><br><sub><a href="https://x.com/aisearchio">@aisearchio</a> · <a href="usecases/zh-CN/astra-62-067.md">查看案例 67</a></sub></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="usecases/zh-CN/astra-62-068.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-68-0-card-a400243a7a696f3bbd.gif" alt="智能家居面板中的扭曲波纹" width="100%"></a><br><a href="https://x.com/JamesC_Alpha/status/2123143524530913734"><b>智能家居面板中的扭曲波纹</b></a><br><sub><a href="https://x.com/JamesC_Alpha">@JamesC_Alpha</a> · <a href="usecases/zh-CN/astra-62-068.md">查看案例 68</a></sub></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="usecases/zh-CN/astra-62-069.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-69-0-card-c8e97bc78d18f09040.gif" alt="Game Boy 小镇主题曲与乐谱视频" width="100%"></a><br><a href="https://x.com/aug5thmusic/status/2123140487368642799"><b>Game Boy 小镇主题曲与乐谱视频</b></a><br><sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · <a href="usecases/zh-CN/astra-62-069.md">查看案例 69</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-45"></a><a href="usecases/zh-CN/astra-62-045.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-45-0-card-2a96b4e1d70112e880.gif" alt="带装盘动画的浏览器 CD 点唱机" width="100%"></a><br><a href="https://x.com/ShadeLurk/status/2122831337321349384"><b>带装盘动画的浏览器 CD 点唱机</b></a><br><sub><a href="https://x.com/ShadeLurk">@ShadeLurk</a> · <a href="usecases/zh-CN/astra-62-045.md">查看案例 45</a></sub></td>
+<td width="33%" valign="top"><a id="case-46"></a><a href="usecases/zh-CN/astra-62-046.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-46-0-card-36320f3777481be25b.gif" alt="将一段创作者视频改为三种产品广告" width="100%"></a><br><a href="https://x.com/magnific/status/2122830927332258093"><b>将一段创作者视频改为三种产品广告</b></a><br><sub><a href="https://x.com/magnific">@magnific</a> · <a href="usecases/zh-CN/astra-62-046.md">查看案例 46</a></sub></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="usecases/zh-CN/astra-62-048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-48-4-card-fcf69bc0406456110c.gif" alt="未来感服装概念与两种广告呈现" width="100%"></a><br><a href="https://x.com/Masimo_Blue/status/2122829067238178940"><b>未来感服装概念与两种广告呈现</b></a><br><sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · <a href="usecases/zh-CN/astra-62-048.md">查看案例 48</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-51"></a><a href="usecases/zh-CN/astra-62-051.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-51-0-card-8eaf5b3b1a8db7757a.gif" alt="海浪中航行的海盗船动画" width="100%"></a><br><a href="https://x.com/Da7_Tech/status/2122826218764439645"><b>海浪中航行的海盗船动画</b></a><br><sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · <a href="usecases/zh-CN/astra-62-051.md">查看案例 51</a></sub></td>
+<td width="33%" valign="top"><a id="case-58"></a><a href="usecases/zh-CN/astra-62-058.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/hn-50536390-0-ffd319d1fe13.png" alt="五档推理设置下的交互拉面场景" width="100%"></a><br><a href="https://news.ycombinator.com/item?id=50536390"><b>五档推理设置下的交互拉面场景</b></a><br><sub><a href="https://github.com/stbenjam">@stbenjam</a> · <a href="usecases/zh-CN/astra-62-058.md">查看案例 58</a></sub></td>
+<td width="33%" valign="top"><a id="case-3"></a><a href="usecases/zh-CN/astra-62-003.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-3-0-card-328a7589877ebaaf9d.gif" alt="机器人在手绘森林中苏醒" width="100%"></a><br><a href="https://x.com/leo114119/status/2117209849842761983"><b>机器人在手绘森林中苏醒</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-003.md">查看案例 3</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-9"></a><a href="usecases/zh-CN/astra-62-009.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-9-0-card-f6c20bd85abb4df30d.gif" alt="模型介绍动画" width="100%"></a><br><a href="https://x.com/GulaGala001/status/2116921245296132479"><b>模型介绍动画</b></a><br><sub><a href="https://x.com/GulaGala001">@GulaGala001</a> · <a href="usecases/zh-CN/astra-62-009.md">查看案例 9</a></sub></td>
+<td width="33%" valign="top"><a id="case-13"></a><a href="usecases/zh-CN/astra-62-013.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/linuxdo-3117060-10-30b7ecde6903.png" alt="The Snow Post 互动车站" width="100%"></a><br><a href="https://linux.do/t/topic/3117060#post_10"><b>The Snow Post 互动车站</b></a><br><sub><a href="https://linux.do/t/topic/3117060">@nelia</a> · <a href="usecases/zh-CN/astra-62-013.md">查看案例 13</a></sub></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="usecases/zh-CN/astra-62-017.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-17-0-card-e105e226238070bc36.gif" alt="中国山水与建筑动画" width="100%"></a><br><a href="https://x.com/YFeng2022/status/2117924044439712156"><b>中国山水与建筑动画</b></a><br><sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · <a href="usecases/zh-CN/astra-62-017.md">查看案例 17</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-18"></a><a href="usecases/zh-CN/astra-62-018.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-18-0-card-759df437ddde670677.gif" alt="拉开天空的风筝" width="100%"></a><br><a href="https://x.com/pankajkumar_dev/status/2117948791496032542"><b>拉开天空的风筝</b></a><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <a href="usecases/zh-CN/astra-62-018.md">查看案例 18</a></sub></td>
+<td width="33%" valign="top"><a id="case-22"></a><a href="usecases/zh-CN/astra-62-022.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-22-0-card-e28370663e52f86385.gif" alt="苔藓森林里的机器人动画对比" width="100%"></a><br><a href="https://x.com/YouArtStudio/status/2118023643393343757"><b>苔藓森林里的机器人动画对比</b></a><br><sub><a href="https://x.com/YouArtStudio">@YouArtStudio</a> · <a href="usecases/zh-CN/astra-62-022.md">查看案例 22</a></sub></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="usecases/zh-CN/astra-62-027.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/media/2118846343498141696-6cb314bb30fe.jpg" alt="鹦鹉骑电动滑板车" width="100%"></a><br><a href="https://x.com/leo114119/status/2118846415845904510"><b>鹦鹉骑电动滑板车</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-027.md">查看案例 27</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-31"></a><a href="usecases/zh-CN/astra-62-031.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-31-0-card-5fe670241dea666bca.gif" alt="孙悟空驾驶飞机动画对比" width="100%"></a><br><a href="https://x.com/leo114119/status/2119212146970267749"><b>孙悟空驾驶飞机动画对比</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="usecases/zh-CN/astra-62-031.md">查看案例 31</a></sub></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="usecases/zh-CN/astra-62-032.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-32-0-card-c69ff56e7fe30ef120.gif" alt="太空惊悚短片" width="100%"></a><br><a href="https://x.com/ATFANSEN/status/2119323025229410673"><b>太空惊悚短片</b></a><br><sub><a href="https://x.com/ATFANSEN">@ATFANSEN</a> · <a href="usecases/zh-CN/astra-62-032.md">查看案例 32</a></sub></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="usecases/zh-CN/astra-62-034.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-34-0-card-f690ae904b0877df1a.gif" alt="樱丘车站光照习作" width="100%"></a><br><a href="https://x.com/NFT_Chen/status/2119445997193773129"><b>樱丘车站光照习作</b></a><br><sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · <a href="usecases/zh-CN/astra-62-034.md">查看案例 34</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="usecases/zh-CN/astra-62-036.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-2-astra-guide-and-use-cases/astra-20261212/old-36-0-card-ff6aed2d69bbe3d76e.gif" alt="日出时鲸鱼跃出海面" width="100%"></a><br><a href="https://x.com/twno1indiaa3/status/2119697671007146271"><b>日出时鲸鱼跃出海面</b></a><br><sub><a href="https://x.com/twno1indiaa3">@twno1indiaa3</a> · <a href="usecases/zh-CN/astra-62-036.md">查看案例 36</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 <a id="related-repositories"></a>
-## Related Repositories
+## 相关仓库
 
 | 仓库 | 探索内容 |
 |---|---|
@@ -2183,6 +794,6 @@ Type: Demo | Date: 2026-11-09
 <a id="acknowledge"></a>
 ## 🙏 致谢
 
-[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/u/nelia), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [ferret (问心)](https://linux.do/u/ferret), [@chetaslua](https://x.com/chetaslua), [@Smlay_ero](https://x.com/Smlay_ero), [@Octoberry](https://x.com/Octoberry)
+[@SadAlbert10](https://x.com/SadAlbert10), [@leo114119](https://x.com/leo114119), [@FiniYang](https://x.com/FiniYang), [@notjazii](https://x.com/notjazii), [@GulaGala001](https://x.com/GulaGala001), [@noclipepe](https://x.com/noclipepe), [@marcthecreatorr](https://x.com/marcthecreatorr), [@nelia](https://linux.do/t/topic/3117060), [@AI_Screening](https://x.com/AI_Screening), [@hakmgpt](https://x.com/hakmgpt), [@FixlationAI](https://x.com/FixlationAI), [@YFeng2022](https://x.com/YFeng2022), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@mirochill](https://x.com/mirochill), [@N1n3VASthR33H](https://x.com/N1n3VASthR33H), [@YouArtStudio](https://x.com/YouArtStudio), [@ATFANSEN](https://x.com/ATFANSEN), [@Mashiro_0619](https://x.com/Mashiro_0619), [@NFT_Chen](https://x.com/NFT_Chen), [@j4kcdq](https://x.com/j4kcdq), [@twno1indiaa3](https://x.com/twno1indiaa3), [@luckeyfaraday](https://x.com/luckeyfaraday), [@skalskip92](https://x.com/skalskip92), [@intheworldofai](https://x.com/intheworldofai), [@withplayground](https://x.com/withplayground), [@ZryMiller](https://x.com/ZryMiller), [@Angaisb_](https://x.com/Angaisb_), [@ChrisGPT](https://x.com/ChrisGPT), [@Densitylucky](https://x.com/Densitylucky), [@ShadeLurk](https://x.com/ShadeLurk), [@magnific](https://x.com/magnific), [@PhysAIAnalysis](https://x.com/PhysAIAnalysis), [@Masimo_Blue](https://x.com/Masimo_Blue), [@voxelbench](https://x.com/voxelbench), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Da7_Tech](https://x.com/Da7_Tech), [@lukaspet](https://x.com/lukaspet), [@simonw](https://x.com/simonw), [@thefourthchime](https://news.ycombinator.com/user?id=thefourthchime), [@goyozi](https://news.ycombinator.com/user?id=goyozi), [@simonw](https://github.com/simonw), [@XCSme](https://news.ycombinator.com/user?id=XCSme), [@stbenjam](https://github.com/stbenjam), [@OpenAI](https://openai.com/), [@mnhcorp](https://news.ycombinator.com/user?id=mnhcorp), [@nicochristie](https://x.com/nicochristie), [@vib3coded](https://x.com/vib3coded), [@SPAC89](https://x.com/SPAC89), [@eliadele](https://x.com/eliadele), [@ivanainai](https://x.com/ivanainai), [@LexnLin](https://x.com/LexnLin), [@aisearchio](https://x.com/aisearchio), [@JamesC_Alpha](https://x.com/JamesC_Alpha), [@aug5thmusic](https://x.com/aug5thmusic), [@DeryaTR_](https://x.com/DeryaTR_), [@soya_da_yoot](https://x.com/soya_da_yoot), [@Leapofcode](https://x.com/Leapofcode), [@ArtificialAnlys](https://x.com/ArtificialAnlys), [@victornunez](https://x.com/victornunez), [@semichenkko](https://x.com/semichenkko), [@LuminaBench](https://x.com/LuminaBench), [@EnvolDev](https://x.com/EnvolDev), [@TokenGremlin](https://x.com/TokenGremlin), [@Aprilzz423](https://x.com/Aprilzz423), [@_satyam_ai](https://x.com/_satyam_ai), [@loktar00](https://x.com/loktar00), [@thomas_guilcher](https://x.com/thomas_guilcher), [@givros](https://x.com/givros), [@mizugame_22](https://x.com/mizugame_22), [@Lummox_eth](https://x.com/Lummox_eth), [@itssotsot](https://x.com/itssotsot), [@patchzyy](https://x.com/patchzyy), [@kinderlayer](https://x.com/kinderlayer), [@ouchi](https://x.com/ouchi), [@Capetlevrai](https://x.com/Capetlevrai), [@dken_w](https://x.com/dken_w), [@askKlaus](https://x.com/askKlaus), [@MeshyAI](https://x.com/MeshyAI), [@aijoey](https://x.com/aijoey), [@Leviwoyun](https://x.com/Leviwoyun), [@xbh_artist](https://x.com/xbh_artist), [@wenwen11703261](https://x.com/wenwen11703261), [@dingchilling](https://x.com/dingchilling), [@teddyaisi](https://x.com/teddyaisi), [@superfang119](https://x.com/superfang119), [@rockeymen](https://x.com/rockeymen), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@samyamiam](https://x.com/samyamiam), [@lemomo_ai](https://x.com/lemomo_ai), [@zavrenn](https://x.com/zavrenn), [@codewithjerry01](https://x.com/codewithjerry01), [@jony_palino](https://x.com/jony_palino), [@ryanflorence](https://x.com/ryanflorence), [@0xShoopy](https://x.com/0xShoopy), [@anshuc](https://x.com/anshuc), [@Bhavani_00007](https://x.com/Bhavani_00007), [@DesignSorceress](https://x.com/DesignSorceress), [@diegocabezas01](https://x.com/diegocabezas01), [@kamkmgamer](https://x.com/kamkmgamer), [@dreamwieber](https://x.com/dreamwieber), [@ghosttyped](https://x.com/ghosttyped), [@dkundel](https://x.com/dkundel), [@skirano](https://x.com/skirano), [@andreysuperior](https://x.com/andreysuperior), [@pter](https://x.com/pter), [@Dimillian](https://x.com/Dimillian), [@shenfanlaogou](https://x.com/shenfanlaogou), [@0x00B1](https://x.com/0x00B1), [@mreflow](https://x.com/mreflow), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@ashebytes](https://x.com/ashebytes), [@mattshumer_](https://x.com/mattshumer_), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@JasonTurco](https://x.com/JasonTurco), [@0interestrates](https://x.com/0interestrates), [@_mnat_](https://x.com/_mnat_), [@Khazix0918](https://x.com/Khazix0918), [@gamemangaanime](https://x.com/gamemangaanime), [@kimmonismus](https://x.com/kimmonismus), [@gakonst](https://x.com/gakonst), [@ctgptlb](https://x.com/ctgptlb), [@op7418](https://x.com/op7418), [@_MaxBlade](https://x.com/_MaxBlade), [@studio_yebisu](https://x.com/studio_yebisu), [@adonis_singh](https://x.com/adonis_singh), [@nemumusitocha](https://x.com/nemumusitocha), [@SamGCoder](https://x.com/SamGCoder), [@sellandhold](https://x.com/sellandhold), [@turingou](https://x.com/turingou), [@TrungTPhan](https://x.com/TrungTPhan), [@seveibar](https://x.com/seveibar), [@aliceisplaying](https://x.com/aliceisplaying), [@notf](https://x.com/notf), [@airi_desigh7](https://x.com/airi_desigh7), [@TqMiracle18260](https://x.com/TqMiracle18260), [@akakuma0219](https://x.com/akakuma0219), [@axultan](https://x.com/axultan), [@UniverseIce](https://x.com/UniverseIce), [@aigeboku](https://x.com/aigeboku), [@maxxrubin_](https://x.com/maxxrubin_), [@studiomasakaki](https://x.com/studiomasakaki), [@nayuengin](https://x.com/nayuengin), [@manju_summoner](https://x.com/manju_summoner), [@bercankilic](https://x.com/bercankilic), [@LukeW](https://x.com/LukeW), [@de_nier_ai](https://x.com/de_nier_ai), [@petergostev](https://x.com/petergostev), [@jan_volad](https://x.com/jan_volad), [@leodev](https://x.com/leodev), [@Michaelskywal](https://x.com/Michaelskywal), [@RezAIT00](https://x.com/RezAIT00), [@CreatedByJannn](https://x.com/CreatedByJannn), [@hayashimon1](https://x.com/hayashimon1), [@MrTacticalX](https://x.com/MrTacticalX), [@ViktorKav](https://x.com/ViktorKav), [@Psythor](https://x.com/Psythor), [@orca_build](https://x.com/orca_build), [@MoralzzX](https://x.com/MoralzzX), [@hajimetwi3](https://x.com/hajimetwi3), [@dwhitedesign](https://x.com/dwhitedesign), [@miyayu_jp](https://x.com/miyayu_jp), [@fkadev](https://x.com/fkadev), [@Xiemaimai610](https://x.com/Xiemaimai610), [@jake11moran](https://x.com/jake11moran), [@blueemi99](https://x.com/blueemi99), [@alarcon7a](https://x.com/alarcon7a), [@pleometric](https://x.com/pleometric), [@atmoio](https://x.com/atmoio), [@nihilunbounded](https://x.com/nihilunbounded), [@Ya8328](https://x.com/Ya8328), [@banteg](https://x.com/banteg), [@quintanilha](https://x.com/quintanilha), [@clairevo](https://x.com/clairevo), [@craigsdennis](https://x.com/craigsdennis), [@jxnlco](https://x.com/jxnlco), [@0xCodder](https://x.com/0xCodder), [@TheDocNFL](https://x.com/TheDocNFL), [@gizakdag](https://x.com/gizakdag), [@HenryGBC](https://x.com/HenryGBC), [@ratwell](https://x.com/ratwell), [@ben_corde](https://x.com/ben_corde), [@GrulkeLamonte](https://x.com/GrulkeLamonte), [@flowersslop](https://x.com/flowersslop), [@mikepat711](https://x.com/mikepat711), [@hiyouwhatsapp](https://x.com/hiyouwhatsapp), [@cbot_build](https://x.com/cbot_build), [@alina_aalx](https://x.com/alina_aalx), [@samyok](https://x.com/samyok), [@lanshu](https://x.com/lanshu), [@ivanfioravanti](https://x.com/ivanfioravanti), [@toyotamasan](https://x.com/toyotamasan), [@YanqingCheng](https://x.com/YanqingCheng), [@BLCNYY](https://x.com/BLCNYY), [@MohammedAshraf](https://x.com/MohammedAshraf), [@janekm](https://x.com/janekm), [@argofowl](https://x.com/argofowl), [@nevmed](https://x.com/nevmed), [@HarshithLucky3](https://x.com/HarshithLucky3), [@arihantbansal](https://x.com/arihantbansal), [@PawelHuryn](https://x.com/PawelHuryn), [@FlorianGallwitz](https://x.com/FlorianGallwitz), [@VeniceAI](https://x.com/VeniceAI), [@rpnickson](https://x.com/rpnickson), [@AmirMushich](https://x.com/AmirMushich), [@Avenoxai](https://x.com/Avenoxai), [@maxifirtman](https://x.com/maxifirtman), [@johnfurr538500](https://x.com/johnfurr538500), [@0xRhinoX](https://x.com/0xRhinoX), [@scottstts](https://x.com/scottstts), [@vi4m](https://x.com/vi4m), [@kodavid](https://x.com/kodavid), [@alexgetmancom](https://x.com/alexgetmancom), [@victormustar](https://x.com/victormustar), [@romainhuet](https://x.com/romainhuet), [@keegabit](https://x.com/keegabit), [@AnikaCodes](https://x.com/AnikaCodes), [@rudrank](https://x.com/rudrank), [@zwb44](https://x.com/zwb44), [@TimJayas](https://x.com/TimJayas), [@UFO2002616](https://x.com/UFO2002616), [@PrtkYdv](https://x.com/PrtkYdv), [@DFintelligence](https://x.com/DFintelligence), [@PixelLabAI](https://x.com/PixelLabAI), [@AiBattle_](https://x.com/AiBattle_), [@DanielZambrini](https://x.com/DanielZambrini), [@imjustnewatai](https://x.com/imjustnewatai), [@jun1228909](https://x.com/jun1228909), [@fal](https://x.com/fal), [@gosrum](https://x.com/gosrum), [@minchoi](https://x.com/minchoi), [@0xfflock](https://x.com/0xfflock), [@camperaigg](https://x.com/camperaigg), [@p_rabtsevich](https://x.com/p_rabtsevich), [@farzyness](https://x.com/farzyness), [@0xJokker](https://x.com/0xJokker), [@adilinthewild](https://x.com/adilinthewild), [@VoidStateKate](https://x.com/VoidStateKate), [@edteamlat](https://x.com/edteamlat), [@timourxyz](https://x.com/timourxyz), [@alexfredo87](https://x.com/alexfredo87), [@developedbyed](https://x.com/developedbyed), [@gabrielchua](https://x.com/gabrielchua), [@deredleritt3r](https://x.com/deredleritt3r), [@gregisenberg](https://x.com/gregisenberg), [@PSDWizzard](https://x.com/PSDWizzard), [@AI_masaou](https://x.com/AI_masaou), [@ForwardEditor](https://x.com/ForwardEditor), [@dpkomiseri](https://x.com/dpkomiseri), [@BasedTorba](https://x.com/BasedTorba), [@GamefxAI](https://x.com/GamefxAI), [@gabrielbuzziv](https://x.com/gabrielbuzziv), [@itsobinnasworld](https://x.com/itsobinnasworld), [@Safinazelhadry](https://x.com/Safinazelhadry), [@SamuelAlbanie](https://x.com/SamuelAlbanie), [@0xDeniAi](https://x.com/0xDeniAi), [@midori_tatsuta](https://x.com/midori_tatsuta), [@rehan_shei](https://x.com/rehan_shei), [@julianallchin](https://x.com/julianallchin), [@dom_scholz](https://x.com/dom_scholz), [@rvm0n_](https://x.com/rvm0n_), [@julianwhatif](https://x.com/julianwhatif), [@yassineyousfi_](https://x.com/yassineyousfi_), [@henriqueim0veis](https://x.com/henriqueim0veis), [@devpedrolive](https://x.com/devpedrolive), [@jaimintf](https://x.com/jaimintf), [@TedSpare](https://x.com/TedSpare), [@omercoskun_tech](https://x.com/omercoskun_tech), [@kdnbmb](https://x.com/kdnbmb), [@martin_casado](https://x.com/martin_casado)
 
 感谢这些演示背后的创作者与分享者。第三方媒体保留其原有权利。如需更正署名或申请移除，请提交 issue 并附上相关来源链接。
