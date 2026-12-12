@@ -1,5 +1,9 @@
 # Case updates
 
+## 2026-12-13
+
+Grouped the 241 GPT-6.3 Astra examples into eight collections and added a tool index. Cases 380–382 cover a gesture-controlled instrument, a piano roll and a vertical edit. All earlier case numbers and the GPT-6.2 archive remain intact.
+
 ## 2026-12-12
 
 Added 238 GPT-6.3 Astra examples with 283 media items. All 379 cases now have detail pages in eleven languages. Video cards open the page with the full recording. Cases 1–141 keep their GPT-6.2 Astra numbers.

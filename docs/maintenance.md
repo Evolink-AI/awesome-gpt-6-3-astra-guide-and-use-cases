@@ -12,6 +12,7 @@ Use a stable case-N anchor in the gallery and on the detail page. Link the previ
 
 1. Screen every source and merge reposts of the same work. Include every qualifying demonstration. Assign the next unused number to each new case and retain earlier numbers.
 2. Group cards by model and task in three columns. Keep the newest model first. Update the menu counts and preserve the same order in both indexes.
+   Each work has one primary category. Link to its existing case anchor from the tool index only when the creator identifies the tool used. Keep negative examples, comparisons and unconfirmed guesses out of that index.
 3. Put approved media on R2. Use a moving GIF for each video card and pair each clickable poster with its full video. Keep all supplementary images. Verify the hosted bytes and playback.
 4. Check English first. Then update the other ten editions, including all case pages, return links and creator credits. Check desktop and narrow layouts.
 5. Handle correction and removal requests. Keep credentials, working files and review evidence outside this repository.
