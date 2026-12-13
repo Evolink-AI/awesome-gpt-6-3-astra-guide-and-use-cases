@@ -1,0 +1,22 @@
+<a id="case-885"></a>
+### Örnek 885: [Görsel çalışma·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (yazan [@CodeByPoonam](https://x.com/CodeByPoonam))
+
+[Galeriye dön](../../README_tr.md#case-885) · GPT-6.3 Astra
+
+**Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
+
+Görev · İllüstrasyon ve görsel sanatlar · Görsel çalışma·Sam Altman
+
+Yayımlanan içerik · ▶ 34.0 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The drawing exercise uses Sam Altman as the portrait subject.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-7c60e80f6fc8f8d419.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-7c60e80f6fc8f8d419.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-poster-7efb0b9105e20968e1.jpg" alt="Görsel çalışma·Sam Altman"></a>

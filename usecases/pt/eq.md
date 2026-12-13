@@ -1,0 +1,22 @@
+<a id="case-530"></a>
+### Caso 530: [Cena·Convenience store](https://x.com/norio/status/2131851686276956167) (por [@norio](https://x.com/norio))
+
+[Voltar à galeria](../../README_pt.md#case-530) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Convenience store (Three.js)
+
+Material publicado · ▶ 19.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The creator points out the unusually wide aisles in the virtual convenience store.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-135c5247fb58d6eefc.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-135c5247fb58d6eefc.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-poster-88d693f2141730e011.jpg" alt="Cena·Convenience store"></a>

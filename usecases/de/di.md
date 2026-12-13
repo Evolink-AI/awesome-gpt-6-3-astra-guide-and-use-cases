@@ -1,0 +1,22 @@
+<a id="case-486"></a>
+### Fall 486: [Kurzfilm·AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (von [@justalexoki](https://x.com/justalexoki))
+
+[Zur Galerie](../../README_de.md#case-486) · GPT-6.3 Astra
+
+**Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
+
+Aufgabe · Kurzfilme und Animationen mit Code · Kurzfilm·AI slop
+
+Gezeigtes Material · ▶ 32.0 s
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The author explicitly requested an exaggerated AI video aesthetic.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-47fdca324a9c3af866.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-47fdca324a9c3af866.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-poster-c1e5b9d936fb913b13.jpg" alt="Kurzfilm·AI slop @justalexoki"></a>

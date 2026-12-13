@@ -1,0 +1,22 @@
+<a id="case-845"></a>
+### 事例 845: [背景·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (作者 [@mosesbabychrist](https://x.com/mosesbabychrist))
+
+[一覧に戻る](../../README_ja.md#case-845) · GPT-6.3 Astra
+
+**目印を一つ選び、周囲の物から大きさを見積もりましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 背景·Engine
+
+公開された素材 · ▶ 56.4 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator iterated on engine performance and the realism of the surroundings together.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-73753f02d571fb0a5a.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-73753f02d571fb0a5a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="背景·Engine"></a>

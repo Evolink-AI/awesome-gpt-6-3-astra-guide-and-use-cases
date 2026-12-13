@@ -1,0 +1,20 @@
+<a id="case-429"></a>
+### Пример 429: [Макет Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (автор [@Yanagi_1112](https://x.com/Yanagi_1112))
+
+[К галерее](../../README_ru.md#case-429) · GPT-6.3 Astra
+
+**Определите первое предлагаемое действие и отвлекающие элементы.**
+
+Задача · Дизайн интерфейсов и продуктов · Макет Kyoto
+
+Опубликованные материалы · ▧ 1155 × 2048
+
+<details><summary>Пояснения на английском</summary>
+
+The author adapted a Kyoto exhibition website for phone screens.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Макет Kyoto">

@@ -1,0 +1,14 @@
+<a id="case-787"></a>
+### Case 787: [Interface design · Agents](https://x.com/wescld/status/2131742070947856746) (by [@wescld](https://x.com/wescld))
+
+[Back to gallery](../README.md#case-787) · GPT-6.3 Astra
+
+**Identify the first action the layout invites and check what competes for attention.**
+
+The creator applied a round of improvements to an existing agent app.
+
+Published media · ▧ 1394 × 582
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Interface design · Agents">

@@ -1,0 +1,22 @@
+<a id="case-601"></a>
+### 案例 601: [宣传片·创业公司 @tkisrage](https://x.com/tkisrage/status/2131812858925297919) (作者 [@tkisrage](https://x.com/tkisrage))
+
+[返回画廊](../../README_zh-CN.md#case-601) · GPT-6.3 Astra
+
+**先静音观看，记录第一次看清主题的时间。**
+
+演示任务 · 代码渲染与动画制作 · 宣传片·创业公司
+
+演示素材 · ▶ 20.0 s
+
+<details><summary>英文原帖说明</summary>
+
+The startup’s assets were assembled into a promotional edit.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-0020cc2efb26cf356d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-0020cc2efb26cf356d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-poster-b42283a9745dbf5554.jpg" alt="宣传片·创业公司 @tkisrage"></a>

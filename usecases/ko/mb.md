@@ -1,0 +1,20 @@
+<a id="case-803"></a>
+### 사례 803: [실험·Microfilm](https://x.com/HistoryGPT/status/2131737866803839245) (제작자 [@HistoryGPT](https://x.com/HistoryGPT))
+
+[갤러리로 돌아가기](../../README_ko.md#case-803) · GPT-6.3 Astra
+
+**시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
+
+시연 과제 · 프로그래밍과 전문 시뮬레이션 · 실험·Microfilm (Codex)
+
+공개 자료 · ▧ 2048 × 1536
+
+<details><summary>영문 설명</summary>
+
+The creator describes a digitization workflow for a physical microfilm collection.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="실험·Microfilm">

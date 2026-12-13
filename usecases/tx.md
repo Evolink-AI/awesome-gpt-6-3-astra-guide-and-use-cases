@@ -1,0 +1,16 @@
+<a id="case-1077"></a>
+### Case 1077: [Motion recreation · Doomsday](https://x.com/udiWertheimer/status/2131618575257346511) (by [@udiWertheimer](https://x.com/udiWertheimer))
+
+[Back to gallery](../README.md#case-1077) · GPT-6.3 Astra
+
+**Pause at a change in direction and compare the poses on either side.**
+
+The bottom half of the comparison is a coded reconstruction running in a phone browser.
+
+Published media · ▶ 26.7 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-2d6fa8c080eb359286.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-2d6fa8c080eb359286.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-poster-d3d4bb3f50141a13f5.jpg" alt="Motion recreation · Doomsday"></a>

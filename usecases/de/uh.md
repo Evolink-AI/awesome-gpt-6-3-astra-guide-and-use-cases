@@ -1,0 +1,28 @@
+<a id="case-1097"></a>
+### Fall 1097: [3D-Umgebung·Crystal Palace @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (von [@Dimillian](https://x.com/Dimillian))
+
+[Zur Galerie](../../README_de.md#case-1097) · GPT-6.3 Astra
+
+**Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
+
+Aufgabe · 3D-Modellierung und Bewegungsrekonstruktion · 3D-Umgebung·Crystal Palace (Blender)
+
+Gezeigtes Material · ▧ 4096 × 1940 / ▧ 4096 × 2304 / ▧ 4096 × 2458 / ▧ 3277 × 4096 / ▧ 4096 × 2458
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The creator shares stills of a Crystal Palace scene constructed in Blender.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alF8MaYv_q2.jpg" alt="3D-Umgebung·Crystal Palace @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-1-e1cd22e3ede24dcc0a.jpg" alt="3D-Umgebung·Crystal Palace @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-2-88df8303e0bc2926dc.jpg" alt="3D-Umgebung·Crystal Palace @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-3-0cd209436a64a3c42d.jpg" alt="3D-Umgebung·Crystal Palace @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-4-2336818693c46163d3.jpg" alt="3D-Umgebung·Crystal Palace @Dimillian">

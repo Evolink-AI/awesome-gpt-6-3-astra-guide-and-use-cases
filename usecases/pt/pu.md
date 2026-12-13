@@ -1,0 +1,22 @@
+<a id="case-930"></a>
+### Caso 930: [Curta·Gacha @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (por [@haru_yanagi](https://x.com/haru_yanagi))
+
+[Voltar à galeria](../../README_pt.md#case-930) · GPT-6.3 Astra
+
+**Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
+
+Tarefa · Curtas e animações feitos com código · Curta·Gacha
+
+Material publicado · ▶ 14.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The animation presents a reward reveal in the style of a mobile game.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-bb9b39277c22d58ab1.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-bb9b39277c22d58ab1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-poster-7df15060643d119144.jpg" alt="Curta·Gacha @haru_yanagi"></a>

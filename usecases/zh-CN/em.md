@@ -1,0 +1,22 @@
+<a id="case-526"></a>
+### 案例 526: [剪辑·自由选材](https://x.com/vimjoyer/status/2131852880592179476) (作者 [@vimjoyer](https://x.com/vimjoyer))
+
+[返回画廊](../../README_zh-CN.md#case-526) · GPT-6.3 Astra
+
+**回放一次转场，观察观众如何被带入下一镜头。**
+
+演示任务 · 视频剪辑与理解 · 剪辑·自由选材
+
+演示素材 · ▶ 17.6 s
+
+<details><summary>英文原帖说明</summary>
+
+The editor left the choice of footage to the model and requested a finished cut.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852880592179476-0-5782e00aae128b3f61.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852880592179476-0-5782e00aae128b3f61.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852880592179476-0-poster-753baa497104510528.jpg" alt="剪辑·自由选材"></a>

@@ -1,0 +1,28 @@
+<a id="case-1171"></a>
+### 사례 1171: [모델·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (제작자 [@watayuki_334BM](https://x.com/watayuki_334BM))
+
+[갤러리로 돌아가기](../../README_ko.md#case-1171) · GPT-6.3 Astra
+
+**윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 모델·Railway carriage (Blender · Python)
+
+공개 자료 · ▧ 1152 × 768 / ▧ 1920 × 1080 / ▧ 1920 × 1080 / ▧ 1920 × 1080 / ▧ 1080 × 2340
+
+<details><summary>영문 설명</summary>
+
+The author ran Python directly in Blender to model a railway vehicle without the Blender MCP integration.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ayD-ExEncEV.jpg" alt="모델·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-1-9d44559dd3b57dfc0f.jpg" alt="모델·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-2-dc04811743d7dd87c1.jpg" alt="모델·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-3-345a874d5791f604a4.jpg" alt="모델·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-4-a85aa3f0ea84e3fb31.jpg" alt="모델·Railway carriage">

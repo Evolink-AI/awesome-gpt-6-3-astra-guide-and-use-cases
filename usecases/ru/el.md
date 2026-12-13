@@ -1,0 +1,26 @@
+<a id="case-525"></a>
+### Пример 525: [Тест PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (автор [@rameadows](https://x.com/rameadows))
+
+[К галерее](../../README_ru.md#case-525) · GPT-6.3 Astra
+
+**Отделите видимый результат от заявленных технических ограничений.**
+
+Задача · Программирование и профессиональное моделирование · Тест PCB
+
+Опубликованные материалы · ▧ 3320 × 2500 / ▧ 4096 × 1973 / ▧ 1500 × 2592 / ▧ 1500 × 2592
+
+<details><summary>Пояснения на английском</summary>
+
+The post illustrates a printed circuit board layout exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/anIzKV8z44t.jpg" alt="Тест PCB @rameadows">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-1-9cb3e7062e06fd09ce.jpg" alt="Тест PCB @rameadows">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-2-62e06c83ad20e1bd92.jpg" alt="Тест PCB @rameadows">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-3-c8d86f61b73bbe93ac.jpg" alt="Тест PCB @rameadows">

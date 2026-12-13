@@ -1,0 +1,24 @@
+<a id="case-991"></a>
+### 案例 991: [场景·东京塔](https://x.com/hak/status/2131675526834348206) (作者 [@hak](https://x.com/hak))
+
+[返回画廊](../../README_zh-CN.md#case-991) · GPT-6.3 Astra
+
+**选一个地标，用周围物体判断它的尺度。**
+
+演示任务 · 3D 建模与动作复刻 · 场景·东京塔
+
+演示素材 · ▶ 23.5 s / ▧ 1170 × 1599
+
+<details><summary>英文原帖说明</summary>
+
+The creator revisited Tokyo Tower to compare structural detail with an earlier attempt.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-poster-926f34af9f8ad2cc73.jpg" alt="场景·东京塔"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-1-a51442d2ebde6b3ce5.jpg" alt="场景·东京塔">

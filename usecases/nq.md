@@ -1,0 +1,16 @@
+<a id="case-854"></a>
+### Case 854: [Game demo · Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (by [@PenguinWeb3](https://x.com/PenguinWeb3))
+
+[Back to gallery](../README.md#case-854) · GPT-6.3 Astra
+
+**Follow one player action and check how the scene signals its result.**
+
+The recording shows Apex Postcard and its vehicle selection screen.
+
+Published media · ▶ 56.3 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724115522531371-0-d05d23af86f05893e7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724115522531371-0-d05d23af86f05893e7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724115522531371-0-poster-9a3572810e8ee6f9e4.jpg" alt="Game demo · Apex Postcard"></a>

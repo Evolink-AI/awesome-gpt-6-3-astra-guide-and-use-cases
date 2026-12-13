@@ -1,0 +1,20 @@
+<a id="case-1099"></a>
+### 案例 1099: [插畫·像素畫 @KentonVarda](https://x.com/KentonVarda/status/2131613144229314738) (作者 [@KentonVarda](https://x.com/KentonVarda))
+
+[返回畫廊](../../README_zh-TW.md#case-1099) · GPT-6.3 Astra
+
+**用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
+
+演示任務 · 插畫與視覺創作 · 插畫·像素畫
+
+演示素材 · ▧ 1800 × 1800
+
+<details><summary>英文原帖說明</summary>
+
+The creator tests pixel-level drawing and presents still examples for comparison.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="插畫·像素畫 @KentonVarda">

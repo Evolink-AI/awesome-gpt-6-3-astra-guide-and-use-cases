@@ -1,0 +1,22 @@
+<a id="case-502"></a>
+### 案例 502: [場景·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (作者 [@Dr_Singularity](https://x.com/Dr_Singularity))
+
+[返回畫廊](../../README_zh-TW.md#case-502) · GPT-6.3 Astra
+
+**選一個地標，用周圍物體判斷它的尺度。**
+
+演示任務 · 3D 建模與動作重現 · 場景·O’Neill
+
+演示素材 · ▶ 120.0 s
+
+<details><summary>英文原帖說明</summary>
+
+The view is positioned inside an O’Neill cylinder to show the curvature of its habitat.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131869270233522260-0-b99c4af6667eee8dc2.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131869270233522260-0-b99c4af6667eee8dc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131869270233522260-0-poster-88e19e8625a7551080.jpg" alt="場景·O’Neill"></a>

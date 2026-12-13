@@ -1,0 +1,22 @@
+<a id="case-1004"></a>
+### Caso 1004: [Curta·Presentation](https://x.com/dougbotapp/status/2131670229734633810) (por [@dougbotapp](https://x.com/dougbotapp))
+
+[Voltar à galeria](../../README_pt.md#case-1004) · GPT-6.3 Astra
+
+**Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
+
+Tarefa · Curtas e animações feitos com código · Curta·Presentation
+
+Material publicado · ▶ 40.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The creator shows how a request for a presentation developed into a film.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-255e3dfe5d881e53ca.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-255e3dfe5d881e53ca.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-poster-b8c3b86e902086e65d.jpg" alt="Curta·Presentation"></a>

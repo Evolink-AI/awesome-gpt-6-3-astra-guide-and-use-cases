@@ -1,0 +1,22 @@
+<a id="case-785"></a>
+### 사례 785: [구상·Mecha](https://x.com/jl19831113/status/2131742684008108153) (제작자 [@jl19831113](https://x.com/jl19831113))
+
+[갤러리로 돌아가기](../../README_ko.md#case-785) · GPT-6.3 Astra
+
+**전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
+
+시연 과제 · 게임과 인터랙티브 세계 · 구상·Mecha
+
+공개 자료 · ▶ 15.0 s
+
+<details><summary>영문 설명</summary>
+
+The creator requested an open-world game featuring transforming machines and labels the footage as a concept.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742684008108153-0-f1a17a4b91bf9af99f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742684008108153-0-f1a17a4b91bf9af99f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742684008108153-0-poster-810d8d0b9fa79e802a.jpg" alt="구상·Mecha"></a>

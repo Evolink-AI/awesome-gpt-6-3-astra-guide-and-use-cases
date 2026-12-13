@@ -1,0 +1,20 @@
+<a id="case-811"></a>
+### Fall 811: [Spielanalyse·Manchester United](https://x.com/F_Edits/status/2131736420746182822) (von [@F_Edits](https://x.com/F_Edits))
+
+[Zur Galerie](../../README_de.md#case-811) · GPT-6.3 Astra
+
+**Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
+
+Aufgabe · Videoschnitt und Videoanalyse · Spielanalyse·Manchester United
+
+Gezeigtes Material · ▧ 960 × 540
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The analysis asks where the corner flag was during a Junior Stanislas goal against Manchester United.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aY3-Atacocp.jpg" alt="Spielanalyse·Manchester United">

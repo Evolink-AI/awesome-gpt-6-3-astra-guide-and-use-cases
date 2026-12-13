@@ -1,0 +1,22 @@
+<a id="case-954"></a>
+### Cas 954: [Décor·方壶胜境](https://x.com/trentct/status/2131689800948420682) (par [@trentct](https://x.com/trentct))
+
+[Retour à la galerie](../../README_fr.md#case-954) · GPT-6.3 Astra
+
+**Choisissez un repère et estimez sa taille grâce aux objets voisins.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Décor·方壶胜境 (Blender)
+
+Médias publiés · ▶ 60.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The author chose one scene from the Forty Views of the Old Summer Palace for a Blender reconstruction.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689800948420682-0-cfd1fa7c85697d178c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689800948420682-0-cfd1fa7c85697d178c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689800948420682-0-poster-2b10c4981c882ec056.jpg" alt="Décor·方壶胜境"></a>

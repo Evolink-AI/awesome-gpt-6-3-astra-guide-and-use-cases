@@ -1,0 +1,28 @@
+<a id="case-1171"></a>
+### Cas 1171: [Modèle·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (par [@watayuki_334BM](https://x.com/watayuki_334BM))
+
+[Retour à la galerie](../../README_fr.md#case-1171) · GPT-6.3 Astra
+
+**Examinez la silhouette puis les raccords entre les surfaces.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Modèle·Railway carriage (Blender · Python)
+
+Médias publiés · ▧ 1152 × 768 / ▧ 1920 × 1080 / ▧ 1920 × 1080 / ▧ 1920 × 1080 / ▧ 1080 × 2340
+
+<details><summary>Notes en anglais</summary>
+
+The author ran Python directly in Blender to model a railway vehicle without the Blender MCP integration.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ayD-ExEncEV.jpg" alt="Modèle·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-1-9d44559dd3b57dfc0f.jpg" alt="Modèle·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-2-dc04811743d7dd87c1.jpg" alt="Modèle·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-3-345a874d5791f604a4.jpg" alt="Modèle·Railway carriage">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-4-a85aa3f0ea84e3fb31.jpg" alt="Modèle·Railway carriage">

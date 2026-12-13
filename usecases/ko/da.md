@@ -1,0 +1,22 @@
+<a id="case-478"></a>
+### 사례 478: [동작·Sprint](https://x.com/papertoplay/status/2131886823366598800) (제작자 [@papertoplay](https://x.com/papertoplay))
+
+[갤러리로 돌아가기](../../README_ko.md#case-478) · GPT-6.3 Astra
+
+**방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 동작·Sprint
+
+공개 자료 · ▶ 6.0 s
+
+<details><summary>영문 설명</summary>
+
+The animation isolates one sprint cycle to help viewers inspect acceleration and posture.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131886823366598800-0-3f916f8801ac0719fc.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131886823366598800-0-3f916f8801ac0719fc.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131886823366598800-0-poster-3dc27d85d0cfc9ee43.jpg" alt="동작·Sprint"></a>

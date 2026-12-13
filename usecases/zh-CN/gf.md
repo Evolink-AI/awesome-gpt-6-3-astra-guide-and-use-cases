@@ -1,0 +1,20 @@
+<a id="case-591"></a>
+### 案例 591: [建模·照片匹配](https://x.com/conpachi1/status/2131818493117125062) (作者 [@conpachi1](https://x.com/conpachi1))
+
+[返回画廊](../../README_zh-CN.md#case-591) · GPT-6.3 Astra
+
+**先看轮廓，再检查细节处的表面衔接。**
+
+演示任务 · 3D 建模与动作复刻 · 建模·照片匹配
+
+演示素材 · ▧ 1600 × 1182
+
+<details><summary>英文原帖说明</summary>
+
+The author corrected a car model over several rounds of photo matching.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="建模·照片匹配">

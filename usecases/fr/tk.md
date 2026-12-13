@@ -1,0 +1,20 @@
+<a id="case-1064"></a>
+### Cas 1064: [Essai·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (par [@AILogDev](https://x.com/AILogDev))
+
+[Retour à la galerie](../../README_fr.md#case-1064) · GPT-6.3 Astra
+
+**Distinguez le résultat visuel des contraintes techniques indiquées.**
+
+Tâche · Programmation et simulations spécialisées · Essai·Irodori TTS
+
+Médias publiés · ▧ 1206 × 1932
+
+<details><summary>Notes en anglais</summary>
+
+The test measures changes to Irodori speech synthesis on an Android neural processor.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="Essai·Irodori TTS">

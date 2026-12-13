@@ -1,0 +1,20 @@
+<a id="case-817"></a>
+### 案例 817: [界面·網站](https://x.com/SiftByte/status/2131734375377289498) (作者 [@SiftByte](https://x.com/SiftByte))
+
+[返回畫廊](../../README_zh-TW.md#case-817) · GPT-6.3 Astra
+
+**找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
+
+演示任務 · 介面與產品設計 · 界面·網站
+
+演示素材 · ▧ 609 × 114
+
+<details><summary>英文原帖說明</summary>
+
+The designer tests the model on an existing website redesign.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aD27lW-vJ6m.png" alt="界面·網站">

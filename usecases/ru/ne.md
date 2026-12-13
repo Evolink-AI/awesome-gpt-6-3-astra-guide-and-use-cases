@@ -1,0 +1,20 @@
+<a id="case-842"></a>
+### Пример 842: [Тест ミクロコスモス](https://x.com/DEGwer3456/status/2131729098930348386) (автор [@DEGwer3456](https://x.com/DEGwer3456))
+
+[К галерее](../../README_ru.md#case-842) · GPT-6.3 Astra
+
+**Отделите видимый результат от заявленных технических ограничений.**
+
+Задача · Программирование и профессиональное моделирование · Тест ミクロコスモス
+
+Опубликованные материалы · ▧ 941 × 882
+
+<details><summary>Пояснения на английском</summary>
+
+The experiment revisits the opening moves of a long shogi puzzle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="Тест ミクロコスモス">

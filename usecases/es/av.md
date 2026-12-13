@@ -1,0 +1,20 @@
+<a id="case-391"></a>
+### Caso 391: [Prueba·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (por [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+
+[Volver a la galería](../../README_es.md#case-391) · GPT-6.3 Astra
+
+**Distingue el resultado visual de las restricciones técnicas declaradas.**
+
+Tarea · Programación y simulaciones profesionales · Prueba·Gaia DR4 (Codex)
+
+Material publicado · ▧ 1488 × 768
+
+<details><summary>Notas en inglés</summary>
+
+The task was to investigate an existing hypothesis using Gaia data. The chart documents the analysis and does not establish a discovery.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-13
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Prueba·Gaia DR4">

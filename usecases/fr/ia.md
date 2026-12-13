@@ -1,0 +1,22 @@
+<a id="case-658"></a>
+### Cas 658: [Dessin·Rain](https://x.com/argofowl/status/2131788938046246978) (par [@argofowl](https://x.com/argofowl))
+
+[Retour à la galerie](../../README_fr.md#case-658) · GPT-6.3 Astra
+
+**Examinez deux échelles pour distinguer composition et texture.**
+
+Tâche · Illustration et arts visuels · Dessin·Rain
+
+Médias publiés · ▶ 12.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The brief describes a street on a rainy day. Inspect the handling of wet surfaces.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-poster-3388d6efe3e2ffb8fb.jpg" alt="Dessin·Rain"></a>

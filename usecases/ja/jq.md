@@ -1,0 +1,22 @@
+<a id="case-710"></a>
+### 事例 710: [音楽·Vincent](https://x.com/synabreu/status/2131771155950473384) (作者 [@synabreu](https://x.com/synabreu))
+
+[一覧に戻る](../../README_ja.md#case-710) · GPT-6.3 Astra
+
+**一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
+
+実演内容 · 音楽制作と映像・音声の理解 · 音楽·Vincent
+
+公開された素材 · ▶ 234.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The brief adapts Vincent to a classical guitar performance.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771155950473384-0-59a611dda59649ef71.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771155950473384-0-59a611dda59649ef71.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771155950473384-0-poster-f8cd71c950a13e23b2.jpg" alt="音楽·Vincent"></a>

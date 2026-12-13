@@ -1,0 +1,22 @@
+<a id="case-1092"></a>
+### 事例 1092: [編集·Script](https://x.com/jamisafari/status/2131615258536235100) (作者 [@jamisafari](https://x.com/jamisafari))
+
+[一覧に戻る](../../README_ja.md#case-1092) · GPT-6.3 Astra
+
+**場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
+
+実演内容 · 動画編集と映像解析 · 編集·Script
+
+公開された素材 · ▶ 34.1 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator received an alternative edit that changed the order of the script.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-5f1cb0aa645ccf58bb.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-5f1cb0aa645ccf58bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-poster-bc4a1fde00cca69461.jpg" alt="編集·Script"></a>

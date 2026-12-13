@@ -1,0 +1,26 @@
+<a id="case-917"></a>
+### 案例 917: [实验·Excel](https://x.com/tagami_pq/status/2131704296811151619) (作者 [@tagami_pq](https://x.com/tagami_pq))
+
+[返回画廊](../../README_zh-CN.md#case-917) · GPT-6.3 Astra
+
+**分别记录画面效果和作者说明的实现限制。**
+
+演示任务 · 编程与专业模拟 · 实验·Excel
+
+演示素材 · ▧ 1080 × 2105 / ▧ 1080 × 2115 / ▧ 1079 × 2037 / ▧ 1080 × 2116
+
+<details><summary>英文原帖说明</summary>
+
+The developer requested a utility for inspecting Excel Power Query operations.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aacaHhq7MeQ.jpg" alt="实验·Excel">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704296811151619-1-c8d22e318a734c8689.jpg" alt="实验·Excel">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704296811151619-2-ac6e604fa1f38638ab.jpg" alt="实验·Excel">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704296811151619-3-28ec2ccd52451afdbb.jpg" alt="实验·Excel">

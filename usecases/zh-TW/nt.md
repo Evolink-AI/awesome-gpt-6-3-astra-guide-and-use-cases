@@ -1,0 +1,20 @@
+<a id="case-857"></a>
+### 案例 857: [實驗·Openbot](https://x.com/norbertbodziony/status/2131723262782492961) (作者 [@norbertbodziony](https://x.com/norbertbodziony))
+
+[返回畫廊](../../README_zh-TW.md#case-857) · GPT-6.3 Astra
+
+**分別記錄畫面效果和作者說明的實現限制。**
+
+演示任務 · 程式設計與專業模擬 · 實驗·Openbot
+
+演示素材 · ▧ 1420 × 1446
+
+<details><summary>英文原帖說明</summary>
+
+The author asked for performance improvements in Openbot and shared a comparison of results.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTZEIhkHsca.jpg" alt="實驗·Openbot">

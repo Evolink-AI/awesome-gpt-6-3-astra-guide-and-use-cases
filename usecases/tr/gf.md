@@ -1,0 +1,20 @@
+<a id="case-591"></a>
+### Örnek 591: [3B model·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (yazan [@conpachi1](https://x.com/conpachi1))
+
+[Galeriye dön](../../README_tr.md#case-591) · GPT-6.3 Astra
+
+**Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B model·Photomatch
+
+Yayımlanan içerik · ▧ 1600 × 1182
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The author corrected a car model over several rounds of photo matching.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="3B model·Photomatch">

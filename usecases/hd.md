@@ -1,0 +1,16 @@
+<a id="case-625"></a>
+### Case 625: [Game demo · Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (by [@cahwar413](https://x.com/cahwar413))
+
+[Back to gallery](../README.md#case-625) · GPT-6.3 Astra
+
+**Follow one player action and check how the scene signals its result.**
+
+The creator left the scene design open for an experiment inside Roblox Studio.
+
+Published media · ▶ 9.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-e30436e65a0513cd84.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-e30436e65a0513cd84.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-poster-86deb6c56f0136b942.jpg" alt="Game demo · Roblox Studio"></a>

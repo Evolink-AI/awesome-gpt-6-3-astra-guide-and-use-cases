@@ -1,0 +1,22 @@
+<a id="case-931"></a>
+### 사례 931: [단편·Three.js @lucian__03](https://x.com/lucian__03/status/2131695712278819034) (제작자 [@lucian__03](https://x.com/lucian__03))
+
+[갤러리로 돌아가기](../../README_ko.md#case-931) · GPT-6.3 Astra
+
+**전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
+
+시연 과제 · 코드 렌더링과 애니메이션 제작 · 단편·Three.js (Three.js)
+
+공개 자료 · ▶ 15.4 s
+
+<details><summary>영문 설명</summary>
+
+The developer used Three.js for an animation that runs on the web.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-9ef2a2480b399ed77b.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-9ef2a2480b399ed77b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-poster-13f19639b9f67534de.jpg" alt="단편·Three.js @lucian__03"></a>

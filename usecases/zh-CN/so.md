@@ -1,0 +1,20 @@
+<a id="case-1032"></a>
+### 案例 1032: [建模·照片 @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (作者 [@oran_ge](https://x.com/oran_ge))
+
+[返回画廊](../../README_zh-CN.md#case-1032) · GPT-6.3 Astra
+
+**先看轮廓，再检查细节处的表面衔接。**
+
+演示任务 · 3D 建模与动作复刻 · 建模·照片
+
+演示素材 · ▧ 3194 × 1954
+
+<details><summary>英文原帖说明</summary>
+
+A single photograph supplied the reference for this modeling exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="建模·照片 @oran_ge">

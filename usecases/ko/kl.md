@@ -1,0 +1,20 @@
+<a id="case-741"></a>
+### 사례 741: [공간·Stanford](https://x.com/tunguz/status/2131755338353279484) (제작자 [@tunguz](https://x.com/tunguz))
+
+[갤러리로 돌아가기](../../README_ko.md#case-741) · GPT-6.3 Astra
+
+**기준점을 고르고 주변 사물로 크기를 가늠하세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 공간·Stanford
+
+공개 자료 · ▧ 2155 × 1028
+
+<details><summary>영문 설명</summary>
+
+Online photographs and plans guided a Node.js reconstruction of Stanford’s Main Quad.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="공간·Stanford">

@@ -1,0 +1,16 @@
+<a id="case-999"></a>
+### Case 999: [Short film · Fireball](https://x.com/masato_51/status/2131671571995750495) (by [@masato_51](https://x.com/masato_51))
+
+[Back to gallery](../README.md#case-999) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The fireball test combines mesh, texture and shader work in an effects tool.
+
+Published media · ▶ 16.1 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131671571995750495-0-bd109733bcd72f6e9f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131671571995750495-0-bd109733bcd72f6e9f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131671571995750495-0-poster-996dcd1df206a6793b.jpg" alt="Short film · Fireball"></a>

@@ -1,0 +1,22 @@
+<a id="case-644"></a>
+### Fall 644: [Bewegungsstudie·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (von [@Lumitri_x](https://x.com/Lumitri_x))
+
+[Zur Galerie](../../README_de.md#case-644) · GPT-6.3 Astra
+
+**Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
+
+Aufgabe · 3D-Modellierung und Bewegungsrekonstruktion · Bewegungsstudie·Mesh (Blender)
+
+Gezeigtes Material · ▶ 42.2 s
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The rigging experiment starts from one fused mesh with three texture maps.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-e488a8378b5a952b0e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-e488a8378b5a952b0e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-poster-55e4c6ea2b6dab6efd.jpg" alt="Bewegungsstudie·Mesh"></a>

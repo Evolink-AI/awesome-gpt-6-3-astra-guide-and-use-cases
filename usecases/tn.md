@@ -1,0 +1,16 @@
+<a id="case-1067"></a>
+### Case 1067: [Simulation · Gravity](https://x.com/xiangning0/status/2131622323467718861) (by [@xiangning0](https://x.com/xiangning0))
+
+[Back to gallery](../README.md#case-1067) · GPT-6.3 Astra
+
+**Separate the visual result from the implementation constraints reported by the creator.**
+
+The creator uses changes of speed and apparent weightlessness to examine motion.
+
+Published media · ▶ 36.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131622323467718861-0-4fefc6f7e704ddc910.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131622323467718861-0-4fefc6f7e704ddc910.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131622323467718861-0-poster-2de7c5c01bf64ba902.jpg" alt="Simulation · Gravity"></a>

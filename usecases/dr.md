@@ -1,0 +1,16 @@
+<a id="case-495"></a>
+### Case 495: [Short film · Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (by [@chrisfirst](https://x.com/chrisfirst))
+
+[Back to gallery](../README.md#case-495) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The creator requested a thirty-second horror scene rendered in Blender.
+
+Published media · ▶ 30.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-0c22fb7a71f7c73120.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-0c22fb7a71f7c73120.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-poster-ec03ea331fbe6e4951.jpg" alt="Short film · Horror · Blender"></a>

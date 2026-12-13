@@ -1,0 +1,22 @@
+<a id="case-789"></a>
+### 案例 789: [剪輯·訪談](https://x.com/ronkavv/status/2131741740172251508) (作者 [@ronkavv](https://x.com/ronkavv))
+
+[返回畫廊](../../README_zh-TW.md#case-789) · GPT-6.3 Astra
+
+**回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
+
+演示任務 · 影片剪輯與理解 · 剪輯·訪談
+
+演示素材 · ▶ 63.8 s
+
+<details><summary>英文原帖說明</summary>
+
+The editor submitted an interview to test automatic cutting.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-52dd9e4252b82aded7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-52dd9e4252b82aded7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-poster-889ab7edbffe5a1b7c.jpg" alt="剪輯·訪談"></a>

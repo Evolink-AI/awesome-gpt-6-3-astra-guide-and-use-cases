@@ -1,0 +1,16 @@
+<a id="case-683"></a>
+### Case 683: [Short film · Chair](https://x.com/Zyphorrl/status/2131781987471921551) (by [@Zyphorrl](https://x.com/Zyphorrl))
+
+[Back to gallery](../README.md#case-683) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The film holds attention on a single wooden chair for an extended shot.
+
+Published media · ▶ 33.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-poster-3ef3ca175f967aa4b4.jpg" alt="Short film · Chair"></a>

@@ -1,0 +1,22 @@
+<a id="case-642"></a>
+### 事例 642: [ゲーム·SkyRift](https://x.com/PlayAstrocade/status/2131795096723206491) (作者 [@PlayAstrocade](https://x.com/PlayAstrocade))
+
+[一覧に戻る](../../README_ja.md#case-642) · GPT-6.3 Astra
+
+**一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
+
+実演内容 · ゲームとインタラクティブな世界 · ゲーム·SkyRift
+
+公開された素材 · ▶ 24.3 s
+
+<details><summary>英語での補足説明</summary>
+
+SkyRift is shown as a racing game designed for a phone screen.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795096723206491-0-45db7a278def040e7b.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795096723206491-0-45db7a278def040e7b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795096723206491-0-poster-1bb2cbbad4429b189f.jpg" alt="ゲーム·SkyRift"></a>

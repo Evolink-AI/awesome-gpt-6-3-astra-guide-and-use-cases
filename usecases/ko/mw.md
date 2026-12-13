@@ -1,0 +1,22 @@
+<a id="case-824"></a>
+### 사례 824: [단편·Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (제작자 [@gota_bara](https://x.com/gota_bara))
+
+[갤러리로 돌아가기](../../README_ko.md#case-824) · GPT-6.3 Astra
+
+**전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
+
+시연 과제 · 코드 렌더링과 애니메이션 제작 · 단편·Anime
+
+공개 자료 · ▶ 60.0 s
+
+<details><summary>영문 설명</summary>
+
+The creator paired a short anime sequence with its accompanying score.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732145635017167-0-d966f6fc8dd8c88721.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732145635017167-0-d966f6fc8dd8c88721.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732145635017167-0-poster-8da12e7bdd7e4e601a.jpg" alt="단편·Anime @gota_bara"></a>

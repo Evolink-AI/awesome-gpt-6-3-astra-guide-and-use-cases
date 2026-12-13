@@ -1,0 +1,22 @@
+<a id="case-1092"></a>
+### 案例 1092: [剪辑·脚本](https://x.com/jamisafari/status/2131615258536235100) (作者 [@jamisafari](https://x.com/jamisafari))
+
+[返回画廊](../../README_zh-CN.md#case-1092) · GPT-6.3 Astra
+
+**回放一次转场，观察观众如何被带入下一镜头。**
+
+演示任务 · 视频剪辑与理解 · 剪辑·脚本
+
+演示素材 · ▶ 34.1 s
+
+<details><summary>英文原帖说明</summary>
+
+The creator received an alternative edit that changed the order of the script.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-5f1cb0aa645ccf58bb.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-5f1cb0aa645ccf58bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-poster-bc4a1fde00cca69461.jpg" alt="剪辑·脚本"></a>

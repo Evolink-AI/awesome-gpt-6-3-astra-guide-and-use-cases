@@ -1,0 +1,22 @@
+<a id="case-645"></a>
+### Caso 645: [Cena·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (por [@VeniceAI](https://x.com/VeniceAI))
+
+[Voltar à galeria](../../README_pt.md#case-645) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Alcatraz (Blender)
+
+Material publicado · ▶ 23.8 s
+
+<details><summary>Notas em inglês</summary>
+
+The Blender scene places Alcatraz in the low light of golden hour.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-5f6aa55c23eb2b70b7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-5f6aa55c23eb2b70b7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-poster-1463db80e5e8170c6b.jpg" alt="Cena·Alcatraz"></a>

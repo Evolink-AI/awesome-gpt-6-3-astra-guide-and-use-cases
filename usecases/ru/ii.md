@@ -1,0 +1,22 @@
+<a id="case-666"></a>
+### Пример 666: [Мир 24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (автор [@HamidoAI1](https://x.com/HamidoAI1))
+
+[К галерее](../../README_ru.md#case-666) · GPT-6.3 Astra
+
+**Выберите ориентир и оцените его масштаб по соседним объектам.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир 24 mm
+
+Опубликованные материалы · ▶ 19.9 s
+
+<details><summary>Пояснения на английском</summary>
+
+The project combines a virtual 24 mm viewfinder with a walk through an Italian market square.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-poster-d42aaf59fb8efe910a.jpg" alt="Мир 24 mm"></a>

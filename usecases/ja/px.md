@@ -1,0 +1,22 @@
+<a id="case-933"></a>
+### 事例 933: [楽譜·おとわっか](https://x.com/ANAg2bGOD/status/2131695018566201701) (作者 [@ANAg2bGOD](https://x.com/ANAg2bGOD))
+
+[一覧に戻る](../../README_ja.md#case-933) · GPT-6.3 Astra
+
+**一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
+
+実演内容 · 音楽制作と映像・音声の理解 · 楽譜·おとわっか
+
+公開された素材 · ▶ 373.1 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator requested a transcription of Otowakka and shared the resulting score.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-1530f37253a86ec747.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-1530f37253a86ec747.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-poster-2b7badde9a5b4222e0.jpg" alt="楽譜·おとわっか"></a>

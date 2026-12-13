@@ -1,0 +1,22 @@
+<a id="case-467"></a>
+### Пример 467: [Игра RTS](https://x.com/condzxyz/status/2131890806285836466) (автор [@condzxyz](https://x.com/condzxyz))
+
+[К галерее](../../README_ru.md#case-467) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра RTS
+
+Опубликованные материалы · ▶ 94.7 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator shows a real-time strategy game prototype. Compare the scale of the units with their surroundings.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-06b52db456139d562a.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-06b52db456139d562a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-poster-0ec04f1a59a83dc00f.jpg" alt="Игра RTS"></a>

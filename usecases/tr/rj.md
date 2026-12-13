@@ -1,0 +1,24 @@
+<a id="case-991"></a>
+### Örnek 991: [3B ortam·Tokyo Tower](https://x.com/hak/status/2131675526834348206) (yazan [@hak](https://x.com/hak))
+
+[Galeriye dön](../../README_tr.md#case-991) · GPT-6.3 Astra
+
+**Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B ortam·Tokyo Tower
+
+Yayımlanan içerik · ▶ 23.5 s / ▧ 1170 × 1599
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator revisited Tokyo Tower to compare structural detail with an earlier attempt.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-poster-926f34af9f8ad2cc73.jpg" alt="3B ortam·Tokyo Tower"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-1-a51442d2ebde6b3ce5.jpg" alt="3B ortam·Tokyo Tower">

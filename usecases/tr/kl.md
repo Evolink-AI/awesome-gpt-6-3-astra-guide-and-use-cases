@@ -1,0 +1,20 @@
+<a id="case-741"></a>
+### Örnek 741: [3B ortam·Stanford](https://x.com/tunguz/status/2131755338353279484) (yazan [@tunguz](https://x.com/tunguz))
+
+[Galeriye dön](../../README_tr.md#case-741) · GPT-6.3 Astra
+
+**Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B ortam·Stanford
+
+Yayımlanan içerik · ▧ 2155 × 1028
+
+<details><summary>İngilizce açıklamalar</summary>
+
+Online photographs and plans guided a Node.js reconstruction of Stanford’s Main Quad.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="3B ortam·Stanford">

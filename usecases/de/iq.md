@@ -1,0 +1,24 @@
+<a id="case-674"></a>
+### Fall 674: [Musiknotation·Chords](https://x.com/marekl/status/2131784734069932418) (von [@marekl](https://x.com/marekl))
+
+[Zur Galerie](../../README_de.md#case-674) · GPT-6.3 Astra
+
+**Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
+
+Aufgabe · Musikproduktion und audiovisuelles Verständnis · Musiknotation·Chords
+
+Gezeigtes Material · ▧ 2702 × 2168 / ▧ 2784 × 3044 / ▧ 2220 × 1434
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The musician used recordings as the basis for identifying notes and chords.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="Musiknotation·Chords">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="Musiknotation·Chords">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="Musiknotation·Chords">

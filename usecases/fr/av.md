@@ -1,0 +1,20 @@
+<a id="case-391"></a>
+### Cas 391: [Essai·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (par [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+
+[Retour à la galerie](../../README_fr.md#case-391) · GPT-6.3 Astra
+
+**Distinguez le résultat visuel des contraintes techniques indiquées.**
+
+Tâche · Programmation et simulations spécialisées · Essai·Gaia DR4 (Codex)
+
+Médias publiés · ▧ 1488 × 768
+
+<details><summary>Notes en anglais</summary>
+
+The task was to investigate an existing hypothesis using Gaia data. The chart documents the analysis and does not establish a discovery.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-13
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Essai·Gaia DR4">

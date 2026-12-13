@@ -1,0 +1,26 @@
+<a id="case-1055"></a>
+### Caso 1055: [Edição·Neon](https://x.com/369Serena/status/2131626759481180169) (por [@369Serena](https://x.com/369Serena))
+
+[Voltar à galeria](../../README_pt.md#case-1055) · GPT-6.3 Astra
+
+**Compare o mesmo detalhe nas duas versões com a mesma escala.**
+
+Tarefa · Edição e análise de vídeo · Edição·Neon
+
+Material publicado · ▶ 16.3 s / ▶ 16.4 s
+
+<details><summary>Notas em inglês</summary>
+
+The comparison asks two models to edit the same spoken presentation around its content.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-0-c11d9628b1fde107b3.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-0-c11d9628b1fde107b3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-0-poster-98629584d411b5d8aa.jpg" alt="Edição·Neon"></a>
+
+[Ver vídeo completo 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-1-9889432f2d9298936c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-1-9889432f2d9298936c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-1-poster-c91db7ec31f92e35f7.jpg" alt="Edição·Neon"></a>

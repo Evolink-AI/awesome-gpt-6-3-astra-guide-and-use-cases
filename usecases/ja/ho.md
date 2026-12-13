@@ -1,0 +1,20 @@
+<a id="case-636"></a>
+### 事例 636: [画面·Landing page](https://x.com/emanueledpt/status/2131796498530861217) (作者 [@emanueledpt](https://x.com/emanueledpt))
+
+[一覧に戻る](../../README_ja.md#case-636) · GPT-6.3 Astra
+
+**最初に促される操作と、視線を奪う要素を探しましょう。**
+
+実演内容 · UIとプロダクトデザイン · 画面·Landing page
+
+公開された素材 · ▧ 1920 × 1280
+
+<details><summary>英語での補足説明</summary>
+
+The designer shares a landing page created from a single brief.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="画面·Landing page">

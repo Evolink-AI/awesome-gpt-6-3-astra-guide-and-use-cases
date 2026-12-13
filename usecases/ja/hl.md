@@ -1,0 +1,20 @@
+<a id="case-633"></a>
+### 事例 633: [検証·Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
+
+[一覧に戻る](../../README_ja.md#case-633) · GPT-6.3 Astra
+
+**画面の結果と作者が示した実装条件を分けて記録しましょう。**
+
+実演内容 · プログラミングと専門シミュレーション · 検証·Erdős
+
+公開された素材 · ▧ 1168 × 840
+
+<details><summary>英語での補足説明</summary>
+
+The author reports running a collection of Erdős problems overnight. The proposed proofs require separate review.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="検証·Erdős">

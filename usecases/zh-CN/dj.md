@@ -1,0 +1,22 @@
+<a id="case-487"></a>
+### 案例 487: [游戏·开放世界赛车](https://x.com/Rubzem/status/2131878649125343465) (作者 [@Rubzem](https://x.com/Rubzem))
+
+[返回画廊](../../README_zh-CN.md#case-487) · GPT-6.3 Astra
+
+**跟踪一次玩家操作，观察场景如何反馈结果。**
+
+演示任务 · 游戏与交互世界 · 游戏·开放世界赛车 (Blender · Tripo)
+
+演示素材 · ▶ 115.2 s
+
+<details><summary>英文原帖说明</summary>
+
+The racing prototype combines Tripo and Blender assets. The author describes a separate simulation for each tyre.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-3620e2565758f5f470.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-3620e2565758f5f470.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-poster-6181b03f26938e09a5.jpg" alt="游戏·开放世界赛车"></a>

@@ -1,0 +1,20 @@
+<a id="case-633"></a>
+### Пример 633: [Тест Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (автор [@1337isnot1337](https://x.com/1337isnot1337))
+
+[К галерее](../../README_ru.md#case-633) · GPT-6.3 Astra
+
+**Отделите видимый результат от заявленных технических ограничений.**
+
+Задача · Программирование и профессиональное моделирование · Тест Erdős
+
+Опубликованные материалы · ▧ 1168 × 840
+
+<details><summary>Пояснения на английском</summary>
+
+The author reports running a collection of Erdős problems overnight. The proposed proofs require separate review.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Тест Erdős">

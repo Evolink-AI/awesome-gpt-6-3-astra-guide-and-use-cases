@@ -1,0 +1,20 @@
+<a id="case-787"></a>
+### 案例 787: [界面·Agents](https://x.com/wescld/status/2131742070947856746) (作者 [@wescld](https://x.com/wescld))
+
+[返回画廊](../../README_zh-CN.md#case-787) · GPT-6.3 Astra
+
+**找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
+
+演示任务 · UI 与产品设计 · 界面·Agents
+
+演示素材 · ▧ 1394 × 582
+
+<details><summary>英文原帖说明</summary>
+
+The creator applied a round of improvements to an existing agent app.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="界面·Agents">

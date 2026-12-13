@@ -1,0 +1,22 @@
+<a id="case-672"></a>
+### 사례 672: [광고·Minimalism](https://x.com/jaesmail/status/2131785325962035277) (제작자 [@jaesmail](https://x.com/jaesmail))
+
+[갤러리로 돌아가기](../../README_ko.md#case-672) · GPT-6.3 Astra
+
+**소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
+
+시연 과제 · 코드 렌더링과 애니메이션 제작 · 광고·Minimalism
+
+공개 자료 · ▶ 10.0 s
+
+<details><summary>영문 설명</summary>
+
+The brief calls for a short brand film with a minimalist presentation.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-735ad09284c776033e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-735ad09284c776033e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-poster-d23a65879ac28930a2.jpg" alt="광고·Minimalism"></a>

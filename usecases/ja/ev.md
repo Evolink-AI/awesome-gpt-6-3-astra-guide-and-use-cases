@@ -1,0 +1,22 @@
+<a id="case-535"></a>
+### 事例 535: [ゲーム·Indie](https://x.com/angelbrodin/status/2131849794754908369) (作者 [@angelbrodin](https://x.com/angelbrodin))
+
+[一覧に戻る](../../README_ja.md#case-535) · GPT-6.3 Astra
+
+**一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
+
+実演内容 · ゲームとインタラクティブな世界 · ゲーム·Indie
+
+公開された素材 · ▶ 60.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator draws on the simple storytelling of indie games such as To the Moon.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="ゲーム·Indie"></a>

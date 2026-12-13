@@ -1,0 +1,20 @@
+<a id="case-466"></a>
+### Case 466: [Music notation · Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (by [@aug5thmusic](https://x.com/aug5thmusic))
+
+[Back to gallery](../README.md#case-466) · GPT-6.3 Astra
+
+**Inspect the image at two scales to separate composition from surface detail.**
+
+The author uses old sheet music to test image enlargement. Look for broken staff lines and changes to note shapes.
+
+Published media · ▧ 903 × 1229 / ▧ 897 × 1220 / ▧ 999 × 1330 / ▧ 1012 × 1356
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awp3_8zZJ8z.png" alt="Music notation · Sheet music">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-1-b64e8e444c6744a902.png" alt="Music notation · Sheet music">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-2-21500ef8952641bb86.png" alt="Music notation · Sheet music">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-3-19f2aeb2acc714daec.png" alt="Music notation · Sheet music">

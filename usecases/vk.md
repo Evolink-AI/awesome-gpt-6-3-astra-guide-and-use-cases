@@ -1,0 +1,16 @@
+<a id="case-1136"></a>
+### Case 1136: [Short film · Milky Way](https://x.com/softpoo/status/2131603154680848591) (by [@softpoo](https://x.com/softpoo))
+
+[Back to gallery](../README.md#case-1136) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The author requested a time-lapse of the Milky Way and compared visual direction with Neon.
+
+Published media · ▶ 148.4 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-51dcb03bc361ea03ec.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-51dcb03bc361ea03ec.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-poster-4452db118bdbe02f90.jpg" alt="Short film · Milky Way"></a>

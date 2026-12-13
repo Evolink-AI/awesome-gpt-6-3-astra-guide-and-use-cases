@@ -1,0 +1,20 @@
+<a id="case-787"></a>
+### Пример 787: [Макет Agents](https://x.com/wescld/status/2131742070947856746) (автор [@wescld](https://x.com/wescld))
+
+[К галерее](../../README_ru.md#case-787) · GPT-6.3 Astra
+
+**Определите первое предлагаемое действие и отвлекающие элементы.**
+
+Задача · Дизайн интерфейсов и продуктов · Макет Agents
+
+Опубликованные материалы · ▧ 1394 × 582
+
+<details><summary>Пояснения на английском</summary>
+
+The creator applied a round of improvements to an existing agent app.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Макет Agents">

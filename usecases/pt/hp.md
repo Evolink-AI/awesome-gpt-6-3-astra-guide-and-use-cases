@@ -1,0 +1,22 @@
+<a id="case-637"></a>
+### Caso 637: [Simulação·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (por [@nickbaumann_](https://x.com/nickbaumann_))
+
+[Voltar à galeria](../../README_pt.md#case-637) · GPT-6.3 Astra
+
+**Separe o resultado visual das restrições técnicas relatadas.**
+
+Tarefa · Programação e simulações profissionais · Simulação·3v3
+
+Material publicado · ▶ 83.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The experiment trains a model to play three-a-side football and shows an untrained starting point.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-41fbb5b1509674f4d6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-41fbb5b1509674f4d6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-poster-91eb87cb041aab7aa8.jpg" alt="Simulação·3v3"></a>

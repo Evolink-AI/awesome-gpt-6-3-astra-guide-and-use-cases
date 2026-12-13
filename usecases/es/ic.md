@@ -1,0 +1,22 @@
+<a id="case-660"></a>
+### Caso 660: [Modelo·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (por [@GrantSlatton](https://x.com/GrantSlatton))
+
+[Volver a la galería](../../README_es.md#case-660) · GPT-6.3 Astra
+
+**Revisa la silueta y después las uniones entre superficies.**
+
+Tarea · Modelado 3D y recreación de movimientos · Modelo·CAD
+
+Material publicado · ▧ 1125 × 1198 / ▧ 1800 × 1340
+
+<details><summary>Notas en inglés</summary>
+
+The author filmed a motor controller next to a coin to give a CAD reconstruction a scale reference.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="Modelo·CAD">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="Modelo·CAD">

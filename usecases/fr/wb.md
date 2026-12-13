@@ -1,0 +1,22 @@
+<a id="case-1163"></a>
+### Cas 1163: [Jeu·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (par [@misebo2001](https://x.com/misebo2001))
+
+[Retour à la galerie](../../README_fr.md#case-1163) · GPT-6.3 Astra
+
+**Suivez une action et repérez comment la scène en indique le résultat.**
+
+Tâche · Jeux et mondes interactifs · Jeu·Social Democracy Congress
+
+Médias publiés · ▶ 394.3 s
+
+<details><summary>Notes en anglais</summary>
+
+In this prototype the player takes the role of Ferdinand Lassalle and tries to recruit allies.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-poster-92b66a2ac7b536410f.jpg" alt="Jeu·Social Democracy Congress"></a>

@@ -1,0 +1,20 @@
+<a id="case-787"></a>
+### Cas 787: [Interface·Agents](https://x.com/wescld/status/2131742070947856746) (par [@wescld](https://x.com/wescld))
+
+[Retour à la galerie](../../README_fr.md#case-787) · GPT-6.3 Astra
+
+**Identifiez la première action proposée et les distractions visuelles.**
+
+Tâche · Conception d’interfaces et de produits · Interface·Agents
+
+Médias publiés · ▧ 1394 × 582
+
+<details><summary>Notes en anglais</summary>
+
+The creator applied a round of improvements to an existing agent app.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Interface·Agents">

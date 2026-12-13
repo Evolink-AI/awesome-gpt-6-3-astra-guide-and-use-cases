@@ -1,0 +1,22 @@
+<a id="case-769"></a>
+### 案例 769: [MV剪輯·洛天依](https://x.com/lionman888888/status/2131745889836552693) (作者 [@lionman888888](https://x.com/lionman888888))
+
+[返回畫廊](../../README_zh-TW.md#case-769) · GPT-6.3 Astra
+
+**回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
+
+演示任務 · 影片剪輯與理解 · MV剪輯·洛天依 (Three.js)
+
+演示素材 · ▶ 212.4 s
+
+<details><summary>英文原帖說明</summary>
+
+The author describes building a complete Luo Tianyi music video with Three.js and GLSL.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745889836552693-0-c5bbf18d05777b9c05.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745889836552693-0-c5bbf18d05777b9c05.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745889836552693-0-poster-d30b454a1515c1de71.jpg" alt="MV剪輯·洛天依"></a>

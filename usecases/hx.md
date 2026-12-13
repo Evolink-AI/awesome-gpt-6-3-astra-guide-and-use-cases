@@ -1,0 +1,16 @@
+<a id="case-645"></a>
+### Case 645: [3D environment · Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (by [@VeniceAI](https://x.com/VeniceAI))
+
+[Back to gallery](../README.md#case-645) · GPT-6.3 Astra
+
+**Pick a landmark and use the surrounding objects to estimate its scale.**
+
+The Blender scene places Alcatraz in the low light of golden hour.
+
+Published media · ▶ 23.8 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-5f6aa55c23eb2b70b7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-5f6aa55c23eb2b70b7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-poster-1463db80e5e8170c6b.jpg" alt="3D environment · Alcatraz"></a>

@@ -1,0 +1,14 @@
+<a id="case-429"></a>
+### Case 429: [Interface design · Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (by [@Yanagi_1112](https://x.com/Yanagi_1112))
+
+[Back to gallery](../README.md#case-429) · GPT-6.3 Astra
+
+**Identify the first action the layout invites and check what competes for attention.**
+
+The author adapted a Kyoto exhibition website for phone screens.
+
+Published media · ▧ 1155 × 2048
+
+Type: Demo | Date: 2026-12-13
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Interface design · Kyoto">

@@ -1,0 +1,22 @@
+<a id="case-1127"></a>
+### 案例 1127: [復盤·回放 @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (作者 [@cedric_chee](https://x.com/cedric_chee))
+
+[返回畫廊](../../README_zh-TW.md#case-1127) · GPT-6.3 Astra
+
+**在關鍵動作處暫停，核對解說與畫面是否吻合。**
+
+演示任務 · 影片剪輯與理解 · 復盤·回放
+
+演示素材 · ▶ 21.1 s
+
+<details><summary>英文原帖說明</summary>
+
+The creator used a video analysis as the starting point for an interactive replay.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-b3eb46cf3943cffc4c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-b3eb46cf3943cffc4c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-poster-f6d8bb18616c1144fc.jpg" alt="復盤·回放 @cedric_chee"></a>

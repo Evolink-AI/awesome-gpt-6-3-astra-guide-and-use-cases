@@ -1,0 +1,22 @@
+<a id="case-592"></a>
+### 案例 592: [建模·Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (作者 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
+
+[返回画廊](../../README_zh-CN.md#case-592) · GPT-6.3 Astra
+
+**找出两个版本中的同一处细节，用相同尺度比较。**
+
+演示任务 · 3D 建模与动作复刻 · 建模·Gremlin
+
+演示素材 · ▧ 1370 × 1560 / ▧ 1162 × 1432
+
+<details><summary>英文原帖说明</summary>
+
+The left image is attributed to Astra and the right to Opus. Compare the same character across both.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="建模·Gremlin">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="建模·Gremlin">

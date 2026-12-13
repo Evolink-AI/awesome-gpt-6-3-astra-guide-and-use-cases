@@ -1,0 +1,20 @@
+<a id="case-1169"></a>
+### Örnek 1169: [Görsel çalışma·Manga storyboard](https://x.com/yuuri_aimanga/status/2131666058763497692) (yazan [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+
+[Galeriye dön](../../README_tr.md#case-1169) · GPT-6.3 Astra
+
+**Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
+
+Görev · İllüstrasyon ve görsel sanatlar · Görsel çalışma·Manga storyboard
+
+Yayımlanan içerik · ▧ 1055 × 1491
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator gave Astra a manga storyboard. Only the fourth image in the source is attributed to Astra and reproduced here.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Görsel çalışma·Manga storyboard">

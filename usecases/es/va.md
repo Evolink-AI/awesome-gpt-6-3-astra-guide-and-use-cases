@@ -1,0 +1,22 @@
+<a id="case-1126"></a>
+### Caso 1126: [Corto·Three.js @midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) (por [@midori_tatsuta](https://x.com/midori_tatsuta))
+
+[Volver a la galería](../../README_es.md#case-1126) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Three.js (Three.js)
+
+Material publicado · ▶ 14.0 s
+
+<details><summary>Notas en inglés</summary>
+
+The animation combines a mechanical chain reaction in Three.js with music timed to the movement.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-b53b2faed6908b2606.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-b53b2faed6908b2606.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-poster-35df875b0f7eb4719f.jpg" alt="Corto·Three.js @midori_tatsuta"></a>

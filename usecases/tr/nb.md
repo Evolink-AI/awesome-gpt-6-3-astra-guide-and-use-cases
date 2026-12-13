@@ -1,0 +1,22 @@
+<a id="case-839"></a>
+### Örnek 839: [Kısa film·Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (yazan [@omercoskun_tech](https://x.com/omercoskun_tech))
+
+[Galeriye dön](../../README_tr.md#case-839) · GPT-6.3 Astra
+
+**Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
+
+Görev · Kodla kısa film ve animasyon üretimi · Kısa film·Anatomy
+
+Yayımlanan içerik · ▶ 115.7 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The educational brief asks for an introduction to human anatomy for a secondary school student.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-37e4472bfa498244dc.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-37e4472bfa498244dc.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-poster-34ddf99157e9d74697.jpg" alt="Kısa film·Anatomy"></a>

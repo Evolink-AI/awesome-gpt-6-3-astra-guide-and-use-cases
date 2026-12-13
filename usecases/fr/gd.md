@@ -1,0 +1,20 @@
+<a id="case-589"></a>
+### Cas 589: [Dessin·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (par [@aliceisplaying](https://x.com/aliceisplaying))
+
+[Retour à la galerie](../../README_fr.md#case-589) · GPT-6.3 Astra
+
+**Examinez deux échelles pour distinguer composition et texture.**
+
+Tâche · Illustration et arts visuels · Dessin·Before the Paw Comes Down
+
+Médias publiés · ▧ 823 × 531
+
+<details><summary>Notes en anglais</summary>
+
+The artist explores simulated oil texture in Before the Paw Comes Down.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajITJk8YIbt.png" alt="Dessin·Before the Paw Comes Down">

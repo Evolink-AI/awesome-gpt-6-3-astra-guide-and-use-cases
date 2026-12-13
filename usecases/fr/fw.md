@@ -1,0 +1,20 @@
+<a id="case-572"></a>
+### Cas 572: [Essai·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (par [@Michaelskywal](https://x.com/Michaelskywal))
+
+[Retour à la galerie](../../README_fr.md#case-572) · GPT-6.3 Astra
+
+**Comparez le même détail des deux versions à la même échelle.**
+
+Tâche · Programmation et simulations spécialisées · Essai·USB-C
+
+Médias publiés · ▧ 1200 × 675
+
+<details><summary>Notes en anglais</summary>
+
+Astra and Fable received the same USB-C board layout exercise. Compare the placement of components.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="Essai·USB-C">

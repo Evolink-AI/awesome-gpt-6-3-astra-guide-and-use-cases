@@ -1,0 +1,20 @@
+<a id="case-767"></a>
+### 案例 767: [界面·滑雪](https://x.com/ianneo_ai/status/2131746500971827541) (作者 [@ianneo_ai](https://x.com/ianneo_ai))
+
+[返回画廊](../../README_zh-CN.md#case-767) · GPT-6.3 Astra
+
+**找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
+
+演示任务 · UI 与产品设计 · 界面·滑雪
+
+演示素材 · ▧ 2880 × 2160
+
+<details><summary>英文原帖说明</summary>
+
+The design brief pairs a ski companion app with a Christmas snow scene.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="界面·滑雪">

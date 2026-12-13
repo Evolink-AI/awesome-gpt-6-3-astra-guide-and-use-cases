@@ -1,0 +1,16 @@
+<a id="case-824"></a>
+### Case 824: [Short film · Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (by [@gota_bara](https://x.com/gota_bara))
+
+[Back to gallery](../README.md#case-824) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The creator paired a short anime sequence with its accompanying score.
+
+Published media · ▶ 60.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732145635017167-0-d966f6fc8dd8c88721.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732145635017167-0-d966f6fc8dd8c88721.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732145635017167-0-poster-8da12e7bdd7e4e601a.jpg" alt="Short film · Anime @gota_bara"></a>

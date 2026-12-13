@@ -1,0 +1,20 @@
+<a id="case-814"></a>
+### Cas 814: [Interface·Bento](https://x.com/emanueledpt/status/2131736092382826542) (par [@emanueledpt](https://x.com/emanueledpt))
+
+[Retour à la galerie](../../README_fr.md#case-814) · GPT-6.3 Astra
+
+**Identifiez la première action proposée et les distractions visuelles.**
+
+Tâche · Conception d’interfaces et de produits · Interface·Bento
+
+Médias publiés · ▧ 1600 × 900
+
+<details><summary>Notes en anglais</summary>
+
+The designer arranged announcement material in a grid of differently sized cards.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="Interface·Bento">

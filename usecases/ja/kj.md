@@ -1,0 +1,22 @@
+<a id="case-739"></a>
+### 事例 739: [短編·Optical illusion @Capybara_Stock](https://x.com/Capybara_Stock/status/2131756568463204440) (作者 [@Capybara_Stock](https://x.com/Capybara_Stock))
+
+[一覧に戻る](../../README_ja.md#case-739) · GPT-6.3 Astra
+
+**前景の端と背景のずれからカメラの動きを読みましょう。**
+
+実演内容 · コードによる映像制作とアニメーション · 短編·Optical illusion
+
+公開された素材 · ▶ 29.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The image becomes harder to distinguish when motion stops.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756568463204440-0-067c7da035b7edcbc9.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756568463204440-0-067c7da035b7edcbc9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756568463204440-0-poster-6c061fcc312ec84d1a.jpg" alt="短編·Optical illusion @Capybara_Stock"></a>

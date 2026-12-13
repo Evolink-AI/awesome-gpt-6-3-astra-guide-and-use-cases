@@ -1,0 +1,20 @@
+<a id="case-1032"></a>
+### Caso 1032: [Modelo·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (por [@oran_ge](https://x.com/oran_ge))
+
+[Volver a la galería](../../README_es.md#case-1032) · GPT-6.3 Astra
+
+**Revisa la silueta y después las uniones entre superficies.**
+
+Tarea · Modelado 3D y recreación de movimientos · Modelo·Photo
+
+Material publicado · ▧ 3194 × 1954
+
+<details><summary>Notas en inglés</summary>
+
+A single photograph supplied the reference for this modeling exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="Modelo·Photo @oran_ge">

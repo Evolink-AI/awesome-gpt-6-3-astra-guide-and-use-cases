@@ -1,0 +1,22 @@
+<a id="case-524"></a>
+### 事例 524: [短編·LEGO](https://x.com/cshapiro/status/2131853995526504647) (作者 [@cshapiro](https://x.com/cshapiro))
+
+[一覧に戻る](../../README_ja.md#case-524) · GPT-6.3 Astra
+
+**前景の端と背景のずれからカメラの動きを読みましょう。**
+
+実演内容 · コードによる映像制作とアニメーション · 短編·LEGO
+
+公開された素材 · ▶ 62.4 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator turned a LEGO brick patent into an animation.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-7aaeef8d7b2d92f4a8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-7aaeef8d7b2d92f4a8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-poster-da57d6e67eee0ee265.jpg" alt="短編·LEGO"></a>

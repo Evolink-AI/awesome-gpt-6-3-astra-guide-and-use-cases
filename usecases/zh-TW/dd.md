@@ -1,0 +1,22 @@
+<a id="case-481"></a>
+### 案例 481: [場景·Airbnb](https://x.com/MSchwaibold/status/2131883492782776766) (作者 [@MSchwaibold](https://x.com/MSchwaibold))
+
+[返回畫廊](../../README_zh-TW.md#case-481) · GPT-6.3 Astra
+
+**選一個地標，用周圍物體判斷它的尺度。**
+
+演示任務 · 3D 建模與動作重現 · 場景·Airbnb
+
+演示素材 · ▶ 49.7 s
+
+<details><summary>英文原帖說明</summary>
+
+Listing photographs supplied the views used to construct an interactive tour of a rental property.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131883492782776766-0-a802ddbc725298b17d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131883492782776766-0-a802ddbc725298b17d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131883492782776766-0-poster-aac876b4b5884fb54a.jpg" alt="場景·Airbnb"></a>

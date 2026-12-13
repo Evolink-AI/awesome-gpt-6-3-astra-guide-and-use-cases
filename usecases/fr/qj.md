@@ -1,0 +1,22 @@
+<a id="case-955"></a>
+### Cas 955: [Montage·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (par [@imjustnewatai](https://x.com/imjustnewatai))
+
+[Retour à la galerie](../../README_fr.md#case-955) · GPT-6.3 Astra
+
+**Revoyez une transition et cherchez ce qui relie les deux plans.**
+
+Tâche · Montage et analyse vidéo · Montage·Dario Amodei
+
+Médias publiés · ▶ 21.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The prompt asks for a short edit about Dario Amodei.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-d858b927786593ced0.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-d858b927786593ced0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-poster-62c4854bdaa285a934.jpg" alt="Montage·Dario Amodei"></a>

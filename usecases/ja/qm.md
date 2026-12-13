@@ -1,0 +1,22 @@
+<a id="case-958"></a>
+### 事例 958: [短編·Sky](https://x.com/m_ferreira28/status/2131687256788545581) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
+
+[一覧に戻る](../../README_ja.md#case-958) · GPT-6.3 Astra
+
+**前景の端と背景のずれからカメラの動きを読みましょう。**
+
+実演内容 · コードによる映像制作とアニメーション · 短編·Sky
+
+公開された素材 · ▶ 5.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The author shows a sky effect produced in a studio environment.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687256788545581-0-2eb9eb7d6376012d51.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687256788545581-0-2eb9eb7d6376012d51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687256788545581-0-poster-9088f59e44af98388e.jpg" alt="短編·Sky"></a>

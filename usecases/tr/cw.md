@@ -1,0 +1,20 @@
+<a id="case-464"></a>
+### Örnek 464: [3B model·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (yazan [@ForwardEditor](https://x.com/ForwardEditor))
+
+[Galeriye dön](../../README_tr.md#case-464) · GPT-6.3 Astra
+
+**Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B model·Blender (Blender)
+
+Yayımlanan içerik · ▧ 1254 × 1254
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="3B model·Blender @ForwardEditor">

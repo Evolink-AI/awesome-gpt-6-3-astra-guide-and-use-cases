@@ -1,0 +1,22 @@
+<a id="case-1022"></a>
+### 事例 1022: [造形·Illustration](https://x.com/akakuma0219/status/2131667015366828162) (作者 [@akakuma0219](https://x.com/akakuma0219))
+
+[一覧に戻る](../../README_ja.md#case-1022) · GPT-6.3 Astra
+
+**輪郭を確認し、細部で面がどうつながるか見ましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 造形·Illustration
+
+公開された素材 · ▶ 21.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The character designs in a reference illustration were turned into models for animation.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667015366828162-0-668912bfaac2de1fff.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667015366828162-0-668912bfaac2de1fff.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667015366828162-0-poster-cc54646159716f2710.jpg" alt="造形·Illustration"></a>

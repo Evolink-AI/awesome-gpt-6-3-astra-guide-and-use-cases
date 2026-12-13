@@ -1,0 +1,22 @@
+<a id="case-778"></a>
+### 案例 778: [场景·大教堂](https://x.com/teddyaisi/status/2131744766681653569) (作者 [@teddyaisi](https://x.com/teddyaisi))
+
+[返回画廊](../../README_zh-CN.md#case-778) · GPT-6.3 Astra
+
+**选一个地标，用周围物体判断它的尺度。**
+
+演示任务 · 3D 建模与动作复刻 · 场景·大教堂 (Blender · Three.js)
+
+演示素材 · ▶ 60.0 s
+
+<details><summary>英文原帖说明</summary>
+
+Blender and Three.js were used together for a one-minute cathedral reconstruction.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-9a97dcb1af973d50d4.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-9a97dcb1af973d50d4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-poster-11fd24779ca0895cec.jpg" alt="场景·大教堂"></a>

@@ -1,0 +1,22 @@
+<a id="case-679"></a>
+### 案例 679: [短片·饼干骑士](https://x.com/0X_Vetra/status/2131783510503346576) (作者 [@0X_Vetra](https://x.com/0X_Vetra))
+
+[返回画廊](../../README_zh-CN.md#case-679) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·饼干骑士
+
+演示素材 · ▶ 42.6 s
+
+<details><summary>英文原帖说明</summary>
+
+The short stages a battle between cookie knights. Follow one character between cuts.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131783510503346576-0-d120cf802ea5ad7a5c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131783510503346576-0-d120cf802ea5ad7a5c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131783510503346576-0-poster-3c30b26fb3682bb083.jpg" alt="短片·饼干骑士"></a>

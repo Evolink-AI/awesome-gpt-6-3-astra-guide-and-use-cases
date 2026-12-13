@@ -1,0 +1,22 @@
+<a id="case-639"></a>
+### 案例 639: [音樂·約德爾調](https://x.com/cocktailpeanut/status/2131795830822572159) (作者 [@cocktailpeanut](https://x.com/cocktailpeanut))
+
+[返回畫廊](../../README_zh-TW.md#case-639) · GPT-6.3 Astra
+
+**跟隨一個樂句，記錄節奏或重音變化的位置。**
+
+演示任務 · 音樂創作與視聽理解 · 音樂·約德爾調
+
+演示素材 · ▶ 146.2 s
+
+<details><summary>英文原帖說明</summary>
+
+The mix turns yodeling, alphorns and accordion samples into dance music.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795830822572159-0-1b5483dd7c64542a64.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795830822572159-0-1b5483dd7c64542a64.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795830822572159-0-poster-3c45ea1c35c182de76.jpg" alt="音樂·約德爾調"></a>

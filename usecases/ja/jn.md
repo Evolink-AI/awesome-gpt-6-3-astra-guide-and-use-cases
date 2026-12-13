@@ -1,0 +1,22 @@
+<a id="case-707"></a>
+### 事例 707: [背景·Christmas](https://x.com/princess414141/status/2131771811931238722) (作者 [@princess414141](https://x.com/princess414141))
+
+[一覧に戻る](../../README_ja.md#case-707) · GPT-6.3 Astra
+
+**目印を一つ選び、周囲の物から大きさを見積もりましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 背景·Christmas
+
+公開された素材 · ▶ 39.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator requested a cottage scene with a Christmas setting.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-9c240aad038b562413.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-9c240aad038b562413.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-poster-bcf25dd48f59bca606.jpg" alt="背景·Christmas"></a>

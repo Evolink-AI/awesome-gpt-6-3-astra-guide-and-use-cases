@@ -1,0 +1,22 @@
+<a id="case-491"></a>
+### 事例 491: [検証·Mathematics @LuminaBench](https://x.com/LuminaBench/status/2131875616488042689) (作者 [@LuminaBench](https://x.com/LuminaBench))
+
+[一覧に戻る](../../README_ja.md#case-491) · GPT-6.3 Astra
+
+**画面の結果と作者が示した実装条件を分けて記録しましょう。**
+
+実演内容 · プログラミングと専門シミュレーション · 検証·Mathematics
+
+公開された素材 · ▧ 1400 × 1600 / ▧ 1400 × 1600
+
+<details><summary>英語での補足説明</summary>
+
+The author shows a mathematics research workflow and reports proposed solutions. The screenshot alone cannot verify the proofs.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="検証·Mathematics @LuminaBench">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="検証·Mathematics @LuminaBench">

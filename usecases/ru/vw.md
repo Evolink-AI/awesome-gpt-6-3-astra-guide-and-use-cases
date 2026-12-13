@@ -1,0 +1,22 @@
+<a id="case-1148"></a>
+### Пример 1148: [Игра Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (автор [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+[К галерее](../../README_ru.md#case-1148) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра Backrooms
+
+Опубликованные материалы · ▶ 35.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator combined fal and Astra in a Backrooms horror game project.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-4e4abcdae5b03c669a.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-4e4abcdae5b03c669a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-poster-645f630d53a231b8d3.jpg" alt="Игра Backrooms"></a>

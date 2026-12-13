@@ -1,0 +1,20 @@
+<a id="case-519"></a>
+### Örnek 519: [Oyun demosu·Strategy](https://x.com/GergelyOrosz/status/2131858958533181566) (yazan [@GergelyOrosz](https://x.com/GergelyOrosz))
+
+[Galeriye dön](../../README_tr.md#case-519) · GPT-6.3 Astra
+
+**Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
+
+Görev · Oyunlar ve etkileşimli dünyalar · Oyun demosu·Strategy
+
+Yayımlanan içerik · ▧ 2466 × 1640
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator revisits a strategy game format they remember playing.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aH6cZTakdog.png" alt="Oyun demosu·Strategy">

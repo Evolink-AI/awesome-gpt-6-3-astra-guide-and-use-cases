@@ -1,0 +1,20 @@
+<a id="case-987"></a>
+### Cas 987: [Interface·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (par [@robinebers](https://x.com/robinebers))
+
+[Retour à la galerie](../../README_fr.md#case-987) · GPT-6.3 Astra
+
+**Identifiez la première action proposée et les distractions visuelles.**
+
+Tâche · Conception d’interfaces et de produits · Interface·OpenUsage
+
+Médias publiés · ▧ 3628 × 2320
+
+<details><summary>Notes en anglais</summary>
+
+The creator shared a redesign of the OpenUsage interface.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="Interface·OpenUsage">

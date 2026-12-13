@@ -1,0 +1,22 @@
+<a id="case-569"></a>
+### Пример 569: [Кино Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (автор [@yasuya_x2](https://x.com/yasuya_x2))
+
+[К галерее](../../README_ru.md#case-569) · GPT-6.3 Astra
+
+**Оцените движение камеры по смещению переднего плана относительно фона.**
+
+Задача · Фильмы и анимация с помощью кода · Кино Viewport
+
+Опубликованные материалы · ▶ 2.2 s
+
+<details><summary>Пояснения на английском</summary>
+
+The animation began as a request for a temporary viewport effect.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-03101c881cb7ac5d5e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-03101c881cb7ac5d5e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-poster-b88cef13835d6aec9a.jpg" alt="Кино Viewport"></a>

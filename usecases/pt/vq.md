@@ -1,0 +1,22 @@
+<a id="case-1142"></a>
+### Caso 1142: [Curta·はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (por [@EARL_med_tw](https://x.com/EARL_med_tw))
+
+[Voltar à galeria](../../README_pt.md#case-1142) · GPT-6.3 Astra
+
+**Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
+
+Tarefa · Curtas e animações feitos com código · Curta·はやぶさ
+
+Material publicado · ▶ 135.6 s
+
+<details><summary>Notas em inglês</summary>
+
+The author shares a computer-generated sequence of the Hayabusa high-speed train.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-365d48ecdb84d77cfe.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-365d48ecdb84d77cfe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-poster-58cc5097be46417825.jpg" alt="Curta·はやぶさ"></a>

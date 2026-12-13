@@ -1,0 +1,26 @@
+<a id="case-1101"></a>
+### 사례 1101: [미술·Branding @jiayuan_jy](https://x.com/jiayuan_jy/status/2131612796404302181) (제작자 [@jiayuan_jy](https://x.com/jiayuan_jy))
+
+[갤러리로 돌아가기](../../README_ko.md#case-1101) · GPT-6.3 Astra
+
+**두 배율에서 구도와 표면 디테일을 나누어 보세요.**
+
+시연 과제 · 일러스트와 시각 예술 · 미술·Branding
+
+공개 자료 · ▧ 2288 × 1968 / ▧ 2396 × 2098 / ▧ 2464 × 2124 / ▧ 2386 × 2090
+
+<details><summary>영문 설명</summary>
+
+The designer compares alternative visual identities for the same branding task.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aS1ORoSwB-d.jpg" alt="미술·Branding @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-1-3057c5668dbdd0129b.png" alt="미술·Branding @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-2-1314610c3842daab30.jpg" alt="미술·Branding @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-3-dbb375d3f06498a5f8.jpg" alt="미술·Branding @jiayuan_jy">

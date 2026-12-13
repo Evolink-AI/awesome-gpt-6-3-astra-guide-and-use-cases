@@ -1,0 +1,22 @@
+<a id="case-779"></a>
+### Örnek 779: [Tekrar analizi·PUBG](https://x.com/abaranche/status/2131743890059477141) (yazan [@abaranche](https://x.com/abaranche))
+
+[Galeriye dön](../../README_tr.md#case-779) · GPT-6.3 Astra
+
+**İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
+
+Görev · Video kurgusu ve analizi · Tekrar analizi·PUBG
+
+Yayımlanan içerik · ▶ 394.6 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+Astra and Neon were asked to commentate on the same PUBG tournament match.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="Tekrar analizi·PUBG"></a>

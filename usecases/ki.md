@@ -1,0 +1,16 @@
+<a id="case-738"></a>
+### Case 738: [Promotional film · Essays](https://x.com/packyM/status/2131756994801414183) (by [@packyM](https://x.com/packyM))
+
+[Back to gallery](../README.md#case-738) · GPT-6.3 Astra
+
+**Watch once without sound and mark when the subject becomes clear.**
+
+The brief turns written essays into a promotional sequence.
+
+Published media · ▶ 79.9 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756994801414183-0-adf31e55f2e75b0ce9.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756994801414183-0-adf31e55f2e75b0ce9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756994801414183-0-poster-262aabd5d844b9fa20.jpg" alt="Promotional film · Essays"></a>

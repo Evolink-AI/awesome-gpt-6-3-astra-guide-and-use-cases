@@ -1,0 +1,22 @@
+<a id="case-528"></a>
+### Caso 528: [Corto·Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (por [@mansfieldrv6](https://x.com/mansfieldrv6))
+
+[Volver a la galería](../../README_es.md#case-528) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Ashen
+
+Material publicado · ▶ 60.4 s
+
+<details><summary>Notas en inglés</summary>
+
+The creator tests a custom Ashen engine as the renderer for a coded film.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852652082291160-0-5ee1b6fc0e77d749e2.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852652082291160-0-5ee1b6fc0e77d749e2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852652082291160-0-poster-41bc458c0afd4ead44.jpg" alt="Corto·Ashen"></a>

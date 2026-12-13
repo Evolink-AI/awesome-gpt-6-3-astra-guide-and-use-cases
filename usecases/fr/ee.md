@@ -1,0 +1,20 @@
+<a id="case-518"></a>
+### Cas 518: [Dessin·System design](https://x.com/rohandevs/status/2131859743794991114) (par [@rohandevs](https://x.com/rohandevs))
+
+[Retour à la galerie](../../README_fr.md#case-518) · GPT-6.3 Astra
+
+**Examinez deux échelles pour distinguer composition et texture.**
+
+Tâche · Illustration et arts visuels · Dessin·System design
+
+Médias publiés · ▧ 1566 × 1614
+
+<details><summary>Notes en anglais</summary>
+
+The designer created custom graphics to illustrate a system design.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/azDE8l8G6Co.jpg" alt="Dessin·System design">

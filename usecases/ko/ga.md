@@ -1,0 +1,22 @@
+<a id="case-586"></a>
+### 사례 586: [게임·Twisted Together 2](https://x.com/GameDevMicah/status/2131821298028552269) (제작자 [@GameDevMicah](https://x.com/GameDevMicah))
+
+[갤러리로 돌아가기](../../README_ko.md#case-586) · GPT-6.3 Astra
+
+**한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
+
+시연 과제 · 게임과 인터랙티브 세계 · 게임·Twisted Together 2
+
+공개 자료 · ▶ 71.1 s
+
+<details><summary>영문 설명</summary>
+
+Two people play the creator’s Twisted Together 2 prototype on a local network.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131821298028552269-0-942b754f03e275f1a4.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131821298028552269-0-942b754f03e275f1a4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131821298028552269-0-poster-4104b0c1e46b0ccd7e.jpg" alt="게임·Twisted Together 2"></a>

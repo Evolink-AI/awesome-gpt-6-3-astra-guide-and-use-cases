@@ -1,0 +1,22 @@
+<a id="case-536"></a>
+### Caso 536: [Jogo·Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (por [@petergostev](https://x.com/petergostev))
+
+[Voltar à galeria](../../README_pt.md#case-536) · GPT-6.3 Astra
+
+**Siga uma ação e veja como a cena indica o resultado.**
+
+Tarefa · Jogos e mundos interativos · Jogo·Dota × Counter-Strike
+
+Material publicado · ▶ 60.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The project brings elements of Dota and Counter-Strike into a single game.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Jogo·Dota × Counter-Strike"></a>

@@ -1,0 +1,22 @@
+<a id="case-593"></a>
+### Caso 593: [Edição·Astra](https://x.com/blueemi99/status/2131817670559625458) (por [@blueemi99](https://x.com/blueemi99))
+
+[Voltar à galeria](../../README_pt.md#case-593) · GPT-6.3 Astra
+
+**Reveja uma transição e identifique a ligação entre os planos.**
+
+Tarefa · Edição e análise de vídeo · Edição·Astra
+
+Material publicado · ▶ 15.2 s
+
+<details><summary>Notas em inglês</summary>
+
+The creator made a fast-paced edit about the model itself.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-d02a731c44c9efb772.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-d02a731c44c9efb772.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-poster-e1fefee305ccaedd14.jpg" alt="Edição·Astra"></a>

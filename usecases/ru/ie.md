@@ -1,0 +1,22 @@
+<a id="case-662"></a>
+### Пример 662: [Мир Dining room](https://x.com/notjazii/status/2131788331474399324) (автор [@notjazii](https://x.com/notjazii))
+
+[К галерее](../../README_ru.md#case-662) · GPT-6.3 Astra
+
+**Выберите ориентир и оцените его масштаб по соседним объектам.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир Dining room
+
+Опубликованные материалы · ▶ 48.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The dining room is presented as a space visitors can interact with.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="Мир Dining room"></a>

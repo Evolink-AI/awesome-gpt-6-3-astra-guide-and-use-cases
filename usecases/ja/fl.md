@@ -1,0 +1,22 @@
+<a id="case-561"></a>
+### 事例 561: [解説·Al Shabab](https://x.com/lospectra_/status/2131835373470773299) (作者 [@lospectra_](https://x.com/lospectra_))
+
+[一覧に戻る](../../README_ja.md#case-561) · GPT-6.3 Astra
+
+**決定的な場面で止め、解説が動きと合うか確かめましょう。**
+
+実演内容 · 動画編集と映像解析 · 解説·Al Shabab
+
+公開された素材 · ▶ 41.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The analysis follows Ronaldo away from the ball during a match against Al Shabab.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-c59b895bce310ad84d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-c59b895bce310ad84d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-poster-b17f59448fcbfa2b4b.jpg" alt="解説·Al Shabab"></a>

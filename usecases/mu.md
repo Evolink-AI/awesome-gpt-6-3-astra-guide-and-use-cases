@@ -1,0 +1,16 @@
+<a id="case-822"></a>
+### Case 822: [Motion recreation · 60 fps](https://x.com/lkzxst/status/2131732711031402751) (by [@lkzxst](https://x.com/lkzxst))
+
+[Back to gallery](../README.md#case-822) · GPT-6.3 Astra
+
+**Pause at a change in direction and compare the poses on either side.**
+
+The challenge was to recover a moving sequence from one static illustration.
+
+Published media · ▶ 40.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732711031402751-0-3c73a60c3a79c96194.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732711031402751-0-3c73a60c3a79c96194.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732711031402751-0-poster-860572351e4b3302de.jpg" alt="Motion recreation · 60 fps"></a>

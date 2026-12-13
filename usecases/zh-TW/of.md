@@ -1,0 +1,22 @@
+<a id="case-879"></a>
+### 案例 879: [MV剪輯·Workshop](https://x.com/koch0/status/2131715147886633115) (作者 [@koch0](https://x.com/koch0))
+
+[返回畫廊](../../README_zh-TW.md#case-879) · GPT-6.3 Astra
+
+**回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
+
+演示任務 · 影片剪輯與理解 · MV剪輯·Workshop
+
+演示素材 · ▶ 40.8 s
+
+<details><summary>英文原帖說明</summary>
+
+The musician added visuals to a demo written for a vocal workshop.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715147886633115-0-b599fe03bd5d3eba99.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715147886633115-0-b599fe03bd5d3eba99.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715147886633115-0-poster-931302c2a5c7f941d3.jpg" alt="MV剪輯·Workshop"></a>

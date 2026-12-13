@@ -1,0 +1,22 @@
+<a id="case-961"></a>
+### 사례 961: [편집·China](https://x.com/Elleelledu/status/2131686799483548040) (제작자 [@Elleelledu](https://x.com/Elleelledu))
+
+[갤러리로 돌아가기](../../README_ko.md#case-961) · GPT-6.3 Astra
+
+**전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
+
+시연 과제 · 영상 편집과 분석 · 편집·China
+
+공개 자료 · ▶ 30.0 s
+
+<details><summary>영문 설명</summary>
+
+The creator reworked a city montage format through storyboarding, image creation and cuts timed to music.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-99f471ef95bc5579b9.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-99f471ef95bc5579b9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-poster-fe78dae92d5b74c4d9.jpg" alt="편집·China"></a>

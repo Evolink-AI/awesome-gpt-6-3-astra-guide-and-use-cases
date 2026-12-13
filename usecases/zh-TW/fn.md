@@ -1,0 +1,22 @@
+<a id="case-563"></a>
+### 案例 563: [插畫·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (作者 [@shaunralston](https://x.com/shaunralston))
+
+[返回畫廊](../../README_zh-TW.md#case-563) · GPT-6.3 Astra
+
+**用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
+
+演示任務 · 插畫與視覺創作 · 插畫·Game Boy Color
+
+演示素材 · ▶ 25.0 s
+
+<details><summary>英文原帖說明</summary>
+
+The artist worked within a 160 × 144 pixel display on Game Boy Color hardware.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835225387012199-0-9a1e8137f71e47830c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835225387012199-0-9a1e8137f71e47830c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835225387012199-0-poster-066f39fe1521f64e16.jpg" alt="插畫·Game Boy Color"></a>

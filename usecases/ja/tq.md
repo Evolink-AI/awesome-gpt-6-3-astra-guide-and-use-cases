@@ -1,0 +1,22 @@
+<a id="case-1070"></a>
+### 事例 1070: [背景·Python](https://x.com/Leviwoyun/status/2131620077044994372) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
+
+[一覧に戻る](../../README_ja.md#case-1070) · GPT-6.3 Astra
+
+**目印を一つ選び、周囲の物から大きさを見積もりましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 背景·Python (Python)
+
+公開された素材 · ▶ 8.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The author modeled a lakeside pavilion in Suzhou on a rainy night with Python.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-ae5fdacf869fe967db.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-ae5fdacf869fe967db.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="背景·Python"></a>

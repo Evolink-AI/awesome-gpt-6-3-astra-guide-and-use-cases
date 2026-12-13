@@ -1,0 +1,16 @@
+<a id="case-442"></a>
+### Case 442: [Motion recreation · Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (by [@grmchn4ai](https://x.com/grmchn4ai))
+
+[Back to gallery](../README.md#case-442) · GPT-6.3 Astra
+
+**Pause at a change in direction and compare the poses on either side.**
+
+The animator split a still illustration into parts before arranging a Live2D-style rig.
+
+Published media · ▶ 12.2 s
+
+Type: Demo | Date: 2026-12-13
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-9412cc49adaf9b786f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-9412cc49adaf9b786f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-poster-85b068e7fe374b7d64.jpg" alt="Motion recreation · Live2D @grmchn4ai"></a>

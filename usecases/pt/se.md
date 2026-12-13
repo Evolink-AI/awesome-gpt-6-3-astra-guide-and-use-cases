@@ -1,0 +1,22 @@
+<a id="case-1022"></a>
+### Caso 1022: [Modelo·Illustration](https://x.com/akakuma0219/status/2131667015366828162) (por [@akakuma0219](https://x.com/akakuma0219))
+
+[Voltar à galeria](../../README_pt.md#case-1022) · GPT-6.3 Astra
+
+**Examine a silhueta e depois as junções das superfícies.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Modelo·Illustration
+
+Material publicado · ▶ 21.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The character designs in a reference illustration were turned into models for animation.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667015366828162-0-668912bfaac2de1fff.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667015366828162-0-668912bfaac2de1fff.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667015366828162-0-poster-cc54646159716f2710.jpg" alt="Modelo·Illustration"></a>

@@ -1,0 +1,16 @@
+<a id="case-1163"></a>
+### Case 1163: [Game demo · Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (by [@misebo2001](https://x.com/misebo2001))
+
+[Back to gallery](../README.md#case-1163) · GPT-6.3 Astra
+
+**Follow one player action and check how the scene signals its result.**
+
+In this prototype the player takes the role of Ferdinand Lassalle and tries to recruit allies.
+
+Published media · ▶ 394.3 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-poster-92b66a2ac7b536410f.jpg" alt="Game demo · Social Democracy Congress"></a>

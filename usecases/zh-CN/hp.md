@@ -1,0 +1,22 @@
+<a id="case-637"></a>
+### 案例 637: [模拟·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (作者 [@nickbaumann_](https://x.com/nickbaumann_))
+
+[返回画廊](../../README_zh-CN.md#case-637) · GPT-6.3 Astra
+
+**分别记录画面效果和作者说明的实现限制。**
+
+演示任务 · 编程与专业模拟 · 模拟·3v3
+
+演示素材 · ▶ 83.0 s
+
+<details><summary>英文原帖说明</summary>
+
+The experiment trains a model to play three-a-side football and shows an untrained starting point.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-41fbb5b1509674f4d6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-41fbb5b1509674f4d6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-poster-91eb87cb041aab7aa8.jpg" alt="模拟·3v3"></a>

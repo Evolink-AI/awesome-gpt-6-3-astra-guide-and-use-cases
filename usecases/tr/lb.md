@@ -1,0 +1,20 @@
+<a id="case-767"></a>
+### Örnek 767: [Arayüz tasarımı·Ski](https://x.com/ianneo_ai/status/2131746500971827541) (yazan [@ianneo_ai](https://x.com/ianneo_ai))
+
+[Galeriye dön](../../README_tr.md#case-767) · GPT-6.3 Astra
+
+**İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
+
+Görev · Arayüz ve ürün tasarımı · Arayüz tasarımı·Ski
+
+Yayımlanan içerik · ▧ 2880 × 2160
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The design brief pairs a ski companion app with a Christmas snow scene.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Arayüz tasarımı·Ski">

@@ -1,0 +1,22 @@
+<a id="case-668"></a>
+### Cas 668: [Mouvement·WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (par [@xyz2maureen](https://x.com/xyz2maureen))
+
+[Retour à la galerie](../../README_fr.md#case-668) · GPT-6.3 Astra
+
+**Arrêtez au changement de direction et comparez les poses voisines.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Mouvement·WorldString+ (Blender)
+
+Médias publiés · ▶ 35.9 s
+
+<details><summary>Notes en anglais</summary>
+
+The creator used a three-view recording as the reference for a Blender reconstruction.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131786361560875245-0-51b8788fe0d4932521.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131786361560875245-0-51b8788fe0d4932521.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131786361560875245-0-poster-fd7507b2737af87161.jpg" alt="Mouvement·WorldString+"></a>

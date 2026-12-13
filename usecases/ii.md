@@ -1,0 +1,16 @@
+<a id="case-666"></a>
+### Case 666: [3D environment · 24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (by [@HamidoAI1](https://x.com/HamidoAI1))
+
+[Back to gallery](../README.md#case-666) · GPT-6.3 Astra
+
+**Pick a landmark and use the surrounding objects to estimate its scale.**
+
+The project combines a virtual 24 mm viewfinder with a walk through an Italian market square.
+
+Published media · ▶ 19.9 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-poster-d42aaf59fb8efe910a.jpg" alt="3D environment · 24 mm"></a>

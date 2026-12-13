@@ -1,0 +1,20 @@
+<a id="case-633"></a>
+### 사례 633: [실험·Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (제작자 [@1337isnot1337](https://x.com/1337isnot1337))
+
+[갤러리로 돌아가기](../../README_ko.md#case-633) · GPT-6.3 Astra
+
+**시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
+
+시연 과제 · 프로그래밍과 전문 시뮬레이션 · 실험·Erdős
+
+공개 자료 · ▧ 1168 × 840
+
+<details><summary>영문 설명</summary>
+
+The author reports running a collection of Erdős problems overnight. The proposed proofs require separate review.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="실험·Erdős">

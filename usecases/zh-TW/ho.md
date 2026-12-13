@@ -1,0 +1,20 @@
+<a id="case-636"></a>
+### 案例 636: [界面·落地頁](https://x.com/emanueledpt/status/2131796498530861217) (作者 [@emanueledpt](https://x.com/emanueledpt))
+
+[返回畫廊](../../README_zh-TW.md#case-636) · GPT-6.3 Astra
+
+**找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
+
+演示任務 · 介面與產品設計 · 界面·落地頁
+
+演示素材 · ▧ 1920 × 1280
+
+<details><summary>英文原帖說明</summary>
+
+The designer shares a landing page created from a single brief.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="界面·落地頁">

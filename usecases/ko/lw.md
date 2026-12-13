@@ -1,0 +1,22 @@
+<a id="case-788"></a>
+### 사례 788: [미술·Goku @teKa088](https://x.com/teKa088/status/2131741919051137442) (제작자 [@teKa088](https://x.com/teKa088))
+
+[갤러리로 돌아가기](../../README_ko.md#case-788) · GPT-6.3 Astra
+
+**두 배율에서 구도와 표면 디테일을 나누어 보세요.**
+
+시연 과제 · 일러스트와 시각 예술 · 미술·Goku
+
+공개 자료 · ▶ 59.2 s
+
+<details><summary>영문 설명</summary>
+
+The drawing task asks for a depiction of Goku and a view of the process.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-7db26b8d470035f8b8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-7db26b8d470035f8b8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-poster-0196e3c3235ccacc79.jpg" alt="미술·Goku @teKa088"></a>

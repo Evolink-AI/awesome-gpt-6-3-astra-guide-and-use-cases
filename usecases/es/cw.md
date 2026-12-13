@@ -1,0 +1,20 @@
+<a id="case-464"></a>
+### Caso 464: [Modelo·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (por [@ForwardEditor](https://x.com/ForwardEditor))
+
+[Volver a la galería](../../README_es.md#case-464) · GPT-6.3 Astra
+
+**Revisa la silueta y después las uniones entre superficies.**
+
+Tarea · Modelado 3D y recreación de movimientos · Modelo·Blender (Blender)
+
+Material publicado · ▧ 1254 × 1254
+
+<details><summary>Notas en inglés</summary>
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="Modelo·Blender @ForwardEditor">

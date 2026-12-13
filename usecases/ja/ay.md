@@ -1,0 +1,22 @@
+<a id="case-394"></a>
+### 事例 394: [検証·Miso](https://x.com/0interestrates/status/2131960796792099179) (作者 [@0interestrates](https://x.com/0interestrates))
+
+[一覧に戻る](../../README_ja.md#case-394) · GPT-6.3 Astra
+
+**画面の結果と作者が示した実装条件を分けて記録しましょう。**
+
+実演内容 · プログラミングと専門シミュレーション · 検証·Miso
+
+公開された素材 · ▶ 48.3 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator says Astra wrote the neural weights for Miso, a desktop cat that follows the cursor and adapts through experience.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131960796792099179-0-ea5e29d676a80147c7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131960796792099179-0-ea5e29d676a80147c7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131960796792099179-0-poster-d721803d4ced186132.jpg" alt="検証·Miso"></a>

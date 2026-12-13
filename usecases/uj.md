@@ -1,0 +1,14 @@
+<a id="case-1099"></a>
+### Case 1099: [Visual study · Pixel art @KentonVarda](https://x.com/KentonVarda/status/2131613144229314738) (by [@KentonVarda](https://x.com/KentonVarda))
+
+[Back to gallery](../README.md#case-1099) · GPT-6.3 Astra
+
+**Inspect the image at two scales to separate composition from surface detail.**
+
+The creator tests pixel-level drawing and presents still examples for comparison.
+
+Published media · ▧ 1800 × 1800
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="Visual study · Pixel art @KentonVarda">

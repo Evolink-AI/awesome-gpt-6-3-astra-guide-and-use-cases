@@ -1,0 +1,22 @@
+<a id="case-821"></a>
+### Cas 821: [Film·Three.js @Dorianxxbt](https://x.com/Dorianxxbt/status/2131732938689524170) (par [@Dorianxxbt](https://x.com/Dorianxxbt))
+
+[Retour à la galerie](../../README_fr.md#case-821) · GPT-6.3 Astra
+
+**Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
+
+Tâche · Courts métrages et animations par le code · Film·Three.js (Three.js)
+
+Médias publiés · ▶ 15.3 s
+
+<details><summary>Notes en anglais</summary>
+
+The animated character surfs through a flooded city alongside dolphins in Three.js.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-8d9a962d1612f76bd6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-8d9a962d1612f76bd6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-poster-1ff67a18dd9a37ace7.jpg" alt="Film·Three.js @Dorianxxbt"></a>

@@ -1,0 +1,22 @@
+<a id="case-965"></a>
+### 事例 965: [造形·Python](https://x.com/Leviwoyun/status/2131683780322836545) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
+
+[一覧に戻る](../../README_ja.md#case-965) · GPT-6.3 Astra
+
+**輪郭を確認し、細部で面がどうつながるか見ましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 造形·Python (Python)
+
+公開された素材 · ▶ 14.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The author modeled a Swiss tourbillon watch in Python without imported texture maps.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683780322836545-0-ffb3b7b71c01e18844.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683780322836545-0-ffb3b7b71c01e18844.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683780322836545-0-poster-cc30485b7cee193b4f.jpg" alt="造形·Python"></a>

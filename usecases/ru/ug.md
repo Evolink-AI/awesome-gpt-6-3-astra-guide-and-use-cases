@@ -1,0 +1,22 @@
+<a id="case-1096"></a>
+### Пример 1096: [Кино 三体](https://x.com/FiniYang/status/2131614281733185743) (автор [@FiniYang](https://x.com/FiniYang))
+
+[К галерее](../../README_ru.md#case-1096) · GPT-6.3 Astra
+
+**Оцените движение камеры по смещению переднего плана относительно фона.**
+
+Задача · Фильмы и анимация с помощью кода · Кино 三体
+
+Опубликованные материалы · ▶ 26.1 s
+
+<details><summary>Пояснения на английском</summary>
+
+The author used a single HTML file for a Three-Body sequence with synthesized glass and tearing sounds.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-3462fe5f48e28d056d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-3462fe5f48e28d056d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-poster-7df87b7c0082fae3b9.jpg" alt="Кино 三体"></a>

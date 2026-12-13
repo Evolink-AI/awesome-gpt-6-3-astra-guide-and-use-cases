@@ -1,0 +1,24 @@
+<a id="case-566"></a>
+### Caso 566: [Interfaz·Widgets](https://x.com/rahulbhadoriiya/status/2131833957394305249) (por [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
+
+[Volver a la galería](../../README_es.md#case-566) · GPT-6.3 Astra
+
+**Identifica la primera acción sugerida y qué elementos distraen.**
+
+Tarea · Diseño de interfaces y productos · Interfaz·Widgets
+
+Material publicado · ▶ 23.4 s / ▧ 533 × 728
+
+<details><summary>Notas en inglés</summary>
+
+The author presents an app centered on arranging visual widgets.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-c09c20ecf1e8bf60ef.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-c09c20ecf1e8bf60ef.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-poster-391ed66d5a90684c68.jpg" alt="Interfaz·Widgets"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-1-f35adc11c4f8c5e889.jpg" alt="Interfaz·Widgets">

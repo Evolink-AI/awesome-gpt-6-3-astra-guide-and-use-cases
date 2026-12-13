@@ -1,0 +1,20 @@
+<a id="case-464"></a>
+### 案例 464: [建模·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
+
+[返回画廊](../../README_zh-CN.md#case-464) · GPT-6.3 Astra
+
+**先看轮廓，再检查细节处的表面衔接。**
+
+演示任务 · 3D 建模与动作复刻 · 建模·Blender (Blender)
+
+演示素材 · ▧ 1254 × 1254
+
+<details><summary>英文原帖说明</summary>
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="建模·Blender @ForwardEditor">

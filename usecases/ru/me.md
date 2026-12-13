@@ -1,0 +1,22 @@
+<a id="case-806"></a>
+### Пример 806: [Игра Pelican](https://x.com/MacArray/status/2131737379740496167) (автор [@MacArray](https://x.com/MacArray))
+
+[К галерее](../../README_ru.md#case-806) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра Pelican
+
+Опубликованные материалы · ▶ 59.2 s
+
+<details><summary>Пояснения на английском</summary>
+
+The player helps a cycling pelican escape a fictional AI laboratory.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-004d77f6d08b929bc7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-004d77f6d08b929bc7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-poster-dcc2aff8e3e8dfa5c1.jpg" alt="Игра Pelican"></a>

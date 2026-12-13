@@ -1,0 +1,22 @@
+<a id="case-595"></a>
+### Örnek 595: [Arayüz tasarımı·Omarchy](https://x.com/iamdothash/status/2131816746663157970) (yazan [@iamdothash](https://x.com/iamdothash))
+
+[Galeriye dön](../../README_tr.md#case-595) · GPT-6.3 Astra
+
+**İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
+
+Görev · Arayüz ve ürün tasarımı · Arayüz tasarımı·Omarchy
+
+Yayımlanan içerik · ▶ 40.0 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator tests a desktop theme for Omarchy.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131816746663157970-0-7272b5f89da61ffd7e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131816746663157970-0-7272b5f89da61ffd7e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131816746663157970-0-poster-8c52860cbacb813bf5.jpg" alt="Arayüz tasarımı·Omarchy"></a>

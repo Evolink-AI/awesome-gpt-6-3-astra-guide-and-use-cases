@@ -1,0 +1,22 @@
+<a id="case-608"></a>
+### Caso 608: [Cena·Industrial hall](https://x.com/dken_w/status/2131810298994819306) (por [@dken_w](https://x.com/dken_w))
+
+[Voltar à galeria](../../README_pt.md#case-608) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Industrial hall
+
+Material publicado · ▶ 34.4 s
+
+<details><summary>Notas em inglês</summary>
+
+The author used persistent mode to construct an explorable industrial interior.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810298994819306-0-a975f8aa9ddcccf0a8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810298994819306-0-a975f8aa9ddcccf0a8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810298994819306-0-poster-abfcbb4052e8e63939.jpg" alt="Cena·Industrial hall"></a>

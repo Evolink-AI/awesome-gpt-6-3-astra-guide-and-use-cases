@@ -1,0 +1,16 @@
+<a id="case-569"></a>
+### Case 569: [Short film · Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (by [@yasuya_x2](https://x.com/yasuya_x2))
+
+[Back to gallery](../README.md#case-569) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The animation began as a request for a temporary viewport effect.
+
+Published media · ▶ 2.2 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-03101c881cb7ac5d5e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-03101c881cb7ac5d5e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-poster-b88cef13835d6aec9a.jpg" alt="Short film · Viewport"></a>

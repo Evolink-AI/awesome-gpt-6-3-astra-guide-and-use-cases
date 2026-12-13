@@ -1,0 +1,22 @@
+<a id="case-915"></a>
+### 사례 915: [뮤직비디오·ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (제작자 [@liliacyber](https://x.com/liliacyber))
+
+[갤러리로 돌아가기](../../README_ko.md#case-915) · GPT-6.3 Astra
+
+**전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
+
+시연 과제 · 영상 편집과 분석 · 뮤직비디오·ハートにBANG！
+
+공개 자료 · ▶ 200.8 s
+
+<details><summary>영문 설명</summary>
+
+The artist describes revising a first music video over three rounds.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-0d2cbbef87b530941e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-0d2cbbef87b530941e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-poster-2b4b26d4348e8b3f62.jpg" alt="뮤직비디오·ハートにBANG！"></a>

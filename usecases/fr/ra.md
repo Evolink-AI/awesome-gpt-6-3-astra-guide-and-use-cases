@@ -1,0 +1,22 @@
+<a id="case-982"></a>
+### Cas 982: [Décor·圆明园](https://x.com/Delroy715/status/2131678339857625329) (par [@Delroy715](https://x.com/Delroy715))
+
+[Retour à la galerie](../../README_fr.md#case-982) · GPT-6.3 Astra
+
+**Choisissez un repère et estimez sa taille grâce aux objets voisins.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Décor·圆明园 (Blender · Three.js)
+
+Médias publiés · ▶ 420.0 s
+
+<details><summary>Notes en anglais</summary>
+
+Historical paintings informed the Blender models and Three.js animation of the Old Summer Palace.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-089608ec377404f3fe.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-089608ec377404f3fe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-poster-603b3fbd7e1111aa9d.jpg" alt="Décor·圆明园"></a>

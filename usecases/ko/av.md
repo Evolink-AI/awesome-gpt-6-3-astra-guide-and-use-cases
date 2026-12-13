@@ -1,0 +1,20 @@
+<a id="case-391"></a>
+### 사례 391: [실험·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (제작자 [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+
+[갤러리로 돌아가기](../../README_ko.md#case-391) · GPT-6.3 Astra
+
+**시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
+
+시연 과제 · 프로그래밍과 전문 시뮬레이션 · 실험·Gaia DR4 (Codex)
+
+공개 자료 · ▧ 1488 × 768
+
+<details><summary>영문 설명</summary>
+
+The task was to investigate an existing hypothesis using Gaia data. The chart documents the analysis and does not establish a discovery.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-13
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="실험·Gaia DR4">

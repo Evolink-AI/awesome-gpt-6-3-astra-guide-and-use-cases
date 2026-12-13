@@ -1,0 +1,22 @@
+<a id="case-896"></a>
+### 案例 896: [短片·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (作者 [@gadi_neelesh](https://x.com/gadi_neelesh))
+
+[返回画廊](../../README_zh-CN.md#case-896) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·ASCII
+
+演示素材 · ▶ 30.0 s
+
+<details><summary>英文原帖说明</summary>
+
+The animation uses a large field of English letters as its visual material.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710842773307445-0-01eb5ff7b4188595a0.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710842773307445-0-01eb5ff7b4188595a0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710842773307445-0-poster-db07609d31a83f161b.jpg" alt="短片·ASCII"></a>

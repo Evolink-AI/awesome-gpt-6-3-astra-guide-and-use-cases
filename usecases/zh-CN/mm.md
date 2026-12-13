@@ -1,0 +1,20 @@
+<a id="case-814"></a>
+### 案例 814: [界面·Bento](https://x.com/emanueledpt/status/2131736092382826542) (作者 [@emanueledpt](https://x.com/emanueledpt))
+
+[返回画廊](../../README_zh-CN.md#case-814) · GPT-6.3 Astra
+
+**找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
+
+演示任务 · UI 与产品设计 · 界面·Bento
+
+演示素材 · ▧ 1600 × 900
+
+<details><summary>英文原帖说明</summary>
+
+The designer arranged announcement material in a grid of differently sized cards.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="界面·Bento">

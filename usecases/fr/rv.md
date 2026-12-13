@@ -1,0 +1,22 @@
+<a id="case-1003"></a>
+### Cas 1003: [Essai·HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (par [@ShazXcode](https://x.com/ShazXcode))
+
+[Retour à la galerie](../../README_fr.md#case-1003) · GPT-6.3 Astra
+
+**Distinguez le résultat visuel des contraintes techniques indiquées.**
+
+Tâche · Programmation et simulations spécialisées · Essai·HTML
+
+Médias publiés · ▶ 9.9 s
+
+<details><summary>Notes en anglais</summary>
+
+The experiment packages its browser output in a single small HTML file.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670509154930991-0-b1ac62ff4ce5dcf989.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670509154930991-0-b1ac62ff4ce5dcf989.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670509154930991-0-poster-a59adcd3e6d95d7857.jpg" alt="Essai·HTML @ShazXcode"></a>

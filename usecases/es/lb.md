@@ -1,0 +1,20 @@
+<a id="case-767"></a>
+### Caso 767: [Interfaz·Ski](https://x.com/ianneo_ai/status/2131746500971827541) (por [@ianneo_ai](https://x.com/ianneo_ai))
+
+[Volver a la galería](../../README_es.md#case-767) · GPT-6.3 Astra
+
+**Identifica la primera acción sugerida y qué elementos distraen.**
+
+Tarea · Diseño de interfaces y productos · Interfaz·Ski
+
+Material publicado · ▧ 2880 × 2160
+
+<details><summary>Notas en inglés</summary>
+
+The design brief pairs a ski companion app with a Christmas snow scene.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Interfaz·Ski">

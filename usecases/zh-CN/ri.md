@@ -1,0 +1,20 @@
+<a id="case-990"></a>
+### 案例 990: [界面·作品集 @Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) (作者 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
+
+[返回画廊](../../README_zh-CN.md#case-990) · GPT-6.3 Astra
+
+**找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
+
+演示任务 · UI 与产品设计 · 界面·作品集
+
+演示素材 · ▧ 1843 × 908
+
+<details><summary>英文原帖说明</summary>
+
+The designer presents a personal portfolio built with Astra.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="界面·作品集 @Bunnyyxtan">

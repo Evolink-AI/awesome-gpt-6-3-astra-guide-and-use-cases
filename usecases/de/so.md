@@ -1,0 +1,20 @@
+<a id="case-1032"></a>
+### Fall 1032: [3D-Modell·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (von [@oran_ge](https://x.com/oran_ge))
+
+[Zur Galerie](../../README_de.md#case-1032) · GPT-6.3 Astra
+
+**Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
+
+Aufgabe · 3D-Modellierung und Bewegungsrekonstruktion · 3D-Modell·Photo
+
+Gezeigtes Material · ▧ 3194 × 1954
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+A single photograph supplied the reference for this modeling exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="3D-Modell·Photo @oran_ge">

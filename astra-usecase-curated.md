@@ -24,6 +24,59 @@
 | 345 | GPT-6.3 Astra | [A song from an open brief](usecases/astra-63-345.md) | [@Angaisb_](https://x.com/Angaisb_/status/2131526410712006656) |
 | 356 | GPT-6.3 Astra | [A concerto in G minor with a soloist](usecases/astra-63-356.md) | [@itsobinnasworld](https://x.com/itsobinnasworld/status/2131543116591288594) |
 | 365 | GPT-6.3 Astra | [Composing a dubstep track in one pass](usecases/astra-63-365.md) | [@julianallchin](https://x.com/julianallchin/status/2131522474248642570) |
+| 384 | GPT-6.3 Astra | [Music notation · Guitar video](usecases/ao.md) | [@iCLJU7znpJ](https://x.com/iCLJU7znpJ/status/2131973274020274645) |
+| 392 | GPT-6.3 Astra | [Sound and music · Beat It](usecases/aw.md) | [@_mnat_](https://x.com/_mnat_/status/2131961432640258138) |
+| 397 | GPT-6.3 Astra | [Music notation · Guitar notation](usecases/b1.md) | [@fujiiguitar](https://x.com/fujiiguitar/status/2131958347469557848) |
+| 414 | GPT-6.3 Astra | [Sound and music · Chord analysis](usecases/bi.md) | [@kenjisuzuki_](https://x.com/kenjisuzuki_/status/2131936197815746962) |
+| 440 | GPT-6.3 Astra | [Music notation · OCR](usecases/c8.md) | [@Gudon_Kremer](https://x.com/Gudon_Kremer/status/2131914567605473697) |
+| 450 | GPT-6.3 Astra | [Sound and music · Scary Monsters and Nice Sprites](usecases/ci.md) | [@velzied](https://x.com/velzied/status/2131906012286189604) |
+| 466 | GPT-6.3 Astra | [Music notation · Sheet music](usecases/cy.md) | [@aug5thmusic](https://x.com/aug5thmusic/status/2131891214815486186) |
+| 468 | GPT-6.3 Astra | [Sound and music · Moth Relay](usecases/d0.md) | [@jessi_cata](https://x.com/jessi_cata/status/2131890365934576091) |
+| 473 | GPT-6.3 Astra | [Music notation · Guitar lesson](usecases/d5.md) | [@RichSilver](https://x.com/RichSilver/status/2131887554240647419) |
+| 485 | GPT-6.3 Astra | [Sound and music · Radiohead](usecases/dh.md) | [@IronSteveZhou](https://x.com/IronSteveZhou/status/2131879416968212689) |
+| 501 | GPT-6.3 Astra | [Audiovisual analysis · Star Guitar](usecases/dx.md) | [@genmon](https://x.com/genmon/status/2131869392199901568) |
+| 505 | GPT-6.3 Astra | [Sound and music · Audio restoration](usecases/e1.md) | [@aug5thmusic](https://x.com/aug5thmusic/status/2131867375524065762) |
+| 507 | GPT-6.3 Astra | [Sound and music · Bach](usecases/e3.md) | [@mgeorgi](https://x.com/mgeorgi/status/2131865585998876725) |
+| 514 | GPT-6.3 Astra | [Sound and music · DJ](usecases/ea.md) | [@GuliMoreno](https://x.com/GuliMoreno/status/2131861655885652026) |
+| 515 | GPT-6.3 Astra | [Audiovisual analysis · Handwriting @saad_im5](usecases/eb.md) | [@saad_im5](https://x.com/saad_im5/status/2131861614479769869) |
+| 521 | GPT-6.3 Astra | [Sound and music · Daft Punk](usecases/eh.md) | [@bomberfish77](https://x.com/bomberfish77/status/2131856248303706163) |
+| 532 | GPT-6.3 Astra | [Sound and music · Vocaloid @thataintmicroo](usecases/es.md) | [@thataintmicroo](https://x.com/thataintmicroo/status/2131851489144623509) |
+| 553 | GPT-6.3 Astra | [Sound and music · Studio mix](usecases/fd.md) | [@maxescu](https://x.com/maxescu/status/2131840036022665419) |
+| 556 | GPT-6.3 Astra | [Music notation · Mendelssohn](usecases/fg.md) | [@aug5thmusic](https://x.com/aug5thmusic/status/2131838663755801084) |
+| 562 | GPT-6.3 Astra | [Sound and music · Orchestra](usecases/fm.md) | [@Freeeman_Gordon](https://x.com/Freeeman_Gordon/status/2131835317531664892) |
+| 578 | GPT-6.3 Astra | [Sound and music · Open source](usecases/g2.md) | [@XWAVEart](https://x.com/XWAVEart/status/2131824647276744955) |
+| 579 | GPT-6.3 Astra | [Sound and music · Virtual instruments](usecases/g3.md) | [@io_ohta](https://x.com/io_ohta/status/2131823803768754571) |
+| 598 | GPT-6.3 Astra | [Audiovisual analysis · Three.js](usecases/gm.md) | [@YildizDikme](https://x.com/YildizDikme/status/2131815048704057476) |
+| 612 | GPT-6.3 Astra | [Music notation · Guitar](usecases/h0.md) | [@LukeW](https://x.com/LukeW/status/2131809245037543812) |
+| 613 | GPT-6.3 Astra | [Sound and music · AI risk](usecases/h1.md) | [@XWAVEart](https://x.com/XWAVEart/status/2131808072473489907) |
+| 622 | GPT-6.3 Astra | [Music notation · Infinity Nikki](usecases/ha.md) | [@nihui](https://x.com/nihui/status/2131803134431474058) |
+| 627 | GPT-6.3 Astra | [Sound and music · Vocaloid @peach2k2](usecases/hf.md) | [@peach2k2](https://x.com/peach2k2/status/2131801005784277502) |
+| 630 | GPT-6.3 Astra | [Music notation · Karuizawa](usecases/hi.md) | [@nekr28](https://x.com/nekr28/status/2131798639400104144) |
+| 631 | GPT-6.3 Astra | [Audiovisual analysis · Dance](usecases/hj.md) | [@mouri45](https://x.com/mouri45/status/2131798534005596387) |
+| 638 | GPT-6.3 Astra | [Audiovisual analysis · Song](usecases/hq.md) | [@Nostroah](https://x.com/Nostroah/status/2131796004521603208) |
+| 639 | GPT-6.3 Astra | [Sound and music · Yodel](usecases/hr.md) | [@cocktailpeanut](https://x.com/cocktailpeanut/status/2131795830822572159) |
+| 651 | GPT-6.3 Astra | [Music notation · Guitar Lessons](usecases/i3.md) | [@eranshir](https://x.com/eranshir/status/2131792032863805930) |
+| 652 | GPT-6.3 Astra | [Sound and music · Fugue](usecases/i4.md) | [@BenBetzalel](https://x.com/BenBetzalel/status/2131791952710357371) |
+| 664 | GPT-6.3 Astra | [Music notation · Piano @WestRootGSO](usecases/ig.md) | [@WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) |
+| 674 | GPT-6.3 Astra | [Music notation · Chords](usecases/iq.md) | [@marekl](https://x.com/marekl/status/2131784734069932418) |
+| 685 | GPT-6.3 Astra | [Music notation · AR](usecases/j1.md) | [@bilawalsidhu](https://x.com/bilawalsidhu/status/2131780826962731116) |
+| 695 | GPT-6.3 Astra | [Music notation · MIDI](usecases/jb.md) | [@danniepicks](https://x.com/danniepicks/status/2131777772129251669) |
+| 710 | GPT-6.3 Astra | [Sound and music · Vincent](usecases/jq.md) | [@synabreu](https://x.com/synabreu/status/2131771155950473384) |
+| 742 | GPT-6.3 Astra | [Sound and music · 1990–2020](usecases/km.md) | [@krassenstein](https://x.com/krassenstein/status/2131755260008087793) |
+| 751 | GPT-6.3 Astra | [Audiovisual analysis · Handwriting @_wangbooth](usecases/kv.md) | [@_wangbooth](https://x.com/_wangbooth/status/2131750398017012027) |
+| 780 | GPT-6.3 Astra | [Audiovisual analysis · 花少2](usecases/lo.md) | [@leaf_sanren](https://x.com/leaf_sanren/status/2131743769091535250) |
+| 829 | GPT-6.3 Astra | [Sound and music · Dialogue](usecases/n1.md) | [@cutercircle1](https://x.com/cutercircle1/status/2131731444339036499) |
+| 861 | GPT-6.3 Astra | [Music notation · Music](usecases/nx.md) | [@farnam_violin](https://x.com/farnam_violin/status/2131722419270197731) |
+| 918 | GPT-6.3 Astra | [Music notation · Piano @tirthaexe](usecases/pi.md) | [@tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) |
+| 933 | GPT-6.3 Astra | [Music notation · おとわっか](usecases/px.md) | [@ANAg2bGOD](https://x.com/ANAg2bGOD/status/2131695018566201701) |
+| 962 | GPT-6.3 Astra | [Audiovisual analysis · Coaching](usecases/qq.md) | [@M777G777](https://x.com/M777G777/status/2131685875834872216) |
+| 977 | GPT-6.3 Astra | [Music notation · Score](usecases/r5.md) | [@nu__cappella](https://x.com/nu__cappella/status/2131679480427184314) |
+| 1011 | GPT-6.3 Astra | [Sound and music · Suno](usecases/s3.md) | [@anion_ex](https://x.com/anion_ex/status/2131668926065213868) |
+| 1034 | GPT-6.3 Astra | [Sound and music · Erik Dalı](usecases/sq.md) | [@AIMevzulari](https://x.com/AIMevzulari/status/2131660325070188855) |
+| 1036 | GPT-6.3 Astra | [Audiovisual analysis · Audio](usecases/ss.md) | [@op7418](https://x.com/op7418/status/2131659779194180060) |
+| 1058 | GPT-6.3 Astra | [Sound and music · NumPy](usecases/te.md) | [@nakasyou0](https://x.com/nakasyou0/status/2131626280206717416) |
+| 1100 | GPT-6.3 Astra | [Sound and music · Rhythm](usecases/uk.md) | [@Ada_Lovelace49](https://x.com/Ada_Lovelace49/status/2131613138042916872) |
+| 1137 | GPT-6.3 Astra | [Music notation · Opera](usecases/vl.md) | [@_redpriest](https://x.com/_redpriest/status/2131603061902897422) |
 | 292 | GPT-6.3 Astra | [A coded interpretation of Zhuangzi](usecases/astra-63-292.md) | [@lanshu](https://x.com/lanshu/status/2131498828822085869) |
 | 169 | GPT-6.3 Astra | [A 19-shot sequence rendered in C++](usecases/astra-63-169.md) | [@studio_yebisu](https://x.com/studio_yebisu/status/2131579293029597259) |
 | 203 | GPT-6.3 Astra | [A science-fiction short written in JavaScript](usecases/astra-63-203.md) | [@RezAIT00](https://x.com/RezAIT00/status/2131537596882825381) |
@@ -84,6 +137,186 @@
 | 373 | GPT-6.3 Astra | [Two basketball scenes with reported time and cost](usecases/astra-63-373.md) | [@vib3coded](https://x.com/vib3coded/status/2131507606032433619) |
 | 374 | GPT-6.3 Astra | [Narrating and scoring a four-minute survival account](usecases/astra-63-374.md) | [@devpedrolive](https://x.com/devpedrolive/status/2131506479937343527) |
 | 378 | GPT-6.3 Astra | [An eclipse with a constraint on image generation](usecases/astra-63-378.md) | [@kdnbmb](https://x.com/kdnbmb/status/2131493724316213388) |
+| 399 | GPT-6.3 Astra | [Promotional film · Startup @wolfie_](usecases/b3.md) | [@wolfie_](https://x.com/wolfie_/status/2131956556195668331) |
+| 404 | GPT-6.3 Astra | [Short film · Moon × 3](usecases/b8.md) | [@EridanusWorld](https://x.com/EridanusWorld/status/2131951256319217875) |
+| 405 | GPT-6.3 Astra | [Short film · Blender × Three.js](usecases/b9.md) | [@akakuma0219](https://x.com/akakuma0219/status/2131951070708719961) |
+| 408 | GPT-6.3 Astra | [Short film · explainer-video](usecases/bc.md) | [@studio_yebisu](https://x.com/studio_yebisu/status/2131948631620309423) |
+| 409 | GPT-6.3 Astra | [Short film · Fantasy](usecases/bd.md) | [@siantgirl](https://x.com/siantgirl/status/2131947179938107848) |
+| 411 | GPT-6.3 Astra | [Short film · Deadlock](usecases/bf.md) | [@DXtR_OW](https://x.com/DXtR_OW/status/2131943762959970543) |
+| 415 | GPT-6.3 Astra | [Promotional film · Raptor 3](usecases/bj.md) | [@superalesha](https://x.com/superalesha/status/2131936067129573447) |
+| 420 | GPT-6.3 Astra | [Short film · Café](usecases/bo.md) | [@Kashiko_AIart](https://x.com/Kashiko_AIart/status/2131925207028019537) |
+| 428 | GPT-6.3 Astra | [Promotional film · StackChan](usecases/bw.md) | [@cgnot996](https://x.com/cgnot996/status/2131920692832796901) |
+| 435 | GPT-6.3 Astra | [Short film · Galloping horse](usecases/c3.md) | [@kloss_xyz](https://x.com/kloss_xyz/status/2131917480549634217) |
+| 447 | GPT-6.3 Astra | [Short film · Cyberpunk @hanghuang_](usecases/cf.md) | [@hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) |
+| 451 | GPT-6.3 Astra | [Short film · Christmas](usecases/cj.md) | [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) |
+| 458 | GPT-6.3 Astra | [Promotional film · Jump](usecases/cq.md) | [@shima_manga](https://x.com/shima_manga/status/2131897992420724971) |
+| 462 | GPT-6.3 Astra | [Short film · C++ × Metal](usecases/cu.md) | [@onofumi_AI](https://x.com/onofumi_AI/status/2131894163415421082) |
+| 463 | GPT-6.3 Astra | [Short film · Supercomputer](usecases/cv.md) | [@superalesha](https://x.com/superalesha/status/2131893782291616211) |
+| 465 | GPT-6.3 Astra | [Short film · AI @Nik7517](usecases/cx.md) | [@Nik7517](https://x.com/Nik7517/status/2131891849992552930) |
+| 475 | GPT-6.3 Astra | [Short film · Chernobyl](usecases/d7.md) | [@intheworldofai](https://x.com/intheworldofai/status/2131887129647104021) |
+| 486 | GPT-6.3 Astra | [Short film · AI slop @justalexoki](usecases/di.md) | [@justalexoki](https://x.com/justalexoki/status/2131879405341524323) |
+| 490 | GPT-6.3 Astra | [Short film · Sagrada Família](usecases/dm.md) | [@krishnerkar](https://x.com/krishnerkar/status/2131877531280347304) |
+| 493 | GPT-6.3 Astra | [Short film · Domain Expansion](usecases/dp.md) | [@filicroval](https://x.com/filicroval/status/2131874346406920609) |
+| 494 | GPT-6.3 Astra | [Short film · Bitcoin](usecases/dq.md) | [@lylepratt](https://x.com/lylepratt/status/2131874343705538688) |
+| 495 | GPT-6.3 Astra | [Short film · Horror · Blender](usecases/dr.md) | [@chrisfirst](https://x.com/chrisfirst/status/2131873946400079959) |
+| 497 | GPT-6.3 Astra | [Short film · ECG](usecases/dt.md) | [@pridgenmd](https://x.com/pridgenmd/status/2131870826349961606) |
+| 508 | GPT-6.3 Astra | [Short film · F1](usecases/e4.md) | [@lucent0x](https://x.com/lucent0x/status/2131865004224000268) |
+| 513 | GPT-6.3 Astra | [Short film · AI @alexutopia](usecases/e9.md) | [@alexutopia](https://x.com/alexutopia/status/2131862496021815328) |
+| 516 | GPT-6.3 Astra | [Short film · Marienplatz](usecases/ec.md) | [@flowersslop](https://x.com/flowersslop/status/2131860973388484806) |
+| 523 | GPT-6.3 Astra | [Promotional film · Launch video](usecases/ej.md) | [@backnotprop](https://x.com/backnotprop/status/2131854235465912698) |
+| 524 | GPT-6.3 Astra | [Short film · LEGO](usecases/ek.md) | [@cshapiro](https://x.com/cshapiro/status/2131853995526504647) |
+| 527 | GPT-6.3 Astra | [Short film · Three.js @chetaslua](usecases/en.md) | [@chetaslua](https://x.com/chetaslua/status/2131852695753707870) |
+| 528 | GPT-6.3 Astra | [Short film · Ashen](usecases/eo.md) | [@mansfieldrv6](https://x.com/mansfieldrv6/status/2131852652082291160) |
+| 539 | GPT-6.3 Astra | [Short film · Hydraulics](usecases/ez.md) | [@csaba_kissi](https://x.com/csaba_kissi/status/2131845729417343070) |
+| 541 | GPT-6.3 Astra | [Short film · Property tour](usecases/f1.md) | [@jjking321](https://x.com/jjking321/status/2131844521164247139) |
+| 546 | GPT-6.3 Astra | [Short film · MCP](usecases/f6.md) | [@aziz4ai](https://x.com/aziz4ai/status/2131841738293891550) |
+| 549 | GPT-6.3 Astra | [Short film · Optical illusion @Elizaveta_ai](usecases/f9.md) | [@Elizaveta_ai](https://x.com/Elizaveta_ai/status/2131841074440118479) |
+| 551 | GPT-6.3 Astra | [Short film · Code of Life](usecases/fb.md) | [@gokayfem](https://x.com/gokayfem/status/2131840435026821544) |
+| 558 | GPT-6.3 Astra | [Promotional film · Real estate](usecases/fi.md) | [@Eman_graphic](https://x.com/Eman_graphic/status/2131837626034360676) |
+| 560 | GPT-6.3 Astra | [Short film · Attention](usecases/fk.md) | [@omarsar0](https://x.com/omarsar0/status/2131836634903801925) |
+| 568 | GPT-6.3 Astra | [Short film · Self-introduction](usecases/fs.md) | [@baran__robin](https://x.com/baran__robin/status/2131832887301329112) |
+| 569 | GPT-6.3 Astra | [Short film · Viewport](usecases/ft.md) | [@yasuya_x2](https://x.com/yasuya_x2/status/2131832290917720185) |
+| 580 | GPT-6.3 Astra | [Short film · Opening](usecases/g4.md) | [@ShadeLurk](https://x.com/ShadeLurk/status/2131823736873795668) |
+| 582 | GPT-6.3 Astra | [Promotional film · Mockup](usecases/g6.md) | [@hancore_linux](https://x.com/hancore_linux/status/2131823352608440375) |
+| 588 | GPT-6.3 Astra | [Short film · After Effects](usecases/gc.md) | [@krauio](https://x.com/krauio/status/2131819566443425887) |
+| 596 | GPT-6.3 Astra | [Promotional film · Opendesk](usecases/gk.md) | [@meszmatew](https://x.com/meszmatew/status/2131816429435641972) |
+| 597 | GPT-6.3 Astra | [Short film · Storm](usecases/gl.md) | [@prasenx](https://x.com/prasenx/status/2131815679796052441) |
+| 601 | GPT-6.3 Astra | [Promotional film · Startup @tkisrage](usecases/gp.md) | [@tkisrage](https://x.com/tkisrage/status/2131812858925297919) |
+| 604 | GPT-6.3 Astra | [Short film · Midjourney @SmokeAwayyy](usecases/gs.md) | [@SmokeAwayyy](https://x.com/SmokeAwayyy/status/2131811320097853617) |
+| 606 | GPT-6.3 Astra | [Short film · Blender @fuckscales](usecases/gu.md) | [@fuckscales](https://x.com/fuckscales/status/2131810880660840745) |
+| 607 | GPT-6.3 Astra | [Short film · Time travel](usecases/gv.md) | [@AravSrinivas](https://x.com/AravSrinivas/status/2131810313263882598) |
+| 615 | GPT-6.3 Astra | [Short film · Tax](usecases/h3.md) | [@Arin_Yumi](https://x.com/Arin_Yumi/status/2131807235844329978) |
+| 617 | GPT-6.3 Astra | [Short film · 三体 · 质子](usecases/h5.md) | [@bai_kang14431](https://x.com/bai_kang14431/status/2131805957554655738) |
+| 620 | GPT-6.3 Astra | [Short film · Haliç](usecases/h8.md) | [@ceyhuntokgezer](https://x.com/ceyhuntokgezer/status/2131804782759383116) |
+| 624 | GPT-6.3 Astra | [Short film · Backrooms](usecases/hc.md) | [@goodside](https://x.com/goodside/status/2131802429859750027) |
+| 626 | GPT-6.3 Astra | [Short film · Meaning of Life](usecases/he.md) | [@gregisenberg](https://x.com/gregisenberg/status/2131802227652341854) |
+| 634 | GPT-6.3 Astra | [Short film · Pelican @reach_vb](usecases/hm.md) | [@reach_vb](https://x.com/reach_vb/status/2131796916425933283) |
+| 648 | GPT-6.3 Astra | [Short film · Seedance @umorakk](usecases/i0.md) | [@umorakk](https://x.com/umorakk/status/2131792895959064599) |
+| 653 | GPT-6.3 Astra | [Short film · Launch @Bhavani_00007](usecases/i5.md) | [@Bhavani_00007](https://x.com/Bhavani_00007/status/2131791562455785732) |
+| 663 | GPT-6.3 Astra | [Short film · AI slop @jasonemkay](usecases/if.md) | [@jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) |
+| 667 | GPT-6.3 Astra | [Short film · 玄霆](usecases/ij.md) | [@Dav338876](https://x.com/Dav338876/status/2131786777992257956) |
+| 669 | GPT-6.3 Astra | [Short film · Tree](usecases/il.md) | [@icreatelife](https://x.com/icreatelife/status/2131786153502138770) |
+| 671 | GPT-6.3 Astra | [Short film · Mirror symmetry](usecases/in.md) | [@morinomichi_311](https://x.com/morinomichi_311/status/2131785484749938703) |
+| 672 | GPT-6.3 Astra | [Promotional film · Minimalism](usecases/io.md) | [@jaesmail](https://x.com/jaesmail/status/2131785325962035277) |
+| 673 | GPT-6.3 Astra | [Short film · Mill Valley](usecases/ip.md) | [@dreamwieber](https://x.com/dreamwieber/status/2131785301999976796) |
+| 675 | GPT-6.3 Astra | [Promotional film · Podcast](usecases/ir.md) | [@stalman](https://x.com/stalman/status/2131784187539787913) |
+| 679 | GPT-6.3 Astra | [Short film · Cookie knights](usecases/iv.md) | [@0X_Vetra](https://x.com/0X_Vetra/status/2131783510503346576) |
+| 683 | GPT-6.3 Astra | [Short film · Chair](usecases/iz.md) | [@Zyphorrl](https://x.com/Zyphorrl/status/2131781987471921551) |
+| 697 | GPT-6.3 Astra | [Short film · AI slop @simonw](usecases/jd.md) | [@simonw](https://x.com/simonw/status/2131776958002573772) |
+| 706 | GPT-6.3 Astra | [Short film · Hydroelectricity](usecases/jm.md) | [@omercoskun_tech](https://x.com/omercoskun_tech/status/2131771869099417608) |
+| 715 | GPT-6.3 Astra | [Short film · Three.js @Liuhua](usecases/jv.md) | [@Liuhua](https://x.com/Liuhua/status/2131767279247663524) |
+| 716 | GPT-6.3 Astra | [Short film · Anatomy of Awe](usecases/jw.md) | [@JasonSilva](https://x.com/JasonSilva/status/2131766558091579813) |
+| 733 | GPT-6.3 Astra | [Short film · Seedance @abxxai](usecases/kd.md) | [@abxxai](https://x.com/abxxai/status/2131760151069933870) |
+| 738 | GPT-6.3 Astra | [Promotional film · Essays](usecases/ki.md) | [@packyM](https://x.com/packyM/status/2131756994801414183) |
+| 739 | GPT-6.3 Astra | [Short film · Optical illusion @Capybara_Stock](usecases/kj.md) | [@Capybara_Stock](https://x.com/Capybara_Stock/status/2131756568463204440) |
+| 746 | GPT-6.3 Astra | [Promotional film · Astra](usecases/kq.md) | [@bobolv235824](https://x.com/bobolv235824/status/2131752288377061712) |
+| 749 | GPT-6.3 Astra | [Short film · Space](usecases/kt.md) | [@blueemi99](https://x.com/blueemi99/status/2131751164576149643) |
+| 752 | GPT-6.3 Astra | [Promotional film · 見送り同伴](usecases/kw.md) | [@junhagemay](https://x.com/junhagemay/status/2131749875700412764) |
+| 761 | GPT-6.3 Astra | [Short film · YouMind](usecases/l5.md) | [@lifesinger](https://x.com/lifesinger/status/2131747570141864065) |
+| 768 | GPT-6.3 Astra | [Short film · Humanity](usecases/lc.md) | [@ivanainai](https://x.com/ivanainai/status/2131746050108998072) |
+| 771 | GPT-6.3 Astra | [Short film · Ultra](usecases/lf.md) | [@Vtuber7144](https://x.com/Vtuber7144/status/2131745372427169933) |
+| 772 | GPT-6.3 Astra | [Short film · Dial-up](usecases/lg.md) | [@amirhossein693](https://x.com/amirhossein693/status/2131745367762842043) |
+| 774 | GPT-6.3 Astra | [Short film · 烟花之前](usecases/li.md) | [@Vivienyxxx](https://x.com/Vivienyxxx/status/2131745231246962884) |
+| 783 | GPT-6.3 Astra | [Short film · Outsourcing](usecases/lr.md) | [@SyntheticBeef](https://x.com/SyntheticBeef/status/2131742955312730260) |
+| 794 | GPT-6.3 Astra | [Promotional film · Hometown](usecases/m2.md) | [@frontend_asen](https://x.com/frontend_asen/status/2131740017420550472) |
+| 799 | GPT-6.3 Astra | [Promotional film · HDR](usecases/m7.md) | [@Dimillian](https://x.com/Dimillian/status/2131738648416866791) |
+| 801 | GPT-6.3 Astra | [Short film · Witch Hat Atelier](usecases/m9.md) | [@filicroval](https://x.com/filicroval/status/2131738485178486833) |
+| 821 | GPT-6.3 Astra | [Short film · Three.js @Dorianxxbt](usecases/mt.md) | [@Dorianxxbt](https://x.com/Dorianxxbt/status/2131732938689524170) |
+| 824 | GPT-6.3 Astra | [Short film · Anime @gota_bara](usecases/mw.md) | [@gota_bara](https://x.com/gota_bara/status/2131732145635017167) |
+| 826 | GPT-6.3 Astra | [Short film · 武蔵小山](usecases/my.md) | [@musashi_koyama](https://x.com/musashi_koyama/status/2131731625939816725) |
+| 828 | GPT-6.3 Astra | [Short film · Optical illusion @imjustnewatai](usecases/n0.md) | [@imjustnewatai](https://x.com/imjustnewatai/status/2131731541588070517) |
+| 836 | GPT-6.3 Astra | [Short film · World’s Fair](usecases/n8.md) | [@HarshithLucky3](https://x.com/HarshithLucky3/status/2131730712051302815) |
+| 838 | GPT-6.3 Astra | [Short film · KİRALIK](usecases/na.md) | [@oguzhankocakli](https://x.com/oguzhankocakli/status/2131730391631380871) |
+| 839 | GPT-6.3 Astra | [Short film · Anatomy](usecases/nb.md) | [@omercoskun_tech](https://x.com/omercoskun_tech/status/2131729888453312619) |
+| 843 | GPT-6.3 Astra | [Short film · C++](usecases/nf.md) | [@LanzhiAI](https://x.com/LanzhiAI/status/2131728564194340971) |
+| 844 | GPT-6.3 Astra | [Short film · Music theory](usecases/ng.md) | [@rvm0n_](https://x.com/rvm0n_/status/2131728130058645597) |
+| 848 | GPT-6.3 Astra | [Short film · RhB](usecases/nk.md) | [@kunal_twts](https://x.com/kunal_twts/status/2131726114188079181) |
+| 849 | GPT-6.3 Astra | [Short film · Anime @nnanchi_uma](usecases/nl.md) | [@nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) |
+| 851 | GPT-6.3 Astra | [Short film · 三体 · 水滴](usecases/nn.md) | [@bai_kang14431](https://x.com/bai_kang14431/status/2131725052747931925) |
+| 865 | GPT-6.3 Astra | [Short film · Launch @AnikaCodes](usecases/o1.md) | [@AnikaCodes](https://x.com/AnikaCodes/status/2131720984864682072) |
+| 867 | GPT-6.3 Astra | [Short film · Kurzgesagt](usecases/o3.md) | [@finnardley](https://x.com/finnardley/status/2131719018994139469) |
+| 868 | GPT-6.3 Astra | [Short film · 北海道](usecases/o4.md) | [@KanaWorks_AI](https://x.com/KanaWorks_AI/status/2131718284865405311) |
+| 877 | GPT-6.3 Astra | [Short film · Chips](usecases/od.md) | [@mikepat711](https://x.com/mikepat711/status/2131715575730561401) |
+| 880 | GPT-6.3 Astra | [Short film · City](usecases/og.md) | [@YxzRainy](https://x.com/YxzRainy/status/2131715050457182567) |
+| 887 | GPT-6.3 Astra | [Short film · Sound design](usecases/on.md) | [@birdabo](https://x.com/birdabo/status/2131713577698672935) |
+| 889 | GPT-6.3 Astra | [Short film · Spring](usecases/op.md) | [@leo114119](https://x.com/leo114119/status/2131713172155277497) |
+| 895 | GPT-6.3 Astra | [Short film · Cyberpunk @KawaiiSamizu](usecases/ov.md) | [@KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) |
+| 896 | GPT-6.3 Astra | [Short film · ASCII](usecases/ow.md) | [@gadi_neelesh](https://x.com/gadi_neelesh/status/2131710842773307445) |
+| 898 | GPT-6.3 Astra | [Short film · Cat](usecases/oy.md) | [@apple_ai_club1](https://x.com/apple_ai_club1/status/2131710393009803682) |
+| 904 | GPT-6.3 Astra | [Promotional film · BMW M4](usecases/p4.md) | [@xueyu1125](https://x.com/xueyu1125/status/2131707615122169903) |
+| 905 | GPT-6.3 Astra | [Short film · MiniMax](usecases/p5.md) | [@Ada_Lovelace49](https://x.com/Ada_Lovelace49/status/2131707475430973444) |
+| 906 | GPT-6.3 Astra | [Short film · Shebara](usecases/p6.md) | [@Tariq_at](https://x.com/Tariq_at/status/2131707387878985987) |
+| 907 | GPT-6.3 Astra | [Promotional film · React Bits Pro](usecases/p7.md) | [@davidhaz](https://x.com/davidhaz/status/2131707256853111061) |
+| 910 | GPT-6.3 Astra | [Short film · Warp drive](usecases/pa.md) | [@Dr_Singularity](https://x.com/Dr_Singularity/status/2131706881626526128) |
+| 914 | GPT-6.3 Astra | [Short film · Türkiye](usecases/pe.md) | [@ozansihay](https://x.com/ozansihay/status/2131705089270100352) |
+| 922 | GPT-6.3 Astra | [Short film · 千里江山](usecases/pm.md) | [@Rainandust](https://x.com/Rainandust/status/2131701062138835011) |
+| 925 | GPT-6.3 Astra | [Promotional film · Capy](usecases/pp.md) | [@lnkiai](https://x.com/lnkiai/status/2131699738562920888) |
+| 927 | GPT-6.3 Astra | [Short film · 3D tutorial](usecases/pr.md) | [@OmoriTakashiPT](https://x.com/OmoriTakashiPT/status/2131697868440576387) |
+| 929 | GPT-6.3 Astra | [Short film · 哪吒闹海](usecases/pt.md) | [@ddny09](https://x.com/ddny09/status/2131696993705890298) |
+| 930 | GPT-6.3 Astra | [Short film · Gacha @haru_yanagi](usecases/pu.md) | [@haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) |
+| 931 | GPT-6.3 Astra | [Short film · Three.js @lucian__03](usecases/pv.md) | [@lucian__03](https://x.com/lucian__03/status/2131695712278819034) |
+| 935 | GPT-6.3 Astra | [Short film · Dragon @RJasonHA](usecases/pz.md) | [@RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) |
+| 937 | GPT-6.3 Astra | [Short film · Racing](usecases/q1.md) | [@EpiphanyFall](https://x.com/EpiphanyFall/status/2131694236802416728) |
+| 943 | GPT-6.3 Astra | [Short film · Fireworks](usecases/q7.md) | [@Ada_Lovelace49](https://x.com/Ada_Lovelace49/status/2131692650277543947) |
+| 952 | GPT-6.3 Astra | [Short film · Three.js @manxlab](usecases/qg.md) | [@manxlab](https://x.com/manxlab/status/2131690517624971515) |
+| 958 | GPT-6.3 Astra | [Short film · Sky](usecases/qm.md) | [@m_ferreira28](https://x.com/m_ferreira28/status/2131687256788545581) |
+| 960 | GPT-6.3 Astra | [Short film · Pelican @YxzRainy](usecases/qo.md) | [@YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) |
+| 966 | GPT-6.3 Astra | [Short film · Anime @athrix_codes](usecases/qu.md) | [@athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) |
+| 968 | GPT-6.3 Astra | [Short film · History](usecases/qw.md) | [@HarveenChadha](https://x.com/HarveenChadha/status/2131683015575400528) |
+| 969 | GPT-6.3 Astra | [Short film · Warehouse](usecases/qx.md) | [@xKaka1456](https://x.com/xKaka1456/status/2131681992953737587) |
+| 970 | GPT-6.3 Astra | [Short film · Midjourney @maxescu](usecases/qy.md) | [@maxescu](https://x.com/maxescu/status/2131681890008441060) |
+| 979 | GPT-6.3 Astra | [Promotional film · 幻想推理](usecases/r7.md) | [@yasu_mystery](https://x.com/yasu_mystery/status/2131679136427229220) |
+| 984 | GPT-6.3 Astra | [Short film · Dragon @0xTanlang](usecases/rc.md) | [@0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) |
+| 997 | GPT-6.3 Astra | [Short film · Anime @gadi_neelesh](usecases/rp.md) | [@gadi_neelesh](https://x.com/gadi_neelesh/status/2131672916047917237) |
+| 999 | GPT-6.3 Astra | [Short film · Fireball](usecases/rr.md) | [@masato_51](https://x.com/masato_51/status/2131671571995750495) |
+| 1000 | GPT-6.3 Astra | [Short film · BMX](usecases/rs.md) | [@SahilPanhotra](https://x.com/SahilPanhotra/status/2131670940987818235) |
+| 1001 | GPT-6.3 Astra | [Promotional film · Harness](usecases/rt.md) | [@peculiarvivek](https://x.com/peculiarvivek/status/2131670818539401334) |
+| 1002 | GPT-6.3 Astra | [Short film · Ferrari](usecases/ru.md) | [@Melothemyth777](https://x.com/Melothemyth777/status/2131670599596650608) |
+| 1004 | GPT-6.3 Astra | [Short film · Presentation](usecases/rw.md) | [@dougbotapp](https://x.com/dougbotapp/status/2131670229734633810) |
+| 1019 | GPT-6.3 Astra | [Short film · SVG](usecases/sb.md) | [@op7418](https://x.com/op7418/status/2131667425284505865) |
+| 1020 | GPT-6.3 Astra | [Short film · Ford Mustang](usecases/sc.md) | [@EianLu](https://x.com/EianLu/status/2131667270367633532) |
+| 1021 | GPT-6.3 Astra | [Short film · Creativity](usecases/sd.md) | [@alightinastorm](https://x.com/alightinastorm/status/2131667152197583020) |
+| 1025 | GPT-6.3 Astra | [Short film · Ray tracing](usecases/sh.md) | [@karyabangjumawa](https://x.com/karyabangjumawa/status/2131666078208274535) |
+| 1033 | GPT-6.3 Astra | [Short film · Dragon @j4kcdq](usecases/sp.md) | [@j4kcdq](https://x.com/j4kcdq/status/2131661044225614059) |
+| 1035 | GPT-6.3 Astra | [Short film · Stop motion](usecases/sr.md) | [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) |
+| 1040 | GPT-6.3 Astra | [Short film · Explainer](usecases/sw.md) | [@halu18](https://x.com/halu18/status/2131657072538521805) |
+| 1041 | GPT-6.3 Astra | [Promotional film · 5000 years](usecases/sx.md) | [@miomm0766](https://x.com/miomm0766/status/2131656787577475471) |
+| 1050 | GPT-6.3 Astra | [Short film · 一池四时](usecases/t6.md) | [@BirdTechVision](https://x.com/BirdTechVision/status/2131653531694456948) |
+| 1051 | GPT-6.3 Astra | [Short film · fal](usecases/t7.md) | [@noahsolomon](https://x.com/noahsolomon/status/2131629550757114172) |
+| 1054 | GPT-6.3 Astra | [Promotional film · MOSCO](usecases/ta.md) | [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) |
+| 1056 | GPT-6.3 Astra | [Short film · 15 s](usecases/tc.md) | [@vincent_ddup](https://x.com/vincent_ddup/status/2131626576554987698) |
+| 1059 | GPT-6.3 Astra | [Short film · Howl](usecases/tf.md) | [@BlendiByl](https://x.com/BlendiByl/status/2131625330167402954) |
+| 1061 | GPT-6.3 Astra | [Short film · Blender @piyoroppi](usecases/th.md) | [@piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) |
+| 1062 | GPT-6.3 Astra | [Short film · 2ndbrickstudio](usecases/ti.md) | [@noahsolomon](https://x.com/noahsolomon/status/2131624390706225449) |
+| 1066 | GPT-6.3 Astra | [Short film · 隔壁有海](usecases/tm.md) | [@gengdaJ](https://x.com/gengdaJ/status/2131622534596718738) |
+| 1071 | GPT-6.3 Astra | [Short film · Blender @cccch1mneyyyy](usecases/tr.md) | [@cccch1mneyyyy](https://x.com/cccch1mneyyyy/status/2131620056899719638) |
+| 1082 | GPT-6.3 Astra | [Short film · C++ × Three.js](usecases/u2.md) | [@agi_aibusi](https://x.com/agi_aibusi/status/2131618129122136156) |
+| 1085 | GPT-6.3 Astra | [Short film · GPT Image](usecases/u5.md) | [@shiromamono](https://x.com/shiromamono/status/2131617118944960992) |
+| 1088 | GPT-6.3 Astra | [Short film · Optical illusion @BitGrateful](usecases/u8.md) | [@BitGrateful](https://x.com/BitGrateful/status/2131616196625854831) |
+| 1096 | GPT-6.3 Astra | [Short film · 三体](usecases/ug.md) | [@FiniYang](https://x.com/FiniYang/status/2131614281733185743) |
+| 1102 | GPT-6.3 Astra | [Short film · Great Wall](usecases/um.md) | [@liyue_ai](https://x.com/liyue_ai/status/2131612240549921218) |
+| 1103 | GPT-6.3 Astra | [Short film · Literature](usecases/un.md) | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2131612027617698261) |
+| 1104 | GPT-6.3 Astra | [Promotional film · レーレ](usecases/uo.md) | [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs/status/2131611694480920640) |
+| 1106 | GPT-6.3 Astra | [Short film · Möbius](usecases/uq.md) | [@kurumiku0712](https://x.com/kurumiku0712/status/2131611209661100369) |
+| 1110 | GPT-6.3 Astra | [Short film · Interstellar](usecases/uu.md) | [@j4kcdq](https://x.com/j4kcdq/status/2131609992218202535) |
+| 1120 | GPT-6.3 Astra | [Short film · AI @amritwt](usecases/v4.md) | [@amritwt](https://x.com/amritwt/status/2131607820596613532) |
+| 1122 | GPT-6.3 Astra | [Promotional film · iPhone Duo](usecases/v6.md) | [@yupi996](https://x.com/yupi996/status/2131606896754995258) |
+| 1126 | GPT-6.3 Astra | [Short film · Three.js @midori_tatsuta](usecases/va.md) | [@midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) |
+| 1128 | GPT-6.3 Astra | [Short film · Zillow](usecases/vc.md) | [@venturetwins](https://x.com/venturetwins/status/2131605814012154240) |
+| 1131 | GPT-6.3 Astra | [Short film · Zenless](usecases/vf.md) | [@T1_Faker520](https://x.com/T1_Faker520/status/2131605381323571200) |
+| 1132 | GPT-6.3 Astra | [Short film · 武松打虎](usecases/vg.md) | [@nicekate8888](https://x.com/nicekate8888/status/2131604155559268378) |
+| 1136 | GPT-6.3 Astra | [Short film · Milky Way](usecases/vk.md) | [@softpoo](https://x.com/softpoo/status/2131603154680848591) |
+| 1139 | GPT-6.3 Astra | [Short film · 黑独山](usecases/vn.md) | [@zdz4vr](https://x.com/zdz4vr/status/2131601771957301715) |
+| 1140 | GPT-6.3 Astra | [Short film · Gacha @gigabit_million](usecases/vo.md) | [@gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) |
+| 1142 | GPT-6.3 Astra | [Short film · はやぶさ](usecases/vq.md) | [@EARL_med_tw](https://x.com/EARL_med_tw/status/2131600370992611769) |
+| 1144 | GPT-6.3 Astra | [Short film · 权谋](usecases/vs.md) | [@xiangning0](https://x.com/xiangning0/status/2131600177840415118) |
+| 1146 | GPT-6.3 Astra | [Promotional film · Gameplay](usecases/vu.md) | [@clanhj611](https://x.com/clanhj611/status/2131619134916198851) |
+| 1149 | GPT-6.3 Astra | [Short film · If Whales Could Fly](usecases/vx.md) | [@TuyetloanP81840](https://x.com/TuyetloanP81840/status/2131968360615125440) |
+| 1150 | GPT-6.3 Astra | [Short film · Subjective perception](usecases/vy.md) | [@creatine_cycle](https://x.com/creatine_cycle/status/2131916056247849321) |
+| 1156 | GPT-6.3 Astra | [Short film · The Prayer Beads](usecases/w4.md) | [@jboogx_creative](https://x.com/jboogx_creative/status/2131823587149717624) |
+| 1165 | GPT-6.3 Astra | [Short film · Rice fields](usecases/wd.md) | [@neetman3](https://x.com/neetman3/status/2131690568376045983) |
+| 1172 | GPT-6.3 Astra | [Short film · Ballpoint pen and ice cellar](usecases/wk.md) | [@xiaoyuboi](https://x.com/xiaoyuboi/status/2131655290156417501) |
+| 1173 | GPT-6.3 Astra | [Short film · 酒剑仙](usecases/wl.md) | [@elidlicom](https://x.com/elidlicom/status/2131625590663025135) |
 | 263 | GPT-6.3 Astra | [Two short edits from phone and webcam footage](usecases/astra-63-263.md) | [@nevmed](https://x.com/nevmed/status/2131508198003646879) |
 | 342 | GPT-6.3 Astra | [Choosing a song for a film about humanity](usecases/astra-63-342.md) | [@nayuengin](https://x.com/nayuengin/status/2131495293971832968) |
 | 166 | GPT-6.3 Astra | [An annotated sumo bout](usecases/astra-63-166.md) | [@ctgptlb](https://x.com/ctgptlb/status/2131508442670227759) |
@@ -113,6 +346,108 @@
 | 340 | GPT-6.3 Astra | [Handing a music video to NereoMCP](usecases/astra-63-340.md) | [@studio_yebisu](https://x.com/studio_yebisu/status/2131501783684182393) |
 | 368 | GPT-6.3 Astra | [An open video brief with local context](usecases/astra-63-368.md) | [@rvm0n_](https://x.com/rvm0n_/status/2131517376009298160) |
 | 377 | GPT-6.3 Astra | [A self-introduction set to a Suno track](usecases/astra-63-377.md) | [@omercoskun_tech](https://x.com/omercoskun_tech/status/2131494247194906949) |
+| 407 | GPT-6.3 Astra | [Music video · ACE Music @k_matsumaru](usecases/bb.md) | [@k_matsumaru](https://x.com/k_matsumaru/status/2131949310787174677) |
+| 425 | GPT-6.3 Astra | [Music video · ACE Music @notoro_ai](usecases/bt.md) | [@notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) |
+| 434 | GPT-6.3 Astra | [Music video · Remake](usecases/c2.md) | [@itoyo_monk](https://x.com/itoyo_monk/status/2131918065331994994) |
+| 438 | GPT-6.3 Astra | [Music video · Lyric video](usecases/c6.md) | [@kabumaru555](https://x.com/kabumaru555/status/2131914929280332130) |
+| 439 | GPT-6.3 Astra | [Replay analysis · Abu Dhabi 2021](usecases/c7.md) | [@vincenzolandino](https://x.com/vincenzolandino/status/2131914711684018509) |
+| 459 | GPT-6.3 Astra | [Replay analysis · Virtual-On](usecases/cr.md) | [@TypeNora](https://x.com/TypeNora/status/2131894368760140118) |
+| 460 | GPT-6.3 Astra | [Music video · ググガガ](usecases/cs.md) | [@piyoroppi](https://x.com/piyoroppi/status/2131894367644250270) |
+| 469 | GPT-6.3 Astra | [Video editing · xQc @justalexoki](usecases/d1.md) | [@justalexoki](https://x.com/justalexoki/status/2131890338591588543) |
+| 470 | GPT-6.3 Astra | [Music video · Lyrics @Honnin_E](usecases/d2.md) | [@Honnin_E](https://x.com/Honnin_E/status/2131890294148993472) |
+| 474 | GPT-6.3 Astra | [Replay analysis · NBA @danicrack18_](usecases/d6.md) | [@danicrack18_](https://x.com/danicrack18_/status/2131887221187752228) |
+| 477 | GPT-6.3 Astra | [Music video · Instrumental](usecases/d9.md) | [@TRANCE_Create](https://x.com/TRANCE_Create/status/2131886824159326688) |
+| 503 | GPT-6.3 Astra | [Music video · Suno @a0mUYucgm3JTJp9](usecases/dz.md) | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) |
+| 509 | GPT-6.3 Astra | [Music video · ChatGPT](usecases/e5.md) | [@kuga_rage](https://x.com/kuga_rage/status/2131864402873966995) |
+| 511 | GPT-6.3 Astra | [Video editing · Ronaldo](usecases/e7.md) | [@BLCNYY](https://x.com/BLCNYY/status/2131863828509933690) |
+| 520 | GPT-6.3 Astra | [Video editing · Jensen](usecases/eg.md) | [@venturetwins](https://x.com/venturetwins/status/2131858940925448696) |
+| 526 | GPT-6.3 Astra | [Video editing · Open brief](usecases/em.md) | [@vimjoyer](https://x.com/vimjoyer/status/2131852880592179476) |
+| 537 | GPT-6.3 Astra | [Replay analysis · Football @Ali_Shobeiri](usecases/ex.md) | [@Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) |
+| 561 | GPT-6.3 Astra | [Replay analysis · Al Shabab](usecases/fl.md) | [@lospectra_](https://x.com/lospectra_/status/2131835373470773299) |
+| 590 | GPT-6.3 Astra | [Video editing · Python](usecases/ge.md) | [@reach_vb](https://x.com/reach_vb/status/2131819093120471546) |
+| 593 | GPT-6.3 Astra | [Video editing · Astra](usecases/gh.md) | [@blueemi99](https://x.com/blueemi99/status/2131817670559625458) |
+| 610 | GPT-6.3 Astra | [Music video · Reference material](usecases/gy.md) | [@rai_kotonoha](https://x.com/rai_kotonoha/status/2131809451514683473) |
+| 618 | GPT-6.3 Astra | [Music video · Python](usecases/h6.md) | [@Opi](https://x.com/Opi/status/2131805509443580335) |
+| 621 | GPT-6.3 Astra | [Music video · INTERNET YAMERO](usecases/h9.md) | [@GptRainy](https://x.com/GptRainy/status/2131803641153740920) |
+| 643 | GPT-6.3 Astra | [Music video · Suno @tsuchinao83](usecases/hv.md) | [@tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) |
+| 649 | GPT-6.3 Astra | [Replay analysis · Tracking @neilmjohnson](usecases/i1.md) | [@neilmjohnson](https://x.com/neilmjohnson/status/2131792882172334578) |
+| 665 | GPT-6.3 Astra | [Video editing · Grok @AIWarper](usecases/ih.md) | [@AIWarper](https://x.com/AIWarper/status/2131787627892531639) |
+| 682 | GPT-6.3 Astra | [Music video · 稻香](usecases/iy.md) | [@LanzhiAI](https://x.com/LanzhiAI/status/2131782281404506400) |
+| 688 | GPT-6.3 Astra | [Music video · Kling](usecases/j4.md) | [@wtry1102](https://x.com/wtry1102/status/2131779552632578486) |
+| 694 | GPT-6.3 Astra | [Video editing · Dubbing](usecases/ja.md) | [@amjustadam](https://x.com/amjustadam/status/2131778137688023147) |
+| 698 | GPT-6.3 Astra | [Music video · Beat sync](usecases/je.md) | [@cocktailpeanut](https://x.com/cocktailpeanut/status/2131776862833811569) |
+| 701 | GPT-6.3 Astra | [Music video · KAMINAKAZA](usecases/jh.md) | [@starlight_ueno](https://x.com/starlight_ueno/status/2131775890766127299) |
+| 711 | GPT-6.3 Astra | [Video editing · Anime](usecases/jr.md) | [@0xMrWzrd](https://x.com/0xMrWzrd/status/2131770409179664865) |
+| 713 | GPT-6.3 Astra | [Replay analysis · Baseball @newnanew253797](usecases/jt.md) | [@newnanew253797](https://x.com/newnanew253797/status/2131768711820538351) |
+| 720 | GPT-6.3 Astra | [Replay analysis · NBA @TrungTPhan](usecases/k0.md) | [@TrungTPhan](https://x.com/TrungTPhan/status/2131764542120312927) |
+| 723 | GPT-6.3 Astra | [Replay analysis · Wilson Isidor](usecases/k3.md) | [@JoMorency](https://x.com/JoMorency/status/2131764196484284554) |
+| 726 | GPT-6.3 Astra | [Music video · Healing](usecases/k6.md) | [@rinnrinnkarinn](https://x.com/rinnrinnkarinn/status/2131762646810808570) |
+| 727 | GPT-6.3 Astra | [Video editing · Commentary](usecases/k7.md) | [@dashiAIxz](https://x.com/dashiAIxz/status/2131761705030164640) |
+| 737 | GPT-6.3 Astra | [Video editing · Alpöge](usecases/kh.md) | [@Avenoxai](https://x.com/Avenoxai/status/2131757795011911973) |
+| 759 | GPT-6.3 Astra | [Replay analysis · Football @123dghas](usecases/l3.md) | [@123dghas](https://x.com/123dghas/status/2131748133667545138) |
+| 760 | GPT-6.3 Astra | [Video editing · Hammond](usecases/l4.md) | [@chazm_ball](https://x.com/chazm_ball/status/2131747716917059893) |
+| 762 | GPT-6.3 Astra | [Music video · Story](usecases/l6.md) | [@studiokent1](https://x.com/studiokent1/status/2131747420417757278) |
+| 765 | GPT-6.3 Astra | [Video editing · Reels](usecases/l9.md) | [@ykbh_](https://x.com/ykbh_/status/2131746650054111343) |
+| 769 | GPT-6.3 Astra | [Music video · 洛天依](usecases/ld.md) | [@lionman888888](https://x.com/lionman888888/status/2131745889836552693) |
+| 770 | GPT-6.3 Astra | [Replay analysis · 2015](usecases/le.md) | [@YijiaHE1019](https://x.com/YijiaHE1019/status/2131745854919004254) |
+| 776 | GPT-6.3 Astra | [Music video · Suno @rei080717689](usecases/lk.md) | [@rei080717689](https://x.com/rei080717689/status/2131744970285695168) |
+| 777 | GPT-6.3 Astra | [Video editing · Osmo Pocket](usecases/ll.md) | [@miyayu_jp](https://x.com/miyayu_jp/status/2131744912022659543) |
+| 779 | GPT-6.3 Astra | [Replay analysis · PUBG](usecases/ln.md) | [@abaranche](https://x.com/abaranche/status/2131743890059477141) |
+| 784 | GPT-6.3 Astra | [Replay analysis · Figure skating](usecases/ls.md) | [@ishtarist](https://x.com/ishtarist/status/2131742795706814788) |
+| 789 | GPT-6.3 Astra | [Video editing · Interview](usecases/lx.md) | [@ronkavv](https://x.com/ronkavv/status/2131741740172251508) |
+| 804 | GPT-6.3 Astra | [Music video · Dance](usecases/mc.md) | [@Leviwoyun](https://x.com/Leviwoyun/status/2131737716085911845) |
+| 805 | GPT-6.3 Astra | [Music video · Suno @RRRanyu_ai](usecases/md.md) | [@RRRanyu_ai](https://x.com/RRRanyu_ai/status/2131737573668352452) |
+| 810 | GPT-6.3 Astra | [Music video · Sora Sora Dance](usecases/mi.md) | [@0ike](https://x.com/0ike/status/2131736886599393749) |
+| 811 | GPT-6.3 Astra | [Replay analysis · Manchester United](usecases/mj.md) | [@F_Edits](https://x.com/F_Edits/status/2131736420746182822) |
+| 813 | GPT-6.3 Astra | [Music video · Character @sacher10610](usecases/ml.md) | [@sacher10610](https://x.com/sacher10610/status/2131736298297643157) |
+| 815 | GPT-6.3 Astra | [Replay analysis · Verstappen](usecases/mn.md) | [@Av1dlive](https://x.com/Av1dlive/status/2131735149650043323) |
+| 818 | GPT-6.3 Astra | [Video editing · xQc @soontiago](usecases/mq.md) | [@soontiago](https://x.com/soontiago/status/2131733614270480783) |
+| 837 | GPT-6.3 Astra | [Music video · Star Guitar](usecases/n9.md) | [@olivercookson](https://x.com/olivercookson/status/2131730667322933622) |
+| 841 | GPT-6.3 Astra | [Video editing · Alexander the Great](usecases/nd.md) | [@imjustnewatai](https://x.com/imjustnewatai/status/2131729804185493842) |
+| 858 | GPT-6.3 Astra | [Video editing · VALORANT](usecases/nu.md) | [@Aonox3](https://x.com/Aonox3/status/2131723243753034021) |
+| 860 | GPT-6.3 Astra | [Video editing · After Effects](usecases/nw.md) | [@qinghuanchi](https://x.com/qinghuanchi/status/2131722764444934160) |
+| 872 | GPT-6.3 Astra | [Replay analysis · Kohli](usecases/o8.md) | [@taherdhanera](https://x.com/taherdhanera/status/2131717518012424293) |
+| 874 | GPT-6.3 Astra | [Replay analysis · Tennis × 7](usecases/oa.md) | [@coolish](https://x.com/coolish/status/2131717019678712177) |
+| 879 | GPT-6.3 Astra | [Music video · Workshop](usecases/of.md) | [@koch0](https://x.com/koch0/status/2131715147886633115) |
+| 891 | GPT-6.3 Astra | [Replay analysis · Football @jgsestier](usecases/or.md) | [@jgsestier](https://x.com/jgsestier/status/2131712399447036183) |
+| 909 | GPT-6.3 Astra | [Music video · Suno @GPT_AOI](usecases/p9.md) | [@GPT_AOI](https://x.com/GPT_AOI/status/2131707026002911697) |
+| 915 | GPT-6.3 Astra | [Music video · ハートにBANG！](usecases/pf.md) | [@liliacyber](https://x.com/liliacyber/status/2131705013433204944) |
+| 924 | GPT-6.3 Astra | [Music video · Illustration](usecases/po.md) | [@oigami_777](https://x.com/oigami_777/status/2131700294593773721) |
+| 940 | GPT-6.3 Astra | [Replay analysis · Offside](usecases/q4.md) | [@DRzzizzozz](https://x.com/DRzzizzozz/status/2131693575046103176) |
+| 942 | GPT-6.3 Astra | [Replay analysis · Muse](usecases/q6.md) | [@Ackerman_139](https://x.com/Ackerman_139/status/2131692888136597660) |
+| 948 | GPT-6.3 Astra | [Music video · Nai](usecases/qc.md) | [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) |
+| 949 | GPT-6.3 Astra | [Music video · Original](usecases/qd.md) | [@COU194982032450](https://x.com/COU194982032450/status/2131690775645741126) |
+| 953 | GPT-6.3 Astra | [Music video · Happy Wan](usecases/qh.md) | [@midori_tatsuta](https://x.com/midori_tatsuta/status/2131689961577721911) |
+| 955 | GPT-6.3 Astra | [Video editing · Dario Amodei](usecases/qj.md) | [@imjustnewatai](https://x.com/imjustnewatai/status/2131689732363170281) |
+| 959 | GPT-6.3 Astra | [Music video · Guitar](usecases/qn.md) | [@brandyrs0802](https://x.com/brandyrs0802/status/2131687197820723502) |
+| 961 | GPT-6.3 Astra | [Video editing · China](usecases/qp.md) | [@Elleelledu](https://x.com/Elleelledu/status/2131686799483548040) |
+| 963 | GPT-6.3 Astra | [Music video · Character @neiro_suno05](usecases/qr.md) | [@neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) |
+| 964 | GPT-6.3 Astra | [Music video · ACE Music @tokimeki3mg2](usecases/qs.md) | [@tokimeki3mg2](https://x.com/tokimeki3mg2/status/2131685305292112370) |
+| 978 | GPT-6.3 Astra | [Replay analysis · Tracking @MrTwahirwa_king](usecases/r6.md) | [@MrTwahirwa_king](https://x.com/MrTwahirwa_king/status/2131679362311487511) |
+| 980 | GPT-6.3 Astra | [Replay analysis · Football @AdaniYossi](usecases/r8.md) | [@AdaniYossi](https://x.com/AdaniYossi/status/2131678783300092107) |
+| 989 | GPT-6.3 Astra | [Replay analysis · Zenless](usecases/rh.md) | [@norishibaken](https://x.com/norishibaken/status/2131676493558554897) |
+| 995 | GPT-6.3 Astra | [Video editing · Grok @zaramentic](usecases/rn.md) | [@zaramentic](https://x.com/zaramentic/status/2131673268151300293) |
+| 1008 | GPT-6.3 Astra | [Replay analysis · Off-ball](usecases/s0.md) | [@lospectra_](https://x.com/lospectra_/status/2131668994130133059) |
+| 1017 | GPT-6.3 Astra | [Music video · Ragtime](usecases/s9.md) | [@akiweb8528](https://x.com/akiweb8528/status/2131667791476662513) |
+| 1029 | GPT-6.3 Astra | [Replay analysis · Tennis × 3](usecases/sl.md) | [@coolish](https://x.com/coolish/status/2131664006205341734) |
+| 1042 | GPT-6.3 Astra | [Music video · ちびなべ子](usecases/sy.md) | [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) |
+| 1044 | GPT-6.3 Astra | [Music video · Lyrics @mireco_log](usecases/t0.md) | [@mireco_log](https://x.com/mireco_log/status/2131656225695936634) |
+| 1046 | GPT-6.3 Astra | [Music video · Recut](usecases/t2.md) | [@otosa_vt](https://x.com/otosa_vt/status/2131655955259757005) |
+| 1055 | GPT-6.3 Astra | [Video editing · Neon](usecases/tb.md) | [@369Serena](https://x.com/369Serena/status/2131626759481180169) |
+| 1065 | GPT-6.3 Astra | [Replay analysis · Baseball @masahirochaen](usecases/tl.md) | [@masahirochaen](https://x.com/masahirochaen/status/2131623524951605535) |
+| 1068 | GPT-6.3 Astra | [Video editing · Singularity](usecases/to.md) | [@1337isnot1337](https://x.com/1337isnot1337/status/2131622011835154889) |
+| 1074 | GPT-6.3 Astra | [Music video · Suno @DokeiHi](usecases/tu.md) | [@DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) |
+| 1092 | GPT-6.3 Astra | [Video editing · Script](usecases/uc.md) | [@jamisafari](https://x.com/jamisafari/status/2131615258536235100) |
+| 1105 | GPT-6.3 Astra | [Video editing · Monid](usecases/up.md) | [@gengdaJ](https://x.com/gengdaJ/status/2131611509314752754) |
+| 1111 | GPT-6.3 Astra | [Music video · リーチ](usecases/uv.md) | [@1oveWolfgirl](https://x.com/1oveWolfgirl/status/2131609989924184102) |
+| 1113 | GPT-6.3 Astra | [Music video · Idol](usecases/ux.md) | [@nayuengin](https://x.com/nayuengin/status/2131609650802176153) |
+| 1116 | GPT-6.3 Astra | [Replay analysis · Replay @farhadnoorzay](usecases/v0.md) | [@farhadnoorzay](https://x.com/farhadnoorzay/status/2131609007517467054) |
+| 1118 | GPT-6.3 Astra | [Music video · PV](usecases/v2.md) | [@bravebass](https://x.com/bravebass/status/2131608640713101493) |
+| 1127 | GPT-6.3 Astra | [Replay analysis · Replay @cedric_chee](usecases/vb.md) | [@cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) |
+| 1130 | GPT-6.3 Astra | [Video editing · Sam Altman](usecases/ve.md) | [@JaydenDavisNC](https://x.com/JaydenDavisNC/status/2131605398977138900) |
+| 1138 | GPT-6.3 Astra | [Replay analysis · Mao Shimada](usecases/vm.md) | [@ishtarist](https://x.com/ishtarist/status/2131602779378766155) |
+| 1145 | GPT-6.3 Astra | [Music video · Lyrics @nayuengin](usecases/vt.md) | [@nayuengin](https://x.com/nayuengin/status/2131599928623341618) |
+| 1166 | GPT-6.3 Astra | [Video editing · BananaBench](usecases/we.md) | [@pigeon__s](https://x.com/pigeon__s/status/2131685988170907822) |
 | 214 | GPT-6.3 Astra | [A VRM avatar with the Codex design plugin](usecases/astra-63-214.md) | [@hajimetwi3](https://x.com/hajimetwi3/status/2131531270819844483) |
 | 216 | GPT-6.3 Astra | [A dance clip reduced to a stick figure](usecases/astra-63-216.md) | [@miyayu_jp](https://x.com/miyayu_jp/status/2131530719952576700) |
 | 144 | GPT-6.3 Astra | [Five low-poly models from everyday photos](usecases/astra-63-144.md) | [@ghosttyped](https://x.com/ghosttyped/status/2131543893795639654) |
@@ -170,6 +505,190 @@
 | 367 | GPT-6.3 Astra | [An island citadel refined in Three.js](usecases/astra-63-367.md) | [@ZryMiller](https://x.com/ZryMiller/status/2131519443230663107) |
 | 370 | GPT-6.3 Astra | [An imaginary world with no visual reference](usecases/astra-63-370.md) | [@julianwhatif](https://x.com/julianwhatif/status/2131514770813751784) |
 | 376 | GPT-6.3 Astra | [Visualizing the center of the world](usecases/astra-63-376.md) | [@TedSpare](https://x.com/TedSpare/status/2131498788670050444) |
+| 386 | GPT-6.3 Astra | [Motion recreation · Cat · Three.js](usecases/aq.md) | [@KanaWorks_AI](https://x.com/KanaWorks_AI/status/2131971943192772865) |
+| 390 | GPT-6.3 Astra | [Motion recreation · Dance practice](usecases/au.md) | [@khajochi](https://x.com/khajochi/status/2131963981061669166) |
+| 393 | GPT-6.3 Astra | [Motion recreation · Live2D @misakagogogo](usecases/ax.md) | [@misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) |
+| 396 | GPT-6.3 Astra | [3D environment · Godot aquarium](usecases/b0.md) | [@KanaWorks_AI](https://x.com/KanaWorks_AI/status/2131960036964565228) |
+| 400 | GPT-6.3 Astra | [Motion recreation · Apple Park](usecases/b4.md) | [@yihui_indie](https://x.com/yihui_indie/status/2131954828490506419) |
+| 402 | GPT-6.3 Astra | [3D environment · Sun Moon Lake](usecases/b6.md) | [@ryolu_](https://x.com/ryolu_/status/2131953317786083708) |
+| 412 | GPT-6.3 Astra | [3D environment · West Lake](usecases/bg.md) | [@Nutllwhy](https://x.com/Nutllwhy/status/2131940822765695319) |
+| 413 | GPT-6.3 Astra | [3D environment · Charlie Munger](usecases/bh.md) | [@realEstateTrent](https://x.com/realEstateTrent/status/2131938811169132587) |
+| 422 | GPT-6.3 Astra | [3D environment · Konark @drishtadyumn](usecases/bq.md) | [@drishtadyumn](https://x.com/drishtadyumn/status/2131924902651507196) |
+| 426 | GPT-6.3 Astra | [3D model · Cybertruck](usecases/bu.md) | [@DirtyTesLa](https://x.com/DirtyTesLa/status/2131922729628799118) |
+| 433 | GPT-6.3 Astra | [Motion recreation · 3D avatar](usecases/c1.md) | [@studio_yebisu](https://x.com/studio_yebisu/status/2131918171502522832) |
+| 437 | GPT-6.3 Astra | [3D model · Cat robot](usecases/c5.md) | [@davis7](https://x.com/davis7/status/2131915219949756551) |
+| 441 | GPT-6.3 Astra | [3D model · Blender @robbietilton](usecases/c9.md) | [@robbietilton](https://x.com/robbietilton/status/2131913320840220768) |
+| 442 | GPT-6.3 Astra | [Motion recreation · Live2D @grmchn4ai](usecases/ca.md) | [@grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) |
+| 444 | GPT-6.3 Astra | [3D environment · IMAX](usecases/cc.md) | [@IMAX_cinema](https://x.com/IMAX_cinema/status/2131909783947280497) |
+| 446 | GPT-6.3 Astra | [3D environment · Peach Blossom Spring](usecases/ce.md) | [@dotey](https://x.com/dotey/status/2131909617349480880) |
+| 449 | GPT-6.3 Astra | [3D environment · Monet](usecases/ch.md) | [@afrop_afr](https://x.com/afrop_afr/status/2131907185756229668) |
+| 453 | GPT-6.3 Astra | [3D model · SVG & 3D Design](usecases/cl.md) | [@Kiratchi0328](https://x.com/Kiratchi0328/status/2131903887515038140) |
+| 457 | GPT-6.3 Astra | [3D environment · Café](usecases/cp.md) | [@turingou](https://x.com/turingou/status/2131898800461816154) |
+| 464 | GPT-6.3 Astra | [3D model · Blender @ForwardEditor](usecases/cw.md) | [@ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) |
+| 478 | GPT-6.3 Astra | [Motion recreation · Sprint](usecases/da.md) | [@papertoplay](https://x.com/papertoplay/status/2131886823366598800) |
+| 479 | GPT-6.3 Astra | [3D model · Toy lathe](usecases/db.md) | [@sibucho_labo](https://x.com/sibucho_labo/status/2131886821898678758) |
+| 480 | GPT-6.3 Astra | [Motion recreation · Train](usecases/dc.md) | [@ryanvogel](https://x.com/ryanvogel/status/2131885052086874347) |
+| 481 | GPT-6.3 Astra | [3D environment · Airbnb](usecases/dd.md) | [@MSchwaibold](https://x.com/MSchwaibold/status/2131883492782776766) |
+| 482 | GPT-6.3 Astra | [3D model · MagSafe](usecases/de.md) | [@samrags_](https://x.com/samrags_/status/2131880777180692490) |
+| 492 | GPT-6.3 Astra | [3D environment · Williamsburg](usecases/do.md) | [@ghosttyped](https://x.com/ghosttyped/status/2131874414576726046) |
+| 499 | GPT-6.3 Astra | [3D model · Serenity](usecases/dv.md) | [@martin_casado](https://x.com/martin_casado/status/2131870214698778818) |
+| 500 | GPT-6.3 Astra | [Motion recreation · Miniature car](usecases/dw.md) | [@Nekoronda222](https://x.com/Nekoronda222/status/2131870047694110869) |
+| 502 | GPT-6.3 Astra | [3D environment · O’Neill](usecases/dy.md) | [@Dr_Singularity](https://x.com/Dr_Singularity/status/2131869270233522260) |
+| 504 | GPT-6.3 Astra | [3D environment · Film set @lifeofc](usecases/e0.md) | [@lifeofc](https://x.com/lifeofc/status/2131867638330724851) |
+| 506 | GPT-6.3 Astra | [3D environment · London](usecases/e2.md) | [@tillythecoder](https://x.com/tillythecoder/status/2131866180247818506) |
+| 517 | GPT-6.3 Astra | [3D environment · Alexandria](usecases/ed.md) | [@ramintahbaz](https://x.com/ramintahbaz/status/2131859966751613432) |
+| 522 | GPT-6.3 Astra | [3D model · Three.js @alexgilev](usecases/ei.md) | [@alexgilev](https://x.com/alexgilev/status/2131854452650914257) |
+| 529 | GPT-6.3 Astra | [3D environment · NeurIPS](usecases/ep.md) | [@zengtao197](https://x.com/zengtao197/status/2131852267401932843) |
+| 530 | GPT-6.3 Astra | [3D environment · Convenience store](usecases/eq.md) | [@norio](https://x.com/norio/status/2131851686276956167) |
+| 538 | GPT-6.3 Astra | [3D environment · Babylon](usecases/ey.md) | [@ARTiV3RSE](https://x.com/ARTiV3RSE/status/2131848350781620703) |
+| 540 | GPT-6.3 Astra | [3D environment · Titanic](usecases/f0.md) | [@tewy](https://x.com/tewy/status/2131845379331153961) |
+| 542 | GPT-6.3 Astra | [3D environment · New York @gavinpurcell](usecases/f2.md) | [@gavinpurcell](https://x.com/gavinpurcell/status/2131844274006409349) |
+| 548 | GPT-6.3 Astra | [3D environment · Sigiriya](usecases/f8.md) | [@AkshikaW](https://x.com/AkshikaW/status/2131841432574886272) |
+| 554 | GPT-6.3 Astra | [3D environment · Film set @eliott__mogenet](usecases/fe.md) | [@eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) |
+| 581 | GPT-6.3 Astra | [Motion recreation · Transformation](usecases/g5.md) | [@ShadeLurk](https://x.com/ShadeLurk/status/2131823539322015758) |
+| 587 | GPT-6.3 Astra | [3D environment · Three.js @max7dev](usecases/gb.md) | [@max7dev](https://x.com/max7dev/status/2131820088084906209) |
+| 591 | GPT-6.3 Astra | [3D model · Photomatch](usecases/gf.md) | [@conpachi1](https://x.com/conpachi1/status/2131818493117125062) |
+| 592 | GPT-6.3 Astra | [3D model · Gremlin](usecases/gg.md) | [@JaydenDavisNC](https://x.com/JaydenDavisNC/status/2131818457553330565) |
+| 594 | GPT-6.3 Astra | [3D environment · İnönü](usecases/gi.md) | [@Emre1130](https://x.com/Emre1130/status/2131816970924507604) |
+| 599 | GPT-6.3 Astra | [3D environment · Home @doomdave](usecases/gn.md) | [@doomdave](https://x.com/doomdave/status/2131814818164424718) |
+| 600 | GPT-6.3 Astra | [3D environment · Voxel × 8](usecases/go.md) | [@ivanfioravanti](https://x.com/ivanfioravanti/status/2131813836776771921) |
+| 603 | GPT-6.3 Astra | [3D model · Blender @The_Alex](usecases/gr.md) | [@The_Alex](https://x.com/The_Alex/status/2131811320211390713) |
+| 608 | GPT-6.3 Astra | [3D environment · Industrial hall](usecases/gw.md) | [@dken_w](https://x.com/dken_w/status/2131810298994819306) |
+| 609 | GPT-6.3 Astra | [3D environment · Afterlight](usecases/gx.md) | [@Dimillian](https://x.com/Dimillian/status/2131810176155972062) |
+| 616 | GPT-6.3 Astra | [Motion recreation · Dota](usecases/h4.md) | [@coolish](https://x.com/coolish/status/2131806258634305973) |
+| 628 | GPT-6.3 Astra | [3D environment · Expo](usecases/hg.md) | [@AI_News_KACKY](https://x.com/AI_News_KACKY/status/2131799858927620380) |
+| 629 | GPT-6.3 Astra | [3D environment · Tokyo Station](usecases/hh.md) | [@danikkk_wqs](https://x.com/danikkk_wqs/status/2131799712676127208) |
+| 632 | GPT-6.3 Astra | [3D environment · Aretuza](usecases/hk.md) | [@haydenbleasel](https://x.com/haydenbleasel/status/2131798038519967754) |
+| 641 | GPT-6.3 Astra | [3D environment · D&D](usecases/ht.md) | [@theLazyLuigi](https://x.com/theLazyLuigi/status/2131795643161252294) |
+| 644 | GPT-6.3 Astra | [Motion recreation · Mesh](usecases/hw.md) | [@Lumitri_x](https://x.com/Lumitri_x/status/2131794910550352199) |
+| 645 | GPT-6.3 Astra | [3D environment · Alcatraz](usecases/hx.md) | [@VeniceAI](https://x.com/VeniceAI/status/2131794296324145282) |
+| 646 | GPT-6.3 Astra | [3D environment · Perplexity](usecases/hy.md) | [@AravSrinivas](https://x.com/AravSrinivas/status/2131794295946686700) |
+| 655 | GPT-6.3 Astra | [3D environment · Apple Park](usecases/i7.md) | [@mweinbach](https://x.com/mweinbach/status/2131790672827183589) |
+| 656 | GPT-6.3 Astra | [3D environment · White House](usecases/i8.md) | [@Layton_Gott](https://x.com/Layton_Gott/status/2131790647367786527) |
+| 657 | GPT-6.3 Astra | [3D model · Codex](usecases/i9.md) | [@KOHRAILabs](https://x.com/KOHRAILabs/status/2131789371850604675) |
+| 660 | GPT-6.3 Astra | [3D model · CAD](usecases/ic.md) | [@GrantSlatton](https://x.com/GrantSlatton/status/2131788682478944436) |
+| 661 | GPT-6.3 Astra | [3D environment · 大稻埕](usecases/id.md) | [@pirrer](https://x.com/pirrer/status/2131788345491784027) |
+| 662 | GPT-6.3 Astra | [3D environment · Dining room](usecases/ie.md) | [@notjazii](https://x.com/notjazii/status/2131788331474399324) |
+| 666 | GPT-6.3 Astra | [3D environment · 24 mm](usecases/ii.md) | [@HamidoAI1](https://x.com/HamidoAI1/status/2131787161708147030) |
+| 668 | GPT-6.3 Astra | [Motion recreation · WorldString+](usecases/ik.md) | [@xyz2maureen](https://x.com/xyz2maureen/status/2131786361560875245) |
+| 670 | GPT-6.3 Astra | [3D environment · Three.js @thtbee_](usecases/im.md) | [@thtbee_](https://x.com/thtbee_/status/2131785765676016084) |
+| 687 | GPT-6.3 Astra | [3D environment · Blender @Yokohara_h](usecases/j3.md) | [@Yokohara_h](https://x.com/Yokohara_h/status/2131779633070977345) |
+| 693 | GPT-6.3 Astra | [3D environment · VR](usecases/j9.md) | [@haribote0073](https://x.com/haribote0073/status/2131778793962721782) |
+| 705 | GPT-6.3 Astra | [3D environment · Crystal Palace @AndrewGinns](usecases/jl.md) | [@AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) |
+| 707 | GPT-6.3 Astra | [3D environment · Christmas](usecases/jn.md) | [@princess414141](https://x.com/princess414141/status/2131771811931238722) |
+| 708 | GPT-6.3 Astra | [3D model · Three.js @MengTo](usecases/jo.md) | [@MengTo](https://x.com/MengTo/status/2131771385957773449) |
+| 709 | GPT-6.3 Astra | [Motion recreation · Monocular](usecases/jp.md) | [@DerekNee](https://x.com/DerekNee/status/2131771166012661948) |
+| 718 | GPT-6.3 Astra | [3D environment · Kedarnath](usecases/jy.md) | [@HimUpreti](https://x.com/HimUpreti/status/2131766026706526423) |
+| 719 | GPT-6.3 Astra | [3D environment · World Slices XXL](usecases/jz.md) | [@RezAIT00](https://x.com/RezAIT00/status/2131765093293576291) |
+| 728 | GPT-6.3 Astra | [3D environment · Station](usecases/k8.md) | [@norio](https://x.com/norio/status/2131761656107839488) |
+| 731 | GPT-6.3 Astra | [Motion recreation · VRM](usecases/kb.md) | [@hajimetwi3](https://x.com/hajimetwi3/status/2131760961291981154) |
+| 734 | GPT-6.3 Astra | [Motion recreation · Multi-shot](usecases/ke.md) | [@Yobert88ace](https://x.com/Yobert88ace/status/2131759729537868068) |
+| 740 | GPT-6.3 Astra | [3D environment · Belur](usecases/kk.md) | [@umesh_ai](https://x.com/umesh_ai/status/2131756326116114736) |
+| 741 | GPT-6.3 Astra | [3D environment · Stanford](usecases/kl.md) | [@tunguz](https://x.com/tunguz/status/2131755338353279484) |
+| 743 | GPT-6.3 Astra | [3D model · XML](usecases/kn.md) | [@hasky_yamagata](https://x.com/hasky_yamagata/status/2131754629889437732) |
+| 747 | GPT-6.3 Astra | [3D model · Depth](usecases/kr.md) | [@AmirMushich](https://x.com/AmirMushich/status/2131752179845546132) |
+| 748 | GPT-6.3 Astra | [3D model · iPhone](usecases/ks.md) | [@ukihiro41](https://x.com/ukihiro41/status/2131752040527540347) |
+| 750 | GPT-6.3 Astra | [3D model · Digital twin](usecases/ku.md) | [@erik_kokalj](https://x.com/erik_kokalj/status/2131750932090343431) |
+| 754 | GPT-6.3 Astra | [3D model · Blender @SKCATSTUDIO](usecases/ky.md) | [@SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) |
+| 755 | GPT-6.3 Astra | [3D environment · 風待ちの旅人](usecases/kz.md) | [@sepianote](https://x.com/sepianote/status/2131749164241596854) |
+| 757 | GPT-6.3 Astra | [3D environment · Kingdom Castle](usecases/l1.md) | [@notjazii](https://x.com/notjazii/status/2131748752247443802) |
+| 775 | GPT-6.3 Astra | [Motion recreation · Stairs](usecases/lj.md) | [@_MaxBlade](https://x.com/_MaxBlade/status/2131744997863031157) |
+| 778 | GPT-6.3 Astra | [3D environment · Cathedral](usecases/lm.md) | [@teddyaisi](https://x.com/teddyaisi/status/2131744766681653569) |
+| 790 | GPT-6.3 Astra | [Motion recreation · Dance @GOROman](usecases/ly.md) | [@GOROman](https://x.com/GOROman/status/2131741718378889625) |
+| 795 | GPT-6.3 Astra | [Motion recreation · Dance @RougaiBarusan](usecases/m3.md) | [@RougaiBarusan](https://x.com/RougaiBarusan/status/2131739722112508304) |
+| 796 | GPT-6.3 Astra | [3D environment · Castle](usecases/m4.md) | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI/status/2131739597629698129) |
+| 812 | GPT-6.3 Astra | [3D environment · Bellagio](usecases/mk.md) | [@diegocabezas01](https://x.com/diegocabezas01/status/2131736325703536980) |
+| 816 | GPT-6.3 Astra | [3D environment · Roblox](usecases/mo.md) | [@m_ferreira28](https://x.com/m_ferreira28/status/2131734441613828606) |
+| 819 | GPT-6.3 Astra | [3D model · Capybara](usecases/mr.md) | [@AIMind_Ai](https://x.com/AIMind_Ai/status/2131733074140377093) |
+| 822 | GPT-6.3 Astra | [Motion recreation · 60 fps](usecases/mu.md) | [@lkzxst](https://x.com/lkzxst/status/2131732711031402751) |
+| 823 | GPT-6.3 Astra | [3D environment · Euston](usecases/mv.md) | [@chandraiyengar9](https://x.com/chandraiyengar9/status/2131732308453454296) |
+| 832 | GPT-6.3 Astra | [Motion recreation · Alps](usecases/n4.md) | [@Avenoxai](https://x.com/Avenoxai/status/2131731136691011831) |
+| 845 | GPT-6.3 Astra | [3D environment · Engine](usecases/nh.md) | [@mosesbabychrist](https://x.com/mosesbabychrist/status/2131727771646771258) |
+| 850 | GPT-6.3 Astra | [Motion recreation · Mixar](usecases/nm.md) | [@mixie3D](https://x.com/mixie3D/status/2131725636045779023) |
+| 859 | GPT-6.3 Astra | [3D environment · West Pier](usecases/nv.md) | [@charliejhills](https://x.com/charliejhills/status/2131723139512217715) |
+| 862 | GPT-6.3 Astra | [Motion recreation · Live2D @Canario19XX](usecases/ny.md) | [@Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) |
+| 863 | GPT-6.3 Astra | [3D environment · 石垣島](usecases/nz.md) | [@hajimez27](https://x.com/hajimez27/status/2131721454475686079) |
+| 875 | GPT-6.3 Astra | [3D model · Blender @hectorVFX](usecases/ob.md) | [@hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) |
+| 878 | GPT-6.3 Astra | [3D environment · Koi](usecases/oe.md) | [@notjazii](https://x.com/notjazii/status/2131715277297787129) |
+| 882 | GPT-6.3 Astra | [3D model · Charlotte](usecases/oi.md) | [@hayushuu1ft](https://x.com/hayushuu1ft/status/2131714470850527335) |
+| 883 | GPT-6.3 Astra | [3D environment · Zoo](usecases/oj.md) | [@Avenoxai](https://x.com/Avenoxai/status/2131714153525985494) |
+| 886 | GPT-6.3 Astra | [3D environment · Brooklyn](usecases/om.md) | [@Coquelicots_WoT](https://x.com/Coquelicots_WoT/status/2131713606878392732) |
+| 892 | GPT-6.3 Astra | [3D model · Splatting](usecases/os.md) | [@Vochsel](https://x.com/Vochsel/status/2131712056412012927) |
+| 893 | GPT-6.3 Astra | [3D environment · Voxel reef](usecases/ot.md) | [@ivanfioravanti](https://x.com/ivanfioravanti/status/2131711914095100017) |
+| 894 | GPT-6.3 Astra | [3D model · Dress-up](usecases/ou.md) | [@aruaru_outlaw](https://x.com/aruaru_outlaw/status/2131711146742907081) |
+| 897 | GPT-6.3 Astra | [3D environment · Architecture @OiiOii_AI](usecases/ox.md) | [@OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) |
+| 903 | GPT-6.3 Astra | [3D environment · Architecture @uncle_render](usecases/p3.md) | [@uncle_render](https://x.com/uncle_render/status/2131707659145658774) |
+| 911 | GPT-6.3 Astra | [3D environment · Cosmic turtle](usecases/pb.md) | [@SahilPanhotra](https://x.com/SahilPanhotra/status/2131706622993117595) |
+| 913 | GPT-6.3 Astra | [3D environment · C++](usecases/pd.md) | [@wdko](https://x.com/wdko/status/2131705534848082161) |
+| 916 | GPT-6.3 Astra | [3D environment · Bamboo](usecases/pg.md) | [@TypingMindApp](https://x.com/TypingMindApp/status/2131704488675434542) |
+| 920 | GPT-6.3 Astra | [3D environment · 浅草](usecases/pk.md) | [@KanaWorks_AI](https://x.com/KanaWorks_AI/status/2131701872264360052) |
+| 921 | GPT-6.3 Astra | [3D environment · Bosch](usecases/pl.md) | [@odin_free](https://x.com/odin_free/status/2131701352963137971) |
+| 926 | GPT-6.3 Astra | [3D environment · Red Fort](usecases/pq.md) | [@KrishnaBuildsAI](https://x.com/KrishnaBuildsAI/status/2131698233122636147) |
+| 928 | GPT-6.3 Astra | [3D environment · Blender @ann_nnng](usecases/ps.md) | [@ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) |
+| 936 | GPT-6.3 Astra | [3D model · Architecture](usecases/q0.md) | [@akionionio](https://x.com/akionionio/status/2131694775640392026) |
+| 941 | GPT-6.3 Astra | [Motion recreation · Anime](usecases/q5.md) | [@taki321](https://x.com/taki321/status/2131693555278328036) |
+| 947 | GPT-6.3 Astra | [3D environment · Golden Temple](usecases/qb.md) | [@arsh_goyal](https://x.com/arsh_goyal/status/2131691881562333536) |
+| 954 | GPT-6.3 Astra | [3D environment · 方壶胜境](usecases/qi.md) | [@trentct](https://x.com/trentct/status/2131689800948420682) |
+| 965 | GPT-6.3 Astra | [3D model · Python](usecases/qt.md) | [@Leviwoyun](https://x.com/Leviwoyun/status/2131683780322836545) |
+| 967 | GPT-6.3 Astra | [3D environment · Konark @deedydas](usecases/qv.md) | [@deedydas](https://x.com/deedydas/status/2131683559375081789) |
+| 971 | GPT-6.3 Astra | [3D environment · EVE](usecases/qz.md) | [@iamai_omni](https://x.com/iamai_omni/status/2131681563251560879) |
+| 973 | GPT-6.3 Astra | [3D environment · Midnight Line](usecases/r1.md) | [@Aprilzz423](https://x.com/Aprilzz423/status/2131681297483624825) |
+| 975 | GPT-6.3 Astra | [Motion recreation · Iron Man](usecases/r3.md) | [@chatgpt_liberty](https://x.com/chatgpt_liberty/status/2131680316586967496) |
+| 982 | GPT-6.3 Astra | [3D environment · 圆明园](usecases/ra.md) | [@Delroy715](https://x.com/Delroy715/status/2131678339857625329) |
+| 985 | GPT-6.3 Astra | [Motion recreation · きなぼう](usecases/rd.md) | [@spiral_666_life](https://x.com/spiral_666_life/status/2131677709323624854) |
+| 986 | GPT-6.3 Astra | [3D environment · Three.js @_3912657840](usecases/re.md) | [@_3912657840](https://x.com/_3912657840/status/2131677338085753129) |
+| 991 | GPT-6.3 Astra | [3D environment · Tokyo Tower](usecases/rj.md) | [@hak](https://x.com/hak/status/2131675526834348206) |
+| 992 | GPT-6.3 Astra | [3D environment · New York @higgsfield_ai](usecases/rk.md) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) |
+| 993 | GPT-6.3 Astra | [3D model · Airbus × Ferrari](usecases/rl.md) | [@ErenAILab](https://x.com/ErenAILab/status/2131674534839308481) |
+| 994 | GPT-6.3 Astra | [3D environment · PLATEAU](usecases/rm.md) | [@29meat_ai](https://x.com/29meat_ai/status/2131674071087841455) |
+| 1009 | GPT-6.3 Astra | [3D environment · Japan](usecases/s1.md) | [@KanaWorks_AI](https://x.com/KanaWorks_AI/status/2131668956003856814) |
+| 1010 | GPT-6.3 Astra | [3D environment · Blender @higgsfield_ai](usecases/s2.md) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2131668931282919880) |
+| 1012 | GPT-6.3 Astra | [3D model · Automotive](usecases/s4.md) | [@adilinthewild](https://x.com/adilinthewild/status/2131668873032401053) |
+| 1013 | GPT-6.3 Astra | [3D model · Monocode](usecases/s5.md) | [@nikolay_dp](https://x.com/nikolay_dp/status/2131668615720308921) |
+| 1015 | GPT-6.3 Astra | [3D environment · 北彩都](usecases/s7.md) | [@ryunakai](https://x.com/ryunakai/status/2131668116488991140) |
+| 1016 | GPT-6.3 Astra | [3D environment · Minsk](usecases/s8.md) | [@moonwalker05m](https://x.com/moonwalker05m/status/2131668032367780304) |
+| 1018 | GPT-6.3 Astra | [Motion recreation · Live2D @sayhi2ai_jp](usecases/sa.md) | [@sayhi2ai_jp](https://x.com/sayhi2ai_jp/status/2131667717275193793) |
+| 1022 | GPT-6.3 Astra | [3D model · Illustration](usecases/se.md) | [@akakuma0219](https://x.com/akakuma0219/status/2131667015366828162) |
+| 1026 | GPT-6.3 Astra | [3D environment · Terracotta](usecases/si.md) | [@wanxubo](https://x.com/wanxubo/status/2131665505706786894) |
+| 1028 | GPT-6.3 Astra | [3D model · Procedural](usecases/sk.md) | [@SamGCoder](https://x.com/SamGCoder/status/2131664668850790627) |
+| 1030 | GPT-6.3 Astra | [3D environment · Portfolio](usecases/sm.md) | [@MengTo](https://x.com/MengTo/status/2131663119051350087) |
+| 1031 | GPT-6.3 Astra | [3D environment · Maze](usecases/sn.md) | [@Aprilzz423](https://x.com/Aprilzz423/status/2131662439364354217) |
+| 1032 | GPT-6.3 Astra | [3D model · Photo @oran_ge](usecases/so.md) | [@oran_ge](https://x.com/oran_ge/status/2131661361600155665) |
+| 1037 | GPT-6.3 Astra | [3D environment · Blender @MarcileneO61550](usecases/st.md) | [@MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) |
+| 1038 | GPT-6.3 Astra | [3D environment · Materials](usecases/su.md) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2131659460141879553) |
+| 1049 | GPT-6.3 Astra | [Motion recreation · VFX](usecases/t5.md) | [@GamefxAI](https://x.com/GamefxAI/status/2131654393389080785) |
+| 1070 | GPT-6.3 Astra | [3D environment · Python](usecases/tq.md) | [@Leviwoyun](https://x.com/Leviwoyun/status/2131620077044994372) |
+| 1073 | GPT-6.3 Astra | [3D environment · Hawa Mahal](usecases/tt.md) | [@pragyamisra](https://x.com/pragyamisra/status/2131619787025592683) |
+| 1076 | GPT-6.3 Astra | [3D environment · Home @Dimillian](usecases/tw.md) | [@Dimillian](https://x.com/Dimillian/status/2131619082755555557) |
+| 1077 | GPT-6.3 Astra | [Motion recreation · Doomsday](usecases/tx.md) | [@udiWertheimer](https://x.com/udiWertheimer/status/2131618575257346511) |
+| 1078 | GPT-6.3 Astra | [3D environment · Banff](usecases/ty.md) | [@tokifyi](https://x.com/tokifyi/status/2131618510321385852) |
+| 1079 | GPT-6.3 Astra | [3D model · WebGPU](usecases/tz.md) | [@teddyaisi](https://x.com/teddyaisi/status/2131618478054662339) |
+| 1080 | GPT-6.3 Astra | [Motion recreation · Loop](usecases/u0.md) | [@makeryinc](https://x.com/makeryinc/status/2131618364045074517) |
+| 1084 | GPT-6.3 Astra | [3D model · Avatar](usecases/u4.md) | [@KeyTryer](https://x.com/KeyTryer/status/2131617893439721575) |
+| 1086 | GPT-6.3 Astra | [3D model · Character](usecases/u6.md) | [@inc2734](https://x.com/inc2734/status/2131616339500626179) |
+| 1089 | GPT-6.3 Astra | [3D model · Hand](usecases/u9.md) | [@korodesign](https://x.com/korodesign/status/2131615964735348974) |
+| 1093 | GPT-6.3 Astra | [3D model · Spacecraft](usecases/ud.md) | [@Justin1219666](https://x.com/Justin1219666/status/2131615137572491426) |
+| 1094 | GPT-6.3 Astra | [3D environment · Voxel](usecases/ue.md) | [@op7418](https://x.com/op7418/status/2131614998304841943) |
+| 1095 | GPT-6.3 Astra | [Motion recreation · Blender](usecases/uf.md) | [@creatine_cycle](https://x.com/creatine_cycle/status/2131614872106610947) |
+| 1097 | GPT-6.3 Astra | [3D environment · Crystal Palace @Dimillian](usecases/uh.md) | [@Dimillian](https://x.com/Dimillian/status/2131613610514501701) |
+| 1098 | GPT-6.3 Astra | [3D environment · Revision](usecases/ui.md) | [@alin_zone](https://x.com/alin_zone/status/2131613273611247986) |
+| 1107 | GPT-6.3 Astra | [3D model · Boeing 787](usecases/ur.md) | [@brad_rothenberg](https://x.com/brad_rothenberg/status/2131611166182903827) |
+| 1112 | GPT-6.3 Astra | [3D environment · Hogwarts](usecases/uw.md) | [@dummerspast39](https://x.com/dummerspast39/status/2131609756762563053) |
+| 1115 | GPT-6.3 Astra | [Motion recreation · Catchlight](usecases/uz.md) | [@rickye55](https://x.com/rickye55/status/2131609515237744753) |
+| 1117 | GPT-6.3 Astra | [3D model · Photo @bdsqlsz](usecases/v1.md) | [@bdsqlsz](https://x.com/bdsqlsz/status/2131608952710582776) |
+| 1125 | GPT-6.3 Astra | [3D model · Car](usecases/v9.md) | [@lloydcreates](https://x.com/lloydcreates/status/2131606584513933579) |
+| 1129 | GPT-6.3 Astra | [3D environment · 海晏堂](usecases/vd.md) | [@nicekate8888](https://x.com/nicekate8888/status/2131605609774793036) |
+| 1135 | GPT-6.3 Astra | [3D environment · Coco](usecases/vj.md) | [@Jessie19_0509](https://x.com/Jessie19_0509/status/2131603250017354033) |
+| 1141 | GPT-6.3 Astra | [Motion recreation · 菲比](usecases/vp.md) | [@forgivingbaby](https://x.com/forgivingbaby/status/2131600749062963609) |
+| 1143 | GPT-6.3 Astra | [3D model · Lamp](usecases/vr.md) | [@csodafactory](https://x.com/csodafactory/status/2131600344660717881) |
+| 1151 | GPT-6.3 Astra | [3D environment · Somme](usecases/vz.md) | [@john__allard](https://x.com/john__allard/status/2131896385876439300) |
+| 1155 | GPT-6.3 Astra | [3D model · ScanRuler](usecases/w3.md) | [@repkord](https://x.com/repkord/status/2131826578149761352) |
+| 1157 | GPT-6.3 Astra | [3D environment · Anamorphic mural](usecases/w5.md) | [@SahilPanhotra](https://x.com/SahilPanhotra/status/2131803875627925516) |
+| 1158 | GPT-6.3 Astra | [3D environment · The Hunt](usecases/w6.md) | [@Yan_xbt](https://x.com/Yan_xbt/status/2131799822046843214) |
+| 1160 | GPT-6.3 Astra | [3D model · Texture mapping](usecases/w8.md) | [@paodinghui_101](https://x.com/paodinghui_101/status/2131729324026057144) |
+| 1170 | GPT-6.3 Astra | [3D environment · Unity](usecases/wi.md) | [@AmirMushich](https://x.com/AmirMushich/status/2131664180268728370) |
+| 1171 | GPT-6.3 Astra | [3D model · Railway carriage](usecases/wj.md) | [@watayuki_334BM](https://x.com/watayuki_334BM/status/2131655523133218898) |
+| 1174 | GPT-6.3 Astra | [3D environment · Hyperion Cantos](usecases/wm.md) | [@nicky_sap](https://x.com/nicky_sap/status/2131615026851225741) |
 | 143 | GPT-6.3 Astra | [A playable world in one HTML file](usecases/astra-63-143.md) | [@TokenGremlin](https://x.com/TokenGremlin/status/2131553197080576035) |
 | 161 | GPT-6.3 Astra | [A cathedral RPG in Three.js](usecases/astra-63-161.md) | [@TokenGremlin](https://x.com/TokenGremlin/status/2131539183445446770) |
 | 320 | GPT-6.3 Astra | [A Codex game prototype with generated images](usecases/astra-63-320.md) | [@p_rabtsevich](https://x.com/p_rabtsevich/status/2131502810151694730) |
@@ -201,6 +720,140 @@
 | 364 | GPT-6.3 Astra | [A windmill and portal in a shared game project](usecases/astra-63-364.md) | [@rehan_shei](https://x.com/rehan_shei/status/2131525096200437919) |
 | 366 | GPT-6.3 Astra | [Running an underwater scene in the browser](usecases/astra-63-366.md) | [@dom_scholz](https://x.com/dom_scholz/status/2131521935389712756) |
 | 379 | GPT-6.3 Astra | [Adding a neighborhood to Green Valley](usecases/astra-63-379.md) | [@martin_casado](https://x.com/martin_casado/status/2131493341770772977) |
+| 383 | GPT-6.3 Astra | [Game demo · Robot action](usecases/an.md) | [@AieAiillust](https://x.com/AieAiillust/status/2131983240953229429) |
+| 385 | GPT-6.3 Astra | [Game demo · Dungeon RPG](usecases/ap.md) | [@jaredpalmer](https://x.com/jaredpalmer/status/2131972126441959773) |
+| 388 | GPT-6.3 Astra | [Game demo · Pixel art](usecases/as.md) | [@chunxiangai](https://x.com/chunxiangai/status/2131966943485919579) |
+| 389 | GPT-6.3 Astra | [Game demo · Character movement](usecases/at.md) | [@daniel_nguyenx](https://x.com/daniel_nguyenx/status/2131966397328843036) |
+| 403 | GPT-6.3 Astra | [Game demo · Shibuya](usecases/b7.md) | [@SuguruKun_ai](https://x.com/SuguruKun_ai/status/2131953259095204072) |
+| 416 | GPT-6.3 Astra | [Game demo · Racing @vib3coded](usecases/bk.md) | [@vib3coded](https://x.com/vib3coded/status/2131933685738016863) |
+| 417 | GPT-6.3 Astra | [Game demo · Roguelike](usecases/bl.md) | [@KingBootoshi](https://x.com/KingBootoshi/status/2131933175576428966) |
+| 431 | GPT-6.3 Astra | [Game demo · Fighting](usecases/bz.md) | [@ZryMiller](https://x.com/ZryMiller/status/2131918853018144772) |
+| 432 | GPT-6.3 Astra | [Game demo · MMORPG](usecases/c0.md) | [@luccacerf](https://x.com/luccacerf/status/2131918502650921451) |
+| 436 | GPT-6.3 Astra | [Game demo · OpenStreetMap](usecases/c4.md) | [@talkaboutdesign](https://x.com/talkaboutdesign/status/2131915898340421743) |
+| 443 | GPT-6.3 Astra | [Game demo · Open world](usecases/cb.md) | [@AshizawaKamome](https://x.com/AshizawaKamome/status/2131911246832419215) |
+| 448 | GPT-6.3 Astra | [Game demo · 墨刃](usecases/cg.md) | [@dynamicwangs](https://x.com/dynamicwangs/status/2131907466749448477) |
+| 452 | GPT-6.3 Astra | [Game demo · San Francisco @dimapyanov](usecases/ck.md) | [@dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) |
+| 455 | GPT-6.3 Astra | [Game demo · Chrome Dino](usecases/cn.md) | [@anatoli_o](https://x.com/anatoli_o/status/2131902565675884678) |
+| 456 | GPT-6.3 Astra | [Game demo · Monster Smash](usecases/co.md) | [@MinistryOvTrvth](https://x.com/MinistryOvTrvth/status/2131900230790775258) |
+| 467 | GPT-6.3 Astra | [Game demo · RTS](usecases/cz.md) | [@condzxyz](https://x.com/condzxyz/status/2131890806285836466) |
+| 471 | GPT-6.3 Astra | [Game demo · C](usecases/d3.md) | [@eddietree](https://x.com/eddietree/status/2131888361598222686) |
+| 472 | GPT-6.3 Astra | [Game demo · Tree Toppers](usecases/d4.md) | [@JoshDaws](https://x.com/JoshDaws/status/2131888120065069135) |
+| 483 | GPT-6.3 Astra | [Game demo · Snowboard](usecases/df.md) | [@KrisLachance](https://x.com/KrisLachance/status/2131879754135408709) |
+| 487 | GPT-6.3 Astra | [Game demo · Open-world racing](usecases/dj.md) | [@Rubzem](https://x.com/Rubzem/status/2131878649125343465) |
+| 488 | GPT-6.3 Astra | [Game demo · Racing @DeryaTR_](usecases/dk.md) | [@DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) |
+| 489 | GPT-6.3 Astra | [Game demo · Three.js @EternalLink3D](usecases/dl.md) | [@EternalLink3D](https://x.com/EternalLink3D/status/2131878045426548948) |
+| 498 | GPT-6.3 Astra | [Game demo · Spider-Man](usecases/du.md) | [@earthtojake](https://x.com/earthtojake/status/2131870709098107222) |
+| 510 | GPT-6.3 Astra | [Game demo · Three.js RPG](usecases/e6.md) | [@JamesMalsawm](https://x.com/JamesMalsawm/status/2131864167623619006) |
+| 512 | GPT-6.3 Astra | [Game demo · Multiplayer @random_9a3f2](usecases/e8.md) | [@random_9a3f2](https://x.com/random_9a3f2/status/2131863485554237772) |
+| 519 | GPT-6.3 Astra | [Game demo · Strategy](usecases/ef.md) | [@GergelyOrosz](https://x.com/GergelyOrosz/status/2131858958533181566) |
+| 531 | GPT-6.3 Astra | [Game demo · Co-op](usecases/er.md) | [@RezAIT00](https://x.com/RezAIT00/status/2131851593683468638) |
+| 533 | GPT-6.3 Astra | [Game demo · Mecha @AravSrinivas](usecases/et.md) | [@AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) |
+| 534 | GPT-6.3 Astra | [Game demo · Smart Imposters](usecases/eu.md) | [@SamGCoder](https://x.com/SamGCoder/status/2131849805936898365) |
+| 535 | GPT-6.3 Astra | [Game demo · Indie](usecases/ev.md) | [@angelbrodin](https://x.com/angelbrodin/status/2131849794754908369) |
+| 536 | GPT-6.3 Astra | [Game demo · Dota × Counter-Strike](usecases/ew.md) | [@petergostev](https://x.com/petergostev/status/2131849657462456730) |
+| 545 | GPT-6.3 Astra | [Game demo · San Francisco @jamdac](usecases/f5.md) | [@jamdac](https://x.com/jamdac/status/2131841825220804991) |
+| 547 | GPT-6.3 Astra | [Game demo · هبوب](usecases/f7.md) | [@Abdullah4AI](https://x.com/Abdullah4AI/status/2131841472915791956) |
+| 550 | GPT-6.3 Astra | [Game demo · Tower defense](usecases/fa.md) | [@alexcooldev](https://x.com/alexcooldev/status/2131840938893087001) |
+| 555 | GPT-6.3 Astra | [Game demo · VRChat](usecases/ff.md) | [@pichikyo](https://x.com/pichikyo/status/2131838967578521843) |
+| 559 | GPT-6.3 Astra | [Game demo · Shooter](usecases/fj.md) | [@HagovWarhammer](https://x.com/HagovWarhammer/status/2131836690650272155) |
+| 565 | GPT-6.3 Astra | [Game demo · Racing @Smallzero](usecases/fp.md) | [@Smallzero](https://x.com/Smallzero/status/2131834082359468240) |
+| 567 | GPT-6.3 Astra | [Game demo · Minecraft @Angaisb_](usecases/fr.md) | [@Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) |
+| 570 | GPT-6.3 Astra | [Game demo · F1](usecases/fu.md) | [@mindblown_ai](https://x.com/mindblown_ai/status/2131832153688113499) |
+| 573 | GPT-6.3 Astra | [Game demo · Driver](usecases/fx.md) | [@m5aoi](https://x.com/m5aoi/status/2131827936475197532) |
+| 574 | GPT-6.3 Astra | [Game demo · Godot](usecases/fy.md) | [@kiyoshi_shin](https://x.com/kiyoshi_shin/status/2131826236519489812) |
+| 577 | GPT-6.3 Astra | [Game demo · Wallpaper](usecases/g1.md) | [@fayazara](https://x.com/fayazara/status/2131825089796825113) |
+| 585 | GPT-6.3 Astra | [Game demo · Van Gogh](usecases/g9.md) | [@simonxxoo](https://x.com/simonxxoo/status/2131821471932751977) |
+| 586 | GPT-6.3 Astra | [Game demo · Twisted Together 2](usecases/ga.md) | [@GameDevMicah](https://x.com/GameDevMicah/status/2131821298028552269) |
+| 611 | GPT-6.3 Astra | [Game demo · Log Horizon](usecases/gz.md) | [@Arm4x](https://x.com/Arm4x/status/2131809418475966744) |
+| 619 | GPT-6.3 Astra | [Game demo · Snipes](usecases/h7.md) | [@0xRishi](https://x.com/0xRishi/status/2131805386512507293) |
+| 623 | GPT-6.3 Astra | [Game demo · Pocket QB](usecases/hb.md) | [@alexbbritton22](https://x.com/alexbbritton22/status/2131802898938102259) |
+| 625 | GPT-6.3 Astra | [Game demo · Roblox Studio](usecases/hd.md) | [@cahwar413](https://x.com/cahwar413/status/2131802322154016954) |
+| 635 | GPT-6.3 Astra | [Game demo · Rio](usecases/hn.md) | [@magdiel_rb](https://x.com/magdiel_rb/status/2131796517593682083) |
+| 642 | GPT-6.3 Astra | [Game demo · SkyRift](usecases/hu.md) | [@PlayAstrocade](https://x.com/PlayAstrocade/status/2131795096723206491) |
+| 650 | GPT-6.3 Astra | [Game demo · Total War](usecases/i2.md) | [@DannyLimanseta](https://x.com/DannyLimanseta/status/2131792447772709242) |
+| 659 | GPT-6.3 Astra | [Game demo · Browser @ryma_jp](usecases/ib.md) | [@ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) |
+| 676 | GPT-6.3 Astra | [Game demo · YoruguaSoccer](usecases/is.md) | [@dacelmomac](https://x.com/dacelmomac/status/2131784017552756944) |
+| 677 | GPT-6.3 Astra | [Game demo · Pod racing](usecases/it.md) | [@MelihKarakelle](https://x.com/MelihKarakelle/status/2131783967187890384) |
+| 678 | GPT-6.3 Astra | [Game demo · Fable](usecases/iu.md) | [@GameDevMicah](https://x.com/GameDevMicah/status/2131783926809272595) |
+| 684 | GPT-6.3 Astra | [Game demo · Comedy](usecases/j0.md) | [@k2sbhai](https://x.com/k2sbhai/status/2131781882895618251) |
+| 689 | GPT-6.3 Astra | [Game demo · Mecha @op7418](usecases/j5.md) | [@op7418](https://x.com/op7418/status/2131779460785680877) |
+| 691 | GPT-6.3 Astra | [Game demo · GDD](usecases/j7.md) | [@slo_dev](https://x.com/slo_dev/status/2131778932810604629) |
+| 699 | GPT-6.3 Astra | [Game demo · Battlestone](usecases/jf.md) | [@morganlinton](https://x.com/morganlinton/status/2131776439552983229) |
+| 702 | GPT-6.3 Astra | [Game demo · Rooftop](usecases/ji.md) | [@ChaosWalk3r](https://x.com/ChaosWalk3r/status/2131775253349269734) |
+| 703 | GPT-6.3 Astra | [Game demo · Paper Snow](usecases/jj.md) | [@k2sbhai](https://x.com/k2sbhai/status/2131773419624796487) |
+| 712 | GPT-6.3 Astra | [Game demo · Three.js @majidmanzarpour](usecases/js.md) | [@majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) |
+| 714 | GPT-6.3 Astra | [Game demo · Alien invasion](usecases/ju.md) | [@Lummox_eth](https://x.com/Lummox_eth/status/2131767529282376074) |
+| 721 | GPT-6.3 Astra | [Game demo · Minecraft @alwayspriyesh](usecases/k1.md) | [@alwayspriyesh](https://x.com/alwayspriyesh/status/2131764510654640587) |
+| 722 | GPT-6.3 Astra | [Game demo · Multiplayer @_0xaryan](usecases/k2.md) | [@_0xaryan](https://x.com/_0xaryan/status/2131764358275604868) |
+| 732 | GPT-6.3 Astra | [Game demo · GU Unchained](usecases/kc.md) | [@tMAIS0N](https://x.com/tMAIS0N/status/2131760428476928465) |
+| 744 | GPT-6.3 Astra | [Game demo · TPS](usecases/ko.md) | [@medal_kuro](https://x.com/medal_kuro/status/2131753965520027709) |
+| 745 | GPT-6.3 Astra | [Game demo · Map](usecases/kp.md) | [@LumenGameDev](https://x.com/LumenGameDev/status/2131753865142022325) |
+| 758 | GPT-6.3 Astra | [Game demo · Roblox](usecases/l2.md) | [@shiqway92](https://x.com/shiqway92/status/2131748273689895308) |
+| 764 | GPT-6.3 Astra | [Game demo · Flight](usecases/l8.md) | [@mert](https://x.com/mert/status/2131746682681405691) |
+| 773 | GPT-6.3 Astra | [Game demo · Three.js @prasenx](usecases/lh.md) | [@prasenx](https://x.com/prasenx/status/2131745326801498354) |
+| 785 | GPT-6.3 Astra | [Gameplay concept · Mecha](usecases/lt.md) | [@jl19831113](https://x.com/jl19831113/status/2131742684008108153) |
+| 786 | GPT-6.3 Astra | [Game demo · 2v2](usecases/lu.md) | [@Capetlevrai](https://x.com/Capetlevrai/status/2131742247939133882) |
+| 791 | GPT-6.3 Astra | [Game demo · Tycoon](usecases/lz.md) | [@nateliason](https://x.com/nateliason/status/2131740942574973122) |
+| 793 | GPT-6.3 Astra | [Gameplay concept · Urban FPS](usecases/m1.md) | [@jl19831113](https://x.com/jl19831113/status/2131740194055565487) |
+| 797 | GPT-6.3 Astra | [Game demo · AI companion](usecases/m5.md) | [@AshizawaKamome](https://x.com/AshizawaKamome/status/2131739432101585101) |
+| 798 | GPT-6.3 Astra | [Gameplay concept · FPS](usecases/m6.md) | [@jl19831113](https://x.com/jl19831113/status/2131738884547674588) |
+| 800 | GPT-6.3 Astra | [Game demo · Bodycam](usecases/m8.md) | [@kenwheeler](https://x.com/kenwheeler/status/2131738577688035510) |
+| 802 | GPT-6.3 Astra | [Game demo · Rain](usecases/ma.md) | [@0xnormal_](https://x.com/0xnormal_/status/2131738267196493849) |
+| 806 | GPT-6.3 Astra | [Game demo · Pelican](usecases/me.md) | [@MacArray](https://x.com/MacArray/status/2131737379740496167) |
+| 807 | GPT-6.3 Astra | [Gameplay concept · City driving](usecases/mf.md) | [@jl19831113](https://x.com/jl19831113/status/2131737329802834275) |
+| 808 | GPT-6.3 Astra | [Game demo · Horror](usecases/mg.md) | [@kimmonismus](https://x.com/kimmonismus/status/2131737136378659038) |
+| 820 | GPT-6.3 Astra | [Game demo · Rhythm](usecases/ms.md) | [@vinaph0t0](https://x.com/vinaph0t0/status/2131733062396563573) |
+| 827 | GPT-6.3 Astra | [Game demo · 烬月](usecases/mz.md) | [@leo114119](https://x.com/leo114119/status/2131731543391437207) |
+| 830 | GPT-6.3 Astra | [Game demo · Browser @yorkeccak](usecases/n2.md) | [@yorkeccak](https://x.com/yorkeccak/status/2131731409853370508) |
+| 831 | GPT-6.3 Astra | [Game demo · Neighborhood businesses](usecases/n3.md) | [@itsdavemartin](https://x.com/itsdavemartin/status/2131731302869336080) |
+| 840 | GPT-6.3 Astra | [Game demo · GTA @j4kcdq](usecases/nc.md) | [@j4kcdq](https://x.com/j4kcdq/status/2131729804835885274) |
+| 846 | GPT-6.3 Astra | [Game demo · GTA @shub0414](usecases/ni.md) | [@shub0414](https://x.com/shub0414/status/2131727201284571562) |
+| 847 | GPT-6.3 Astra | [Game demo · Racing @fekdaoui](usecases/nj.md) | [@fekdaoui](https://x.com/fekdaoui/status/2131727164479361045) |
+| 853 | GPT-6.3 Astra | [Game demo · EV racing](usecases/np.md) | [@DistinctLee](https://x.com/DistinctLee/status/2131724303699730654) |
+| 854 | GPT-6.3 Astra | [Game demo · Apex Postcard](usecases/nq.md) | [@PenguinWeb3](https://x.com/PenguinWeb3/status/2131724115522531371) |
+| 856 | GPT-6.3 Astra | [Game demo · Pilgrim’s Progress](usecases/ns.md) | [@BerithPress](https://x.com/BerithPress/status/2131723723451387944) |
+| 866 | GPT-6.3 Astra | [Game demo · Hungary 1956](usecases/o2.md) | [@bella_artur](https://x.com/bella_artur/status/2131719671632306414) |
+| 871 | GPT-6.3 Astra | [Game demo · Keyboard](usecases/o7.md) | [@CharlesPattson](https://x.com/CharlesPattson/status/2131717876310757844) |
+| 873 | GPT-6.3 Astra | [Gameplay concept · TPS](usecases/o9.md) | [@jl19831113](https://x.com/jl19831113/status/2131717198570016954) |
+| 876 | GPT-6.3 Astra | [Game demo · Six chapters](usecases/oc.md) | [@chongdashu](https://x.com/chongdashu/status/2131715650477584773) |
+| 881 | GPT-6.3 Astra | [Game demo · Tank](usecases/oh.md) | [@tf_makimaki](https://x.com/tf_makimaki/status/2131714711020556753) |
+| 884 | GPT-6.3 Astra | [Game demo · Dungeon](usecases/ok.md) | [@Qusai_Allaham](https://x.com/Qusai_Allaham/status/2131713794342621625) |
+| 899 | GPT-6.3 Astra | [Gameplay concept · Robot RPG](usecases/oz.md) | [@jl19831113](https://x.com/jl19831113/status/2131710380787515518) |
+| 900 | GPT-6.3 Astra | [Game demo · Platformer](usecases/p0.md) | [@Akeit0_](https://x.com/Akeit0_/status/2131710377281085946) |
+| 902 | GPT-6.3 Astra | [Gameplay concept · JRPG](usecases/p2.md) | [@jl19831113](https://x.com/jl19831113/status/2131708515974631521) |
+| 908 | GPT-6.3 Astra | [Game demo · Tiny Glade](usecases/p8.md) | [@jasonkneen](https://x.com/jasonkneen/status/2131707165656416612) |
+| 912 | GPT-6.3 Astra | [Game demo · Fight Club](usecases/pc.md) | [@DonPudgy](https://x.com/DonPudgy/status/2131706585340580264) |
+| 932 | GPT-6.3 Astra | [Game demo · Racing @Xiemaimai610](usecases/pw.md) | [@Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) |
+| 934 | GPT-6.3 Astra | [Game demo · Warszawa 2047](usecases/py.md) | [@Paul__Crow](https://x.com/Paul__Crow/status/2131694913859268853) |
+| 938 | GPT-6.3 Astra | [Game demo · RYFT](usecases/q2.md) | [@wilhelmsenchris](https://x.com/wilhelmsenchris/status/2131694005788590394) |
+| 939 | GPT-6.3 Astra | [Game demo · Fitfolio](usecases/q3.md) | [@Matheusgobbi](https://x.com/Matheusgobbi/status/2131693684991074524) |
+| 944 | GPT-6.3 Astra | [Game demo · Shenmue](usecases/q8.md) | [@alexfredo87](https://x.com/alexfredo87/status/2131692562746573214) |
+| 945 | GPT-6.3 Astra | [Game demo · Photo](usecases/q9.md) | [@karou2rikon](https://x.com/karou2rikon/status/2131692267660591378) |
+| 950 | GPT-6.3 Astra | [Game demo · Neon @0xTanlang](usecases/qe.md) | [@0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) |
+| 956 | GPT-6.3 Astra | [Game demo · Driving](usecases/qk.md) | [@looper_in_time](https://x.com/looper_in_time/status/2131687745214914763) |
+| 974 | GPT-6.3 Astra | [Game demo · Persona](usecases/r2.md) | [@798145343h](https://x.com/798145343h/status/2131681016695931359) |
+| 981 | GPT-6.3 Astra | [Game demo · FPS](usecases/r9.md) | [@JuanjoSC](https://x.com/JuanjoSC/status/2131678778355077358) |
+| 988 | GPT-6.3 Astra | [Game demo · Pixelcore](usecases/rg.md) | [@aiiii498](https://x.com/aiiii498/status/2131676905854353818) |
+| 996 | GPT-6.3 Astra | [Gameplay concept · 仙侠](usecases/ro.md) | [@jl19831113](https://x.com/jl19831113/status/2131672927460540677) |
+| 1006 | GPT-6.3 Astra | [Game demo · Racing @mylifcc](usecases/ry.md) | [@mylifcc](https://x.com/mylifcc/status/2131669635221041653) |
+| 1023 | GPT-6.3 Astra | [Game demo · Minecraft @Mr_Salio](usecases/sf.md) | [@Mr_Salio](https://x.com/Mr_Salio/status/2131666174672814251) |
+| 1043 | GPT-6.3 Astra | [Game demo · Neon @MMaxFan](usecases/sz.md) | [@MMaxFan](https://x.com/MMaxFan/status/2131656233010753642) |
+| 1047 | GPT-6.3 Astra | [Game demo · Ice cream](usecases/t3.md) | [@OnwUh12](https://x.com/OnwUh12/status/2131655096811622860) |
+| 1081 | GPT-6.3 Astra | [Game demo · Mobile](usecases/u1.md) | [@ikkou](https://x.com/ikkou/status/2131618174210855129) |
+| 1083 | GPT-6.3 Astra | [Game demo · Racing @SadAlbert10](usecases/u3.md) | [@SadAlbert10](https://x.com/SadAlbert10/status/2131618042371354793) |
+| 1087 | GPT-6.3 Astra | [Game demo · Blender](usecases/u7.md) | [@midori_tatsuta](https://x.com/midori_tatsuta/status/2131616322828288062) |
+| 1108 | GPT-6.3 Astra | [Game demo · Elden Ring](usecases/us.md) | [@intheworldofai](https://x.com/intheworldofai/status/2131610999903920218) |
+| 1109 | GPT-6.3 Astra | [Game demo · TypeGPU](usecases/ut.md) | [@reczko_konrad](https://x.com/reczko_konrad/status/2131610510432842090) |
+| 1114 | GPT-6.3 Astra | [Game demo · Subway](usecases/uy.md) | [@bijanbowen](https://x.com/bijanbowen/status/2131609575136890897) |
+| 1123 | GPT-6.3 Astra | [Game demo · Remake](usecases/v7.md) | [@galaad_neau](https://x.com/galaad_neau/status/2131606732275073333) |
+| 1124 | GPT-6.3 Astra | [Game demo · Candy](usecases/v8.md) | [@akokoi1](https://x.com/akokoi1/status/2131606697664000172) |
+| 1133 | GPT-6.3 Astra | [Game demo · VFX](usecases/vh.md) | [@morizou12011](https://x.com/morizou12011/status/2131604032494108868) |
+| 1147 | GPT-6.3 Astra | [Game demo · Zelda](usecases/vv.md) | [@intheworldofai](https://x.com/intheworldofai/status/2131619101118193714) |
+| 1148 | GPT-6.3 Astra | [Game demo · Backrooms](usecases/vw.md) | [@kevin_t_ngo](https://x.com/kevin_t_ngo/status/2131618841864343621) |
+| 1154 | GPT-6.3 Astra | [Game demo · Free assets](usecases/w2.md) | [@condzxyz](https://x.com/condzxyz/status/2131833608134688924) |
+| 1163 | GPT-6.3 Astra | [Game demo · Social Democracy Congress](usecases/wb.md) | [@misebo2001](https://x.com/misebo2001/status/2131720258503471555) |
+| 1175 | GPT-6.3 Astra | [Game demo · Axie](usecases/wn.md) | [@cagyjan1](https://x.com/cagyjan1/status/2131612331314688254) |
+| 1177 | GPT-6.3 Astra | [Game demo · Daytona USA](usecases/wp.md) | [@CHAPTER0423](https://x.com/CHAPTER0423/status/2131605217292783840) |
 | 151 | GPT-6.3 Astra | [A 64 KiB ARM graphics demo](usecases/astra-63-151.md) | [@0x00B1](https://x.com/0x00B1/status/2131492760255369600) |
 | 173 | GPT-6.3 Astra | [A procedural vegetation editor for Three.js](usecases/astra-63-173.md) | [@SamGCoder](https://x.com/SamGCoder/status/2131571758138605893) |
 | 321 | GPT-6.3 Astra | [An immune cell engulfs a bacterium](usecases/astra-63-321.md) | [@UniverseIce](https://x.com/UniverseIce/status/2131562578136662109) |
@@ -216,6 +869,63 @@
 | 314 | GPT-6.3 Astra | [Tool errors and token use on ts-bench](usecases/astra-63-314.md) | [@gosrum](https://x.com/gosrum/status/2131537891973361674) |
 | 317 | GPT-6.3 Astra | [Explainer videos rendered with fframes](usecases/astra-63-317.md) | [@0xfflock](https://x.com/0xfflock/status/2131511433167016234) |
 | 339 | GPT-6.3 Astra | [Reading diplomatic letters from 1840s Saxony](usecases/astra-63-339.md) | [@deredleritt3r](https://x.com/deredleritt3r/status/2131507816342966685) |
+| 387 | GPT-6.3 Astra | [Technical experiment · FFmpeg](usecases/ar.md) | [@0xfflock](https://x.com/0xfflock/status/2131967448530510223) |
+| 391 | GPT-6.3 Astra | [Technical experiment · Gaia DR4](usecases/av.md) | [@1kartikkabadi1](https://x.com/1kartikkabadi1/status/2131962161081753977) |
+| 394 | GPT-6.3 Astra | [Technical experiment · Miso](usecases/ay.md) | [@0interestrates](https://x.com/0interestrates/status/2131960796792099179) |
+| 395 | GPT-6.3 Astra | [Technical experiment · Cloudflare](usecases/az.md) | [@kunchenguid](https://x.com/kunchenguid/status/2131960149325783486) |
+| 406 | GPT-6.3 Astra | [Technical experiment · Meta Muse](usecases/ba.md) | [@AgentMsgr](https://x.com/AgentMsgr/status/2131949496934314048) |
+| 410 | GPT-6.3 Astra | [Technical experiment · C64](usecases/be.md) | [@mrdoob](https://x.com/mrdoob/status/2131945561448452247) |
+| 421 | GPT-6.3 Astra | [Technical experiment · PoE](usecases/bp.md) | [@bherbruckx](https://x.com/bherbruckx/status/2131925035610931322) |
+| 430 | GPT-6.3 Astra | [Simulation · Fabric](usecases/by.md) | [@Da7_Tech](https://x.com/Da7_Tech/status/2131919942597349687) |
+| 445 | GPT-6.3 Astra | [Simulation · Office robots](usecases/cd.md) | [@localghost](https://x.com/localghost/status/2131909673792274477) |
+| 454 | GPT-6.3 Astra | [Technical experiment · Blender × Boat](usecases/cm.md) | [@paukraft](https://x.com/paukraft/status/2131903354020262241) |
+| 461 | GPT-6.3 Astra | [Simulation · Robotics @IsaacSin12](usecases/ct.md) | [@IsaacSin12](https://x.com/IsaacSin12/status/2131894276992971261) |
+| 476 | GPT-6.3 Astra | [Simulation · PhysicsArena](usecases/d8.md) | [@montereylabs](https://x.com/montereylabs/status/2131887013674848738) |
+| 491 | GPT-6.3 Astra | [Technical experiment · Mathematics @LuminaBench](usecases/dn.md) | [@LuminaBench](https://x.com/LuminaBench/status/2131875616488042689) |
+| 496 | GPT-6.3 Astra | [Simulation · Water](usecases/ds.md) | [@BlendiByl](https://x.com/BlendiByl/status/2131872051397062794) |
+| 525 | GPT-6.3 Astra | [Technical experiment · PCB @rameadows](usecases/el.md) | [@rameadows](https://x.com/rameadows/status/2131852975228473699) |
+| 571 | GPT-6.3 Astra | [Technical experiment · 1654](usecases/fv.md) | [@DannyIO](https://x.com/DannyIO/status/2131831380246134890) |
+| 572 | GPT-6.3 Astra | [Technical experiment · USB-C](usecases/fw.md) | [@Michaelskywal](https://x.com/Michaelskywal/status/2131829425377305054) |
+| 575 | GPT-6.3 Astra | [Simulation · Clouds](usecases/fz.md) | [@OdinLovis](https://x.com/OdinLovis/status/2131825651758125216) |
+| 614 | GPT-6.3 Astra | [Simulation · Robotics @ericli_](usecases/h2.md) | [@ericli_](https://x.com/ericli_/status/2131808004307886342) |
+| 633 | GPT-6.3 Astra | [Technical experiment · Erdős](usecases/hl.md) | [@1337isnot1337](https://x.com/1337isnot1337/status/2131797120118116416) |
+| 637 | GPT-6.3 Astra | [Simulation · 3v3](usecases/hp.md) | [@nickbaumann_](https://x.com/nickbaumann_/status/2131796222448894131) |
+| 681 | GPT-6.3 Astra | [Simulation · RL](usecases/ix.md) | [@Angaisb_](https://x.com/Angaisb_/status/2131782398870217077) |
+| 686 | GPT-6.3 Astra | [Technical experiment · Legacy software](usecases/j2.md) | [@kabumaru555](https://x.com/kabumaru555/status/2131780222253236361) |
+| 690 | GPT-6.3 Astra | [Simulation · Humanoid](usecases/j6.md) | [@Curr_Robotics](https://x.com/Curr_Robotics/status/2131779023445594551) |
+| 696 | GPT-6.3 Astra | [Simulation · WebGPU](usecases/jc.md) | [@ivanfioravanti](https://x.com/ivanfioravanti/status/2131777346210591154) |
+| 724 | GPT-6.3 Astra | [Technical experiment · Computer](usecases/k4.md) | [@MiaAI_lab](https://x.com/MiaAI_lab/status/2131763514520043949) |
+| 756 | GPT-6.3 Astra | [Technical experiment · HTML @ali_nojoumi](usecases/l0.md) | [@ali_nojoumi](https://x.com/ali_nojoumi/status/2131749091768189081) |
+| 766 | GPT-6.3 Astra | [Simulation · Ray tracing](usecases/la.md) | [@Jaenam97](https://x.com/Jaenam97/status/2131746511138480391) |
+| 781 | GPT-6.3 Astra | [Technical experiment · WebFS](usecases/lp.md) | [@zebassembly](https://x.com/zebassembly/status/2131743309995426277) |
+| 782 | GPT-6.3 Astra | [Simulation · Boat](usecases/lq.md) | [@KanaWorks_AI](https://x.com/KanaWorks_AI/status/2131743125647614228) |
+| 792 | GPT-6.3 Astra | [Technical experiment · GI](usecases/m0.md) | [@josesaezmerino](https://x.com/josesaezmerino/status/2131740758558285847) |
+| 803 | GPT-6.3 Astra | [Technical experiment · Microfilm](usecases/mb.md) | [@HistoryGPT](https://x.com/HistoryGPT/status/2131737866803839245) |
+| 825 | GPT-6.3 Astra | [Technical experiment · MSL](usecases/mx.md) | [@paseriINU](https://x.com/paseriINU/status/2131732107584295081) |
+| 842 | GPT-6.3 Astra | [Technical experiment · ミクロコスモス](usecases/ne.md) | [@DEGwer3456](https://x.com/DEGwer3456/status/2131729098930348386) |
+| 852 | GPT-6.3 Astra | [Simulation · Collapse](usecases/no.md) | [@PhotoGarrido](https://x.com/PhotoGarrido/status/2131724472788857105) |
+| 857 | GPT-6.3 Astra | [Technical experiment · Openbot](usecases/nt.md) | [@norbertbodziony](https://x.com/norbertbodziony/status/2131723262782492961) |
+| 864 | GPT-6.3 Astra | [Technical experiment · Autonomous Foundry](usecases/o0.md) | [@AlicanKiraz0](https://x.com/AlicanKiraz0/status/2131721344521842845) |
+| 870 | GPT-6.3 Astra | [Simulation · VAR](usecases/o6.md) | [@mustafaergisi](https://x.com/mustafaergisi/status/2131718046620492186) |
+| 888 | GPT-6.3 Astra | [Technical experiment · PCB @meishengsimon](usecases/oo.md) | [@meishengsimon](https://x.com/meishengsimon/status/2131713179856130080) |
+| 890 | GPT-6.3 Astra | [Simulation · Ocean](usecases/oq.md) | [@painn_x](https://x.com/painn_x/status/2131712900297289810) |
+| 917 | GPT-6.3 Astra | [Technical experiment · Excel](usecases/ph.md) | [@tagami_pq](https://x.com/tagami_pq/status/2131704296811151619) |
+| 919 | GPT-6.3 Astra | [Simulation · Town](usecases/pj.md) | [@AnikaCodes](https://x.com/AnikaCodes/status/2131702614626812082) |
+| 946 | GPT-6.3 Astra | [Technical experiment · Mathematics @gokayfem](usecases/qa.md) | [@gokayfem](https://x.com/gokayfem/status/2131692150463271202) |
+| 976 | GPT-6.3 Astra | [Simulation · Metal](usecases/r4.md) | [@taiyo_ai_gakuse](https://x.com/taiyo_ai_gakuse/status/2131679502229282925) |
+| 1003 | GPT-6.3 Astra | [Technical experiment · HTML @ShazXcode](usecases/rv.md) | [@ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) |
+| 1024 | GPT-6.3 Astra | [Simulation · Weather](usecases/sg.md) | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2131666142129537058) |
+| 1057 | GPT-6.3 Astra | [Technical experiment · Neural network](usecases/td.md) | [@bebuu_ai](https://x.com/bebuu_ai/status/2131626560931410431) |
+| 1064 | GPT-6.3 Astra | [Technical experiment · Irodori TTS](usecases/tk.md) | [@AILogDev](https://x.com/AILogDev/status/2131623820557709373) |
+| 1067 | GPT-6.3 Astra | [Simulation · Gravity](usecases/tn.md) | [@xiangning0](https://x.com/xiangning0/status/2131622323467718861) |
+| 1072 | GPT-6.3 Astra | [Simulation · 中日新聞杯](usecases/ts.md) | [@kaityou0514](https://x.com/kaityou0514/status/2131619997571325986) |
+| 1090 | GPT-6.3 Astra | [Simulation · Three.js](usecases/ua.md) | [@SamGCoder](https://x.com/SamGCoder/status/2131615865103876527) |
+| 1119 | GPT-6.3 Astra | [Simulation · Tokyo](usecases/v3.md) | [@Nameiseuforico](https://x.com/Nameiseuforico/status/2131607966805823801) |
+| 1152 | GPT-6.3 Astra | [Technical experiment · Cairo Genizah](usecases/w0.md) | [@mickeyxfriedman](https://x.com/mickeyxfriedman/status/2131857191892066653) |
+| 1162 | GPT-6.3 Astra | [Technical experiment · C++ renderer](usecases/wa.md) | [@petergostev](https://x.com/petergostev/status/2131720868820656458) |
+| 1164 | GPT-6.3 Astra | [Technical experiment · Fragment shaders](usecases/wc.md) | [@gokayfem](https://x.com/gokayfem/status/2131694921220579587) |
+| 1167 | GPT-6.3 Astra | [Simulation · Ashen 3D](usecases/wf.md) | [@mansfieldrv6](https://x.com/mansfieldrv6/status/2131684293877313854) |
+| 1176 | GPT-6.3 Astra | [Technical experiment · Gothic towers](usecases/wo.md) | [@emollick](https://x.com/emollick/status/2131606595498893821) |
 | 333 | GPT-6.3 Astra | [A side-by-side interface design test](usecases/astra-63-333.md) | [@developedbyed](https://x.com/developedbyed/status/2131521902963220822) |
 | 375 | GPT-6.3 Astra | [Comparing two first drafts of a phone layout](usecases/astra-63-375.md) | [@jaimintf](https://x.com/jaimintf/status/2131503341771645090) |
 | 245 | GPT-6.3 Astra | [A personal app before and after redesign](usecases/astra-63-245.md) | [@mikepat711](https://x.com/mikepat711/status/2131517274280378416) |
@@ -228,6 +938,53 @@
 | 268 | GPT-6.3 Astra | [A personal site built from conversation context](usecases/astra-63-268.md) | [@arihantbansal](https://x.com/arihantbansal/status/2131505336616108124) |
 | 329 | GPT-6.3 Astra | [Two models tackle a 3D card and racing game](usecases/astra-63-329.md) | [@edteamlat](https://x.com/edteamlat/status/2131540307271622991) |
 | 341 | GPT-6.3 Astra | [Taking a fictional soda from sketch to storefront](usecases/astra-63-341.md) | [@gregisenberg](https://x.com/gregisenberg/status/2131501087408407006) |
+| 418 | GPT-6.3 Astra | [Interface design · Web @takekapp](usecases/bm.md) | [@takekapp](https://x.com/takekapp/status/2131927078069272621) |
+| 423 | GPT-6.3 Astra | [Interface design · Butterfly Atlas](usecases/br.md) | [@DeryaTR_](https://x.com/DeryaTR_/status/2131924562853921185) |
+| 424 | GPT-6.3 Astra | [Interface design · Lo-fi](usecases/bs.md) | [@Web3Niels](https://x.com/Web3Niels/status/2131924022531133711) |
+| 427 | GPT-6.3 Astra | [Interface design · PowerPoint](usecases/bv.md) | [@yamachan_ai_log](https://x.com/yamachan_ai_log/status/2131921918324592919) |
+| 429 | GPT-6.3 Astra | [Interface design · Kyoto](usecases/bx.md) | [@Yanagi_1112](https://x.com/Yanagi_1112/status/2131920505813029177) |
+| 543 | GPT-6.3 Astra | [Interface design · Vienna](usecases/f3.md) | [@iambriccardo](https://x.com/iambriccardo/status/2131843098036592935) |
+| 544 | GPT-6.3 Astra | [Interface design · Codex](usecases/f4.md) | [@BradGroux](https://x.com/BradGroux/status/2131842848144171386) |
+| 552 | GPT-6.3 Astra | [Interface design · Web @amirhossein693](usecases/fc.md) | [@amirhossein693](https://x.com/amirhossein693/status/2131840301811548196) |
+| 564 | GPT-6.3 Astra | [Interface design · Apps](usecases/fo.md) | [@soareso](https://x.com/soareso/status/2131835196043595877) |
+| 566 | GPT-6.3 Astra | [Interface design · Widgets](usecases/fq.md) | [@rahulbhadoriiya](https://x.com/rahulbhadoriiya/status/2131833957394305249) |
+| 576 | GPT-6.3 Astra | [Interface design · Liquid Glass @AmirMushich](usecases/g0.md) | [@AmirMushich](https://x.com/AmirMushich/status/2131825532946047164) |
+| 583 | GPT-6.3 Astra | [Interface design · Windows](usecases/g7.md) | [@sajjadmrx](https://x.com/sajjadmrx/status/2131822105398292615) |
+| 595 | GPT-6.3 Astra | [Interface design · Omarchy](usecases/gj.md) | [@iamdothash](https://x.com/iamdothash/status/2131816746663157970) |
+| 602 | GPT-6.3 Astra | [Interface design · Snow](usecases/gq.md) | [@jmwind](https://x.com/jmwind/status/2131812335635386509) |
+| 636 | GPT-6.3 Astra | [Interface design · Landing page](usecases/ho.md) | [@emanueledpt](https://x.com/emanueledpt/status/2131796498530861217) |
+| 647 | GPT-6.3 Astra | [Interface design · Airbnb](usecases/hz.md) | [@Jaytel](https://x.com/Jaytel/status/2131793906920738907) |
+| 700 | GPT-6.3 Astra | [Interface design · Dark mode](usecases/jg.md) | [@matteodotsui](https://x.com/matteodotsui/status/2131776178218561556) |
+| 704 | GPT-6.3 Astra | [Interface design · Liquid Glass @double_asa](usecases/jk.md) | [@double_asa](https://x.com/double_asa/status/2131772863501976055) |
+| 725 | GPT-6.3 Astra | [Interface design · macOS](usecases/k5.md) | [@argofowl](https://x.com/argofowl/status/2131763221208195549) |
+| 753 | GPT-6.3 Astra | [Interface design · Fortune](usecases/kx.md) | [@nezumi_uranai](https://x.com/nezumi_uranai/status/2131749275210309844) |
+| 763 | GPT-6.3 Astra | [Interface design · Live2D](usecases/l7.md) | [@de_nier_ai](https://x.com/de_nier_ai/status/2131746912391041045) |
+| 767 | GPT-6.3 Astra | [Interface design · Ski](usecases/lb.md) | [@ianneo_ai](https://x.com/ianneo_ai/status/2131746500971827541) |
+| 787 | GPT-6.3 Astra | [Interface design · Agents](usecases/lv.md) | [@wescld](https://x.com/wescld/status/2131742070947856746) |
+| 809 | GPT-6.3 Astra | [Interface design · Chat](usecases/mh.md) | [@kanon_chikin](https://x.com/kanon_chikin/status/2131736933298848128) |
+| 814 | GPT-6.3 Astra | [Interface design · Bento](usecases/mm.md) | [@emanueledpt](https://x.com/emanueledpt/status/2131736092382826542) |
+| 817 | GPT-6.3 Astra | [Interface design · Website](usecases/mp.md) | [@SiftByte](https://x.com/SiftByte/status/2131734375377289498) |
+| 833 | GPT-6.3 Astra | [Interface design · Grok Engine](usecases/n5.md) | [@brainage19](https://x.com/brainage19/status/2131731047570374716) |
+| 834 | GPT-6.3 Astra | [Interface design · HTML](usecases/n6.md) | [@yamachan_ai_log](https://x.com/yamachan_ai_log/status/2131730963973783556) |
+| 869 | GPT-6.3 Astra | [Interface design · Portfolio @chunxiangai](usecases/o5.md) | [@chunxiangai](https://x.com/chunxiangai/status/2131718059291504988) |
+| 951 | GPT-6.3 Astra | [Interface design · Case Atlas](usecases/qf.md) | [@ChrisHKAI](https://x.com/ChrisHKAI/status/2131690528005619864) |
+| 957 | GPT-6.3 Astra | [Interface design · Menu](usecases/ql.md) | [@Suisaeki](https://x.com/Suisaeki/status/2131687363768414619) |
+| 972 | GPT-6.3 Astra | [Interface design · Onboarding series](usecases/r0.md) | [@turingou](https://x.com/turingou/status/2131681384272142726) |
+| 987 | GPT-6.3 Astra | [Interface design · OpenUsage](usecases/rf.md) | [@robinebers](https://x.com/robinebers/status/2131677313012220390) |
+| 990 | GPT-6.3 Astra | [Interface design · Portfolio @Bunnyyxtan](usecases/ri.md) | [@Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) |
+| 1005 | GPT-6.3 Astra | [Interface design · File library](usecases/rx.md) | [@davis7](https://x.com/davis7/status/2131669907888832810) |
+| 1027 | GPT-6.3 Astra | [Interface design · Micrographics](usecases/sj.md) | [@jshguo](https://x.com/jshguo/status/2131664817752559923) |
+| 1039 | GPT-6.3 Astra | [Interface design · UGC](usecases/sv.md) | [@spect3ral](https://x.com/spect3ral/status/2131657544485769231) |
+| 1048 | GPT-6.3 Astra | [Interface design · Amp](usecases/t4.md) | [@thorstenball](https://x.com/thorstenball/status/2131654491942613281) |
+| 1052 | GPT-6.3 Astra | [Interface design · Florist](usecases/t8.md) | [@halukik_0520](https://x.com/halukik_0520/status/2131628132365148615) |
+| 1053 | GPT-6.3 Astra | [Interface design · VOSU](usecases/t9.md) | [@dftyuon](https://x.com/dftyuon/status/2131627653241459001) |
+| 1060 | GPT-6.3 Astra | [Interface design · Slides](usecases/tg.md) | [@uchita_success](https://x.com/uchita_success/status/2131624860703154478) |
+| 1069 | GPT-6.3 Astra | [Interface design · AETHER](usecases/tp.md) | [@ivanfioravanti](https://x.com/ivanfioravanti/status/2131621317094875325) |
+| 1075 | GPT-6.3 Astra | [Interface design · Ultra](usecases/tv.md) | [@turingou](https://x.com/turingou/status/2131619679534010583) |
+| 1121 | GPT-6.3 Astra | [Interface design · PGSM](usecases/v5.md) | [@wiz_mnb](https://x.com/wiz_mnb/status/2131607018234691864) |
+| 1159 | GPT-6.3 Astra | [Interface design · Photo doodles](usecases/w7.md) | [@spenciefy](https://x.com/spenciefy/status/2131795251669156052) |
+| 1161 | GPT-6.3 Astra | [Interface design · Nano Banana 3](usecases/w9.md) | [@0xGoldTooth](https://x.com/0xGoldTooth/status/2131722422487257495) |
+| 1168 | GPT-6.3 Astra | [Interface design · Shopify globe](usecases/wg.md) | [@NathanNoCode](https://x.com/NathanNoCode/status/2131673020238582091) |
 | 208 | GPT-6.3 Astra | [A four-panel comic drawn with vectors](usecases/astra-63-208.md) | [@nayuengin](https://x.com/nayuengin/status/2131535355296043231) |
 | 256 | GPT-6.3 Astra | [A landscape in simulated pastel and chalk](usecases/astra-63-256.md) | [@YanqingCheng](https://x.com/YanqingCheng/status/2131512005773480075) |
 | 237 | GPT-6.3 Astra | [An oil painting built stroke by stroke](usecases/astra-63-237.md) | [@MrTacticalX](https://x.com/MrTacticalX/status/2131520787115049238) |
@@ -243,6 +1000,44 @@
 | 312 | GPT-6.3 Astra | [A BMW M4 CS drawn in SVG](usecases/astra-63-312.md) | [@HarshithLucky3](https://x.com/HarshithLucky3/status/2131492567904817646) |
 | 327 | GPT-6.3 Astra | [An open-ended self-portrait](usecases/astra-63-327.md) | [@VoidStateKate](https://x.com/VoidStateKate/status/2131566776139890869) |
 | 343 | GPT-6.3 Astra | [Comparing first attempts against concept art](usecases/astra-63-343.md) | [@PSDWizzard](https://x.com/PSDWizzard/status/2131493459848741249) |
+| 398 | GPT-6.3 Astra | [Visual study · 600 dpi](usecases/b2.md) | [@masamune_sakaki](https://x.com/masamune_sakaki/status/2131958294491324919) |
+| 401 | GPT-6.3 Astra | [Visual study · PNG · 600 dpi](usecases/b5.md) | [@sword78k](https://x.com/sword78k/status/2131954297009283314) |
+| 419 | GPT-6.3 Astra | [Visual study · Coffee](usecases/bn.md) | [@guilippert_v4](https://x.com/guilippert_v4/status/2131925733282927105) |
+| 484 | GPT-6.3 Astra | [Visual study · Mona Lisa × 2](usecases/dg.md) | [@ariszotle](https://x.com/ariszotle/status/2131879687697969270) |
+| 518 | GPT-6.3 Astra | [Visual study · System design](usecases/ee.md) | [@rohandevs](https://x.com/rohandevs/status/2131859743794991114) |
+| 557 | GPT-6.3 Astra | [Visual study · Midjourney](usecases/fh.md) | [@h4nkdog](https://x.com/h4nkdog/status/2131838661339529245) |
+| 563 | GPT-6.3 Astra | [Visual study · Game Boy Color](usecases/fn.md) | [@shaunralston](https://x.com/shaunralston/status/2131835225387012199) |
+| 584 | GPT-6.3 Astra | [Visual study · Portrait](usecases/g8.md) | [@Davidvsrlbi](https://x.com/Davidvsrlbi/status/2131821587380973965) |
+| 589 | GPT-6.3 Astra | [Visual study · Before the Paw Comes Down](usecases/gd.md) | [@aliceisplaying](https://x.com/aliceisplaying/status/2131819362105671917) |
+| 605 | GPT-6.3 Astra | [Visual study · Revision](usecases/gt.md) | [@linaqruf_](https://x.com/linaqruf_/status/2131811265928729007) |
+| 640 | GPT-6.3 Astra | [Visual study · SECTOR 09](usecases/hs.md) | [@studio_yebisu](https://x.com/studio_yebisu/status/2131795727986966642) |
+| 654 | GPT-6.3 Astra | [Visual study · Manga](usecases/i6.md) | [@shi666](https://x.com/shi666/status/2131791089917128815) |
+| 658 | GPT-6.3 Astra | [Visual study · Rain](usecases/ia.md) | [@argofowl](https://x.com/argofowl/status/2131788938046246978) |
+| 680 | GPT-6.3 Astra | [Visual study · Poster](usecases/iw.md) | [@Davidvsrlbi](https://x.com/Davidvsrlbi/status/2131782592563229027) |
+| 692 | GPT-6.3 Astra | [Visual study · Goku @voxelbench](usecases/j8.md) | [@voxelbench](https://x.com/voxelbench/status/2131778842612191542) |
+| 717 | GPT-6.3 Astra | [Visual study · Paint @The_Alex](usecases/jx.md) | [@The_Alex](https://x.com/The_Alex/status/2131766039201394882) |
+| 729 | GPT-6.3 Astra | [Visual study · Oil](usecases/k9.md) | [@aliceisplaying](https://x.com/aliceisplaying/status/2131761267073282120) |
+| 730 | GPT-6.3 Astra | [Visual study · Arknights](usecases/ka.md) | [@Zichan_AIart](https://x.com/Zichan_AIart/status/2131761166871564581) |
+| 735 | GPT-6.3 Astra | [Visual study · Pixel art @developedbyed](usecases/kf.md) | [@developedbyed](https://x.com/developedbyed/status/2131758140966224351) |
+| 736 | GPT-6.3 Astra | [Visual study · Mosaic](usecases/kg.md) | [@roach998664](https://x.com/roach998664/status/2131758099224789274) |
+| 788 | GPT-6.3 Astra | [Visual study · Goku @teKa088](usecases/lw.md) | [@teKa088](https://x.com/teKa088/status/2131741919051137442) |
+| 835 | GPT-6.3 Astra | [Visual study · Timelapse @GianMattya](usecases/n7.md) | [@GianMattya](https://x.com/GianMattya/status/2131730742652944645) |
+| 855 | GPT-6.3 Astra | [Visual study · Wisteria](usecases/nr.md) | [@tadaima_sagashi](https://x.com/tadaima_sagashi/status/2131723752744657226) |
+| 885 | GPT-6.3 Astra | [Visual study · Sam Altman](usecases/ol.md) | [@CodeByPoonam](https://x.com/CodeByPoonam/status/2131713738000699435) |
+| 901 | GPT-6.3 Astra | [Visual study · Winter](usecases/p1.md) | [@KittenKiki15](https://x.com/KittenKiki15/status/2131710333668803063) |
+| 923 | GPT-6.3 Astra | [Visual study · Layers](usecases/pn.md) | [@korodesign](https://x.com/korodesign/status/2131700335127515530) |
+| 983 | GPT-6.3 Astra | [Visual study · Paint @microdurian](usecases/rb.md) | [@microdurian](https://x.com/microdurian/status/2131678000555164074) |
+| 998 | GPT-6.3 Astra | [Visual study · Anime](usecases/rq.md) | [@yygqdkqk](https://x.com/yygqdkqk/status/2131672577596924182) |
+| 1007 | GPT-6.3 Astra | [Visual study · Timelapse @toyxyz3](usecases/rz.md) | [@toyxyz3](https://x.com/toyxyz3/status/2131669576094249384) |
+| 1014 | GPT-6.3 Astra | [Visual study · Line art](usecases/s6.md) | [@GingaBanko20XX](https://x.com/GingaBanko20XX/status/2131668295724171667) |
+| 1045 | GPT-6.3 Astra | [Visual study · Branding @the_red_designr](usecases/t1.md) | [@the_red_designr](https://x.com/the_red_designr/status/2131656021974438379) |
+| 1063 | GPT-6.3 Astra | [Visual study · Brush](usecases/tj.md) | [@yygqdkqk](https://x.com/yygqdkqk/status/2131624025097203743) |
+| 1091 | GPT-6.3 Astra | [Visual study · Pixel art @shaunralston](usecases/ub.md) | [@shaunralston](https://x.com/shaunralston/status/2131615412878189024) |
+| 1099 | GPT-6.3 Astra | [Visual study · Pixel art @KentonVarda](usecases/uj.md) | [@KentonVarda](https://x.com/KentonVarda/status/2131613144229314738) |
+| 1101 | GPT-6.3 Astra | [Visual study · Branding @jiayuan_jy](usecases/ul.md) | [@jiayuan_jy](https://x.com/jiayuan_jy/status/2131612796404302181) |
+| 1134 | GPT-6.3 Astra | [Visual study · 兰亭序](usecases/vi.md) | [@nicekate8888](https://x.com/nicekate8888/status/2131603301489864815) |
+| 1153 | GPT-6.3 Astra | [Visual study · Lumen](usecases/w1.md) | [@mondmondmondmon](https://x.com/mondmondmondmon/status/2131841739375951928) |
+| 1169 | GPT-6.3 Astra | [Visual study · Manga storyboard](usecases/wh.md) | [@yuuri_aimanga](https://x.com/yuuri_aimanga/status/2131666058763497692) |
 | 136 | GPT-6.2 Astra | [Two animated koi ponds with different run costs](usecases/astra-62-136.md) | [@vib3coded](https://x.com/vib3coded/status/2124612292490752267) |
 | 137 | GPT-6.2 Astra | [Three models animate the Space Train brief](usecases/astra-62-137.md) | [@EnvolDev](https://x.com/EnvolDev/status/2124600807123288538) |
 | 139 | GPT-6.2 Astra | [Two Eiffel Tower flyovers at Extra High effort](usecases/astra-62-139.md) | [@EnvolDev](https://x.com/EnvolDev/status/2124540409242071503) |

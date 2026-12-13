@@ -1,0 +1,28 @@
+<a id="case-895"></a>
+### 案例 895: [短片·赛博朋克 @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (作者 [@KawaiiSamizu](https://x.com/KawaiiSamizu))
+
+[返回画廊](../../README_zh-CN.md#case-895) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·赛博朋克
+
+演示素材 · ▶ 30.0 s / ▶ 30.0 s / ▧ 2263 × 3276
+
+<details><summary>英文原帖说明</summary>
+
+The author compared successive versions of a cyberpunk sequence produced in persistent mode.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-0-8eff2c1c56b61f67f7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-0-8eff2c1c56b61f67f7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-0-poster-e9077ac911c6bfac5e.jpg" alt="短片·赛博朋克 @KawaiiSamizu"></a>
+
+[观看完整视频 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-1-6a3a235ee4074e4014.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-1-6a3a235ee4074e4014.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-1-poster-0026b168321686af2c.jpg" alt="短片·赛博朋克 @KawaiiSamizu"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-2-a99046e80a3267ac2c.jpg" alt="短片·赛博朋克 @KawaiiSamizu">

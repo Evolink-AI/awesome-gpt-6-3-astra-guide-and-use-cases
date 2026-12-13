@@ -1,0 +1,22 @@
+<a id="case-427"></a>
+### Пример 427: [Макет PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (автор [@yamachan_ai_log](https://x.com/yamachan_ai_log))
+
+[К галерее](../../README_ru.md#case-427) · GPT-6.3 Astra
+
+**Определите первое предлагаемое действие и отвлекающие элементы.**
+
+Задача · Дизайн интерфейсов и продуктов · Макет PowerPoint
+
+Опубликованные материалы · ▶ 36.7 s
+
+<details><summary>Пояснения на английском</summary>
+
+The presenter used editable shapes and freeform drawings for the business model slides.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131921918324592919-0-1c5d1d5ec04f92d438.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131921918324592919-0-1c5d1d5ec04f92d438.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131921918324592919-0-poster-24be47ee1108af0ec3.jpg" alt="Макет PowerPoint"></a>

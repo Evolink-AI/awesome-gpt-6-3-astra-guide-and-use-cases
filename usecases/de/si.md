@@ -1,0 +1,22 @@
+<a id="case-1026"></a>
+### Fall 1026: [3D-Umgebung·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (von [@wanxubo](https://x.com/wanxubo))
+
+[Zur Galerie](../../README_de.md#case-1026) · GPT-6.3 Astra
+
+**Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
+
+Aufgabe · 3D-Modellierung und Bewegungsrekonstruktion · 3D-Umgebung·Terracotta
+
+Gezeigtes Material · ▶ 31.0 s
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The reconstruction places a group of terracotta warriors in their exhibition setting.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131665505706786894-0-9d5375e7487d6f5d6a.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131665505706786894-0-9d5375e7487d6f5d6a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131665505706786894-0-poster-2cf55418624ecd5241.jpg" alt="3D-Umgebung·Terracotta"></a>

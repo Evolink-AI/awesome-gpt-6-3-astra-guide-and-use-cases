@@ -1,0 +1,22 @@
+<a id="case-443"></a>
+### Cas 443: [Jeu·Open world](https://x.com/AshizawaKamome/status/2131911246832419215) (par [@AshizawaKamome](https://x.com/AshizawaKamome))
+
+[Retour à la galerie](../../README_fr.md#case-443) · GPT-6.3 Astra
+
+**Suivez une action et repérez comment la scène en indique le résultat.**
+
+Tâche · Jeux et mondes interactifs · Jeu·Open world
+
+Médias publiés · ▶ 53.5 s
+
+<details><summary>Notes en anglais</summary>
+
+The author left an existing game for overnight refinement and shared its teaser.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-5fa6d7094196fdac04.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-5fa6d7094196fdac04.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-poster-0abf804200536c227c.jpg" alt="Jeu·Open world"></a>

@@ -1,0 +1,22 @@
+<a id="case-843"></a>
+### 事例 843: [短編·C++](https://x.com/LanzhiAI/status/2131728564194340971) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
+
+[一覧に戻る](../../README_ja.md#case-843) · GPT-6.3 Astra
+
+**前景の端と背景のずれからカメラの動きを読みましょう。**
+
+実演内容 · コードによる映像制作とアニメーション · 短編·C++ (C++)
+
+公開された素材 · ▶ 42.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator used C++ to render a floating city inspired by Castle in the Sky.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-poster-094702ef537823fb11.jpg" alt="短編·C++"></a>

@@ -1,0 +1,20 @@
+<a id="case-767"></a>
+### Fall 767: [Oberflächendesign·Ski](https://x.com/ianneo_ai/status/2131746500971827541) (von [@ianneo_ai](https://x.com/ianneo_ai))
+
+[Zur Galerie](../../README_de.md#case-767) · GPT-6.3 Astra
+
+**Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
+
+Aufgabe · UI- und Produktdesign · Oberflächendesign·Ski
+
+Gezeigtes Material · ▧ 2880 × 2160
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The design brief pairs a ski companion app with a Christmas snow scene.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Oberflächendesign·Ski">

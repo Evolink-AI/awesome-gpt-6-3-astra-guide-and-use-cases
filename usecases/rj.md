@@ -1,0 +1,18 @@
+<a id="case-991"></a>
+### Case 991: [3D environment · Tokyo Tower](https://x.com/hak/status/2131675526834348206) (by [@hak](https://x.com/hak))
+
+[Back to gallery](../README.md#case-991) · GPT-6.3 Astra
+
+**Pick a landmark and use the surrounding objects to estimate its scale.**
+
+The creator revisited Tokyo Tower to compare structural detail with an earlier attempt.
+
+Published media · ▶ 23.5 s / ▧ 1170 × 1599
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-poster-926f34af9f8ad2cc73.jpg" alt="3D environment · Tokyo Tower"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-1-a51442d2ebde6b3ce5.jpg" alt="3D environment · Tokyo Tower">

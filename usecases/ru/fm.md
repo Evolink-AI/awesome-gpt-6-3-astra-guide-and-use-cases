@@ -1,0 +1,22 @@
+<a id="case-562"></a>
+### Пример 562: [Звук Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (автор [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
+
+[К галерее](../../README_ru.md#case-562) · GPT-6.3 Astra
+
+**Проследите музыкальную фразу и отметьте смену ритма или акцента.**
+
+Задача · Создание музыки и анализ звука и видео · Звук Orchestra
+
+Опубликованные материалы · ▶ 308.5 s
+
+<details><summary>Пояснения на английском</summary>
+
+The brief called for an orchestral score for a science fiction film and animated playback. The creator reports 19 instruments in a single HTML file.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Звук Orchestra"></a>

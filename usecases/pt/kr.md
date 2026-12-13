@@ -1,0 +1,22 @@
+<a id="case-747"></a>
+### Caso 747: [Modelo·Depth](https://x.com/AmirMushich/status/2131752179845546132) (por [@AmirMushich](https://x.com/AmirMushich))
+
+[Voltar à galeria](../../README_pt.md#case-747) · GPT-6.3 Astra
+
+**Examine a silhueta e depois as junções das superfícies.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Modelo·Depth
+
+Material publicado · ▶ 15.2 s
+
+<details><summary>Notas em inglês</summary>
+
+The experiment places tracking graphics over depth data extracted from a video.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-poster-00b9c9e5d7480f6c74.jpg" alt="Modelo·Depth"></a>

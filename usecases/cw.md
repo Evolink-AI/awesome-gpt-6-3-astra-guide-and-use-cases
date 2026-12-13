@@ -1,0 +1,14 @@
+<a id="case-464"></a>
+### Case 464: [3D model · Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (by [@ForwardEditor](https://x.com/ForwardEditor))
+
+[Back to gallery](../README.md#case-464) · GPT-6.3 Astra
+
+**Check the silhouette first, then inspect how surfaces meet around small details.**
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+Published media · ▧ 1254 × 1254
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="3D model · Blender @ForwardEditor">

@@ -1,0 +1,14 @@
+<a id="case-894"></a>
+### Case 894: [3D model · Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (by [@aruaru_outlaw](https://x.com/aruaru_outlaw))
+
+[Back to gallery](../README.md#case-894) · GPT-6.3 Astra
+
+**Check the silhouette first, then inspect how surfaces meet around small details.**
+
+The creator tested modeling through a character dress-up exercise.
+
+Published media · ▧ 1920 × 1080
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEVTDFzEEQn.jpg" alt="3D model · Dress-up">

@@ -1,0 +1,16 @@
+<a id="case-643"></a>
+### Case 643: [Music video · Suno @tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) (by [@tsuchinao83](https://x.com/tsuchinao83))
+
+[Back to gallery](../README.md#case-643) · GPT-6.3 Astra
+
+**Replay a transition and check what carries the viewer into the next shot.**
+
+The artist supplied a Suno song and character data. Blender was used for the character animation.
+
+Published media · ▶ 59.9 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795068814238181-0-11a7a60ec7fdc259e2.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795068814238181-0-11a7a60ec7fdc259e2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795068814238181-0-poster-a0670cc589d6423790.jpg" alt="Music video · Suno @tsuchinao83"></a>

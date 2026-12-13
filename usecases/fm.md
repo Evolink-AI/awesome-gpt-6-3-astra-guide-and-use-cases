@@ -1,0 +1,16 @@
+<a id="case-562"></a>
+### Case 562: [Sound and music · Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (by [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
+
+[Back to gallery](../README.md#case-562) · GPT-6.3 Astra
+
+**Follow one musical phrase and mark where its timing or emphasis changes.**
+
+The brief called for an orchestral score for a science fiction film and animated playback. The creator reports 19 instruments in a single HTML file.
+
+Published media · ▶ 308.5 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Sound and music · Orchestra"></a>

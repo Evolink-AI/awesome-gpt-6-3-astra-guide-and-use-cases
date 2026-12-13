@@ -1,0 +1,20 @@
+<a id="case-591"></a>
+### Fall 591: [3D-Modell·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (von [@conpachi1](https://x.com/conpachi1))
+
+[Zur Galerie](../../README_de.md#case-591) · GPT-6.3 Astra
+
+**Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
+
+Aufgabe · 3D-Modellierung und Bewegungsrekonstruktion · 3D-Modell·Photomatch
+
+Gezeigtes Material · ▧ 1600 × 1182
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The author corrected a car model over several rounds of photo matching.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="3D-Modell·Photomatch">

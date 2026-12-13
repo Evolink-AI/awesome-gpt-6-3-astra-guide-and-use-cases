@@ -1,0 +1,22 @@
+<a id="case-714"></a>
+### 事例 714: [ゲーム·Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (作者 [@Lummox_eth](https://x.com/Lummox_eth))
+
+[一覧に戻る](../../README_ja.md#case-714) · GPT-6.3 Astra
+
+**一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
+
+実演内容 · ゲームとインタラクティブな世界 · ゲーム·Alien invasion
+
+公開された素材 · ▶ 69.2 s
+
+<details><summary>英語での補足説明</summary>
+
+The browser game stages four waves of an alien invasion.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767529282376074-0-9063737c5d07355729.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767529282376074-0-9063737c5d07355729.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767529282376074-0-poster-ad719f7da038acc823.jpg" alt="ゲーム·Alien invasion"></a>

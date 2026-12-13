@@ -1,0 +1,22 @@
+<a id="case-911"></a>
+### 사례 911: [공간·Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (제작자 [@SahilPanhotra](https://x.com/SahilPanhotra))
+
+[갤러리로 돌아가기](../../README_ko.md#case-911) · GPT-6.3 Astra
+
+**기준점을 고르고 주변 사물로 크기를 가늠하세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 공간·Cosmic turtle
+
+공개 자료 · ▶ 72.0 s
+
+<details><summary>영문 설명</summary>
+
+The world-building brief places a universe on the back of a cosmic turtle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706622993117595-0-244516cffdbbc8b358.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706622993117595-0-244516cffdbbc8b358.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706622993117595-0-poster-1d5de55134459f34de.jpg" alt="공간·Cosmic turtle"></a>

@@ -1,0 +1,16 @@
+<a id="case-821"></a>
+### Case 821: [Short film · Three.js @Dorianxxbt](https://x.com/Dorianxxbt/status/2131732938689524170) (by [@Dorianxxbt](https://x.com/Dorianxxbt))
+
+[Back to gallery](../README.md#case-821) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The animated character surfs through a flooded city alongside dolphins in Three.js.
+
+Published media · ▶ 15.3 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-8d9a962d1612f76bd6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-8d9a962d1612f76bd6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-poster-1ff67a18dd9a37ace7.jpg" alt="Short film · Three.js @Dorianxxbt"></a>

@@ -1,0 +1,16 @@
+<a id="case-1057"></a>
+### Case 1057: [Technical experiment · Neural network](https://x.com/bebuu_ai/status/2131626560931410431) (by [@bebuu_ai](https://x.com/bebuu_ai))
+
+[Back to gallery](../README.md#case-1057) · GPT-6.3 Astra
+
+**Choose one matching feature in both versions and compare it at the same scale.**
+
+Astra and Gemini were asked to build a neural network from scratch.
+
+Published media · ▶ 60.7 s
+
+Type: Evaluation | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626560931410431-0-c129c9d85ca681eed5.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626560931410431-0-c129c9d85ca681eed5.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626560931410431-0-poster-d52c101a6e0afe8f5d.jpg" alt="Technical experiment · Neural network"></a>

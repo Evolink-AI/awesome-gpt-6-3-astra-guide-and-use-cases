@@ -1,0 +1,22 @@
+<a id="case-916"></a>
+### Пример 916: [Мир Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (автор [@TypingMindApp](https://x.com/TypingMindApp))
+
+[К галерее](../../README_ru.md#case-916) · GPT-6.3 Astra
+
+**Сравните одну деталь обеих версий в одном масштабе.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир Bamboo (Three.js)
+
+Опубликованные материалы · ▶ 27.3 s
+
+<details><summary>Пояснения на английском</summary>
+
+The author compares bamboo forests made with Astra and Fable.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704488675434542-0-108adba0e4fe70978d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704488675434542-0-108adba0e4fe70978d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704488675434542-0-poster-4f0d2cbdd661bcaa1d.jpg" alt="Мир Bamboo"></a>

@@ -1,0 +1,22 @@
+<a id="case-450"></a>
+### 案例 450: [音樂·Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (作者 [@velzied](https://x.com/velzied))
+
+[返回畫廊](../../README_zh-TW.md#case-450) · GPT-6.3 Astra
+
+**跟隨一個樂句，記錄節奏或重音變化的位置。**
+
+演示任務 · 音樂創作與視聽理解 · 音樂·Scary Monsters and Nice Sprites
+
+演示素材 · ▶ 32.1 s
+
+<details><summary>英文原帖說明</summary>
+
+The experiment attempts to recreate a Skrillex track. Listen for the timing of the opening motif.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131906012286189604-0-44dc546e64589e1773.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131906012286189604-0-44dc546e64589e1773.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131906012286189604-0-poster-6c578216ab3b980ac7.jpg" alt="音樂·Scary Monsters and Nice Sprites"></a>

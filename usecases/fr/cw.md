@@ -1,0 +1,20 @@
+<a id="case-464"></a>
+### Cas 464: [Modèle·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (par [@ForwardEditor](https://x.com/ForwardEditor))
+
+[Retour à la galerie](../../README_fr.md#case-464) · GPT-6.3 Astra
+
+**Examinez la silhouette puis les raccords entre les surfaces.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Modèle·Blender (Blender)
+
+Médias publiés · ▧ 1254 × 1254
+
+<details><summary>Notes en anglais</summary>
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="Modèle·Blender @ForwardEditor">

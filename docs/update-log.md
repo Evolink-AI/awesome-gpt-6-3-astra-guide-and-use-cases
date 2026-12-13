@@ -2,6 +2,8 @@
 
 ## 2026-12-13
 
+Added 795 GPT-6.3 Astra demonstrations from community posts dated December 12–13. The eight collections now contain 1,036 examples. Cases 383–1177 include musical notation, 3D reconstruction, editing, design, games and simulation. Earlier case numbers and all 141 GPT-6.2 examples remain unchanged.
+
 Grouped the 241 GPT-6.3 Astra examples into eight collections and added a tool index. Cases 380–382 cover a gesture-controlled instrument, a piano roll and a vertical edit. All earlier case numbers and the GPT-6.2 archive remain intact.
 
 ## 2026-12-12

@@ -1,0 +1,20 @@
+<a id="case-591"></a>
+### Пример 591: [Модель Photomatch](https://x.com/conpachi1/status/2131818493117125062) (автор [@conpachi1](https://x.com/conpachi1))
+
+[К галерее](../../README_ru.md#case-591) · GPT-6.3 Astra
+
+**Оцените силуэт, затем проверьте стыки поверхностей.**
+
+Задача · 3D-моделирование и воспроизведение движений · Модель Photomatch
+
+Опубликованные материалы · ▧ 1600 × 1182
+
+<details><summary>Пояснения на английском</summary>
+
+The author corrected a car model over several rounds of photo matching.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="Модель Photomatch">

@@ -1,0 +1,22 @@
+<a id="case-843"></a>
+### 案例 843: [短片·C++](https://x.com/LanzhiAI/status/2131728564194340971) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
+
+[返回畫廊](../../README_zh-TW.md#case-843) · GPT-6.3 Astra
+
+**跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
+
+演示任務 · 程式渲染與動畫製作 · 短片·C++ (C++)
+
+演示素材 · ▶ 42.0 s
+
+<details><summary>英文原帖說明</summary>
+
+The creator used C++ to render a floating city inspired by Castle in the Sky.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-poster-094702ef537823fb11.jpg" alt="短片·C++"></a>

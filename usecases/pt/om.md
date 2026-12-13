@@ -1,0 +1,20 @@
+<a id="case-886"></a>
+### Caso 886: [Cena·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (por [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
+
+[Voltar à galeria](../../README_pt.md#case-886) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Brooklyn
+
+Material publicado · ▧ 587 × 551
+
+<details><summary>Notas em inglês</summary>
+
+The requested interior takes its references from a Brooklyn loft.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ar10CFmh3FS.png" alt="Cena·Brooklyn">

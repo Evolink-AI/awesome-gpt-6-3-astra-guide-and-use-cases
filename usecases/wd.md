@@ -1,0 +1,18 @@
+<a id="case-1165"></a>
+### Case 1165: [Short film · Rice fields](https://x.com/neetman3/status/2131690568376045983) (by [@neetman3](https://x.com/neetman3))
+
+[Back to gallery](../README.md#case-1165) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The author draws attention to the swaying rice stalks in a character sequence with very little movement elsewhere.
+
+Published media · ▶ 10.0 s / ▧ 942 × 2048
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-poster-3a553151f4d8c4976b.jpg" alt="Short film · Rice fields"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-1-8766b506fdd05cb447.jpg" alt="Short film · Rice fields">

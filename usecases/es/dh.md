@@ -1,0 +1,22 @@
+<a id="case-485"></a>
+### Caso 485: [Música·Radiohead](https://x.com/IronSteveZhou/status/2131879416968212689) (por [@IronSteveZhou](https://x.com/IronSteveZhou))
+
+[Volver a la galería](../../README_es.md#case-485) · GPT-6.3 Astra
+
+**Sigue una frase musical y marca los cambios de ritmo o acento.**
+
+Tarea · Creación musical y comprensión audiovisual · Música·Radiohead (Python)
+
+Material publicado · ▶ 120.0 s
+
+<details><summary>Notas en inglés</summary>
+
+The reconstruction task targets the opening thirty seconds of Radiohead’s Everything in Its Right Place.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-427b92342e90d6551e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-427b92342e90d6551e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-poster-0e20a7ed0058b6a1ff.jpg" alt="Música·Radiohead"></a>

@@ -1,0 +1,22 @@
+<a id="case-662"></a>
+### 事例 662: [背景·Dining room](https://x.com/notjazii/status/2131788331474399324) (作者 [@notjazii](https://x.com/notjazii))
+
+[一覧に戻る](../../README_ja.md#case-662) · GPT-6.3 Astra
+
+**目印を一つ選び、周囲の物から大きさを見積もりましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 背景·Dining room
+
+公開された素材 · ▶ 48.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The dining room is presented as a space visitors can interact with.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="背景·Dining room"></a>

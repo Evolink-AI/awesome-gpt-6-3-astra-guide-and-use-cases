@@ -1,0 +1,14 @@
+<a id="case-857"></a>
+### Case 857: [Technical experiment · Openbot](https://x.com/norbertbodziony/status/2131723262782492961) (by [@norbertbodziony](https://x.com/norbertbodziony))
+
+[Back to gallery](../README.md#case-857) · GPT-6.3 Astra
+
+**Separate the visual result from the implementation constraints reported by the creator.**
+
+The author asked for performance improvements in Openbot and shared a comparison of results.
+
+Published media · ▧ 1420 × 1446
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTZEIhkHsca.jpg" alt="Technical experiment · Openbot">

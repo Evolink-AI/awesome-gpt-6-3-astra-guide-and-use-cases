@@ -1,0 +1,22 @@
+<a id="case-744"></a>
+### Caso 744: [Juego·TPS](https://x.com/medal_kuro/status/2131753965520027709) (por [@medal_kuro](https://x.com/medal_kuro))
+
+[Volver a la galería](../../README_es.md#case-744) · GPT-6.3 Astra
+
+**Sigue una acción y observa cómo la escena comunica el resultado.**
+
+Tarea · Juegos y mundos interactivos · Juego·TPS (Three.js)
+
+Material publicado · ▶ 34.5 s
+
+<details><summary>Notas en inglés</summary>
+
+The developer placed a third-person game in a Three.js environment.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753965520027709-0-5925537b49a806c520.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753965520027709-0-5925537b49a806c520.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753965520027709-0-poster-2c04d243017905cefa.jpg" alt="Juego·TPS"></a>

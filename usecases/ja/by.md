@@ -1,0 +1,22 @@
+<a id="case-430"></a>
+### 事例 430: [模擬·Fabric](https://x.com/Da7_Tech/status/2131919942597349687) (作者 [@Da7_Tech](https://x.com/Da7_Tech))
+
+[一覧に戻る](../../README_ja.md#case-430) · GPT-6.3 Astra
+
+**画面の結果と作者が示した実装条件を分けて記録しましょう。**
+
+実演内容 · プログラミングと専門シミュレーション · 模擬·Fabric
+
+公開された素材 · ▶ 40.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The fabric simulation lets viewers compare how different materials drape.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131919942597349687-0-a9eb3b63d728658803.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131919942597349687-0-a9eb3b63d728658803.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131919942597349687-0-poster-b0f661f25d0c9e3bdd.jpg" alt="模擬·Fabric"></a>

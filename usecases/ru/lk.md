@@ -1,0 +1,22 @@
+<a id="case-776"></a>
+### Пример 776: [Клип Suno @rei080717689](https://x.com/rei080717689/status/2131744970285695168) (автор [@rei080717689](https://x.com/rei080717689))
+
+[К галерее](../../README_ru.md#case-776) · GPT-6.3 Astra
+
+**Пересмотрите переход и найдите связь между кадрами.**
+
+Задача · Монтаж и анализ видео · Клип Suno (Suno)
+
+Опубликованные материалы · ▶ 118.7 s
+
+<details><summary>Пояснения на английском</summary>
+
+The artist added a music video to a song previously created in Suno.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744970285695168-0-e4fc2ce9ce3180350b.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744970285695168-0-e4fc2ce9ce3180350b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744970285695168-0-poster-3c0beebee22e6eafdd.jpg" alt="Клип Suno @rei080717689"></a>

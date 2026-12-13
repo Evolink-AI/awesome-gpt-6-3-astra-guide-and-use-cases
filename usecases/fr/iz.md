@@ -1,0 +1,22 @@
+<a id="case-683"></a>
+### Cas 683: [Film·Chair](https://x.com/Zyphorrl/status/2131781987471921551) (par [@Zyphorrl](https://x.com/Zyphorrl))
+
+[Retour à la galerie](../../README_fr.md#case-683) · GPT-6.3 Astra
+
+**Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
+
+Tâche · Courts métrages et animations par le code · Film·Chair
+
+Médias publiés · ▶ 33.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The film holds attention on a single wooden chair for an extended shot.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-poster-3ef3ca175f967aa4b4.jpg" alt="Film·Chair"></a>

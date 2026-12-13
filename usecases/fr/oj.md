@@ -1,0 +1,22 @@
+<a id="case-883"></a>
+### Cas 883: [Décor·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (par [@Avenoxai](https://x.com/Avenoxai))
+
+[Retour à la galerie](../../README_fr.md#case-883) · GPT-6.3 Astra
+
+**Choisissez un repère et estimez sa taille grâce aux objets voisins.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Décor·Zoo
+
+Médias publiés · ▶ 60.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The creator shares a zoo environment made during a live session.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="Décor·Zoo"></a>

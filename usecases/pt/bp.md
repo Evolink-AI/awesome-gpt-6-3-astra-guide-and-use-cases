@@ -1,0 +1,22 @@
+<a id="case-421"></a>
+### Caso 421: [Teste·PoE](https://x.com/bherbruckx/status/2131925035610931322) (por [@bherbruckx](https://x.com/bherbruckx))
+
+[Voltar à galeria](../../README_pt.md#case-421) · GPT-6.3 Astra
+
+**Separe o resultado visual das restrições técnicas relatadas.**
+
+Tarefa · Programação e simulações profissionais · Teste·PoE
+
+Material publicado · ▧ 2240 × 1848 / ▧ 1800 × 1080
+
+<details><summary>Notas em inglês</summary>
+
+The design combines power over Ethernet with a vision processor in a tscircuit board layout.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="Teste·PoE">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="Teste·PoE">

@@ -1,0 +1,22 @@
+<a id="case-877"></a>
+### Caso 877: [Corto·Chips](https://x.com/mikepat711/status/2131715575730561401) (por [@mikepat711](https://x.com/mikepat711))
+
+[Volver a la galería](../../README_es.md#case-877) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Chips
+
+Material publicado · ▶ 929.1 s
+
+<details><summary>Notas en inglés</summary>
+
+A Grok Bot workflow used Fable and Astra together for a chip production explainer.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715575730561401-0-b2adcd31f578ac907d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715575730561401-0-b2adcd31f578ac907d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715575730561401-0-poster-7af63642903fab4aee.jpg" alt="Corto·Chips"></a>

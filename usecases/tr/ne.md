@@ -1,0 +1,20 @@
+<a id="case-842"></a>
+### Örnek 842: [Teknik deney·ミクロコスモス](https://x.com/DEGwer3456/status/2131729098930348386) (yazan [@DEGwer3456](https://x.com/DEGwer3456))
+
+[Galeriye dön](../../README_tr.md#case-842) · GPT-6.3 Astra
+
+**Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
+
+Görev · Programlama ve uzmanlık simülasyonları · Teknik deney·ミクロコスモス
+
+Yayımlanan içerik · ▧ 941 × 882
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The experiment revisits the opening moves of a long shogi puzzle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="Teknik deney·ミクロコスモス">

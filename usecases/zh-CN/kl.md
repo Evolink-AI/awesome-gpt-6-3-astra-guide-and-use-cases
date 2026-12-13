@@ -1,0 +1,20 @@
+<a id="case-741"></a>
+### 案例 741: [场景·斯坦福](https://x.com/tunguz/status/2131755338353279484) (作者 [@tunguz](https://x.com/tunguz))
+
+[返回画廊](../../README_zh-CN.md#case-741) · GPT-6.3 Astra
+
+**选一个地标，用周围物体判断它的尺度。**
+
+演示任务 · 3D 建模与动作复刻 · 场景·斯坦福
+
+演示素材 · ▧ 2155 × 1028
+
+<details><summary>英文原帖说明</summary>
+
+Online photographs and plans guided a Node.js reconstruction of Stanford’s Main Quad.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="场景·斯坦福">

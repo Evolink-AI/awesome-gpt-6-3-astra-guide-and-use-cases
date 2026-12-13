@@ -1,0 +1,22 @@
+<a id="case-820"></a>
+### 事例 820: [ゲーム·Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (作者 [@vinaph0t0](https://x.com/vinaph0t0))
+
+[一覧に戻る](../../README_ja.md#case-820) · GPT-6.3 Astra
+
+**一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
+
+実演内容 · ゲームとインタラクティブな世界 · ゲーム·Rhythm
+
+公開された素材 · ▶ 36.6 s
+
+<details><summary>英語での補足説明</summary>
+
+A pre-existing character model and background track became the inputs for a rhythm game.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733062396563573-0-861e066c26b46c68a2.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733062396563573-0-861e066c26b46c68a2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733062396563573-0-poster-8e38be78c08c560420.jpg" alt="ゲーム·Rhythm"></a>

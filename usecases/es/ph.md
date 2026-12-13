@@ -1,0 +1,26 @@
+<a id="case-917"></a>
+### Caso 917: [Prueba·Excel](https://x.com/tagami_pq/status/2131704296811151619) (por [@tagami_pq](https://x.com/tagami_pq))
+
+[Volver a la galería](../../README_es.md#case-917) · GPT-6.3 Astra
+
+**Distingue el resultado visual de las restricciones técnicas declaradas.**
+
+Tarea · Programación y simulaciones profesionales · Prueba·Excel
+
+Material publicado · ▧ 1080 × 2105 / ▧ 1080 × 2115 / ▧ 1079 × 2037 / ▧ 1080 × 2116
+
+<details><summary>Notas en inglés</summary>
+
+The developer requested a utility for inspecting Excel Power Query operations.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aacaHhq7MeQ.jpg" alt="Prueba·Excel">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704296811151619-1-c8d22e318a734c8689.jpg" alt="Prueba·Excel">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704296811151619-2-ac6e604fa1f38638ab.jpg" alt="Prueba·Excel">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131704296811151619-3-28ec2ccd52451afdbb.jpg" alt="Prueba·Excel">

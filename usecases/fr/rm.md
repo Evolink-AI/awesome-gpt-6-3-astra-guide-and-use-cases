@@ -1,0 +1,22 @@
+<a id="case-994"></a>
+### Cas 994: [Décor·PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (par [@29meat_ai](https://x.com/29meat_ai))
+
+[Retour à la galerie](../../README_fr.md#case-994) · GPT-6.3 Astra
+
+**Choisissez un repère et estimez sa taille grâce aux objets voisins.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Décor·PLATEAU (C++)
+
+Médias publiés · ▶ 17.9 s
+
+<details><summary>Notes en anglais</summary>
+
+The night city uses building data from PLATEAU as a starting point.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674071087841455-0-9d879dc63bf4b57b7d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674071087841455-0-9d879dc63bf4b57b7d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674071087841455-0-poster-dbe6613c5b55750a22.jpg" alt="Décor·PLATEAU"></a>

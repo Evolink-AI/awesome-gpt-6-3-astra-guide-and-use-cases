@@ -1,0 +1,42 @@
+<a id="case-664"></a>
+### 事例 664: [楽譜·Piano @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (作者 [@WestRootGSO](https://x.com/WestRootGSO))
+
+[一覧に戻る](../../README_ja.md#case-664) · GPT-6.3 Astra
+
+**一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
+
+実演内容 · 音楽制作と映像・音声の理解 · 楽譜·Piano
+
+公開された素材 · ▶ 56.4 s / ▶ 61.2 s / ▧ 945 × 2048 / ▧ 945 × 2048 / ▧ 945 × 2048 / ▧ 945 × 2048 / ▧ 945 × 2048 / ▧ 945 × 2048 / ▧ 945 × 2048 / ▧ 945 × 2048
+
+<details><summary>英語での補足説明</summary>
+
+The player paired piano notation with the recording to show the current position in the score.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-0-fa319e61531c6d10f2.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-0-fa319e61531c6d10f2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-0-poster-87f86794ab6fdbfedf.jpg" alt="楽譜·Piano @WestRootGSO"></a>
+
+[動画全編を見る 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-1-b0a58621954296861d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-1-b0a58621954296861d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-1-poster-9b6174555a527c4406.jpg" alt="楽譜·Piano @WestRootGSO"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-2-19b71ac6f895ecd2c0.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-3-9839c6749154c3c943.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-4-ecde739b4649dc42c6.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-5-8b2138b5e27b708e9d.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-6-7faef11bd4db1dd086.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-7-d751513bf06b1da177.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-8-0eb588fbed708780dc.jpg" alt="楽譜·Piano @WestRootGSO">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787712529314205-9-e9731b258e33df243a.jpg" alt="楽譜·Piano @WestRootGSO">

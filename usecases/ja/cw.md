@@ -1,0 +1,20 @@
+<a id="case-464"></a>
+### 事例 464: [造形·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
+
+[一覧に戻る](../../README_ja.md#case-464) · GPT-6.3 Astra
+
+**輪郭を確認し、細部で面がどうつながるか見ましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 造形·Blender (Blender)
+
+公開された素材 · ▧ 1254 × 1254
+
+<details><summary>英語での補足説明</summary>
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="造形·Blender @ForwardEditor">

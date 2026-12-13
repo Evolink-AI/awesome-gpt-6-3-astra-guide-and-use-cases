@@ -1,0 +1,22 @@
+<a id="case-1148"></a>
+### Cas 1148: [Jeu·Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+[Retour à la galerie](../../README_fr.md#case-1148) · GPT-6.3 Astra
+
+**Suivez une action et repérez comment la scène en indique le résultat.**
+
+Tâche · Jeux et mondes interactifs · Jeu·Backrooms
+
+Médias publiés · ▶ 35.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The creator combined fal and Astra in a Backrooms horror game project.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-4e4abcdae5b03c669a.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-4e4abcdae5b03c669a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-poster-645f630d53a231b8d3.jpg" alt="Jeu·Backrooms"></a>

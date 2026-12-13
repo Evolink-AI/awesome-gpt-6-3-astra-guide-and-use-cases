@@ -1,0 +1,16 @@
+<a id="case-445"></a>
+### Case 445: [Simulation · Office robots](https://x.com/localghost/status/2131909673792274477) (by [@localghost](https://x.com/localghost))
+
+[Back to gallery](../README.md#case-445) · GPT-6.3 Astra
+
+**Separate the visual result from the implementation constraints reported by the creator.**
+
+The team used its office as the reference environment for a robotics simulation.
+
+Published media · ▶ 15.2 s
+
+Type: Demo | Date: 2026-12-13
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-2b8443da0edbaff90c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-2b8443da0edbaff90c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-poster-1890291d17c69e7a0e.jpg" alt="Simulation · Office robots"></a>

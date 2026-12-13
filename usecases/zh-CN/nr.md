@@ -1,0 +1,20 @@
+<a id="case-855"></a>
+### 案例 855: [插画·紫藤](https://x.com/tadaima_sagashi/status/2131723752744657226) (作者 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
+
+[返回画廊](../../README_zh-CN.md#case-855) · GPT-6.3 Astra
+
+**用两种缩放比例查看图像，分别观察构图和表面细节。**
+
+演示任务 · 插画与视觉创作 · 插画·紫藤
+
+演示素材 · ▧ 1122 × 1402
+
+<details><summary>英文原帖说明</summary>
+
+The portrait frames a face in profile between hanging clusters of wisteria.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="插画·紫藤">

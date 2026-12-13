@@ -1,0 +1,20 @@
+<a id="case-464"></a>
+### 사례 464: [모델·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (제작자 [@ForwardEditor](https://x.com/ForwardEditor))
+
+[갤러리로 돌아가기](../../README_ko.md#case-464) · GPT-6.3 Astra
+
+**윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 모델·Blender (Blender)
+
+공개 자료 · ▧ 1254 × 1254
+
+<details><summary>영문 설명</summary>
+
+The creator used their own cat as the subject for a Blender study. Compare the profile across the four angles.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="모델·Blender @ForwardEditor">

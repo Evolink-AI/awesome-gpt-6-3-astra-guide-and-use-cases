@@ -1,0 +1,22 @@
+<a id="case-568"></a>
+### 案例 568: [短片·自我介紹](https://x.com/baran__robin/status/2131832887301329112) (作者 [@baran__robin](https://x.com/baran__robin))
+
+[返回畫廊](../../README_zh-TW.md#case-568) · GPT-6.3 Astra
+
+**跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
+
+演示任務 · 程式渲染與動畫製作 · 短片·自我介紹
+
+演示素材 · ▶ 30.0 s
+
+<details><summary>英文原帖說明</summary>
+
+The brief asks the model to introduce itself through a motion design sequence.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832887301329112-0-5ece9c72d3604d9dd8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832887301329112-0-5ece9c72d3604d9dd8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832887301329112-0-poster-e1bc9a895c7f7478e6.jpg" alt="短片·自我介紹"></a>

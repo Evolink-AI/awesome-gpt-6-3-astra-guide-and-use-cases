@@ -1,0 +1,22 @@
+<a id="case-1174"></a>
+### Caso 1174: [Cena·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (por [@nicky_sap](https://x.com/nicky_sap))
+
+[Voltar à galeria](../../README_pt.md#case-1174) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Hyperion Cantos
+
+Material publicado · ▶ 24.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The reader refined a scene inspired by the Hyperion novels over several prompts to explore the setting in more detail.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615026851225741-0-97c9fd036b1a80c590.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615026851225741-0-97c9fd036b1a80c590.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615026851225741-0-poster-7b915d2f7e929c9886.jpg" alt="Cena·Hyperion Cantos"></a>

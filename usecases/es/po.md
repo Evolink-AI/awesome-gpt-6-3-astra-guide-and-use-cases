@@ -1,0 +1,22 @@
+<a id="case-924"></a>
+### Caso 924: [Videoclip·Illustration](https://x.com/oigami_777/status/2131700294593773721) (por [@oigami_777](https://x.com/oigami_777))
+
+[Volver a la galería](../../README_es.md#case-924) · GPT-6.3 Astra
+
+**Repite una transición y observa qué une los dos planos.**
+
+Tarea · Edición y análisis de vídeo · Videoclip·Illustration
+
+Material publicado · ▶ 207.7 s
+
+<details><summary>Notas en inglés</summary>
+
+An illustration, lyrics and a song supplied the references for the direction of a music video.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700294593773721-0-c0b454aa68b929110c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700294593773721-0-c0b454aa68b929110c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700294593773721-0-poster-4eb6382611dcefa4c0.jpg" alt="Videoclip·Illustration"></a>

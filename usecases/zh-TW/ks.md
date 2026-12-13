@@ -1,0 +1,22 @@
+<a id="case-748"></a>
+### 案例 748: [建模·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (作者 [@ukihiro41](https://x.com/ukihiro41))
+
+[返回畫廊](../../README_zh-TW.md#case-748) · GPT-6.3 Astra
+
+**先看輪廓，再檢查細節處的表面銜接。**
+
+演示任務 · 3D 建模與動作重現 · 建模·iPhone
+
+演示素材 · ▶ 24.0 s
+
+<details><summary>英文原帖說明</summary>
+
+The author reconstructed a conveyor from 116 frames of iPhone footage and compared the point cloud with a Rhino model of its rollers and frame.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-16d77f3014692a7070.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-16d77f3014692a7070.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-poster-b1d732481448368c9c.jpg" alt="建模·iPhone"></a>

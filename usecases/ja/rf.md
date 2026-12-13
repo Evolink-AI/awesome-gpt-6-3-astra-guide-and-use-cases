@@ -1,0 +1,20 @@
+<a id="case-987"></a>
+### 事例 987: [画面·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (作者 [@robinebers](https://x.com/robinebers))
+
+[一覧に戻る](../../README_ja.md#case-987) · GPT-6.3 Astra
+
+**最初に促される操作と、視線を奪う要素を探しましょう。**
+
+実演内容 · UIとプロダクトデザイン · 画面·OpenUsage
+
+公開された素材 · ▧ 3628 × 2320
+
+<details><summary>英語での補足説明</summary>
+
+The creator shared a redesign of the OpenUsage interface.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="画面·OpenUsage">

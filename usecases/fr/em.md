@@ -1,0 +1,22 @@
+<a id="case-526"></a>
+### Cas 526: [Montage·Open brief](https://x.com/vimjoyer/status/2131852880592179476) (par [@vimjoyer](https://x.com/vimjoyer))
+
+[Retour à la galerie](../../README_fr.md#case-526) · GPT-6.3 Astra
+
+**Revoyez une transition et cherchez ce qui relie les deux plans.**
+
+Tâche · Montage et analyse vidéo · Montage·Open brief
+
+Médias publiés · ▶ 17.6 s
+
+<details><summary>Notes en anglais</summary>
+
+The editor left the choice of footage to the model and requested a finished cut.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852880592179476-0-5782e00aae128b3f61.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852880592179476-0-5782e00aae128b3f61.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852880592179476-0-poster-753baa497104510528.jpg" alt="Montage·Open brief"></a>

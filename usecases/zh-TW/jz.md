@@ -1,0 +1,22 @@
+<a id="case-719"></a>
+### 案例 719: [場景·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (作者 [@RezAIT00](https://x.com/RezAIT00))
+
+[返回畫廊](../../README_zh-TW.md#case-719) · GPT-6.3 Astra
+
+**選一個地標，用周圍物體判斷它的尺度。**
+
+演示任務 · 3D 建模與動作重現 · 場景·World Slices XXL
+
+演示素材 · ▶ 192.0 s
+
+<details><summary>英文原帖說明</summary>
+
+The author used multiple agents to develop the World Slices XXL environment.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131765093293576291-0-1645ae30dabfc19173.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131765093293576291-0-1645ae30dabfc19173.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131765093293576291-0-poster-5ac6f73bb3417236e5.jpg" alt="場景·World Slices XXL"></a>

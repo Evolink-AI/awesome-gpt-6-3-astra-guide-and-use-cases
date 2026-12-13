@@ -1,0 +1,20 @@
+<a id="case-855"></a>
+### Cas 855: [Dessin·Wisteria](https://x.com/tadaima_sagashi/status/2131723752744657226) (par [@tadaima_sagashi](https://x.com/tadaima_sagashi))
+
+[Retour à la galerie](../../README_fr.md#case-855) · GPT-6.3 Astra
+
+**Examinez deux échelles pour distinguer composition et texture.**
+
+Tâche · Illustration et arts visuels · Dessin·Wisteria
+
+Médias publiés · ▧ 1122 × 1402
+
+<details><summary>Notes en anglais</summary>
+
+The portrait frames a face in profile between hanging clusters of wisteria.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="Dessin·Wisteria">

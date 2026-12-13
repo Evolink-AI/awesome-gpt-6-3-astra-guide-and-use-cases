@@ -1,0 +1,26 @@
+<a id="case-860"></a>
+### 案例 860: [剪輯·After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (作者 [@qinghuanchi](https://x.com/qinghuanchi))
+
+[返回畫廊](../../README_zh-TW.md#case-860) · GPT-6.3 Astra
+
+**回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
+
+演示任務 · 影片剪輯與理解 · 剪輯·After Effects
+
+演示素材 · ▶ 13.6 s / ▶ 12.1 s
+
+<details><summary>英文原帖說明</summary>
+
+The source pairs a recreated clip with a view of the After Effects project.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-57bc6b0330bcdb0aa4.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-57bc6b0330bcdb0aa4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="剪輯·After Effects"></a>
+
+[觀看完整視頻 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-816e9afc4cb7ece6be.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-816e9afc4cb7ece6be.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="剪輯·After Effects"></a>

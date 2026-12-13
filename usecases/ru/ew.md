@@ -1,0 +1,22 @@
+<a id="case-536"></a>
+### Пример 536: [Игра Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (автор [@petergostev](https://x.com/petergostev))
+
+[К галерее](../../README_ru.md#case-536) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра Dota × Counter-Strike
+
+Опубликованные материалы · ▶ 60.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The project brings elements of Dota and Counter-Strike into a single game.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Игра Dota × Counter-Strike"></a>

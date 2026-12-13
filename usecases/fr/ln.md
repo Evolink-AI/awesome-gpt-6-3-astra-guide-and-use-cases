@@ -1,0 +1,22 @@
+<a id="case-779"></a>
+### Cas 779: [Analyse·PUBG](https://x.com/abaranche/status/2131743890059477141) (par [@abaranche](https://x.com/abaranche))
+
+[Retour à la galerie](../../README_fr.md#case-779) · GPT-6.3 Astra
+
+**Comparez le même détail des deux versions à la même échelle.**
+
+Tâche · Montage et analyse vidéo · Analyse·PUBG
+
+Médias publiés · ▶ 394.6 s
+
+<details><summary>Notes en anglais</summary>
+
+Astra and Neon were asked to commentate on the same PUBG tournament match.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="Analyse·PUBG"></a>

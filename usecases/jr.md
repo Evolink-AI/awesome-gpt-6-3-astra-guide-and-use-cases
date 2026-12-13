@@ -1,0 +1,16 @@
+<a id="case-711"></a>
+### Case 711: [Video editing · Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (by [@0xMrWzrd](https://x.com/0xMrWzrd))
+
+[Back to gallery](../README.md#case-711) · GPT-6.3 Astra
+
+**Replay a transition and check what carries the viewer into the next shot.**
+
+The creator shares an anime edit made without previous editing experience.
+
+Published media · ▶ 26.5 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-poster-dc8eda4e57b641db9c.jpg" alt="Video editing · Anime"></a>

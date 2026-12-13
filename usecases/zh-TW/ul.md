@@ -1,0 +1,26 @@
+<a id="case-1101"></a>
+### 案例 1101: [插畫·品牌視覺 @jiayuan_jy](https://x.com/jiayuan_jy/status/2131612796404302181) (作者 [@jiayuan_jy](https://x.com/jiayuan_jy))
+
+[返回畫廊](../../README_zh-TW.md#case-1101) · GPT-6.3 Astra
+
+**用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
+
+演示任務 · 插畫與視覺創作 · 插畫·品牌視覺
+
+演示素材 · ▧ 2288 × 1968 / ▧ 2396 × 2098 / ▧ 2464 × 2124 / ▧ 2386 × 2090
+
+<details><summary>英文原帖說明</summary>
+
+The designer compares alternative visual identities for the same branding task.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aS1ORoSwB-d.jpg" alt="插畫·品牌視覺 @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-1-3057c5668dbdd0129b.png" alt="插畫·品牌視覺 @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-2-1314610c3842daab30.jpg" alt="插畫·品牌視覺 @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-3-dbb375d3f06498a5f8.jpg" alt="插畫·品牌視覺 @jiayuan_jy">

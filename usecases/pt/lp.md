@@ -1,0 +1,20 @@
+<a id="case-781"></a>
+### Caso 781: [Teste·WebFS](https://x.com/zebassembly/status/2131743309995426277) (por [@zebassembly](https://x.com/zebassembly))
+
+[Voltar à galeria](../../README_pt.md#case-781) · GPT-6.3 Astra
+
+**Separe o resultado visual das restrições técnicas relatadas.**
+
+Tarefa · Programação e simulações profissionais · Teste·WebFS
+
+Material publicado · ▧ 4096 × 2289
+
+<details><summary>Notas em inglês</summary>
+
+The developer used browser file access to read an installed copy of CS2 for a demo renderer.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aPLrBwh0JtV.jpg" alt="Teste·WebFS">

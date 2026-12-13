@@ -1,0 +1,22 @@
+<a id="case-385"></a>
+### 事例 385: [ゲーム·Dungeon RPG](https://x.com/jaredpalmer/status/2131972126441959773) (作者 [@jaredpalmer](https://x.com/jaredpalmer))
+
+[一覧に戻る](../../README_ja.md#case-385) · GPT-6.3 Astra
+
+**一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
+
+実演内容 · ゲームとインタラクティブな世界 · ゲーム·Dungeon RPG (Devin)
+
+公開された素材 · ▶ 190.6 s
+
+<details><summary>英語での補足説明</summary>
+
+Jared Palmer used Devin alongside Astra for this dungeon crawler. The footage shows a development build.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131972126441959773-0-e2c5d499814bd98f8c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131972126441959773-0-e2c5d499814bd98f8c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131972126441959773-0-poster-5f41476172bfa33f4c.jpg" alt="ゲーム·Dungeon RPG"></a>

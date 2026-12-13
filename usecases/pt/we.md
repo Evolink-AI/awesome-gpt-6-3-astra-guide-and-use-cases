@@ -1,0 +1,22 @@
+<a id="case-1166"></a>
+### Caso 1166: [Edição·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (por [@pigeon__s](https://x.com/pigeon__s))
+
+[Voltar à galeria](../../README_pt.md#case-1166) · GPT-6.3 Astra
+
+**Reveja uma transição e identifique a ligação entre os planos.**
+
+Tarefa · Edição e análise de vídeo · Edição·BananaBench
+
+Material publicado · ▶ 27.6 s
+
+<details><summary>Notas em inglês</summary>
+
+After a game benchmark, the author asked Astra to cut a highlight reel of its own run.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685988170907822-0-de2fcb933962361dc3.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685988170907822-0-de2fcb933962361dc3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685988170907822-0-poster-29e756d3cfe8fc1209.jpg" alt="Edição·BananaBench"></a>

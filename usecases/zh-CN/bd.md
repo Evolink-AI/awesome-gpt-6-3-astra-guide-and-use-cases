@@ -1,0 +1,22 @@
+<a id="case-409"></a>
+### 案例 409: [短片·奇幻](https://x.com/siantgirl/status/2131947179938107848) (作者 [@siantgirl](https://x.com/siantgirl))
+
+[返回画廊](../../README_zh-CN.md#case-409) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·奇幻
+
+演示素材 · ▶ 30.0 s
+
+<details><summary>英文原帖说明</summary>
+
+The creator stages an original fantasy story in a three-dimensional landscape.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131947179938107848-0-95560f6d801aaeb72f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131947179938107848-0-95560f6d801aaeb72f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131947179938107848-0-poster-16133e85bb423f4b6b.jpg" alt="短片·奇幻"></a>

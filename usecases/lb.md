@@ -1,0 +1,14 @@
+<a id="case-767"></a>
+### Case 767: [Interface design · Ski](https://x.com/ianneo_ai/status/2131746500971827541) (by [@ianneo_ai](https://x.com/ianneo_ai))
+
+[Back to gallery](../README.md#case-767) · GPT-6.3 Astra
+
+**Identify the first action the layout invites and check what competes for attention.**
+
+The design brief pairs a ski companion app with a Christmas snow scene.
+
+Published media · ▧ 2880 × 2160
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Interface design · Ski">

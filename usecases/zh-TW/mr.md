@@ -1,0 +1,22 @@
+<a id="case-819"></a>
+### 案例 819: [建模·水豚](https://x.com/AIMind_Ai/status/2131733074140377093) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
+
+[返回畫廊](../../README_zh-TW.md#case-819) · GPT-6.3 Astra
+
+**先看輪廓，再檢查細節處的表面銜接。**
+
+演示任務 · 3D 建模與動作重現 · 建模·水豚
+
+演示素材 · ▶ 30.0 s
+
+<details><summary>英文原帖說明</summary>
+
+Three models received the same capybara photograph as a reference for their models.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-b0c42d91f1b72ab866.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-b0c42d91f1b72ab866.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-poster-750e52a056e2cb819f.jpg" alt="建模·水豚"></a>

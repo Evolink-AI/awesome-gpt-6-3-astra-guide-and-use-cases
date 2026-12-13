@@ -1,0 +1,22 @@
+<a id="case-743"></a>
+### Пример 743: [Модель XML](https://x.com/hasky_yamagata/status/2131754629889437732) (автор [@hasky_yamagata](https://x.com/hasky_yamagata))
+
+[К галерее](../../README_ru.md#case-743) · GPT-6.3 Astra
+
+**Оцените силуэт, затем проверьте стыки поверхностей.**
+
+Задача · 3D-моделирование и воспроизведение движений · Модель XML
+
+Опубликованные материалы · ▧ 1438 × 824 / ▧ 1619 × 883
+
+<details><summary>Пояснения на английском</summary>
+
+The creator describes editing XML while revising the model of a vehicle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="Модель XML">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="Модель XML">

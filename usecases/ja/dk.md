@@ -1,0 +1,22 @@
+<a id="case-488"></a>
+### 事例 488: [ゲーム·Racing @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
+
+[一覧に戻る](../../README_ja.md#case-488) · GPT-6.3 Astra
+
+**一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
+
+実演内容 · ゲームとインタラクティブな世界 · ゲーム·Racing
+
+公開された素材 · ▶ 58.4 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator shares a stylized racing game. Watch how the camera follows the car through a turn.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-933029fdcae0b06c07.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-933029fdcae0b06c07.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-poster-54ff23cedd172f2648.jpg" alt="ゲーム·Racing @DeryaTR_"></a>

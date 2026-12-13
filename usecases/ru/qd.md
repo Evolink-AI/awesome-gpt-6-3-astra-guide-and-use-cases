@@ -1,0 +1,26 @@
+<a id="case-949"></a>
+### Пример 949: [Клип Original](https://x.com/COU194982032450/status/2131690775645741126) (автор [@COU194982032450](https://x.com/COU194982032450))
+
+[К галерее](../../README_ru.md#case-949) · GPT-6.3 Astra
+
+**Пересмотрите переход и найдите связь между кадрами.**
+
+Задача · Монтаж и анализ видео · Клип Original
+
+Опубликованные материалы · ▶ 120.0 s / ▧ 1260 × 858 / ▧ 1146 × 1986
+
+<details><summary>Пояснения на английском</summary>
+
+The author left the lyrics, score, movement and sets open for a two-minute music video.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-d0b0e16d8e7d7ed608.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-d0b0e16d8e7d7ed608.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-poster-6ef1fbcc47eb20785c.jpg" alt="Клип Original"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-1-9ebd0679db48de0572.jpg" alt="Клип Original">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-2-699057ffe4bb8c29f2.jpg" alt="Клип Original">

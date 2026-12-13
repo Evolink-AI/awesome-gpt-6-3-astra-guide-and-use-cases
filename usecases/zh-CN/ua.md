@@ -1,0 +1,22 @@
+<a id="case-1090"></a>
+### 案例 1090: [模拟·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (作者 [@SamGCoder](https://x.com/SamGCoder))
+
+[返回画廊](../../README_zh-CN.md#case-1090) · GPT-6.3 Astra
+
+**分别记录画面效果和作者说明的实现限制。**
+
+演示任务 · 编程与专业模拟 · 模拟·Three.js (Three.js)
+
+演示素材 · ▶ 226.1 s
+
+<details><summary>英文原帖说明</summary>
+
+The tree simulation uses soil, water and sunlight as inputs to long-term growth.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-df1b70f1b5347bd791.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-df1b70f1b5347bd791.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-poster-479e852582314a1a7a.jpg" alt="模拟·Three.js"></a>

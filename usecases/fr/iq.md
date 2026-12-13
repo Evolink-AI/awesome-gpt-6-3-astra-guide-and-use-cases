@@ -1,0 +1,24 @@
+<a id="case-674"></a>
+### Cas 674: [Partition·Chords](https://x.com/marekl/status/2131784734069932418) (par [@marekl](https://x.com/marekl))
+
+[Retour à la galerie](../../README_fr.md#case-674) · GPT-6.3 Astra
+
+**Examinez deux échelles pour distinguer composition et texture.**
+
+Tâche · Création musicale et compréhension audiovisuelle · Partition·Chords
+
+Médias publiés · ▧ 2702 × 2168 / ▧ 2784 × 3044 / ▧ 2220 × 1434
+
+<details><summary>Notes en anglais</summary>
+
+The musician used recordings as the basis for identifying notes and chords.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="Partition·Chords">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="Partition·Chords">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="Partition·Chords">

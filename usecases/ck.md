@@ -1,0 +1,16 @@
+<a id="case-452"></a>
+### Case 452: [Game demo · San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (by [@dimapyanov](https://x.com/dimapyanov))
+
+[Back to gallery](../README.md#case-452) · GPT-6.3 Astra
+
+**Follow one player action and check how the scene signals its result.**
+
+The skating simulation places the rider on San Francisco streets.
+
+Published media · ▶ 95.3 s
+
+Type: Demo | Date: 2026-12-13
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903891814207958-0-753e03b5e70ad8324e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903891814207958-0-753e03b5e70ad8324e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903891814207958-0-poster-401071a808810e84a4.jpg" alt="Game demo · San Francisco @dimapyanov"></a>

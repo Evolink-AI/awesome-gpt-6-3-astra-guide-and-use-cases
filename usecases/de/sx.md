@@ -1,0 +1,22 @@
+<a id="case-1041"></a>
+### Fall 1041: [Werbefilm·5000 years](https://x.com/miomm0766/status/2131656787577475471) (von [@miomm0766](https://x.com/miomm0766))
+
+[Zur Galerie](../../README_de.md#case-1041) · GPT-6.3 Astra
+
+**Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
+
+Aufgabe · Kurzfilme und Animationen mit Code · Werbefilm·5000 years
+
+Gezeigtes Material · ▶ 64.0 s
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The short brief asks for a promotional film spanning five thousand years of history.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656787577475471-0-e0f94ded7a2470a318.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656787577475471-0-e0f94ded7a2470a318.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656787577475471-0-poster-d121d172c777ca8465.jpg" alt="Werbefilm·5000 years"></a>

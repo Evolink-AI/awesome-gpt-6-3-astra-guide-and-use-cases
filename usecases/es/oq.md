@@ -1,0 +1,22 @@
+<a id="case-890"></a>
+### Caso 890: [Simulación·Ocean](https://x.com/painn_x/status/2131712900297289810) (por [@painn_x](https://x.com/painn_x))
+
+[Volver a la galería](../../README_es.md#case-890) · GPT-6.3 Astra
+
+**Distingue el resultado visual de las restricciones técnicas declaradas.**
+
+Tarea · Programación y simulaciones profesionales · Simulación·Ocean
+
+Material publicado · ▶ 34.8 s
+
+<details><summary>Notas en inglés</summary>
+
+The task requests an ocean surface with a realistic three-dimensional appearance.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-d6913c9b6342671c69.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-d6913c9b6342671c69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-poster-e3361e6abb1170ca5a.jpg" alt="Simulación·Ocean"></a>

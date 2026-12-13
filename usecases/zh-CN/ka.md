@@ -1,0 +1,32 @@
+<a id="case-730"></a>
+### 案例 730: [插画·Arknights](https://x.com/Zichan_AIart/status/2131761166871564581) (作者 [@Zichan_AIart](https://x.com/Zichan_AIart))
+
+[返回画廊](../../README_zh-CN.md#case-730) · GPT-6.3 Astra
+
+**用两种缩放比例查看图像，分别观察构图和表面细节。**
+
+演示任务 · 插画与视觉创作 · 插画·Arknights
+
+演示素材 · ▧ 1882 × 3344 / ▧ 1874 × 3356 / ▧ 1882 × 3344 / ▧ 2304 × 4096 / ▧ 1882 × 3344 / ▧ 938 × 1677 / ▧ 1882 × 3344
+
+<details><summary>英文原帖说明</summary>
+
+The artist prepared a set of vertical mobile wallpapers based on Arknights.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZTE5bi8vSK.jpg" alt="插画·Arknights">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-1-b2d021ece7e5d9568c.jpg" alt="插画·Arknights">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-2-7146155bac5bd2de4f.jpg" alt="插画·Arknights">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-3-808704703dcdd15794.jpg" alt="插画·Arknights">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-4-4b800ccc708ba3df6a.jpg" alt="插画·Arknights">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-5-5745546a8ba1d33484.jpg" alt="插画·Arknights">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-6-eb6d1b793d6b310c0f.jpg" alt="插画·Arknights">

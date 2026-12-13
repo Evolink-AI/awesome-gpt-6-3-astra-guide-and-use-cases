@@ -1,0 +1,20 @@
+<a id="case-817"></a>
+### Fall 817: [Oberflächendesign·Website](https://x.com/SiftByte/status/2131734375377289498) (von [@SiftByte](https://x.com/SiftByte))
+
+[Zur Galerie](../../README_de.md#case-817) · GPT-6.3 Astra
+
+**Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
+
+Aufgabe · UI- und Produktdesign · Oberflächendesign·Website
+
+Gezeigtes Material · ▧ 609 × 114
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The designer tests the model on an existing website redesign.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aD27lW-vJ6m.png" alt="Oberflächendesign·Website">

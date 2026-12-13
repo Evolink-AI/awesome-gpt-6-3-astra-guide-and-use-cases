@@ -1,0 +1,22 @@
+<a id="case-985"></a>
+### Caso 985: [Movimento·きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (por [@spiral_666_life](https://x.com/spiral_666_life))
+
+[Voltar à galeria](../../README_pt.md#case-985) · GPT-6.3 Astra
+
+**Pause na mudança de direção e compare as poses vizinhas.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Movimento·きなぼう
+
+Material publicado · ▶ 6.4 s
+
+<details><summary>Notas em inglês</summary>
+
+The artist animates the character Kinabou and adds a voice.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677709323624854-0-8ecfafad42e19cb18f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677709323624854-0-8ecfafad42e19cb18f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677709323624854-0-poster-5ff5ec10290e526126.jpg" alt="Movimento·きなぼう"></a>

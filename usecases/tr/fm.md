@@ -1,0 +1,22 @@
+<a id="case-562"></a>
+### Örnek 562: [Ses ve müzik·Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (yazan [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
+
+[Galeriye dön](../../README_tr.md#case-562) · GPT-6.3 Astra
+
+**Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
+
+Görev · Müzik üretimi ve görsel işitsel kavrayış · Ses ve müzik·Orchestra
+
+Yayımlanan içerik · ▶ 308.5 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The brief called for an orchestral score for a science fiction film and animated playback. The creator reports 19 instruments in a single HTML file.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Ses ve müzik·Orchestra"></a>

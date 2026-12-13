@@ -1,0 +1,22 @@
+<a id="case-1030"></a>
+### Пример 1030: [Мир Portfolio](https://x.com/MengTo/status/2131663119051350087) (автор [@MengTo](https://x.com/MengTo))
+
+[К галерее](../../README_ru.md#case-1030) · GPT-6.3 Astra
+
+**Выберите ориентир и оцените его масштаб по соседним объектам.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир Portfolio (Three.js)
+
+Опубликованные материалы · ▶ 54.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator made a virtual portfolio room where visitors open books to explore skills.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131663119051350087-0-48e9d6f33510e54394.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131663119051350087-0-48e9d6f33510e54394.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131663119051350087-0-poster-76600a81f5bd409e82.jpg" alt="Мир Portfolio"></a>

@@ -1,0 +1,22 @@
+<a id="case-622"></a>
+### 案例 622: [樂譜·Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (作者 [@nihui](https://x.com/nihui))
+
+[返回畫廊](../../README_zh-TW.md#case-622) · GPT-6.3 Astra
+
+**跟隨一個樂句，記錄節奏或重音變化的位置。**
+
+演示任務 · 音樂創作與視聽理解 · 樂譜·Infinity Nikki
+
+演示素材 · ▶ 120.0 s
+
+<details><summary>英文原帖說明</summary>
+
+An MP3 from Infinity Nikki supplied the source for a guitar arrangement and performance guide.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131803134431474058-0-96a6154439759a724e.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131803134431474058-0-96a6154439759a724e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131803134431474058-0-poster-a11ba8afdc4c45da5b.jpg" alt="樂譜·Infinity Nikki"></a>

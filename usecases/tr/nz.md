@@ -1,0 +1,22 @@
+<a id="case-863"></a>
+### Örnek 863: [3B ortam·石垣島](https://x.com/hajimez27/status/2131721454475686079) (yazan [@hajimez27](https://x.com/hajimez27))
+
+[Galeriye dön](../../README_tr.md#case-863) · GPT-6.3 Astra
+
+**Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B ortam·石垣島
+
+Yayımlanan içerik · ▶ 183.6 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator compares Astra editions through a recreation of Ishigaki Island.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131721454475686079-0-95747c98b2a6fcac4b.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131721454475686079-0-95747c98b2a6fcac4b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131721454475686079-0-poster-583a75634f79eb53bb.jpg" alt="3B ortam·石垣島"></a>

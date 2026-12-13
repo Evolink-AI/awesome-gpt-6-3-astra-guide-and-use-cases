@@ -1,0 +1,20 @@
+<a id="case-781"></a>
+### Örnek 781: [Teknik deney·WebFS](https://x.com/zebassembly/status/2131743309995426277) (yazan [@zebassembly](https://x.com/zebassembly))
+
+[Galeriye dön](../../README_tr.md#case-781) · GPT-6.3 Astra
+
+**Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
+
+Görev · Programlama ve uzmanlık simülasyonları · Teknik deney·WebFS
+
+Yayımlanan içerik · ▧ 4096 × 2289
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The developer used browser file access to read an installed copy of CS2 for a demo renderer.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aPLrBwh0JtV.jpg" alt="Teknik deney·WebFS">

@@ -1,0 +1,24 @@
+<a id="case-1165"></a>
+### 案例 1165: [短片·Rice fields](https://x.com/neetman3/status/2131690568376045983) (作者 [@neetman3](https://x.com/neetman3))
+
+[返回画廊](../../README_zh-CN.md#case-1165) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·Rice fields
+
+演示素材 · ▶ 10.0 s / ▧ 942 × 2048
+
+<details><summary>英文原帖说明</summary>
+
+The author draws attention to the swaying rice stalks in a character sequence with very little movement elsewhere.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-poster-3a553151f4d8c4976b.jpg" alt="短片·Rice fields"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-1-8766b506fdd05cb447.jpg" alt="短片·Rice fields">

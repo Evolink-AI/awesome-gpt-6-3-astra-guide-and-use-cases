@@ -1,0 +1,22 @@
+<a id="case-535"></a>
+### Пример 535: [Игра Indie](https://x.com/angelbrodin/status/2131849794754908369) (автор [@angelbrodin](https://x.com/angelbrodin))
+
+[К галерее](../../README_ru.md#case-535) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра Indie
+
+Опубликованные материалы · ▶ 60.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator draws on the simple storytelling of indie games such as To the Moon.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="Игра Indie"></a>

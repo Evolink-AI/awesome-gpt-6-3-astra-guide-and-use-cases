@@ -1,0 +1,22 @@
+<a id="case-524"></a>
+### 사례 524: [단편·LEGO](https://x.com/cshapiro/status/2131853995526504647) (제작자 [@cshapiro](https://x.com/cshapiro))
+
+[갤러리로 돌아가기](../../README_ko.md#case-524) · GPT-6.3 Astra
+
+**전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
+
+시연 과제 · 코드 렌더링과 애니메이션 제작 · 단편·LEGO
+
+공개 자료 · ▶ 62.4 s
+
+<details><summary>영문 설명</summary>
+
+The creator turned a LEGO brick patent into an animation.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-7aaeef8d7b2d92f4a8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-7aaeef8d7b2d92f4a8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-poster-da57d6e67eee0ee265.jpg" alt="단편·LEGO"></a>

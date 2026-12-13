@@ -1,0 +1,22 @@
+<a id="case-743"></a>
+### 案例 743: [建模·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (作者 [@hasky_yamagata](https://x.com/hasky_yamagata))
+
+[返回画廊](../../README_zh-CN.md#case-743) · GPT-6.3 Astra
+
+**先看轮廓，再检查细节处的表面衔接。**
+
+演示任务 · 3D 建模与动作复刻 · 建模·XML
+
+演示素材 · ▧ 1438 × 824 / ▧ 1619 × 883
+
+<details><summary>英文原帖说明</summary>
+
+The creator describes editing XML while revising the model of a vehicle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="建模·XML">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="建模·XML">

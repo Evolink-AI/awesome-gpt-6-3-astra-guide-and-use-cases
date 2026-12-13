@@ -1,0 +1,26 @@
+<a id="case-444"></a>
+### Пример 444: [Мир IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (автор [@IMAX_cinema](https://x.com/IMAX_cinema))
+
+[К галерее](../../README_ru.md#case-444) · GPT-6.3 Astra
+
+**Выберите ориентир и оцените его масштаб по соседним объектам.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир IMAX
+
+Опубликованные материалы · ▶ 16.5 s / ▧ 1206 × 2040 / ▧ 1206 × 2041
+
+<details><summary>Пояснения на английском</summary>
+
+The browser tour lets visitors walk around an IMAX auditorium on a phone.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-e00082630bd8d6bb6d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-e00082630bd8d6bb6d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-poster-35dd806497775ab3f0.jpg" alt="Мир IMAX"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-1-41c12eb35ec4818e7f.jpg" alt="Мир IMAX">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-2-a50e8cb8e8ff0378b4.jpg" alt="Мир IMAX">

@@ -1,0 +1,22 @@
+<a id="case-1112"></a>
+### 事例 1112: [背景·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (作者 [@dummerspast39](https://x.com/dummerspast39))
+
+[一覧に戻る](../../README_ja.md#case-1112) · GPT-6.3 Astra
+
+**目印を一つ選び、周囲の物から大きさを見積もりましょう。**
+
+実演内容 · 3Dモデリングと動きの再現 · 背景·Hogwarts
+
+公開された素材 · ▶ 150.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The voxel reconstruction uses reference images of Hogwarts to guide the layout.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-poster-cf05fd5ffe51500e79.jpg" alt="背景·Hogwarts"></a>

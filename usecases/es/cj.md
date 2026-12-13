@@ -1,0 +1,22 @@
+<a id="case-451"></a>
+### Caso 451: [Corto·Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (por [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
+
+[Volver a la galería](../../README_es.md#case-451) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Christmas
+
+Material publicado · ▶ 218.1 s
+
+<details><summary>Notas en inglés</summary>
+
+The author shares a short holiday film centered on a Christmas scene.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131905024234049719-0-b577930a5b78c7640b.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131905024234049719-0-b577930a5b78c7640b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131905024234049719-0-poster-f8c93ae3479eb88464.jpg" alt="Corto·Christmas"></a>

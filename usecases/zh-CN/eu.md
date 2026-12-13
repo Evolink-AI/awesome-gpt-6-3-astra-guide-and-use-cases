@@ -1,0 +1,22 @@
+<a id="case-534"></a>
+### 案例 534: [游戏·Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (作者 [@SamGCoder](https://x.com/SamGCoder))
+
+[返回画廊](../../README_zh-CN.md#case-534) · GPT-6.3 Astra
+
+**跟踪一次玩家操作，观察场景如何反馈结果。**
+
+演示任务 · 游戏与交互世界 · 游戏·Smart Imposters
+
+演示素材 · ▶ 139.8 s
+
+<details><summary>英文原帖说明</summary>
+
+The author rendered the assets in a fork of their Smart Imposters engine.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849805936898365-0-4bf06598d9f1a41cf9.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849805936898365-0-4bf06598d9f1a41cf9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849805936898365-0-poster-0e548fe60815cd33a5.jpg" alt="游戏·Smart Imposters"></a>

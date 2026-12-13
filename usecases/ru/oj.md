@@ -1,0 +1,22 @@
+<a id="case-883"></a>
+### Пример 883: [Мир Zoo](https://x.com/Avenoxai/status/2131714153525985494) (автор [@Avenoxai](https://x.com/Avenoxai))
+
+[К галерее](../../README_ru.md#case-883) · GPT-6.3 Astra
+
+**Выберите ориентир и оцените его масштаб по соседним объектам.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир Zoo
+
+Опубликованные материалы · ▶ 60.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator shares a zoo environment made during a live session.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="Мир Zoo"></a>

@@ -1,0 +1,22 @@
+<a id="case-449"></a>
+### 案例 449: [场景·莫奈](https://x.com/afrop_afr/status/2131907185756229668) (作者 [@afrop_afr](https://x.com/afrop_afr))
+
+[返回画廊](../../README_zh-CN.md#case-449) · GPT-6.3 Astra
+
+**选一个地标，用周围物体判断它的尺度。**
+
+演示任务 · 3D 建模与动作复刻 · 场景·莫奈
+
+演示素材 · ▶ 461.1 s
+
+<details><summary>英文原帖说明</summary>
+
+A guide modeled in Meshy accompanies visitors through a virtual Monet exhibition.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="场景·莫奈"></a>

@@ -1,0 +1,22 @@
+<a id="case-624"></a>
+### Caso 624: [Corto·Backrooms](https://x.com/goodside/status/2131802429859750027) (por [@goodside](https://x.com/goodside))
+
+[Volver a la galería](../../README_es.md#case-624) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Backrooms
+
+Material publicado · ▶ 247.0 s
+
+<details><summary>Notas en inglés</summary>
+
+The piece uses a found-footage treatment for a Backrooms setting. The source warns of loud audio.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-bbc58654f5c6517684.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-bbc58654f5c6517684.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-poster-663902ae21323d48b6.jpg" alt="Corto·Backrooms"></a>

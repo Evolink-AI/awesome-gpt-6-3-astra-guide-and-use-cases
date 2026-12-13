@@ -1,0 +1,20 @@
+<a id="case-842"></a>
+### Caso 842: [Teste·ミクロコスモス](https://x.com/DEGwer3456/status/2131729098930348386) (por [@DEGwer3456](https://x.com/DEGwer3456))
+
+[Voltar à galeria](../../README_pt.md#case-842) · GPT-6.3 Astra
+
+**Separe o resultado visual das restrições técnicas relatadas.**
+
+Tarefa · Programação e simulações profissionais · Teste·ミクロコスモス
+
+Material publicado · ▧ 941 × 882
+
+<details><summary>Notas em inglês</summary>
+
+The experiment revisits the opening moves of a long shogi puzzle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="Teste·ミクロコスモス">

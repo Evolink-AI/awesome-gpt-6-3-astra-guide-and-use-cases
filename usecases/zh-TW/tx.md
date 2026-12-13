@@ -1,0 +1,22 @@
+<a id="case-1077"></a>
+### 案例 1077: [動作·Doomsday](https://x.com/udiWertheimer/status/2131618575257346511) (作者 [@udiWertheimer](https://x.com/udiWertheimer))
+
+[返回畫廊](../../README_zh-TW.md#case-1077) · GPT-6.3 Astra
+
+**在方向變化處暫停，對照前後的形態。**
+
+演示任務 · 3D 建模與動作重現 · 動作·Doomsday
+
+演示素材 · ▶ 26.7 s
+
+<details><summary>英文原帖說明</summary>
+
+The bottom half of the comparison is a coded reconstruction running in a phone browser.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-2d6fa8c080eb359286.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-2d6fa8c080eb359286.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-poster-d3d4bb3f50141a13f5.jpg" alt="動作·Doomsday"></a>

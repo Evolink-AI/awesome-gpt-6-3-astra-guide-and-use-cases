@@ -1,0 +1,20 @@
+<a id="case-636"></a>
+### Caso 636: [Interfaz·Landing page](https://x.com/emanueledpt/status/2131796498530861217) (por [@emanueledpt](https://x.com/emanueledpt))
+
+[Volver a la galería](../../README_es.md#case-636) · GPT-6.3 Astra
+
+**Identifica la primera acción sugerida y qué elementos distraen.**
+
+Tarea · Diseño de interfaces y productos · Interfaz·Landing page
+
+Material publicado · ▧ 1920 × 1280
+
+<details><summary>Notas en inglés</summary>
+
+The designer shares a landing page created from a single brief.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Interfaz·Landing page">

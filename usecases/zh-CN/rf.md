@@ -1,0 +1,20 @@
+<a id="case-987"></a>
+### 案例 987: [界面·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (作者 [@robinebers](https://x.com/robinebers))
+
+[返回画廊](../../README_zh-CN.md#case-987) · GPT-6.3 Astra
+
+**找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
+
+演示任务 · UI 与产品设计 · 界面·OpenUsage
+
+演示素材 · ▧ 3628 × 2320
+
+<details><summary>英文原帖说明</summary>
+
+The creator shared a redesign of the OpenUsage interface.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="界面·OpenUsage">

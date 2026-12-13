@@ -1,0 +1,22 @@
+<a id="case-711"></a>
+### Caso 711: [Edição·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (por [@0xMrWzrd](https://x.com/0xMrWzrd))
+
+[Voltar à galeria](../../README_pt.md#case-711) · GPT-6.3 Astra
+
+**Reveja uma transição e identifique a ligação entre os planos.**
+
+Tarefa · Edição e análise de vídeo · Edição·Anime
+
+Material publicado · ▶ 26.5 s
+
+<details><summary>Notas em inglês</summary>
+
+The creator shares an anime edit made without previous editing experience.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-poster-dc8eda4e57b641db9c.jpg" alt="Edição·Anime"></a>

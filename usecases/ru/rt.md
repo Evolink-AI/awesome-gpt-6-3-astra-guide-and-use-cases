@@ -1,0 +1,24 @@
+<a id="case-1001"></a>
+### Пример 1001: [Ролик Harness](https://x.com/peculiarvivek/status/2131670818539401334) (автор [@peculiarvivek](https://x.com/peculiarvivek))
+
+[К галерее](../../README_ru.md#case-1001) · GPT-6.3 Astra
+
+**Посмотрите без звука и отметьте, когда становится ясна тема.**
+
+Задача · Фильмы и анимация с помощью кода · Ролик Harness
+
+Опубликованные материалы · ▶ 45.6 s / ▧ 1400 × 1184
+
+<details><summary>Пояснения на английском</summary>
+
+The creator paired a written account of a software harness with a video demonstration.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-1d4e3b3ade98cf4175.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-1d4e3b3ade98cf4175.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="Ролик Harness"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="Ролик Harness">

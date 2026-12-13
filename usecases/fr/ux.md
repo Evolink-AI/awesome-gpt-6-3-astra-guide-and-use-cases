@@ -1,0 +1,22 @@
+<a id="case-1113"></a>
+### Cas 1113: [Clip·Idol](https://x.com/nayuengin/status/2131609650802176153) (par [@nayuengin](https://x.com/nayuengin))
+
+[Retour à la galerie](../../README_fr.md#case-1113) · GPT-6.3 Astra
+
+**Revoyez une transition et cherchez ce qui relie les deux plans.**
+
+Tâche · Montage et analyse vidéo · Clip·Idol
+
+Médias publiés · ▶ 216.4 s
+
+<details><summary>Notes en anglais</summary>
+
+For this idol-style music video, the creator asked Astra to animate a still image in sync with the vocals.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-5f4dcc2a3d0d938881.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-5f4dcc2a3d0d938881.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-poster-fd74391b4254dbddf9.jpg" alt="Clip·Idol"></a>

@@ -1,0 +1,22 @@
+<a id="case-554"></a>
+### Пример 554: [Мир Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (автор [@eliott__mogenet](https://x.com/eliott__mogenet))
+
+[К галерее](../../README_ru.md#case-554) · GPT-6.3 Astra
+
+**Выберите ориентир и оцените его масштаб по соседним объектам.**
+
+Задача · 3D-моделирование и воспроизведение движений · Мир Film set
+
+Опубликованные материалы · ▶ 34.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator blocked out the set for an upcoming short film.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-aaba252e2362caa145.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-aaba252e2362caa145.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-poster-176c98210cf8ed1884.jpg" alt="Мир Film set @eliott__mogenet"></a>

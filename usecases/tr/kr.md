@@ -1,0 +1,22 @@
+<a id="case-747"></a>
+### Örnek 747: [3B model·Depth](https://x.com/AmirMushich/status/2131752179845546132) (yazan [@AmirMushich](https://x.com/AmirMushich))
+
+[Galeriye dön](../../README_tr.md#case-747) · GPT-6.3 Astra
+
+**Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B model·Depth
+
+Yayımlanan içerik · ▶ 15.2 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The experiment places tracking graphics over depth data extracted from a video.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-poster-00b9c9e5d7480f6c74.jpg" alt="3B model·Depth"></a>

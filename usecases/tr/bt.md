@@ -1,0 +1,22 @@
+<a id="case-425"></a>
+### Örnek 425: [Müzik klibi·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (yazan [@notoro_ai](https://x.com/notoro_ai))
+
+[Galeriye dön](../../README_tr.md#case-425) · GPT-6.3 Astra
+
+**Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
+
+Görev · Video kurgusu ve analizi · Müzik klibi·ACE Music
+
+Yayımlanan içerik · ▶ 224.9 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The creator provided an ACE Music track, a lyric sheet and one character illustration.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131923256752193733-0-e890a1de2c00fb4df7.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131923256752193733-0-e890a1de2c00fb4df7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131923256752193733-0-poster-8bd7c1053f8a7399ee.jpg" alt="Müzik klibi·ACE Music @notoro_ai"></a>

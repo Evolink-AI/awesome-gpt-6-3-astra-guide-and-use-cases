@@ -1,0 +1,22 @@
+<a id="case-411"></a>
+### 案例 411: [短片·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (作者 [@DXtR_OW](https://x.com/DXtR_OW))
+
+[返回画廊](../../README_zh-CN.md#case-411) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·Deadlock
+
+演示素材 · ▶ 239.0 s
+
+<details><summary>英文原帖说明</summary>
+
+The creator describes combining custom environments and voices for a Deadlock cinematic.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131943762959970543-0-3625647b73d7b550c6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131943762959970543-0-3625647b73d7b550c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131943762959970543-0-poster-055a90a32964b3f851.jpg" alt="短片·Deadlock"></a>

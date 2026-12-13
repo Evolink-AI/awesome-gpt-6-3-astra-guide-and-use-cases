@@ -1,0 +1,22 @@
+<a id="case-408"></a>
+### 案例 408: [短片·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (作者 [@studio_yebisu](https://x.com/studio_yebisu))
+
+[返回画廊](../../README_zh-CN.md#case-408) · GPT-6.3 Astra
+
+**跟踪前景边缘相对背景的位置，判断镜头运动。**
+
+演示任务 · 代码渲染与动画制作 · 短片·explainer-video
+
+演示素材 · ▶ 49.2 s
+
+<details><summary>英文原帖说明</summary>
+
+The author used the explainer-video project to render a local introduction to Astra.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-ee0888c81374849160.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-ee0888c81374849160.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-poster-53aae9c961c61d669e.jpg" alt="短片·explainer-video"></a>

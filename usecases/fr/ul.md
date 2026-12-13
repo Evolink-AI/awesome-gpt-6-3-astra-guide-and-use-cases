@@ -1,0 +1,26 @@
+<a id="case-1101"></a>
+### Cas 1101: [Dessin·Branding @jiayuan_jy](https://x.com/jiayuan_jy/status/2131612796404302181) (par [@jiayuan_jy](https://x.com/jiayuan_jy))
+
+[Retour à la galerie](../../README_fr.md#case-1101) · GPT-6.3 Astra
+
+**Examinez deux échelles pour distinguer composition et texture.**
+
+Tâche · Illustration et arts visuels · Dessin·Branding
+
+Médias publiés · ▧ 2288 × 1968 / ▧ 2396 × 2098 / ▧ 2464 × 2124 / ▧ 2386 × 2090
+
+<details><summary>Notes en anglais</summary>
+
+The designer compares alternative visual identities for the same branding task.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aS1ORoSwB-d.jpg" alt="Dessin·Branding @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-1-3057c5668dbdd0129b.png" alt="Dessin·Branding @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-2-1314610c3842daab30.jpg" alt="Dessin·Branding @jiayuan_jy">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-3-dbb375d3f06498a5f8.jpg" alt="Dessin·Branding @jiayuan_jy">

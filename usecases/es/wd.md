@@ -1,0 +1,24 @@
+<a id="case-1165"></a>
+### Caso 1165: [Corto·Rice fields](https://x.com/neetman3/status/2131690568376045983) (por [@neetman3](https://x.com/neetman3))
+
+[Volver a la galería](../../README_es.md#case-1165) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Rice fields
+
+Material publicado · ▶ 10.0 s / ▧ 942 × 2048
+
+<details><summary>Notas en inglés</summary>
+
+The author draws attention to the swaying rice stalks in a character sequence with very little movement elsewhere.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-poster-3a553151f4d8c4976b.jpg" alt="Corto·Rice fields"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-1-8766b506fdd05cb447.jpg" alt="Corto·Rice fields">

@@ -1,0 +1,22 @@
+<a id="case-658"></a>
+### Örnek 658: [Görsel çalışma·Rain](https://x.com/argofowl/status/2131788938046246978) (yazan [@argofowl](https://x.com/argofowl))
+
+[Galeriye dön](../../README_tr.md#case-658) · GPT-6.3 Astra
+
+**Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
+
+Görev · İllüstrasyon ve görsel sanatlar · Görsel çalışma·Rain
+
+Yayımlanan içerik · ▶ 12.0 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The brief describes a street on a rainy day. Inspect the handling of wet surfaces.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-poster-3388d6efe3e2ffb8fb.jpg" alt="Görsel çalışma·Rain"></a>

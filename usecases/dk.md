@@ -1,0 +1,16 @@
+<a id="case-488"></a>
+### Case 488: [Game demo · Racing @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (by [@DeryaTR_](https://x.com/DeryaTR_))
+
+[Back to gallery](../README.md#case-488) · GPT-6.3 Astra
+
+**Follow one player action and check how the scene signals its result.**
+
+The creator shares a stylized racing game. Watch how the camera follows the car through a turn.
+
+Published media · ▶ 58.4 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-933029fdcae0b06c07.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-933029fdcae0b06c07.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-poster-54ff23cedd172f2648.jpg" alt="Game demo · Racing @DeryaTR_"></a>

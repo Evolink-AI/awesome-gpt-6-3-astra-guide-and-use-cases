@@ -1,0 +1,20 @@
+<a id="case-814"></a>
+### 사례 814: [화면·Bento](https://x.com/emanueledpt/status/2131736092382826542) (제작자 [@emanueledpt](https://x.com/emanueledpt))
+
+[갤러리로 돌아가기](../../README_ko.md#case-814) · GPT-6.3 Astra
+
+**먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
+
+시연 과제 · UI 및 제품 디자인 · 화면·Bento
+
+공개 자료 · ▧ 1600 × 900
+
+<details><summary>영문 설명</summary>
+
+The designer arranged announcement material in a grid of differently sized cards.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="화면·Bento">

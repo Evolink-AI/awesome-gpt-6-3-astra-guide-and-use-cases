@@ -1,0 +1,20 @@
+<a id="case-852"></a>
+### Case 852: [Simulation · Collapse](https://x.com/PhotoGarrido/status/2131724472788857105) (by [@PhotoGarrido](https://x.com/PhotoGarrido))
+
+[Back to gallery](../README.md#case-852) · GPT-6.3 Astra
+
+**Separate the visual result from the implementation constraints reported by the creator.**
+
+The creator added a collapsing building to a development experiment.
+
+Published media · ▶ 17.9 s / ▶ 21.1 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724472788857105-0-f45a821c4ea5c9d549.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724472788857105-0-f45a821c4ea5c9d549.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724472788857105-0-poster-d71c00d8eb27f67e36.jpg" alt="Simulation · Collapse"></a>
+
+[Watch full video 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724472788857105-1-49ab96f51cfafca9d1.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724472788857105-1-49ab96f51cfafca9d1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724472788857105-1-poster-db5cd763189b4de409.jpg" alt="Simulation · Collapse"></a>

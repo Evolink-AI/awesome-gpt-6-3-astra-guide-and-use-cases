@@ -1,0 +1,28 @@
+<a id="case-1097"></a>
+### 案例 1097: [場景·水晶宮 @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (作者 [@Dimillian](https://x.com/Dimillian))
+
+[返回畫廊](../../README_zh-TW.md#case-1097) · GPT-6.3 Astra
+
+**選一個地標，用周圍物體判斷它的尺度。**
+
+演示任務 · 3D 建模與動作重現 · 場景·水晶宮 (Blender)
+
+演示素材 · ▧ 4096 × 1940 / ▧ 4096 × 2304 / ▧ 4096 × 2458 / ▧ 3277 × 4096 / ▧ 4096 × 2458
+
+<details><summary>英文原帖說明</summary>
+
+The creator shares stills of a Crystal Palace scene constructed in Blender.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alF8MaYv_q2.jpg" alt="場景·水晶宮 @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-1-e1cd22e3ede24dcc0a.jpg" alt="場景·水晶宮 @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-2-88df8303e0bc2926dc.jpg" alt="場景·水晶宮 @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-3-0cd209436a64a3c42d.jpg" alt="場景·水晶宮 @Dimillian">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-4-2336818693c46163d3.jpg" alt="場景·水晶宮 @Dimillian">

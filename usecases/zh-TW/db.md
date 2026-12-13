@@ -1,0 +1,22 @@
+<a id="case-479"></a>
+### 案例 479: [建模·玩具車床](https://x.com/sibucho_labo/status/2131886821898678758) (作者 [@sibucho_labo](https://x.com/sibucho_labo))
+
+[返回畫廊](../../README_zh-TW.md#case-479) · GPT-6.3 Astra
+
+**先看輪廓，再檢查細節處的表面銜接。**
+
+演示任務 · 3D 建模與動作重現 · 建模·玩具車床
+
+演示素材 · ▶ 60.0 s
+
+<details><summary>英文原帖說明</summary>
+
+A toy lathe is the subject of a design test. The model is a concept with no safety certification implied.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131886821898678758-0-fb5f36ccb3637a2ae2.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131886821898678758-0-fb5f36ccb3637a2ae2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131886821898678758-0-poster-44a27e7b6cfeddb5f2.jpg" alt="建模·玩具車床"></a>

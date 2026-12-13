@@ -1,0 +1,22 @@
+<a id="case-533"></a>
+### Пример 533: [Игра Mecha @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (автор [@AravSrinivas](https://x.com/AravSrinivas))
+
+[К галерее](../../README_ru.md#case-533) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра Mecha
+
+Опубликованные материалы · ▶ 27.3 s
+
+<details><summary>Пояснения на английском</summary>
+
+The game concept places mechanical characters across six fictional settings.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131850007171244512-0-736991b29d052e0993.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131850007171244512-0-736991b29d052e0993.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131850007171244512-0-poster-835672fcacfc8cdc33.jpg" alt="Игра Mecha @AravSrinivas"></a>

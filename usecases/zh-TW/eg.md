@@ -1,0 +1,22 @@
+<a id="case-520"></a>
+### 案例 520: [剪輯·Jensen](https://x.com/venturetwins/status/2131858940925448696) (作者 [@venturetwins](https://x.com/venturetwins))
+
+[返回畫廊](../../README_zh-TW.md#case-520) · GPT-6.3 Astra
+
+**回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
+
+演示任務 · 影片剪輯與理解 · 剪輯·Jensen
+
+演示素材 · ▶ 30.8 s
+
+<details><summary>英文原帖說明</summary>
+
+The creator used short hype videos as pacing references for an edit about Jensen Huang.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-cc83285e23dda6ff8c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-cc83285e23dda6ff8c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-poster-cbf395143439490db5.jpg" alt="剪輯·Jensen"></a>

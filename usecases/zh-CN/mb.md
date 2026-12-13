@@ -1,0 +1,20 @@
+<a id="case-803"></a>
+### 案例 803: [实验·缩微胶片](https://x.com/HistoryGPT/status/2131737866803839245) (作者 [@HistoryGPT](https://x.com/HistoryGPT))
+
+[返回画廊](../../README_zh-CN.md#case-803) · GPT-6.3 Astra
+
+**分别记录画面效果和作者说明的实现限制。**
+
+演示任务 · 编程与专业模拟 · 实验·缩微胶片 (Codex)
+
+演示素材 · ▧ 2048 × 1536
+
+<details><summary>英文原帖说明</summary>
+
+The creator describes a digitization workflow for a physical microfilm collection.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="实验·缩微胶片">

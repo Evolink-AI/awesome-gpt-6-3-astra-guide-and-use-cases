@@ -1,0 +1,16 @@
+<a id="case-550"></a>
+### Case 550: [Game demo · Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (by [@alexcooldev](https://x.com/alexcooldev))
+
+[Back to gallery](../README.md#case-550) · GPT-6.3 Astra
+
+**Follow one player action and check how the scene signals its result.**
+
+The author built a tower defense prototype with a three-dimensional map.
+
+Published media · ▶ 260.7 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-5cab5dcc2486bc72f0.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-5cab5dcc2486bc72f0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-poster-fcd66ba626246718a0.jpg" alt="Game demo · Tower defense"></a>

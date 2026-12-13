@@ -1,0 +1,16 @@
+<a id="case-1019"></a>
+### Case 1019: [Short film · SVG](https://x.com/op7418/status/2131667425284505865) (by [@op7418](https://x.com/op7418))
+
+[Back to gallery](../README.md#case-1019) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The SVG explainer uses bats and butterflies to illustrate movement.
+
+Published media · ▶ 46.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-8631b3a0898691c2ac.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-8631b3a0898691c2ac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-poster-e9a04eb493064222cc.jpg" alt="Short film · SVG"></a>

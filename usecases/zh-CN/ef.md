@@ -1,0 +1,20 @@
+<a id="case-519"></a>
+### 案例 519: [游戏·策略](https://x.com/GergelyOrosz/status/2131858958533181566) (作者 [@GergelyOrosz](https://x.com/GergelyOrosz))
+
+[返回画廊](../../README_zh-CN.md#case-519) · GPT-6.3 Astra
+
+**用两种缩放比例查看图像，分别观察构图和表面细节。**
+
+演示任务 · 游戏与交互世界 · 游戏·策略
+
+演示素材 · ▧ 2466 × 1640
+
+<details><summary>英文原帖说明</summary>
+
+The creator revisits a strategy game format they remember playing.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aH6cZTakdog.png" alt="游戏·策略">

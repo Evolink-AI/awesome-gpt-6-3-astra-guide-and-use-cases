@@ -1,0 +1,22 @@
+<a id="case-659"></a>
+### Caso 659: [Juego·Browser @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (por [@ryma_jp](https://x.com/ryma_jp))
+
+[Volver a la galería](../../README_es.md#case-659) · GPT-6.3 Astra
+
+**Sigue una acción y observa cómo la escena comunica el resultado.**
+
+Tarea · Juegos y mundos interactivos · Juego·Browser (Three.js)
+
+Material publicado · ▶ 39.0 s
+
+<details><summary>Notas en inglés</summary>
+
+The developer records progress on a browser game while iterating toward a target look.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-e64f01383fc55a789b.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-e64f01383fc55a789b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-poster-b71cad2928d70b4ef2.jpg" alt="Juego·Browser @ryma_jp"></a>

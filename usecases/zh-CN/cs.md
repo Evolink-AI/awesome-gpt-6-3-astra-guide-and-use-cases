@@ -1,0 +1,22 @@
+<a id="case-460"></a>
+### 案例 460: [MV剪辑·ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (作者 [@piyoroppi](https://x.com/piyoroppi))
+
+[返回画廊](../../README_zh-CN.md#case-460) · GPT-6.3 Astra
+
+**回放一次转场，观察观众如何被带入下一镜头。**
+
+演示任务 · 视频剪辑与理解 · MV剪辑·ググガガ
+
+演示素材 · ▶ 117.3 s
+
+<details><summary>英文原帖说明</summary>
+
+The author introduces a magical character through an original theme song and animated sequence.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894367644250270-0-e9a121ab82b70a7a30.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894367644250270-0-e9a121ab82b70a7a30.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894367644250270-0-poster-ec3629fce6a1879be4.jpg" alt="MV剪辑·ググガガ"></a>

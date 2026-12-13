@@ -1,0 +1,22 @@
+<a id="case-743"></a>
+### Fall 743: [3D-Modell·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (von [@hasky_yamagata](https://x.com/hasky_yamagata))
+
+[Zur Galerie](../../README_de.md#case-743) · GPT-6.3 Astra
+
+**Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
+
+Aufgabe · 3D-Modellierung und Bewegungsrekonstruktion · 3D-Modell·XML
+
+Gezeigtes Material · ▧ 1438 × 824 / ▧ 1619 × 883
+
+<details><summary>Erläuterungen auf Englisch</summary>
+
+The creator describes editing XML while revising the model of a vehicle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="3D-Modell·XML">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="3D-Modell·XML">

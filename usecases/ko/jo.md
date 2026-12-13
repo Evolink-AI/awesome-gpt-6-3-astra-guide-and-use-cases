@@ -1,0 +1,22 @@
+<a id="case-708"></a>
+### 사례 708: [모델·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (제작자 [@MengTo](https://x.com/MengTo))
+
+[갤러리로 돌아가기](../../README_ko.md#case-708) · GPT-6.3 Astra
+
+**윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 모델·Three.js (Three.js)
+
+공개 자료 · ▶ 48.0 s
+
+<details><summary>영문 설명</summary>
+
+The experiment uses Three.js to make a model react to input.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-3ed1bbf4abc4a6f726.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-3ed1bbf4abc4a6f726.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-poster-7ce4d668737e5e2f5b.jpg" alt="모델·Three.js @MengTo"></a>

@@ -1,0 +1,22 @@
+<a id="case-839"></a>
+### 사례 839: [단편·Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (제작자 [@omercoskun_tech](https://x.com/omercoskun_tech))
+
+[갤러리로 돌아가기](../../README_ko.md#case-839) · GPT-6.3 Astra
+
+**전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
+
+시연 과제 · 코드 렌더링과 애니메이션 제작 · 단편·Anatomy
+
+공개 자료 · ▶ 115.7 s
+
+<details><summary>영문 설명</summary>
+
+The educational brief asks for an introduction to human anatomy for a secondary school student.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-37e4472bfa498244dc.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-37e4472bfa498244dc.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-poster-34ddf99157e9d74697.jpg" alt="단편·Anatomy"></a>

@@ -1,0 +1,22 @@
+<a id="case-1004"></a>
+### 事例 1004: [短編·Presentation](https://x.com/dougbotapp/status/2131670229734633810) (作者 [@dougbotapp](https://x.com/dougbotapp))
+
+[一覧に戻る](../../README_ja.md#case-1004) · GPT-6.3 Astra
+
+**前景の端と背景のずれからカメラの動きを読みましょう。**
+
+実演内容 · コードによる映像制作とアニメーション · 短編·Presentation
+
+公開された素材 · ▶ 40.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The creator shows how a request for a presentation developed into a film.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-255e3dfe5d881e53ca.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-255e3dfe5d881e53ca.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-poster-b8c3b86e902086e65d.jpg" alt="短編·Presentation"></a>

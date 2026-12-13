@@ -1,0 +1,22 @@
+<a id="case-731"></a>
+### 사례 731: [동작·VRM](https://x.com/hajimetwi3/status/2131760961291981154) (제작자 [@hajimetwi3](https://x.com/hajimetwi3))
+
+[갤러리로 돌아가기](../../README_ko.md#case-731) · GPT-6.3 Astra
+
+**방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 동작·VRM (Blender · Codex)
+
+공개 자료 · ▶ 36.6 s
+
+<details><summary>영문 설명</summary>
+
+A dance animation is applied to a VRM character using a Codex and Blender workflow.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-caaed5eb38092f98b8.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-caaed5eb38092f98b8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-poster-2dcf6ac4737df472eb.jpg" alt="동작·VRM"></a>

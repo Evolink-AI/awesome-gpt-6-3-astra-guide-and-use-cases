@@ -1,0 +1,22 @@
+<a id="case-386"></a>
+### Caso 386: [Movimento·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+[Voltar à galeria](../../README_pt.md#case-386) · GPT-6.3 Astra
+
+**Pause na mudança de direção e compare as poses vizinhas.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Movimento·Cat · Three.js (Three.js · WebGPU)
+
+Material publicado · ▶ 21.6 s
+
+<details><summary>Notas em inglês</summary>
+
+The reference is a twelve-second clip of a cat. Compare the timing of the turn and tail movement in the two views.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="Movimento·Cat · Three.js"></a>

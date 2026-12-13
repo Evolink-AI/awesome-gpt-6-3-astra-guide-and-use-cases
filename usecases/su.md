@@ -1,0 +1,16 @@
+<a id="case-1038"></a>
+### Case 1038: [3D environment · Materials](https://x.com/higgsfield_ai/status/2131659460141879553) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+[Back to gallery](../README.md#case-1038) · GPT-6.3 Astra
+
+**Pick a landmark and use the surrounding objects to estimate its scale.**
+
+The material study uses close-up renders to inspect surfaces during revision.
+
+Published media · ▶ 22.7 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659460141879553-0-3e519d3fadcd17688f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659460141879553-0-3e519d3fadcd17688f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659460141879553-0-poster-77c63b722a51544b29.jpg" alt="3D environment · Materials"></a>

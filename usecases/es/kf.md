@@ -1,0 +1,22 @@
+<a id="case-735"></a>
+### Caso 735: [Ilustración·Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (por [@developedbyed](https://x.com/developedbyed))
+
+[Volver a la galería](../../README_es.md#case-735) · GPT-6.3 Astra
+
+**Compara el mismo detalle de las dos versiones a la misma escala.**
+
+Tarea · Ilustración y arte visual · Ilustración·Pixel art
+
+Material publicado · ▶ 24.0 s
+
+<details><summary>Notas en inglés</summary>
+
+The upper and lower frames compare Opus and Astra on the same pixel art brief.
+
+</details>
+
+Type: Evaluation | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-0df9a2c29e672b770f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-0df9a2c29e672b770f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-poster-2be7f56f16373b245c.jpg" alt="Ilustración·Pixel art @developedbyed"></a>

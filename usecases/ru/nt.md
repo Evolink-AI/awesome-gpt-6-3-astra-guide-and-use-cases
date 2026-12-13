@@ -1,0 +1,20 @@
+<a id="case-857"></a>
+### Пример 857: [Тест Openbot](https://x.com/norbertbodziony/status/2131723262782492961) (автор [@norbertbodziony](https://x.com/norbertbodziony))
+
+[К галерее](../../README_ru.md#case-857) · GPT-6.3 Astra
+
+**Отделите видимый результат от заявленных технических ограничений.**
+
+Задача · Программирование и профессиональное моделирование · Тест Openbot
+
+Опубликованные материалы · ▧ 1420 × 1446
+
+<details><summary>Пояснения на английском</summary>
+
+The author asked for performance improvements in Openbot and shared a comparison of results.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTZEIhkHsca.jpg" alt="Тест Openbot">

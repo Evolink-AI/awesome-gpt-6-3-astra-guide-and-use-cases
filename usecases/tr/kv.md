@@ -1,0 +1,32 @@
+<a id="case-751"></a>
+### Örnek 751: [Görsel ve işitsel analiz·Handwriting @_wangbooth](https://x.com/_wangbooth/status/2131750398017012027) (yazan [@_wangbooth](https://x.com/_wangbooth))
+
+[Galeriye dön](../../README_tr.md#case-751) · GPT-6.3 Astra
+
+**Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
+
+Görev · Müzik üretimi ve görsel işitsel kavrayış · Görsel ve işitsel analiz·Handwriting
+
+Yayımlanan içerik · ▧ 3072 × 4096 / ▶ 51.5 s / ▶ 33.3 s / ▶ 16.8 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The source tests how much a model can infer from a recording of handwriting without a view of the page.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-e3f7fa440452c469c4.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-e3f7fa440452c469c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-poster-e493898c39b2d2492f.jpg" alt="Görsel ve işitsel analiz·Handwriting @_wangbooth"></a>
+
+[Videonun tamamını izle 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-5e7559feae97b5881c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-5e7559feae97b5881c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-poster-b47ab731dcc732f003.jpg" alt="Görsel ve işitsel analiz·Handwriting @_wangbooth"></a>
+
+[Videonun tamamını izle 3](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-4db647e6574f28a23c.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-4db647e6574f28a23c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-poster-be439d89406c2a078b.jpg" alt="Görsel ve işitsel analiz·Handwriting @_wangbooth"></a>
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-0-b5d653dd406a836147.jpg" alt="Görsel ve işitsel analiz·Handwriting @_wangbooth">

@@ -1,0 +1,22 @@
+<a id="case-932"></a>
+### Пример 932: [Игра Racing @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (автор [@Xiemaimai610](https://x.com/Xiemaimai610))
+
+[К галерее](../../README_ru.md#case-932) · GPT-6.3 Astra
+
+**Проследите одно действие игрока и отклик сцены.**
+
+Задача · Игры и интерактивные миры · Игра Racing
+
+Опубликованные материалы · ▶ 23.0 s
+
+<details><summary>Пояснения на английском</summary>
+
+The creator demonstrates their driving on the racing course they built.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-1878cf082faf5ac67f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-1878cf082faf5ac67f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-poster-059468d5ebb90e4e91.jpg" alt="Игра Racing @Xiemaimai610"></a>

@@ -1,0 +1,22 @@
+<a id="case-742"></a>
+### Örnek 742: [Ses ve müzik·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (yazan [@krassenstein](https://x.com/krassenstein))
+
+[Galeriye dön](../../README_tr.md#case-742) · GPT-6.3 Astra
+
+**Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
+
+Görev · Müzik üretimi ve görsel işitsel kavrayış · Ses ve müzik·1990–2020
+
+Yayımlanan içerik · ▶ 287.3 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The author requested an updated version of a familiar song covering more recent decades.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131755260008087793-0-61f85710461aca7332.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131755260008087793-0-61f85710461aca7332.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131755260008087793-0-poster-c49c30de231436c908.jpg" alt="Ses ve müzik·1990–2020"></a>

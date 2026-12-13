@@ -1,0 +1,22 @@
+<a id="case-717"></a>
+### 案例 717: [插画·Paint @The_Alex](https://x.com/The_Alex/status/2131766039201394882) (作者 [@The_Alex](https://x.com/The_Alex))
+
+[返回画廊](../../README_zh-CN.md#case-717) · GPT-6.3 Astra
+
+**用两种缩放比例查看图像，分别观察构图和表面细节。**
+
+演示任务 · 插画与视觉创作 · 插画·Paint
+
+演示素材 · ▶ 30.0 s
+
+<details><summary>英文原帖说明</summary>
+
+The assignment asks for a portrait drawn inside Paint.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766039201394882-0-f5b670de733cdc8d46.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766039201394882-0-f5b670de733cdc8d46.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766039201394882-0-poster-5a70df90a655b14eb6.jpg" alt="插画·Paint @The_Alex"></a>

@@ -1,0 +1,22 @@
+<a id="case-790"></a>
+### Caso 790: [Movimiento·Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (por [@GOROman](https://x.com/GOROman))
+
+[Volver a la galería](../../README_es.md#case-790) · GPT-6.3 Astra
+
+**Pausa en un cambio de dirección y compara las posturas contiguas.**
+
+Tarea · Modelado 3D y recreación de movimientos · Movimiento·Dance
+
+Material publicado · ▶ 27.3 s
+
+<details><summary>Notas en inglés</summary>
+
+The creator used a dance clip for a motion analysis exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-46c9d373aa3f185e72.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-46c9d373aa3f185e72.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-poster-22966c812bc6e533e8.jpg" alt="Movimiento·Dance @GOROman"></a>

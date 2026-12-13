@@ -1,0 +1,22 @@
+<a id="case-596"></a>
+### Caso 596: [Anúncio·Opendesk](https://x.com/meszmatew/status/2131816429435641972) (por [@meszmatew](https://x.com/meszmatew))
+
+[Voltar à galeria](../../README_pt.md#case-596) · GPT-6.3 Astra
+
+**Assista sem som e marque quando o tema fica claro.**
+
+Tarefa · Curtas e animações feitos com código · Anúncio·Opendesk
+
+Material publicado · ▶ 36.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The launch video introduces Opendesk through a short product sequence.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131816429435641972-0-508aabfe8378edec93.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131816429435641972-0-508aabfe8378edec93.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131816429435641972-0-poster-7a0035a908cf9b632a.jpg" alt="Anúncio·Opendesk"></a>

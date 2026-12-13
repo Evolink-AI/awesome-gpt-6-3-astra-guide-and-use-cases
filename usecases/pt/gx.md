@@ -1,0 +1,34 @@
+<a id="case-609"></a>
+### Caso 609: [Cena·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (por [@Dimillian](https://x.com/Dimillian))
+
+[Voltar à galeria](../../README_pt.md#case-609) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Afterlight
+
+Material publicado · ▧ 3840 × 2160 / ▧ 3840 × 2160 / ▧ 3840 × 2160 / ▧ 3840 × 2160 / ▧ 3840 × 2160 / ▧ 3840 × 2160 / ▧ 3840 × 2160 / ▧ 3840 × 2160
+
+<details><summary>Notas em inglês</summary>
+
+The stills document the empty Bassin 2 environment from Afterlight.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrDYTh3jtH.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-1-00bc93d18a3eb19b74.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-2-b7dbf831c7dee4989b.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-3-77cb668b5146ff7e0a.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-4-d8ef21cec5b5c7f8fb.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-5-7c1eac7909f4f45c2a.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-6-e65c8bcfaaec2aecef.jpg" alt="Cena·Afterlight">
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-7-db4e3a66af28aefe23.jpg" alt="Cena·Afterlight">

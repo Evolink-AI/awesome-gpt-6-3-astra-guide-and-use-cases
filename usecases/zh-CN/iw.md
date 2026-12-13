@@ -1,0 +1,20 @@
+<a id="case-680"></a>
+### 案例 680: [插画·海报](https://x.com/Davidvsrlbi/status/2131782592563229027) (作者 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+
+[返回画廊](../../README_zh-CN.md#case-680) · GPT-6.3 Astra
+
+**用两种缩放比例查看图像，分别观察构图和表面细节。**
+
+演示任务 · 插画与视觉创作 · 插画·海报
+
+演示素材 · ▧ 683 × 1024
+
+<details><summary>英文原帖说明</summary>
+
+The creator designed a character poster to mark the new edition.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="插画·海报">

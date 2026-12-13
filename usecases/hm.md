@@ -1,0 +1,16 @@
+<a id="case-634"></a>
+### Case 634: [Short film · Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (by [@reach_vb](https://x.com/reach_vb))
+
+[Back to gallery](../README.md#case-634) · GPT-6.3 Astra
+
+**Track a foreground edge against the background to judge camera movement.**
+
+The cyclist pelican drawing challenge became a deliberately exaggerated video brief.
+
+Published media · ▶ 32.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="Short film · Pelican @reach_vb"></a>

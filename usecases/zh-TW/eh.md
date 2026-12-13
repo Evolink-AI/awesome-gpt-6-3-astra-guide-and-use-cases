@@ -1,0 +1,22 @@
+<a id="case-521"></a>
+### 案例 521: [音樂·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (作者 [@bomberfish77](https://x.com/bomberfish77))
+
+[返回畫廊](../../README_zh-TW.md#case-521) · GPT-6.3 Astra
+
+**跟隨一個樂句，記錄節奏或重音變化的位置。**
+
+演示任務 · 音樂創作與視聽理解 · 音樂·Daft Punk
+
+演示素材 · ▶ 114.8 s
+
+<details><summary>英文原帖說明</summary>
+
+The audio experiment reconstructs Daft Punk’s Face to Face.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-f9ed8a763e59aef34a.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-f9ed8a763e59aef34a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="音樂·Daft Punk"></a>

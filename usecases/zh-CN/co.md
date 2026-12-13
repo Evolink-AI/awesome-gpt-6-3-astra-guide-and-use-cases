@@ -1,0 +1,22 @@
+<a id="case-456"></a>
+### 案例 456: [游戏·Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (作者 [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
+
+[返回画廊](../../README_zh-CN.md#case-456) · GPT-6.3 Astra
+
+**跟踪一次玩家操作，观察场景如何反馈结果。**
+
+演示任务 · 游戏与交互世界 · 游戏·Monster Smash
+
+演示素材 · ▶ 11.1 s
+
+<details><summary>英文原帖说明</summary>
+
+The creator built a monster mod on top of an existing destruction game in Spawn.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131900230790775258-0-77b9b4c2e91c137caa.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131900230790775258-0-77b9b4c2e91c137caa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131900230790775258-0-poster-e3591e1469d7517833.jpg" alt="游戏·Monster Smash"></a>

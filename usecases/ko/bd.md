@@ -1,0 +1,22 @@
+<a id="case-409"></a>
+### 사례 409: [단편·Fantasy](https://x.com/siantgirl/status/2131947179938107848) (제작자 [@siantgirl](https://x.com/siantgirl))
+
+[갤러리로 돌아가기](../../README_ko.md#case-409) · GPT-6.3 Astra
+
+**전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
+
+시연 과제 · 코드 렌더링과 애니메이션 제작 · 단편·Fantasy
+
+공개 자료 · ▶ 30.0 s
+
+<details><summary>영문 설명</summary>
+
+The creator stages an original fantasy story in a three-dimensional landscape.
+
+</details>
+
+Type: Demo | Date: 2026-12-13
+
+[전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131947179938107848-0-95560f6d801aaeb72f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131947179938107848-0-95560f6d801aaeb72f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131947179938107848-0-poster-16133e85bb423f4b6b.jpg" alt="단편·Fantasy"></a>

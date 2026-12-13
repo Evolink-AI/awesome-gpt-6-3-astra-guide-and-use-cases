@@ -1,0 +1,20 @@
+<a id="case-894"></a>
+### 사례 894: [모델·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (제작자 [@aruaru_outlaw](https://x.com/aruaru_outlaw))
+
+[갤러리로 돌아가기](../../README_ko.md#case-894) · GPT-6.3 Astra
+
+**윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 모델·Dress-up
+
+공개 자료 · ▧ 1920 × 1080
+
+<details><summary>영문 설명</summary>
+
+The creator tested modeling through a character dress-up exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEVTDFzEEQn.jpg" alt="모델·Dress-up">

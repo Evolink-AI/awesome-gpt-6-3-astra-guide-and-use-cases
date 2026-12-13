@@ -1,0 +1,22 @@
+<a id="case-955"></a>
+### Örnek 955: [Video düzenleme·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
+
+[Galeriye dön](../../README_tr.md#case-955) · GPT-6.3 Astra
+
+**Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
+
+Görev · Video kurgusu ve analizi · Video düzenleme·Dario Amodei
+
+Yayımlanan içerik · ▶ 21.0 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The prompt asks for a short edit about Dario Amodei.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-d858b927786593ced0.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-d858b927786593ced0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-poster-62c4854bdaa285a934.jpg" alt="Video düzenleme·Dario Amodei"></a>

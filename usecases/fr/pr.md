@@ -1,0 +1,22 @@
+<a id="case-927"></a>
+### Cas 927: [Film·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (par [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
+
+[Retour à la galerie](../../README_fr.md#case-927) · GPT-6.3 Astra
+
+**Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
+
+Tâche · Courts métrages et animations par le code · Film·3D tutorial
+
+Médias publiés · ▶ 52.9 s
+
+<details><summary>Notes en anglais</summary>
+
+The creator tests an interactive 3D view alongside a narrated clip as supporting material for a presentation.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697868440576387-0-7994bf835d45913c47.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697868440576387-0-7994bf835d45913c47.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697868440576387-0-poster-d40dbc3d0f9ed924d9.jpg" alt="Film·3D tutorial"></a>

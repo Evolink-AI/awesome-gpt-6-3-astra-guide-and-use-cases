@@ -1,0 +1,22 @@
+<a id="case-641"></a>
+### Cas 641: [Décor·D&amp;D](https://x.com/theLazyLuigi/status/2131795643161252294) (par [@theLazyLuigi](https://x.com/theLazyLuigi))
+
+[Retour à la galerie](../../README_fr.md#case-641) · GPT-6.3 Astra
+
+**Choisissez un repère et estimez sa taille grâce aux objets voisins.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Décor·D&D
+
+Médias publiés · ▶ 205.7 s
+
+<details><summary>Notes en anglais</summary>
+
+The creator flies through an environment based on their tabletop campaign.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-9e9075ad1d5a247c43.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-9e9075ad1d5a247c43.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-poster-3c8f1da1766002919f.jpg" alt="Décor·D&amp;D"></a>

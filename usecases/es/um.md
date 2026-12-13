@@ -1,0 +1,22 @@
+<a id="case-1102"></a>
+### Caso 1102: [Corto·Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (por [@liyue_ai](https://x.com/liyue_ai))
+
+[Volver a la galería](../../README_es.md#case-1102) · GPT-6.3 Astra
+
+**Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
+
+Tarea · Cortos y animaciones creados con código · Corto·Great Wall
+
+Material publicado · ▶ 20.0 s
+
+<details><summary>Notas en inglés</summary>
+
+The sequence tests crowd staging in a historical scene at the Great Wall.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-297d19f21faa7746b9.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-297d19f21faa7746b9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-poster-8efb1403d53b2ba5d9.jpg" alt="Corto·Great Wall"></a>

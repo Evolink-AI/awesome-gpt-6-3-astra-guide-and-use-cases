@@ -1,0 +1,16 @@
+<a id="case-1162"></a>
+### Case 1162: [Technical experiment · C++ renderer](https://x.com/petergostev/status/2131720868820656458) (by [@petergostev](https://x.com/petergostev))
+
+[Back to gallery](../README.md#case-1162) · GPT-6.3 Astra
+
+**Separate the visual result from the implementation constraints reported by the creator.**
+
+A C++ renderer generates a website illustration, giving the designer control over the image through rendering parameters.
+
+Published media · ▶ 28.8 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-fa5e49cb096d0e6f92.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-fa5e49cb096d0e6f92.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-poster-2286ae85380b6a70eb.jpg" alt="Technical experiment · C++ renderer"></a>

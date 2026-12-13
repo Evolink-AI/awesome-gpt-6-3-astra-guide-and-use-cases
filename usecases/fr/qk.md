@@ -1,0 +1,22 @@
+<a id="case-956"></a>
+### Cas 956: [Jeu·Driving](https://x.com/looper_in_time/status/2131687745214914763) (par [@looper_in_time](https://x.com/looper_in_time))
+
+[Retour à la galerie](../../README_fr.md#case-956) · GPT-6.3 Astra
+
+**Suivez une action et repérez comment la scène en indique le résultat.**
+
+Tâche · Jeux et mondes interactifs · Jeu·Driving
+
+Médias publiés · ▶ 20.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The game recording follows a car from a rear camera.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687745214914763-0-469e5f3d714cc8071d.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687745214914763-0-469e5f3d714cc8071d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687745214914763-0-poster-ac05249120db7d366a.jpg" alt="Jeu·Driving"></a>

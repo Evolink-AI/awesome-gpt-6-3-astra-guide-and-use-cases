@@ -1,0 +1,22 @@
+<a id="case-632"></a>
+### Örnek 632: [3B ortam·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (yazan [@haydenbleasel](https://x.com/haydenbleasel))
+
+[Galeriye dön](../../README_tr.md#case-632) · GPT-6.3 Astra
+
+**Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
+
+Görev · 3B modelleme ve hareketleri yeniden oluşturma · 3B ortam·Aretuza
+
+Yayımlanan içerik · ▶ 40.0 s
+
+<details><summary>İngilizce açıklamalar</summary>
+
+The author presents an imagined reconstruction of Aretuza from The Witcher.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-0c3c8d6c4b40735de3.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-0c3c8d6c4b40735de3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-poster-a50512da59a189a0e7.jpg" alt="3B ortam·Aretuza"></a>

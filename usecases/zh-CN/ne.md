@@ -1,0 +1,20 @@
+<a id="case-842"></a>
+### 案例 842: [实验·ミクロコスモス](https://x.com/DEGwer3456/status/2131729098930348386) (作者 [@DEGwer3456](https://x.com/DEGwer3456))
+
+[返回画廊](../../README_zh-CN.md#case-842) · GPT-6.3 Astra
+
+**分别记录画面效果和作者说明的实现限制。**
+
+演示任务 · 编程与专业模拟 · 实验·ミクロコスモス
+
+演示素材 · ▧ 941 × 882
+
+<details><summary>英文原帖说明</summary>
+
+The experiment revisits the opening moves of a long shogi puzzle.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="实验·ミクロコスモス">

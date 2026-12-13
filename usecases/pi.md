@@ -1,0 +1,16 @@
+<a id="case-918"></a>
+### Case 918: [Music notation · Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (by [@tirthaexe](https://x.com/tirthaexe))
+
+[Back to gallery](../README.md#case-918) · GPT-6.3 Astra
+
+**Follow one musical phrase and mark where its timing or emphasis changes.**
+
+The musician created a piano tutorial that demonstrates the piece as it plays.
+
+Published media · ▶ 205.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-716ef720046d6dee91.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-716ef720046d6dee91.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-poster-fb43f1b8ab8d3e3660.jpg" alt="Music notation · Piano @tirthaexe"></a>

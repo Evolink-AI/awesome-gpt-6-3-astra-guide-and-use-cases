@@ -1,0 +1,22 @@
+<a id="case-534"></a>
+### Cas 534: [Jeu·Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (par [@SamGCoder](https://x.com/SamGCoder))
+
+[Retour à la galerie](../../README_fr.md#case-534) · GPT-6.3 Astra
+
+**Suivez une action et repérez comment la scène en indique le résultat.**
+
+Tâche · Jeux et mondes interactifs · Jeu·Smart Imposters
+
+Médias publiés · ▶ 139.8 s
+
+<details><summary>Notes en anglais</summary>
+
+The author rendered the assets in a fork of their Smart Imposters engine.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849805936898365-0-4bf06598d9f1a41cf9.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849805936898365-0-4bf06598d9f1a41cf9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849805936898365-0-poster-0e548fe60815cd33a5.jpg" alt="Jeu·Smart Imposters"></a>

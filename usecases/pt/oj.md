@@ -1,0 +1,22 @@
+<a id="case-883"></a>
+### Caso 883: [Cena·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (por [@Avenoxai](https://x.com/Avenoxai))
+
+[Voltar à galeria](../../README_pt.md#case-883) · GPT-6.3 Astra
+
+**Escolha um ponto de referência e estime a escala pelos objetos próximos.**
+
+Tarefa · Modelagem 3D e reprodução de movimentos · Cena·Zoo
+
+Material publicado · ▶ 60.0 s
+
+<details><summary>Notas em inglês</summary>
+
+The creator shares a zoo environment made during a live session.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="Cena·Zoo"></a>

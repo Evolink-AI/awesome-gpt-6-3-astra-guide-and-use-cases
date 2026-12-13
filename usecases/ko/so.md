@@ -1,0 +1,20 @@
+<a id="case-1032"></a>
+### 사례 1032: [모델·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (제작자 [@oran_ge](https://x.com/oran_ge))
+
+[갤러리로 돌아가기](../../README_ko.md#case-1032) · GPT-6.3 Astra
+
+**윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
+
+시연 과제 · 3D 모델링과 동작 재현 · 모델·Photo
+
+공개 자료 · ▧ 3194 × 1954
+
+<details><summary>영문 설명</summary>
+
+A single photograph supplied the reference for this modeling exercise.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="모델·Photo @oran_ge">

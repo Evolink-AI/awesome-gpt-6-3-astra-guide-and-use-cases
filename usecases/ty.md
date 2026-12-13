@@ -1,0 +1,16 @@
+<a id="case-1078"></a>
+### Case 1078: [3D environment · Banff](https://x.com/tokifyi/status/2131618510321385852) (by [@tokifyi](https://x.com/tokifyi))
+
+[Back to gallery](../README.md#case-1078) · GPT-6.3 Astra
+
+**Pick a landmark and use the surrounding objects to estimate its scale.**
+
+The creator recreates the railway landscape at Morant’s Curve in Banff.
+
+Published media · ▶ 10.0 s
+
+Type: Demo | Date: 2026-12-12
+
+[Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618510321385852-0-bb4c6e431db07fbb64.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618510321385852-0-bb4c6e431db07fbb64.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618510321385852-0-poster-b65762375200723238.jpg" alt="3D environment · Banff"></a>

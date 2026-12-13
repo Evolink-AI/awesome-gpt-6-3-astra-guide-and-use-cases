@@ -1,0 +1,22 @@
+<a id="case-1042"></a>
+### Пример 1042: [Клип ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (автор [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
+
+[К галерее](../../README_ru.md#case-1042) · GPT-6.3 Astra
+
+**Пересмотрите переход и найдите связь между кадрами.**
+
+Задача · Монтаж и анализ видео · Клип ちびなべ子
+
+Опубликованные материалы · ▶ 49.6 s
+
+<details><summary>Пояснения на английском</summary>
+
+The brief pairs a theme song for children with animated characters in an opening sequence.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656624184177062-0-6b19d2a827348a7465.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656624184177062-0-6b19d2a827348a7465.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656624184177062-0-poster-8526f8495893e33ddd.jpg" alt="Клип ちびなべ子"></a>

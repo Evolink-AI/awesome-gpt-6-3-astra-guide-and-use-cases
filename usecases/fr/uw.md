@@ -1,0 +1,22 @@
+<a id="case-1112"></a>
+### Cas 1112: [Décor·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (par [@dummerspast39](https://x.com/dummerspast39))
+
+[Retour à la galerie](../../README_fr.md#case-1112) · GPT-6.3 Astra
+
+**Choisissez un repère et estimez sa taille grâce aux objets voisins.**
+
+Tâche · Modélisation 3D et reproduction de mouvements · Décor·Hogwarts
+
+Médias publiés · ▶ 150.0 s
+
+<details><summary>Notes en anglais</summary>
+
+The voxel reconstruction uses reference images of Hogwarts to guide the layout.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-poster-cf05fd5ffe51500e79.jpg" alt="Décor·Hogwarts"></a>

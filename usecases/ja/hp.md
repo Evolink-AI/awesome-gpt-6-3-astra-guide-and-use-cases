@@ -1,0 +1,22 @@
+<a id="case-637"></a>
+### 事例 637: [模擬·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (作者 [@nickbaumann_](https://x.com/nickbaumann_))
+
+[一覧に戻る](../../README_ja.md#case-637) · GPT-6.3 Astra
+
+**画面の結果と作者が示した実装条件を分けて記録しましょう。**
+
+実演内容 · プログラミングと専門シミュレーション · 模擬·3v3
+
+公開された素材 · ▶ 83.0 s
+
+<details><summary>英語での補足説明</summary>
+
+The experiment trains a model to play three-a-side football and shows an untrained starting point.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-41fbb5b1509674f4d6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-41fbb5b1509674f4d6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796222448894131-0-poster-91eb87cb041aab7aa8.jpg" alt="模擬·3v3"></a>

@@ -1,0 +1,22 @@
+<a id="case-959"></a>
+### 事例 959: [音楽映像·Guitar](https://x.com/brandyrs0802/status/2131687197820723502) (作者 [@brandyrs0802](https://x.com/brandyrs0802))
+
+[一覧に戻る](../../README_ja.md#case-959) · GPT-6.3 Astra
+
+**場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
+
+実演内容 · 動画編集と映像解析 · 音楽映像·Guitar
+
+公開された素材 · ▶ 47.5 s
+
+<details><summary>英語での補足説明</summary>
+
+A recording of guitar playing became the basis for a character singing alongside the performer.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-51c1d0c701fbb43564.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-51c1d0c701fbb43564.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-poster-8b2c2ccf4c2f8a408f.jpg" alt="音楽映像·Guitar"></a>

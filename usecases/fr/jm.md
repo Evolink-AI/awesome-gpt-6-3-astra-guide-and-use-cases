@@ -1,0 +1,22 @@
+<a id="case-706"></a>
+### Cas 706: [Film·Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (par [@omercoskun_tech](https://x.com/omercoskun_tech))
+
+[Retour à la galerie](../../README_fr.md#case-706) · GPT-6.3 Astra
+
+**Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
+
+Tâche · Courts métrages et animations par le code · Film·Hydroelectricity (Blender)
+
+Médias publiés · ▶ 543.9 s
+
+<details><summary>Notes en anglais</summary>
+
+The Blender explainer shows civil engineering students how a hydroelectric plant works.
+
+</details>
+
+Type: Demo | Date: 2026-12-12
+
+[Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-663f18653a22ba00c6.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-663f18653a22ba00c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-poster-64bce92b77345c4552.jpg" alt="Film·Hydroelectricity"></a>
