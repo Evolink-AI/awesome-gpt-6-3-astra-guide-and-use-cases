@@ -257,7 +257,7 @@ def main():
             if not a.no_media:
                 to_1080(vid, pub / src, video=True)
             shots.append({"id": it["id"], "label": it["label"], "src": src, "kind": "video",
-                          "from": f0, "dur": f1 - f0, "trimBefore": FPS})
+                          "from": f0, "dur": f1 - f0, "trimBefore": FPS, "tone": it.get("tone", "dark")})
         else:
             src = f"shots/{it['id']}.jpg"
             if not a.no_media:
@@ -265,13 +265,13 @@ def main():
                     sys.exit(f"缺图 {img}")
                 to_1080(img, pub / src)
             shots.append({"id": it["id"], "label": it["label"], "src": src, "kind": "image",
-                          "from": f0, "dur": f1 - f0})
+                          "from": f0, "dur": f1 - f0, "tone": it.get("tone", "dark")})
 
     last = items[-1]
     evid = proj / "gen/videos" / f"{last['id']}.mp4"
     eimg = proj / "gen/images" / f"{last['id']}.png"
     ending = {"id": last["id"], "from": round(E * FPS), "dur": total_frames - round(E * FPS),
-              "title": plan.get("title") or last["label"], "titleIn": round(t_in * FPS) - round(E * FPS),
+              "title": plan.get("title") or last["label"], "tone": last.get("tone", "dark"), "titleIn": round(t_in * FPS) - round(E * FPS),
               "titleFull": round(t_full * FPS) - round(E * FPS)}
     impact_note = "收尾没有视频，用静图慢推"
     if evid.exists():
@@ -289,6 +289,19 @@ def main():
         ending.update({"src": f"shots/{last['id']}.jpg", "kind": "image"})
         if not a.no_media:
             to_1080(eimg, pub / ending["src"])
+
+    # 低频几秒进满（片子时间）：原片 3.8 s，晚于 5 s 说明切快了音乐还没起来
+    hop = int(0.1 * SR)
+    lo_t = []
+    xs = x[int(off * SR):int((off + end) * SR)]
+    spec_f = np.fft.rfftfreq(4096, 1 / SR)
+    for k in range(0, max(0, len(xs) - 4096), hop):
+        sp = np.abs(np.fft.rfft(xs[k:k + 4096] * np.hanning(4096))) ** 2
+        lo_t.append(10 * np.log10(sp[(spec_f >= 30) & (spec_f < 150)].sum() + 1e-12))
+    lo_t = np.array(lo_t)
+    ref = np.median(lo_t[int(5 / 0.1):int(min(E, len(lo_t) * 0.1) / 0.1)]) if len(lo_t) > 60 else lo_t.max()
+    full_idx = np.where(lo_t >= ref - 6)[0]
+    bass_in = (full_idx[0] * 0.1) if len(full_idx) else None
 
     li = lo = None
     if not a.no_media:
@@ -310,6 +323,8 @@ def main():
              f"- 前三刀对上的音：曲子 " + " / ".join(f"{t:.2f}s" for t in trio),
              f"- 切进容器 {E:.2f}s，重音 A {A:.2f}s（间隔 {A - E:.2f}s，原片 1.29s），片名淡入 {t_in:.2f}→{t_full:.2f}s",
              f"- {impact_note}",
+             (f"- 低频 {bass_in:.1f}s 进满（原片 3.8s）" + ("  ⚠ 晚于 5s：切快了音乐还没起来，考虑换曲或改起播点" if bass_in and bass_in > 5 else "")
+              if bass_in is not None else "- 低频没量到"),
              (f"- 配乐修完：{li:.1f} → {lo:.1f} LUFS" if lo else "- 配乐没修（--no-media）"), "",
              "| # | 标签 | 入点 s | 时长 s | 帧 | 离最近起音 |", "|---|---|---|---|---|---|"]
     for i, it in enumerate(items):
@@ -317,7 +332,7 @@ def main():
         lines.append(f"| {it['id']} | {it['label']} | {cuts[i]:.2f} | {d:.2f} | {round(d * FPS)} | "
                      f"{sync(cuts[i]) if i else ''} |")
     (proj / "qa/cut_plan.md").write_text("\n".join(lines) + "\n")
-    print("\n".join(lines[:8]))
+    print("\n".join(lines[:9]))
     print(f"排表 {proj / 'qa/cut_plan.md'}；timeline {film / 'src/timeline.json'}")
 
 

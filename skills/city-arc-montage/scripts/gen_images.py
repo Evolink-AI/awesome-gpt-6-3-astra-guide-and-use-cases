@@ -8,7 +8,7 @@
   python3 gen_images.py <工程> --redo 05 12 --note "lower the arc, emptier sky"
                                                   删掉重出，note 追加到提示词后面
   --model gemini-nano-banana-3（默认，2K 16:9 报价约 $0.045 / 张）
-  --workers 6
+  --workers 3（默认；8 个并发会被限流）
 
 提示词写进 gen/images/prompts.json，图在 gen/images/<id>.png。模板说明见 references/prompts.md。
 """
@@ -69,7 +69,7 @@ def main():
     ap.add_argument("--note", default="")
     ap.add_argument("--model", default="gemini-nano-banana-3")
     ap.add_argument("--quality", default="2K")
-    ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--workers", type=int, default=3)  # 8 个并发会被限流
     a = ap.parse_args()
 
     proj = Path(a.project).resolve()

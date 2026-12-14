@@ -26,6 +26,7 @@ type Shot = {
   from: number;
   dur: number;
   trimBefore?: number;
+  tone?: string;
 };
 type Ending = {
   id: string;
@@ -45,7 +46,11 @@ const FONT_ZH = '"Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", 
 const FONT_EN = '"Cormorant Garamond", "Baskerville", "Georgia", serif';
 const font = tl.lang === "en" ? FONT_EN : FONT_ZH;
 
-const Label: React.FC<{ text: string; size: number; opacity?: number }> = ({ text, size, opacity = 1 }) => (
+// 亮底用深字、暗底用暖白字（原片的「南澳海潮」「海盐」「石雕」都是深字）
+const INK = { dark: "#f6ecdc", light: "#3a2a1f" } as const;
+const SHADOW = { dark: "0 1px 14px rgba(0,0,0,0.30)", light: "0 1px 10px rgba(255,255,255,0.35)" } as const;
+
+const Label: React.FC<{ text: string; size: number; opacity?: number; tone?: string }> = ({ text, size, opacity = 1, tone }) => (
   <div
     style={{
       position: "absolute",
@@ -58,9 +63,9 @@ const Label: React.FC<{ text: string; size: number; opacity?: number }> = ({ tex
       fontSize: size,
       fontWeight: 400,
       letterSpacing: tl.lang === "en" ? "0.08em" : "0.16em",
-      color: "#f6ecdc",
+      color: tone === "light" ? INK.light : INK.dark,
       opacity,
-      textShadow: "0 1px 14px rgba(0,0,0,0.30)",
+      textShadow: tone === "light" ? SHADOW.light : SHADOW.dark,
       whiteSpace: "nowrap",
     }}
   >
@@ -68,9 +73,15 @@ const Label: React.FC<{ text: string; size: number; opacity?: number }> = ({ tex
   </div>
 );
 
-const Media: React.FC<{ src: string; kind: string; trimBefore?: number; dur: number }> = ({ src, kind, trimBefore, dur }) => {
+const Media: React.FC<{ src: string; kind: string; trimBefore?: number; dur: number; push?: number }> = ({
+  src,
+  kind,
+  trimBefore,
+  dur,
+  push = 0.018,
+}) => {
   const f = useCurrentFrame();
-  const s = interpolate(f, [0, Math.max(1, dur)], [1.0, 1.018], { extrapolateRight: "clamp" });
+  const s = interpolate(f, [0, Math.max(1, dur)], [1.0, 1.0 + push], { extrapolateRight: "clamp" });
   const style: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover" };
   return (
     <AbsoluteFill style={{ transform: `scale(${s})`, transformOrigin: "50% 50%" }}>
@@ -86,11 +97,12 @@ const Media: React.FC<{ src: string; kind: string; trimBefore?: number; dur: num
 const EndingShot: React.FC<{ e: Ending }> = ({ e }) => {
   const f = useCurrentFrame();
   const op = interpolate(f, [e.titleIn, e.titleFull], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const media = <Media src={e.src} kind={e.kind} trimBefore={e.trimBefore} dur={e.dur * 3} />;
+  // 收尾是静图时推得明显一点（约 4%），不然停 4 秒像卡住；是视频时只轻推
+  const media = <Media src={e.src} kind={e.kind} trimBefore={e.trimBefore} dur={e.dur} push={e.kind === "video" ? 0.006 : 0.04} />;
   return (
     <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
       {e.freezeAt !== undefined && f >= e.freezeAt ? <Freeze frame={e.freezeAt}>{media}</Freeze> : media}
-      <Label text={e.title} size={tl.titleSize} opacity={op} />
+      <Label text={e.title} size={tl.titleSize} opacity={op} tone={(e as { tone?: string }).tone} />
     </AbsoluteFill>
   );
 };
@@ -104,7 +116,7 @@ export const Film: React.FC = () => {
         <Sequence key={s.id} from={s.from} durationInFrames={s.dur} premountFor={10}>
           <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
             <Media src={s.src} kind={s.kind} trimBefore={s.trimBefore} dur={s.dur} />
-            <Label text={s.label} size={tl.labelSize} />
+            <Label text={s.label} size={tl.labelSize} tone={s.tone} />
           </AbsoluteFill>
         </Sequence>
       ))}

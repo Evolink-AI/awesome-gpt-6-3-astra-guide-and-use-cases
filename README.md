@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 Then ask: `Make a city arc montage of Kyoto.`
 
-Needs Python 3.9+ with numpy, ffmpeg and Node.js 22+. Images, video and music are generated through [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); a full film is quoted at about $5 at public prices, and the agent shows the quote before it spends anything. [Skill files](skills/city-arc-montage/SKILL.md)
+Needs Python 3.9+ with numpy, ffmpeg and Node.js 22+. Images, video and music are generated through [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); a full film is quoted at about $3 at public prices (images only), and the agent shows the quote before it spends anything. [Skill files](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 

@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 Dann einfach fragen: `Mach eine City Arc Montage von München.`
 
-Benötigt Python 3.9+ mit numpy, ffmpeg und Node.js 22+. Bilder, Video und Musik entstehen über [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); ein ganzer Film kostet zu öffentlichen Preisen etwa $5, und der Agent zeigt das Angebot, bevor Kosten entstehen. [Skill-Dateien](skills/city-arc-montage/SKILL.md)
+Benötigt Python 3.9+ mit numpy, ffmpeg und Node.js 22+. Bilder, Video und Musik entstehen über [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); ein ganzer Film kostet zu öffentlichen Preisen etwa $3 (nur Bilder), und der Agent zeigt das Angebot, bevor Kosten entstehen. [Skill-Dateien](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 

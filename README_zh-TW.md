@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 然後說: `做一支台南的城市片。`
 
-需要 Python 3.9+（含 numpy）、ffmpeg 和 Node.js 22+。圖片、影片和音樂透過 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) 生成；按公開價一支約 $5，花錢前 agent 會先給你看報價。 [Skill 檔案](skills/city-arc-montage/SKILL.md)
+需要 Python 3.9+（含 numpy）、ffmpeg 和 Node.js 22+。圖片、影片和音樂透過 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) 生成；按公開價一支約 $3（只用圖片），花錢前 agent 會先給你看報價。 [Skill 檔案](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 

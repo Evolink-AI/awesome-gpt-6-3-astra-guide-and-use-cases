@@ -14,7 +14,9 @@
 
 收尾容器单独一句：容器沿是弧，盛满 {liquid}，液面平静有光，上方空的 {bg}，几缕热气。
 
-默认 `gemini-nano-banana-3`，2K，16:9，报价约 $0.045 / 张（2026-12-14）。
+默认 `gemini-nano-banana-3`，2K，16:9，报价 0.045 美元/张，实扣 0.051–0.061 美元/张（2026-12-14）。
+
+NB3 会把不常见的东西画成常见的：水东芥菜第一次画成大白菜、簸箕炊画成一颗颗圆球、捞粉画成意大利面。`subject_en` 要写清楚长什么样，必要时写「NOT napa cabbage」这种否定句。
 
 ### 不过时怎么改（--redo <id> --note "..."）
 
@@ -53,3 +55,8 @@
 1. `rank` 4 首，描述写 "bright Chinese-flavored electronic pop with vocal chops and plucked melody, steady driving groove"。
 2. 前两名 `describe` 听一下；`measure music=true` 看速度在 105–120。
 3. 选定后交给 cut_plan.py。它要是报「找不到三个间隔约两拍的明显音」，换下一首。
+
+### 茂名实测
+
+- a 方向（扬琴 + trap）开头漂亮，但低频 6.5 秒才进；b 方向（高胡 + 锣镲）从头到尾有鼓，最后用 b。需求单的 structure 里把「bass slowly fading in」改成在 4 秒内进满更稳。
+- 每次调用返回 2 首曲 + 2 张封面图，脚本只下音频。

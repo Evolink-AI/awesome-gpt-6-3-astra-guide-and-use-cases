@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 Sonra şunu yazın: `İstanbul için bir city arc montage yap.`
 
-Python 3.9+ (numpy), ffmpeg ve Node.js 22+ gerekir. Görseller, video ve müzik [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) üzerinden üretilir; bir filmin herkese açık fiyatlarla maliyeti yaklaşık 5 $'dır ve ajan harcamadan önce fiyat teklifini gösterir. [Skill dosyaları](skills/city-arc-montage/SKILL.md)
+Python 3.9+ (numpy), ffmpeg ve Node.js 22+ gerekir. Görseller, video ve müzik [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) üzerinden üretilir; bir filmin herkese açık fiyatlarla maliyeti yaklaşık 3 $'dır (yalnızca görseller) ve ajan harcamadan önce fiyat teklifini gösterir. [Skill dosyaları](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 

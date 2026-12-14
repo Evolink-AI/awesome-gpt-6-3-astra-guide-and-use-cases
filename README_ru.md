@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 Затем попросите: `Сделай city arc montage про Казань.`
 
-Нужны Python 3.9+ с numpy, ffmpeg и Node.js 22+. Изображения, видео и музыка генерируются через [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); один ролик по публичным ценам стоит около $5, и агент показывает расчёт до любых трат. [Файлы скилла](skills/city-arc-montage/SKILL.md)
+Нужны Python 3.9+ с numpy, ffmpeg и Node.js 22+. Изображения, видео и музыка генерируются через [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); один ролик по публичным ценам стоит около $3 (только изображения), и агент показывает расчёт до любых трат. [Файлы скилла](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 

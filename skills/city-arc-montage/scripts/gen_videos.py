@@ -40,7 +40,7 @@ def main():
     ap.add_argument("--seconds", type=int, default=4)
     ap.add_argument("--ending-quality", default="720p")
     ap.add_argument("--ending-seconds", type=int, default=6)
-    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--workers", type=int, default=3)  # 8 个并发会被限流
     a = ap.parse_args()
 
     proj = Path(a.project).resolve()

@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 그다음 이렇게 요청하세요: `부산으로 시티 아크 몽타주를 만들어 줘.`
 
-Python 3.9+(numpy), ffmpeg, Node.js 22+가 필요합니다. 이미지·영상·음악은 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill)로 생성하며, 한 편에 공개 가격 기준 약 $5입니다. 비용이 들기 전에 에이전트가 견적을 먼저 보여 줍니다. [스킬 파일](skills/city-arc-montage/SKILL.md)
+Python 3.9+(numpy), ffmpeg, Node.js 22+가 필요합니다. 이미지·영상·음악은 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill)로 생성하며, 한 편에 공개 가격 기준 약 $3(이미지만)입니다. 비용이 들기 전에 에이전트가 견적을 먼저 보여 줍니다. [스킬 파일](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 

@@ -39,7 +39,7 @@ npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-a
 
 あとはこう頼むだけ: `京都のシティ・アーク・モンタージュを作って。`
 
-Python 3.9 以上（numpy）、ffmpeg、Node.js 22 以上が必要です。画像・動画・音楽は [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) で生成します。1 本あたり公開価格で約 $5 で、費用が発生する前にエージェントが見積もりを提示します。 [スキルのファイル](skills/city-arc-montage/SKILL.md)
+Python 3.9 以上（numpy）、ffmpeg、Node.js 22 以上が必要です。画像・動画・音楽は [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) で生成します。1 本あたり公開価格で約 $3（画像のみ） で、費用が発生する前にエージェントが見積もりを提示します。 [スキルのファイル](skills/city-arc-montage/SKILL.md)
 
 <a id="menu"></a>
 
