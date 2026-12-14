@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### 事例 451: [短編·Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (作者 [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[一覧に戻る](../../README_ja.md#case-451) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### Пример 893: [Мир Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (автор [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[К галерее](../../README_ru.md#case-893) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

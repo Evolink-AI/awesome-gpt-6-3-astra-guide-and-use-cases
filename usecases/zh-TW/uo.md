@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### 案例 1104: [宣傳片·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (作者 [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[返回畫廊](../../README_zh-TW.md#case-1104) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **先靜音觀看，記錄第一次看清主題的時間。**
 

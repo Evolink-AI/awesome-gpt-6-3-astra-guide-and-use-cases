@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### 案例 922: [短片·千里江山](https://x.com/Rainandust/status/2131701062138835011) (作者 [@Rainandust](https://x.com/Rainandust))
 
-[返回畫廊](../../README_zh-TW.md#case-922) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

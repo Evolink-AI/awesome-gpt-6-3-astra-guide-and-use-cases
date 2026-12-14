@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### Cas 755: [Décor·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (par [@sepianote](https://x.com/sepianote))
 
-[Retour à la galerie](../../README_fr.md#case-755) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

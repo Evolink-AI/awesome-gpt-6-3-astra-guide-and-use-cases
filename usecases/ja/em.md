@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### 事例 526: [編集·Open brief](https://x.com/vimjoyer/status/2131852880592179476) (作者 [@vimjoyer](https://x.com/vimjoyer))
 
-[一覧に戻る](../../README_ja.md#case-526) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

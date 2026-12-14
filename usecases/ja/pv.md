@@ -1,7 +1,7 @@
 <a id="case-931"></a>
 ### 事例 931: [短編·Three.js @lucian__03](https://x.com/lucian__03/status/2131695712278819034) (作者 [@lucian__03](https://x.com/lucian__03))
 
-[一覧に戻る](../../README_ja.md#case-931) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-931) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### Örnek 809: [Arayüz tasarımı·Chat](https://x.com/kanon_chikin/status/2131736933298848128) (yazan [@kanon_chikin](https://x.com/kanon_chikin))
 
-[Galeriye dön](../../README_tr.md#case-809) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

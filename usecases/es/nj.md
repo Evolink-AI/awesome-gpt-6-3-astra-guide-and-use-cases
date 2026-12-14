@@ -1,7 +1,7 @@
 <a id="case-847"></a>
 ### Caso 847: [Juego·Racing @fekdaoui](https://x.com/fekdaoui/status/2131727164479361045) (por [@fekdaoui](https://x.com/fekdaoui))
 
-[Volver a la galería](../../README_es.md#case-847) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-847) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### Caso 993: [Modelo·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (por [@ErenAILab](https://x.com/ErenAILab))
 
-[Volver a la galería](../../README_es.md#case-993) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

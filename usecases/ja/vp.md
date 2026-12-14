@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### 事例 1141: [動作·菲比](https://x.com/forgivingbaby/status/2131600749062963609) (作者 [@forgivingbaby](https://x.com/forgivingbaby))
 
-[一覧に戻る](../../README_ja.md#case-1141) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

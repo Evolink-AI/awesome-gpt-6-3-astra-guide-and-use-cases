@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### Caso 590: [Edição·Python](https://x.com/reach_vb/status/2131819093120471546) (por [@reach_vb](https://x.com/reach_vb))
 
-[Voltar à galeria](../../README_pt.md#case-590) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

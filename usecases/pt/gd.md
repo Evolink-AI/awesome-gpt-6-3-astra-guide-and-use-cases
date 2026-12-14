@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### Caso 589: [Ilustração·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (por [@aliceisplaying](https://x.com/aliceisplaying))
 
-[Voltar à galeria](../../README_pt.md#case-589) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **Use duas escalas para distinguir composição e textura.**
 

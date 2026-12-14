@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### 案例 960: [短片·鹈鹕 @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (作者 [@YxzRainy](https://x.com/YxzRainy))
 
-[返回画廊](../../README_zh-CN.md#case-960) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

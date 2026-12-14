@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### Case 624: [Short film · Backrooms](https://x.com/goodside/status/2131802429859750027) (by [@goodside](https://x.com/goodside))
 
-[Back to gallery](../README.md#case-624) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

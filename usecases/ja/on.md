@@ -1,7 +1,7 @@
 <a id="case-887"></a>
 ### 事例 887: [短編·Sound design](https://x.com/birdabo/status/2131713577698672935) (作者 [@birdabo](https://x.com/birdabo))
 
-[一覧に戻る](../../README_ja.md#case-887) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-887) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

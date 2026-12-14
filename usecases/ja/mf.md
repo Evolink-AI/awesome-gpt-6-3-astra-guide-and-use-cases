@@ -1,7 +1,7 @@
 <a id="case-807"></a>
 ### 事例 807: [構想·City driving](https://x.com/jl19831113/status/2131737329802834275) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[一覧に戻る](../../README_ja.md#case-807) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-807) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

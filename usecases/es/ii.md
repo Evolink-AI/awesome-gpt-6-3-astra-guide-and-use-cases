@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### Caso 666: [Escena·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (por [@HamidoAI1](https://x.com/HamidoAI1))
 
-[Volver a la galería](../../README_es.md#case-666) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

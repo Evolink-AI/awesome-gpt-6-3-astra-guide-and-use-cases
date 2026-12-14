@@ -1,7 +1,7 @@
 <a id="case-1177"></a>
 ### Caso 1177: [Jogo·Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (por [@CHAPTER0423](https://x.com/CHAPTER0423))
 
-[Voltar à galeria](../../README_pt.md#case-1177) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

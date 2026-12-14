@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### Пример 1174: [Мир Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (автор [@nicky_sap](https://x.com/nicky_sap))
 
-[К галерее](../../README_ru.md#case-1174) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

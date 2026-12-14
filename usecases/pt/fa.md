@@ -1,7 +1,7 @@
 <a id="case-550"></a>
 ### Caso 550: [Jogo·Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (por [@alexcooldev](https://x.com/alexcooldev))
 
-[Voltar à galeria](../../README_pt.md#case-550) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-550) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

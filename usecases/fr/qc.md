@@ -1,7 +1,7 @@
 <a id="case-948"></a>
 ### Cas 948: [Clip·Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (par [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
-[Retour à la galerie](../../README_fr.md#case-948) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

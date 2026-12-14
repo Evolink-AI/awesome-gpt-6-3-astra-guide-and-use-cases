@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### Örnek 880: [Kısa film·City](https://x.com/YxzRainy/status/2131715050457182567) (yazan [@YxzRainy](https://x.com/YxzRainy))
 
-[Galeriye dön](../../README_tr.md#case-880) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

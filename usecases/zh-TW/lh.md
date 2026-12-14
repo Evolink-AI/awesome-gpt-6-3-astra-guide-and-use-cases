@@ -1,7 +1,7 @@
 <a id="case-773"></a>
 ### 案例 773: [游戲·Three.js @prasenx](https://x.com/prasenx/status/2131745326801498354) (作者 [@prasenx](https://x.com/prasenx))
 
-[返回畫廊](../../README_zh-TW.md#case-773) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-773) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

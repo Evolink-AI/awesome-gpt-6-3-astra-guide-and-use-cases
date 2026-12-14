@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### Case 448: [Game demo · 墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (by [@dynamicwangs](https://x.com/dynamicwangs))
 
-[Back to gallery](../README.md#case-448) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

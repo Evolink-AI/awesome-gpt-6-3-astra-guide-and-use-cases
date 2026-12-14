@@ -1,7 +1,7 @@
 <a id="case-988"></a>
 ### Case 988: [Game demo · Pixelcore](https://x.com/aiiii498/status/2131676905854353818) (by [@aiiii498](https://x.com/aiiii498))
 
-[Back to gallery](../README.md#case-988) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-988) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

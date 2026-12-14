@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### Case 1062: [Short film · 2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (by [@noahsolomon](https://x.com/noahsolomon))
 
-[Back to gallery](../README.md#case-1062) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

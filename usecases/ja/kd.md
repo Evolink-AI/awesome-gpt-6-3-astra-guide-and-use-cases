@@ -1,7 +1,7 @@
 <a id="case-733"></a>
 ### 事例 733: [短編·Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (作者 [@abxxai](https://x.com/abxxai))
 
-[一覧に戻る](../../README_ja.md#case-733) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-733) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

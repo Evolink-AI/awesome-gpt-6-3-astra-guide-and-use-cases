@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### 事例 707: [背景·Christmas](https://x.com/princess414141/status/2131771811931238722) (作者 [@princess414141](https://x.com/princess414141))
 
-[一覧に戻る](../../README_ja.md#case-707) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

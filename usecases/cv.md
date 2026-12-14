@@ -1,7 +1,7 @@
 <a id="case-463"></a>
 ### Case 463: [Short film · Supercomputer](https://x.com/superalesha/status/2131893782291616211) (by [@superalesha](https://x.com/superalesha))
 
-[Back to gallery](../README.md#case-463) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-463) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

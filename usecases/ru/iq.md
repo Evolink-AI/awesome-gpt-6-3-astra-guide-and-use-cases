@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### Пример 674: [Ноты Chords](https://x.com/marekl/status/2131784734069932418) (автор [@marekl](https://x.com/marekl))
 
-[К галерее](../../README_ru.md#case-674) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

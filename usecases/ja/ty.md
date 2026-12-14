@@ -1,7 +1,7 @@
 <a id="case-1078"></a>
 ### 事例 1078: [背景·Banff](https://x.com/tokifyi/status/2131618510321385852) (作者 [@tokifyi](https://x.com/tokifyi))
 
-[一覧に戻る](../../README_ja.md#case-1078) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

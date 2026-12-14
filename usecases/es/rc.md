@@ -1,7 +1,7 @@
 <a id="case-984"></a>
 ### Caso 984: [Corto·Dragon @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (por [@0xTanlang](https://x.com/0xTanlang))
 
-[Volver a la galería](../../README_es.md#case-984) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-984) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

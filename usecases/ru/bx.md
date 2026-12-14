@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### Пример 429: [Макет Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (автор [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[К галерее](../../README_ru.md#case-429) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### Cas 514: [Musique·DJ](https://x.com/GuliMoreno/status/2131861655885652026) (par [@GuliMoreno](https://x.com/GuliMoreno))
 
-[Retour à la galerie](../../README_fr.md#case-514) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

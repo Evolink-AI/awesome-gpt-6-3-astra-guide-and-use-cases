@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### Case 457: [3D environment · Café](https://x.com/turingou/status/2131898800461816154) (by [@turingou](https://x.com/turingou))
 
-[Back to gallery](../README.md#case-457) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

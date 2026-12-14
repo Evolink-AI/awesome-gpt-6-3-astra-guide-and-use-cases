@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### 事例 429: [画面·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (作者 [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[一覧に戻る](../../README_ja.md#case-429) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### Cas 1144: [Film·权谋](https://x.com/xiangning0/status/2131600177840415118) (par [@xiangning0](https://x.com/xiangning0))
 
-[Retour à la galerie](../../README_fr.md#case-1144) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### Пример 743: [Модель XML](https://x.com/hasky_yamagata/status/2131754629889437732) (автор [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[К галерее](../../README_ru.md#case-743) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

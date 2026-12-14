@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### 事例 962: [解析·Coaching](https://x.com/M777G777/status/2131685875834872216) (作者 [@M777G777](https://x.com/M777G777))
 
-[一覧に戻る](../../README_ja.md#case-962) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-852"></a>
 ### 사례 852: [모의·Collapse](https://x.com/PhotoGarrido/status/2131724472788857105) (제작자 [@PhotoGarrido](https://x.com/PhotoGarrido))
 
-[갤러리로 돌아가기](../../README_ko.md#case-852) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-852) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

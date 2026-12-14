@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### 사례 920: [공간·浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (제작자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[갤러리로 돌아가기](../../README_ko.md#case-920) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

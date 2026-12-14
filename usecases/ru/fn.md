@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### Пример 563: [Этюд Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (автор [@shaunralston](https://x.com/shaunralston))
 
-[К галерее](../../README_ru.md#case-563) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

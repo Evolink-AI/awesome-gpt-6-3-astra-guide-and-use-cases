@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### Fall 740: [3D-Umgebung·Belur](https://x.com/umesh_ai/status/2131756326116114736) (von [@umesh_ai](https://x.com/umesh_ai))
 
-[Zur Galerie](../../README_de.md#case-740) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

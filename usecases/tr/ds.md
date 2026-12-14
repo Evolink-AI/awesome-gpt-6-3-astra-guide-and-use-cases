@@ -1,7 +1,7 @@
 <a id="case-496"></a>
 ### Örnek 496: [Simülasyon·Water](https://x.com/BlendiByl/status/2131872051397062794) (yazan [@BlendiByl](https://x.com/BlendiByl))
 
-[Galeriye dön](../../README_tr.md#case-496) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-496) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

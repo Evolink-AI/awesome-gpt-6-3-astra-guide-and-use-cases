@@ -1,7 +1,7 @@
 <a id="case-928"></a>
 ### Caso 928: [Escena·Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (por [@ann_nnng](https://x.com/ann_nnng))
 
-[Volver a la galería](../../README_es.md#case-928) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-928) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

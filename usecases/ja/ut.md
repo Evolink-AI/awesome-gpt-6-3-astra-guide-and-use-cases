@@ -1,7 +1,7 @@
 <a id="case-1109"></a>
 ### 事例 1109: [ゲーム·TypeGPU](https://x.com/reczko_konrad/status/2131610510432842090) (作者 [@reczko_konrad](https://x.com/reczko_konrad))
 
-[一覧に戻る](../../README_ja.md#case-1109) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1109) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

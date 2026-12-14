@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### 案例 429: [界面·京都](https://x.com/Yanagi_1112/status/2131920505813029177) (作者 [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[返回畫廊](../../README_zh-TW.md#case-429) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 

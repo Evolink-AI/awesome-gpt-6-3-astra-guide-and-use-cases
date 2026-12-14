@@ -1,7 +1,7 @@
 <a id="case-889"></a>
 ### Fall 889: [Kurzfilm·Spring](https://x.com/leo114119/status/2131713172155277497) (von [@leo114119](https://x.com/leo114119))
 
-[Zur Galerie](../../README_de.md#case-889) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-889) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

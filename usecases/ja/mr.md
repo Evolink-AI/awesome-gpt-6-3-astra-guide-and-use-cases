@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### 事例 819: [造形·Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[一覧に戻る](../../README_ja.md#case-819) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

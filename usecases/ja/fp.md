@@ -1,7 +1,7 @@
 <a id="case-565"></a>
 ### 事例 565: [ゲーム·Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (作者 [@Smallzero](https://x.com/Smallzero))
 
-[一覧に戻る](../../README_ja.md#case-565) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-565) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

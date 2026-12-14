@@ -1,7 +1,7 @@
 <a id="case-443"></a>
 ### Örnek 443: [Oyun demosu·Open world](https://x.com/AshizawaKamome/status/2131911246832419215) (yazan [@AshizawaKamome](https://x.com/AshizawaKamome))
 
-[Galeriye dön](../../README_tr.md#case-443) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-443) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

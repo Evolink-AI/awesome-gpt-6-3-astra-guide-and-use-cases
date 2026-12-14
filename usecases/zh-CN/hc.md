@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### 案例 624: [短片·Backrooms](https://x.com/goodside/status/2131802429859750027) (作者 [@goodside](https://x.com/goodside))
 
-[返回画廊](../../README_zh-CN.md#case-624) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

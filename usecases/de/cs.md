@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### Fall 460: [Musikvideo·ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (von [@piyoroppi](https://x.com/piyoroppi))
 
-[Zur Galerie](../../README_de.md#case-460) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

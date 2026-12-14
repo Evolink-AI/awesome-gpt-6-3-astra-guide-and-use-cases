@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### Cas 538: [Décor·Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (par [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[Retour à la galerie](../../README_fr.md#case-538) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

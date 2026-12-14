@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### Пример 551: [Кино Code of Life](https://x.com/gokayfem/status/2131840435026821544) (автор [@gokayfem](https://x.com/gokayfem))
 
-[К галерее](../../README_ru.md#case-551) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

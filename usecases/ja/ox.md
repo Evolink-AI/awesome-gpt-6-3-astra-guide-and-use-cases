@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### 事例 897: [背景·Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (作者 [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[一覧に戻る](../../README_ja.md#case-897) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

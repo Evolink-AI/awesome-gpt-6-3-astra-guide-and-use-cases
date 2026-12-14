@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### Fall 1026: [3D-Umgebung·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (von [@wanxubo](https://x.com/wanxubo))
 
-[Zur Galerie](../../README_de.md#case-1026) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-715"></a>
 ### Cas 715: [Film·Three.js @Liuhua](https://x.com/Liuhua/status/2131767279247663524) (par [@Liuhua](https://x.com/Liuhua))
 
-[Retour à la galerie](../../README_fr.md#case-715) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-715) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

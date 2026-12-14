@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### 案例 444: [场景·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (作者 [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[返回画廊](../../README_zh-CN.md#case-444) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

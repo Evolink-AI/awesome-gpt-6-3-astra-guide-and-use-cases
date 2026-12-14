@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### Пример 858: [Монтаж VALORANT](https://x.com/Aonox3/status/2131723243753034021) (автор [@Aonox3](https://x.com/Aonox3))
 
-[К галерее](../../README_ru.md#case-858) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

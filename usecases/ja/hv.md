@@ -1,7 +1,7 @@
 <a id="case-643"></a>
 ### 事例 643: [音楽映像·Suno @tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) (作者 [@tsuchinao83](https://x.com/tsuchinao83))
 
-[一覧に戻る](../../README_ja.md#case-643) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-643) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

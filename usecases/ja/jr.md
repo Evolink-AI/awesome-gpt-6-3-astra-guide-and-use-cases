@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### 事例 711: [編集·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (作者 [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[一覧に戻る](../../README_ja.md#case-711) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

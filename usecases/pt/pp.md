@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### Caso 925: [Anúncio·Capy](https://x.com/lnkiai/status/2131699738562920888) (por [@lnkiai](https://x.com/lnkiai))
 
-[Voltar à galeria](../../README_pt.md#case-925) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **Assista sem som e marque quando o tema fica claro.**
 

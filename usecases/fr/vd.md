@@ -1,7 +1,7 @@
 <a id="case-1129"></a>
 ### Cas 1129: [Décor·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (par [@nicekate8888](https://x.com/nicekate8888))
 
-[Retour à la galerie](../../README_fr.md#case-1129) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1129) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

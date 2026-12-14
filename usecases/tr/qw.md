@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### Örnek 968: [Kısa film·History](https://x.com/HarveenChadha/status/2131683015575400528) (yazan [@HarveenChadha](https://x.com/HarveenChadha))
 
-[Galeriye dön](../../README_tr.md#case-968) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

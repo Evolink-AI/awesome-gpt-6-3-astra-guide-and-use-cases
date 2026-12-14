@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### 事例 1000: [短編·BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[一覧に戻る](../../README_ja.md#case-1000) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

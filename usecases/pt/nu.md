@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### Caso 858: [Edição·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (por [@Aonox3](https://x.com/Aonox3))
 
-[Voltar à galeria](../../README_pt.md#case-858) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

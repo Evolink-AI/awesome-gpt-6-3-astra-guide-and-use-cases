@@ -1,7 +1,7 @@
 <a id="case-984"></a>
 ### Case 984: [Short film · Dragon @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (by [@0xTanlang](https://x.com/0xTanlang))
 
-[Back to gallery](../README.md#case-984) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-984) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

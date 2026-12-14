@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### 사례 923: [미술·Layers](https://x.com/korodesign/status/2131700335127515530) (제작자 [@korodesign](https://x.com/korodesign))
 
-[갤러리로 돌아가기](../../README_ko.md#case-923) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

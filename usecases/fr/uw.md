@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### Cas 1112: [Décor·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (par [@dummerspast39](https://x.com/dummerspast39))
 
-[Retour à la galerie](../../README_fr.md#case-1112) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

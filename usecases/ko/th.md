@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### 사례 1061: [단편·Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (제작자 [@piyoroppi](https://x.com/piyoroppi))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1061) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

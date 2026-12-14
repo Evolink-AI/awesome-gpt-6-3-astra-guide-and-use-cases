@@ -1,7 +1,7 @@
 <a id="case-852"></a>
 ### Case 852: [Simulation · Collapse](https://x.com/PhotoGarrido/status/2131724472788857105) (by [@PhotoGarrido](https://x.com/PhotoGarrido))
 
-[Back to gallery](../README.md#case-852) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-852) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

@@ -1,7 +1,7 @@
 <a id="case-917"></a>
 ### 案例 917: [實驗·Excel](https://x.com/tagami_pq/status/2131704296811151619) (作者 [@tagami_pq](https://x.com/tagami_pq))
 
-[返回畫廊](../../README_zh-TW.md#case-917) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-917) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

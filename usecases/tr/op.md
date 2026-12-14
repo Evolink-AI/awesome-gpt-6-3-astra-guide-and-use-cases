@@ -1,7 +1,7 @@
 <a id="case-889"></a>
 ### Örnek 889: [Kısa film·Spring](https://x.com/leo114119/status/2131713172155277497) (yazan [@leo114119](https://x.com/leo114119))
 
-[Galeriye dön](../../README_tr.md#case-889) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-889) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

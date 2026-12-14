@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### 案例 635: [游戏·Rio](https://x.com/magdiel_rb/status/2131796517593682083) (作者 [@magdiel_rb](https://x.com/magdiel_rb))
 
-[返回画廊](../../README_zh-CN.md#case-635) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

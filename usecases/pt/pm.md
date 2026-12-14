@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### Caso 922: [Curta·千里江山](https://x.com/Rainandust/status/2131701062138835011) (por [@Rainandust](https://x.com/Rainandust))
 
-[Voltar à galeria](../../README_pt.md#case-922) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

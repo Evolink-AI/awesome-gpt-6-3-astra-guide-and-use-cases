@@ -1,7 +1,7 @@
 <a id="case-609"></a>
 ### 事例 609: [背景·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (作者 [@Dimillian](https://x.com/Dimillian))
 
-[一覧に戻る](../../README_ja.md#case-609) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-609) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

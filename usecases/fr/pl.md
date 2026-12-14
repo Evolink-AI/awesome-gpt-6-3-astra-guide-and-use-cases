@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### Cas 921: [Décor·Bosch](https://x.com/odin_free/status/2131701352963137971) (par [@odin_free](https://x.com/odin_free))
 
-[Retour à la galerie](../../README_fr.md#case-921) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

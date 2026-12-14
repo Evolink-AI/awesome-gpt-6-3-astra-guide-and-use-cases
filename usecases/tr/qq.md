@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### Örnek 962: [Görsel ve işitsel analiz·Coaching](https://x.com/M777G777/status/2131685875834872216) (yazan [@M777G777](https://x.com/M777G777))
 
-[Galeriye dön](../../README_tr.md#case-962) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

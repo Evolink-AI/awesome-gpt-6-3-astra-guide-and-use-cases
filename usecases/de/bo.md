@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### Fall 420: [Kurzfilm·Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (von [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[Zur Galerie](../../README_de.md#case-420) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

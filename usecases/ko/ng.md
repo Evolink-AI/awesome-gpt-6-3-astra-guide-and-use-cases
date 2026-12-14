@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### 사례 844: [단편·Music theory](https://x.com/rvm0n_/status/2131728130058645597) (제작자 [@rvm0n_](https://x.com/rvm0n_))
 
-[갤러리로 돌아가기](../../README_ko.md#case-844) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

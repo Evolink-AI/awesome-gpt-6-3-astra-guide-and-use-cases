@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### Örnek 574: [Oyun demosu·Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (yazan [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[Galeriye dön](../../README_tr.md#case-574) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-838"></a>
 ### 事例 838: [短編·KİRALIK](https://x.com/oguzhankocakli/status/2131730391631380871) (作者 [@oguzhankocakli](https://x.com/oguzhankocakli))
 
-[一覧に戻る](../../README_ja.md#case-838) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-838) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

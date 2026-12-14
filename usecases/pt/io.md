@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### Caso 672: [Anúncio·Minimalism](https://x.com/jaesmail/status/2131785325962035277) (por [@jaesmail](https://x.com/jaesmail))
 
-[Voltar à galeria](../../README_pt.md#case-672) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **Assista sem som e marque quando o tema fica claro.**
 

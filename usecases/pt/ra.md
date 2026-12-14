@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### Caso 982: [Cena·圆明园](https://x.com/Delroy715/status/2131678339857625329) (por [@Delroy715](https://x.com/Delroy715))
 
-[Voltar à galeria](../../README_pt.md#case-982) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### 事例 839: [短編·Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[一覧に戻る](../../README_ja.md#case-839) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

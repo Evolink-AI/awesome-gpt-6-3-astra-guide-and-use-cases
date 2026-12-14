@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### Пример 777: [Монтаж Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (автор [@miyayu_jp](https://x.com/miyayu_jp))
 
-[К галерее](../../README_ru.md#case-777) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

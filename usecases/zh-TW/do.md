@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### 案例 492: [場景·Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (作者 [@ghosttyped](https://x.com/ghosttyped))
 
-[返回畫廊](../../README_zh-TW.md#case-492) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

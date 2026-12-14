@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### 案例 791: [游戏·经营模拟](https://x.com/nateliason/status/2131740942574973122) (作者 [@nateliason](https://x.com/nateliason))
 
-[返回画廊](../../README_zh-CN.md#case-791) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

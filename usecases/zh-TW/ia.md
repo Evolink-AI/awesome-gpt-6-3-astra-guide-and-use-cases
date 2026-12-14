@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### 案例 658: [插畫·雨景](https://x.com/argofowl/status/2131788938046246978) (作者 [@argofowl](https://x.com/argofowl))
 
-[返回畫廊](../../README_zh-TW.md#case-658) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

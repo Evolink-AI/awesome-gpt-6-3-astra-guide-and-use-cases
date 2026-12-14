@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### Caso 598: [Audiovisual·Three.js](https://x.com/YildizDikme/status/2131815048704057476) (por [@YildizDikme](https://x.com/YildizDikme))
 
-[Voltar à galeria](../../README_pt.md#case-598) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### 事例 467: [ゲーム·RTS](https://x.com/condzxyz/status/2131890806285836466) (作者 [@condzxyz](https://x.com/condzxyz))
 
-[一覧に戻る](../../README_ja.md#case-467) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

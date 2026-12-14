@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### Caso 429: [Interface·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (por [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[Voltar à galeria](../../README_pt.md#case-429) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 

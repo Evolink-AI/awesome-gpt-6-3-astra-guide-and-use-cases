@@ -1,7 +1,7 @@
 <a id="case-527"></a>
 ### 案例 527: [短片·Three.js @chetaslua](https://x.com/chetaslua/status/2131852695753707870) (作者 [@chetaslua](https://x.com/chetaslua))
 
-[返回畫廊](../../README_zh-TW.md#case-527) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-527) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

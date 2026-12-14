@@ -1,7 +1,7 @@
 <a id="case-744"></a>
 ### Case 744: [Game demo · TPS](https://x.com/medal_kuro/status/2131753965520027709) (by [@medal_kuro](https://x.com/medal_kuro))
 
-[Back to gallery](../README.md#case-744) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-744) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

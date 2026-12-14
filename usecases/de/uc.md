@@ -1,7 +1,7 @@
 <a id="case-1092"></a>
 ### Fall 1092: [Videoschnitt·Script](https://x.com/jamisafari/status/2131615258536235100) (von [@jamisafari](https://x.com/jamisafari))
 
-[Zur Galerie](../../README_de.md#case-1092) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1092) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

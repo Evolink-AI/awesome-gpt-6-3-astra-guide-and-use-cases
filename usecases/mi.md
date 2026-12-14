@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### Case 810: [Music video · Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (by [@0ike](https://x.com/0ike))
 
-[Back to gallery](../README.md#case-810) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

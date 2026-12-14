@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### Case 502: [3D environment · O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (by [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[Back to gallery](../README.md#case-502) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

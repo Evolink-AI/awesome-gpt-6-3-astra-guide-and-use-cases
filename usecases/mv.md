@@ -1,7 +1,7 @@
 <a id="case-823"></a>
 ### Case 823: [3D environment · Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (by [@chandraiyengar9](https://x.com/chandraiyengar9))
 
-[Back to gallery](../README.md#case-823) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-823) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

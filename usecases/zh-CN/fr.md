@@ -1,7 +1,7 @@
 <a id="case-567"></a>
 ### 案例 567: [游戏·Minecraft @Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) (作者 [@Angaisb_](https://x.com/Angaisb_))
 
-[返回画廊](../../README_zh-CN.md#case-567) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-567) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

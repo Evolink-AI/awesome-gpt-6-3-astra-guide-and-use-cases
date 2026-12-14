@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### 사례 387: [실험·FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (제작자 [@0xfflock](https://x.com/0xfflock))
 
-[갤러리로 돌아가기](../../README_ko.md#case-387) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-882"></a>
 ### Пример 882: [Модель Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (автор [@hayushuu1ft](https://x.com/hayushuu1ft))
 
-[К галерее](../../README_ru.md#case-882) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-882) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

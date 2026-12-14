@@ -1,7 +1,7 @@
 <a id="case-814"></a>
 ### Пример 814: [Макет Bento](https://x.com/emanueledpt/status/2131736092382826542) (автор [@emanueledpt](https://x.com/emanueledpt))
 
-[К галерее](../../README_ru.md#case-814) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-814) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

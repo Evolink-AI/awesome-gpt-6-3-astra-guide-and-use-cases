@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### 事例 748: [造形·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (作者 [@ukihiro41](https://x.com/ukihiro41))
 
-[一覧に戻る](../../README_ja.md#case-748) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

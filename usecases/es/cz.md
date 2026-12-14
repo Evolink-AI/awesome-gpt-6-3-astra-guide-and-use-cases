@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### Caso 467: [Juego·RTS](https://x.com/condzxyz/status/2131890806285836466) (por [@condzxyz](https://x.com/condzxyz))
 
-[Volver a la galería](../../README_es.md#case-467) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

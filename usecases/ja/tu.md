@@ -1,7 +1,7 @@
 <a id="case-1074"></a>
 ### 事例 1074: [音楽映像·Suno @DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) (作者 [@DokeiHi](https://x.com/DokeiHi))
 
-[一覧に戻る](../../README_ja.md#case-1074) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1074) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

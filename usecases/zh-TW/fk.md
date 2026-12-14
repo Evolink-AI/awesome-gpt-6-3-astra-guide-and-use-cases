@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### 案例 560: [短片·注意力機制](https://x.com/omarsar0/status/2131836634903801925) (作者 [@omarsar0](https://x.com/omarsar0))
 
-[返回畫廊](../../README_zh-TW.md#case-560) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

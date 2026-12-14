@@ -1,7 +1,7 @@
 <a id="case-733"></a>
 ### Örnek 733: [Kısa film·Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (yazan [@abxxai](https://x.com/abxxai))
 
-[Galeriye dön](../../README_tr.md#case-733) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-733) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

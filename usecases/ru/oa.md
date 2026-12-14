@@ -1,7 +1,7 @@
 <a id="case-874"></a>
 ### Пример 874: [Обзор Tennis × 7](https://x.com/coolish/status/2131717019678712177) (автор [@coolish](https://x.com/coolish))
 
-[К галерее](../../README_ru.md#case-874) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-874) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

@@ -1,7 +1,7 @@
 <a id="case-426"></a>
 ### Cas 426: [Modèle·Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (par [@DirtyTesLa](https://x.com/DirtyTesLa))
 
-[Retour à la galerie](../../README_fr.md#case-426) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-426) · GPT-6.3 Astra
 
 **Comparez le même détail des deux versions à la même échelle.**
 

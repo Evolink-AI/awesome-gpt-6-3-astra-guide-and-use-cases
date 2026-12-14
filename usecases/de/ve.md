@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### Fall 1130: [Videoschnitt·Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (von [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Zur Galerie](../../README_de.md#case-1130) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

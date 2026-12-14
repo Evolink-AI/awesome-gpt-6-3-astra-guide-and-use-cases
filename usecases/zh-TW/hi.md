@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### 案例 630: [樂譜·Karuizawa](https://x.com/nekr28/status/2131798639400104144) (作者 [@nekr28](https://x.com/nekr28))
 
-[返回畫廊](../../README_zh-TW.md#case-630) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

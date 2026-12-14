@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### 事例 999: [短編·Fireball](https://x.com/masato_51/status/2131671571995750495) (作者 [@masato_51](https://x.com/masato_51))
 
-[一覧に戻る](../../README_ja.md#case-999) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

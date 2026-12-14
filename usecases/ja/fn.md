@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### 事例 563: [作画·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (作者 [@shaunralston](https://x.com/shaunralston))
 
-[一覧に戻る](../../README_ja.md#case-563) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

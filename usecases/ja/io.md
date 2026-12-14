@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### 事例 672: [広告·Minimalism](https://x.com/jaesmail/status/2131785325962035277) (作者 [@jaesmail](https://x.com/jaesmail))
 
-[一覧に戻る](../../README_ja.md#case-672) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

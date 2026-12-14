@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### Caso 752: [Anúncio·見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (por [@junhagemay](https://x.com/junhagemay))
 
-[Voltar à galeria](../../README_pt.md#case-752) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **Assista sem som e marque quando o tema fica claro.**
 

@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### 事例 853: [ゲーム·EV racing](https://x.com/DistinctLee/status/2131724303699730654) (作者 [@DistinctLee](https://x.com/DistinctLee))
 
-[一覧に戻る](../../README_ja.md#case-853) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

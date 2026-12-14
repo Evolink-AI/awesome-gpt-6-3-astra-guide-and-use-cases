@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### Fall 479: [3D-Modell·Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (von [@sibucho_labo](https://x.com/sibucho_labo))
 
-[Zur Galerie](../../README_de.md#case-479) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

@@ -1,7 +1,7 @@
 <a id="case-1038"></a>
 ### Пример 1038: [Мир Materials](https://x.com/higgsfield_ai/status/2131659460141879553) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[К галерее](../../README_ru.md#case-1038) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1038) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

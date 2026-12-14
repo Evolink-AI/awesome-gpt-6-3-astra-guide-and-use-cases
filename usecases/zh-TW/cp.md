@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### 案例 457: [場景·Café](https://x.com/turingou/status/2131898800461816154) (作者 [@turingou](https://x.com/turingou))
 
-[返回畫廊](../../README_zh-TW.md#case-457) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

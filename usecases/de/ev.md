@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### Fall 535: [Spieldemo·Indie](https://x.com/angelbrodin/status/2131849794754908369) (von [@angelbrodin](https://x.com/angelbrodin))
 
-[Zur Galerie](../../README_de.md#case-535) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

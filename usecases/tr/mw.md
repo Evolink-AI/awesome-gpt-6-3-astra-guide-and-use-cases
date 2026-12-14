@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### Örnek 824: [Kısa film·Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (yazan [@gota_bara](https://x.com/gota_bara))
 
-[Galeriye dön](../../README_tr.md#case-824) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

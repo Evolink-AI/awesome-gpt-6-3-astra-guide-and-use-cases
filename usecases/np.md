@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### Case 853: [Game demo · EV racing](https://x.com/DistinctLee/status/2131724303699730654) (by [@DistinctLee](https://x.com/DistinctLee))
 
-[Back to gallery](../README.md#case-853) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### Caso 421: [Prueba·PoE](https://x.com/bherbruckx/status/2131925035610931322) (por [@bherbruckx](https://x.com/bherbruckx))
 
-[Volver a la galería](../../README_es.md#case-421) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 

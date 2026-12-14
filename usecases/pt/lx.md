@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### Caso 789: [Edição·Interview](https://x.com/ronkavv/status/2131741740172251508) (por [@ronkavv](https://x.com/ronkavv))
 
-[Voltar à galeria](../../README_pt.md#case-789) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

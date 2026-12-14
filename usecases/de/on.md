@@ -1,7 +1,7 @@
 <a id="case-887"></a>
 ### Fall 887: [Kurzfilm·Sound design](https://x.com/birdabo/status/2131713577698672935) (von [@birdabo](https://x.com/birdabo))
 
-[Zur Galerie](../../README_de.md#case-887) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-887) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

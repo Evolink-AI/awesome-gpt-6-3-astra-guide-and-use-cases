@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### Case 747: [3D model · Depth](https://x.com/AmirMushich/status/2131752179845546132) (by [@AmirMushich](https://x.com/AmirMushich))
 
-[Back to gallery](../README.md#case-747) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

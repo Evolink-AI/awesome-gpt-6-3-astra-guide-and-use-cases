@@ -1,7 +1,7 @@
 <a id="case-678"></a>
 ### Caso 678: [Jogo·Fable](https://x.com/GameDevMicah/status/2131783926809272595) (por [@GameDevMicah](https://x.com/GameDevMicah))
 
-[Voltar à galeria](../../README_pt.md#case-678) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-678) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

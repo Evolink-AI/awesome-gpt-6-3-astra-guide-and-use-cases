@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### Fall 600: [3D-Umgebung·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (von [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Zur Galerie](../../README_de.md#case-600) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **Vergleiche dasselbe Detail beider Versionen im gleichen Maßstab.**
 

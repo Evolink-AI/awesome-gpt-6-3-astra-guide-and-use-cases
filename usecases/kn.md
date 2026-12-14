@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### Case 743: [3D model · XML](https://x.com/hasky_yamagata/status/2131754629889437732) (by [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[Back to gallery](../README.md#case-743) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

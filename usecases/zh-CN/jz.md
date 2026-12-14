@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### 案例 719: [场景·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
-[返回画廊](../../README_zh-CN.md#case-719) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

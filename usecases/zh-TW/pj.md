@@ -1,7 +1,7 @@
 <a id="case-919"></a>
 ### 案例 919: [模擬·小鎮](https://x.com/AnikaCodes/status/2131702614626812082) (作者 [@AnikaCodes](https://x.com/AnikaCodes))
 
-[返回畫廊](../../README_zh-TW.md#case-919) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-919) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

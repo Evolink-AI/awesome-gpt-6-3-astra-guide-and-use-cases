@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### Örnek 1025: [Kısa film·Ray tracing](https://x.com/karyabangjumawa/status/2131666078208274535) (yazan [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[Galeriye dön](../../README_tr.md#case-1025) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

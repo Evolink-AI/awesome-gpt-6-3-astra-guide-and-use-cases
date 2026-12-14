@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### 사례 459: [분석·Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (제작자 [@TypeNora](https://x.com/TypeNora))
 
-[갤러리로 돌아가기](../../README_ko.md#case-459) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 

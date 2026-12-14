@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### 案例 714: [游戲·外星入侵](https://x.com/Lummox_eth/status/2131767529282376074) (作者 [@Lummox_eth](https://x.com/Lummox_eth))
 
-[返回畫廊](../../README_zh-TW.md#case-714) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

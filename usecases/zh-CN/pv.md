@@ -1,7 +1,7 @@
 <a id="case-931"></a>
 ### 案例 931: [短片·Three.js @lucian__03](https://x.com/lucian__03/status/2131695712278819034) (作者 [@lucian__03](https://x.com/lucian__03))
 
-[返回画廊](../../README_zh-CN.md#case-931) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-931) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

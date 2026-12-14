@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### Caso 1042: [Videoclip·ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (por [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[Volver a la galería](../../README_es.md#case-1042) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

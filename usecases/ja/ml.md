@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### 事例 813: [音楽映像·Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (作者 [@sacher10610](https://x.com/sacher10610))
 
-[一覧に戻る](../../README_ja.md#case-813) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

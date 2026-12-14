@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### Fall 554: [3D-Umgebung·Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (von [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[Zur Galerie](../../README_de.md#case-554) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

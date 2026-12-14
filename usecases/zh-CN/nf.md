@@ -1,7 +1,7 @@
 <a id="case-843"></a>
 ### 案例 843: [短片·C++](https://x.com/LanzhiAI/status/2131728564194340971) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
 
-[返回画廊](../../README_zh-CN.md#case-843) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-843) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

@@ -1,7 +1,7 @@
 <a id="case-539"></a>
 ### Case 539: [Short film · Hydraulics](https://x.com/csaba_kissi/status/2131845729417343070) (by [@csaba_kissi](https://x.com/csaba_kissi))
 
-[Back to gallery](../README.md#case-539) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-539) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### Fall 551: [Kurzfilm·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (von [@gokayfem](https://x.com/gokayfem))
 
-[Zur Galerie](../../README_de.md#case-551) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

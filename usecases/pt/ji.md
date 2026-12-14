@@ -1,7 +1,7 @@
 <a id="case-702"></a>
 ### Caso 702: [Jogo·Rooftop](https://x.com/ChaosWalk3r/status/2131775253349269734) (por [@ChaosWalk3r](https://x.com/ChaosWalk3r))
 
-[Voltar à galeria](../../README_pt.md#case-702) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-702) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

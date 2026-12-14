@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### Пример 740: [Мир Belur](https://x.com/umesh_ai/status/2131756326116114736) (автор [@umesh_ai](https://x.com/umesh_ai))
 
-[К галерее](../../README_ru.md#case-740) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

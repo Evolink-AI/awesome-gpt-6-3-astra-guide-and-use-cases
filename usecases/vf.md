@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### Case 1131: [Short film · Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (by [@T1_Faker520](https://x.com/T1_Faker520))
 
-[Back to gallery](../README.md#case-1131) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

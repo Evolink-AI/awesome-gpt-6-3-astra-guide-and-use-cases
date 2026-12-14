@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### Fall 894: [3D-Modell·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (von [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[Zur Galerie](../../README_de.md#case-894) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

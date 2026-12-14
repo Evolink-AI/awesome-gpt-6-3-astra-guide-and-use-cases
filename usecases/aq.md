@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### Case 386: [Motion recreation · Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (by [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Back to gallery](../README.md#case-386) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

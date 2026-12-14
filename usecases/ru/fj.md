@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### Пример 559: [Игра Shooter](https://x.com/HagovWarhammer/status/2131836690650272155) (автор [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[К галерее](../../README_ru.md#case-559) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

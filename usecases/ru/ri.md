@@ -1,7 +1,7 @@
 <a id="case-990"></a>
 ### Пример 990: [Макет Portfolio @Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) (автор [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
-[К галерее](../../README_ru.md#case-990) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

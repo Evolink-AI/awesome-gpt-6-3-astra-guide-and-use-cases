@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### 案例 1132: [短片·武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
-[返回畫廊](../../README_zh-TW.md#case-1132) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

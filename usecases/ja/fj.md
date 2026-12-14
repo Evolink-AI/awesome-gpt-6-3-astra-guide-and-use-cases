@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### 事例 559: [ゲーム·Shooter](https://x.com/HagovWarhammer/status/2131836690650272155) (作者 [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[一覧に戻る](../../README_ja.md#case-559) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

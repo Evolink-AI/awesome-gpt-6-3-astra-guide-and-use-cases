@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### Cas 1151: [Décor·Somme](https://x.com/john__allard/status/2131896385876439300) (par [@john__allard](https://x.com/john__allard))
 
-[Retour à la galerie](../../README_fr.md#case-1151) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

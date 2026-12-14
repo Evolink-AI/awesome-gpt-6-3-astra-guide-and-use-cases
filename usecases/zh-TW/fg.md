@@ -1,7 +1,7 @@
 <a id="case-556"></a>
 ### 案例 556: [樂譜·Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
 
-[返回畫廊](../../README_zh-TW.md#case-556) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

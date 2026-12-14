@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### 事例 954: [背景·方壶胜境](https://x.com/trentct/status/2131689800948420682) (作者 [@trentct](https://x.com/trentct))
 
-[一覧に戻る](../../README_ja.md#case-954) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

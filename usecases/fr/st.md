@@ -1,7 +1,7 @@
 <a id="case-1037"></a>
 ### Cas 1037: [Décor·Blender @MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) (par [@MarcileneO61550](https://x.com/MarcileneO61550))
 
-[Retour à la galerie](../../README_fr.md#case-1037) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1037) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

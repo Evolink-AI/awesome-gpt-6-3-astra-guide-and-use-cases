@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### Caso 564: [Interfaz·Apps](https://x.com/soareso/status/2131835196043595877) (por [@soareso](https://x.com/soareso))
 
-[Volver a la galería](../../README_es.md#case-564) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

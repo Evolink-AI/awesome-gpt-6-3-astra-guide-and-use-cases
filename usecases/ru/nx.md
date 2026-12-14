@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### Пример 861: [Ноты Music](https://x.com/farnam_violin/status/2131722419270197731) (автор [@farnam_violin](https://x.com/farnam_violin))
 
-[К галерее](../../README_ru.md#case-861) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

@@ -1,7 +1,7 @@
 <a id="case-1079"></a>
 ### 사례 1079: [모델·WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (제작자 [@teddyaisi](https://x.com/teddyaisi))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1079) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

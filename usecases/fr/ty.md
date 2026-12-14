@@ -1,7 +1,7 @@
 <a id="case-1078"></a>
 ### Cas 1078: [Décor·Banff](https://x.com/tokifyi/status/2131618510321385852) (par [@tokifyi](https://x.com/tokifyi))
 
-[Retour à la galerie](../../README_fr.md#case-1078) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

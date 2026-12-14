@@ -1,7 +1,7 @@
 <a id="case-1067"></a>
 ### Case 1067: [Simulation · Gravity](https://x.com/xiangning0/status/2131622323467718861) (by [@xiangning0](https://x.com/xiangning0))
 
-[Back to gallery](../README.md#case-1067) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1067) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

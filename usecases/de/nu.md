@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### Fall 858: [Videoschnitt·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (von [@Aonox3](https://x.com/Aonox3))
 
-[Zur Galerie](../../README_de.md#case-858) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### 案例 968: [短片·历史](https://x.com/HarveenChadha/status/2131683015575400528) (作者 [@HarveenChadha](https://x.com/HarveenChadha))
 
-[返回画廊](../../README_zh-CN.md#case-968) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

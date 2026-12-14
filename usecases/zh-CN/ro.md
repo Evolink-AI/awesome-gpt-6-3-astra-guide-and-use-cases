@@ -1,7 +1,7 @@
 <a id="case-996"></a>
 ### 案例 996: [概念片·仙侠](https://x.com/jl19831113/status/2131672927460540677) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[返回画廊](../../README_zh-CN.md#case-996) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-996) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

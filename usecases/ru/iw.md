@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### Пример 680: [Этюд Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (автор [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[К галерее](../../README_ru.md#case-680) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

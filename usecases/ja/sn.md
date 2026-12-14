@@ -1,7 +1,7 @@
 <a id="case-1031"></a>
 ### 事例 1031: [背景·Maze](https://x.com/Aprilzz423/status/2131662439364354217) (作者 [@Aprilzz423](https://x.com/Aprilzz423))
 
-[一覧に戻る](../../README_ja.md#case-1031) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1031) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

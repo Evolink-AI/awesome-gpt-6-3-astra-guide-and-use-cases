@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### Caso 951: [Interfaz·Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (por [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[Volver a la galería](../../README_es.md#case-951) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

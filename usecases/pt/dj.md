@@ -1,7 +1,7 @@
 <a id="case-487"></a>
 ### Caso 487: [Jogo·Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (por [@Rubzem](https://x.com/Rubzem))
 
-[Voltar à galeria](../../README_pt.md#case-487) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-487) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

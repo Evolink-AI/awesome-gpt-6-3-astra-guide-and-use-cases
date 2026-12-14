@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### Case 662: [3D environment · Dining room](https://x.com/notjazii/status/2131788331474399324) (by [@notjazii](https://x.com/notjazii))
 
-[Back to gallery](../README.md#case-662) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

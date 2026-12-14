@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### 案例 820: [游戏·节奏](https://x.com/vinaph0t0/status/2131733062396563573) (作者 [@vinaph0t0](https://x.com/vinaph0t0))
 
-[返回画廊](../../README_zh-CN.md#case-820) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

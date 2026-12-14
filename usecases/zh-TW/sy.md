@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### 案例 1042: [MV剪輯·ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (作者 [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[返回畫廊](../../README_zh-TW.md#case-1042) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

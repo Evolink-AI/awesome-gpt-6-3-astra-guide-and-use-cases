@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### Пример 1102: [Кино Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (автор [@liyue_ai](https://x.com/liyue_ai))
 
-[К галерее](../../README_ru.md#case-1102) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

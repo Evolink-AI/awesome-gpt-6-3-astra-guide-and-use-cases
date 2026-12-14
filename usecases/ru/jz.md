@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### Пример 719: [Мир World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (автор [@RezAIT00](https://x.com/RezAIT00))
 
-[К галерее](../../README_ru.md#case-719) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

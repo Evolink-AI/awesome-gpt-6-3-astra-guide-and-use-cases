@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### Örnek 1112: [3B ortam·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (yazan [@dummerspast39](https://x.com/dummerspast39))
 
-[Galeriye dön](../../README_tr.md#case-1112) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

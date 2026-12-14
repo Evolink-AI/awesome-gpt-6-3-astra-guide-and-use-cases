@@ -1,7 +1,7 @@
 <a id="case-503"></a>
 ### Caso 503: [Videoclipe·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (por [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
-[Voltar à galeria](../../README_pt.md#case-503) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

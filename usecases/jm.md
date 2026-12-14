@@ -1,7 +1,7 @@
 <a id="case-706"></a>
 ### Case 706: [Short film · Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (by [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Back to gallery](../README.md#case-706) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-706) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

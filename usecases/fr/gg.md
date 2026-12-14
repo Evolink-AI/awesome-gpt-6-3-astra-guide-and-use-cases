@@ -1,7 +1,7 @@
 <a id="case-592"></a>
 ### Cas 592: [Modèle·Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (par [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Retour à la galerie](../../README_fr.md#case-592) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-592) · GPT-6.3 Astra
 
 **Comparez le même détail des deux versions à la même échelle.**
 

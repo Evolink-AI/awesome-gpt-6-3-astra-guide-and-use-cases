@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### Cas 666: [Décor·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (par [@HamidoAI1](https://x.com/HamidoAI1))
 
-[Retour à la galerie](../../README_fr.md#case-666) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

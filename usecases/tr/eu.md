@@ -1,7 +1,7 @@
 <a id="case-534"></a>
 ### Örnek 534: [Oyun demosu·Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (yazan [@SamGCoder](https://x.com/SamGCoder))
 
-[Galeriye dön](../../README_tr.md#case-534) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-534) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

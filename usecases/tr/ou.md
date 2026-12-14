@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### Örnek 894: [3B model·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (yazan [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[Galeriye dön](../../README_tr.md#case-894) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

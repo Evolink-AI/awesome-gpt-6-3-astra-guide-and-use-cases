@@ -1,7 +1,7 @@
 <a id="case-659"></a>
 ### 事例 659: [ゲーム·Browser @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (作者 [@ryma_jp](https://x.com/ryma_jp))
 
-[一覧に戻る](../../README_ja.md#case-659) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-659) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

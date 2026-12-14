@@ -1,7 +1,7 @@
 <a id="case-1096"></a>
 ### 사례 1096: [단편·三体](https://x.com/FiniYang/status/2131614281733185743) (제작자 [@FiniYang](https://x.com/FiniYang))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1096) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1096) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

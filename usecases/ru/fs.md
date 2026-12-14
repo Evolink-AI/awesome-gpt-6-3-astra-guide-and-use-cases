@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### Пример 568: [Кино Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (автор [@baran__robin](https://x.com/baran__robin))
 
-[К галерее](../../README_ru.md#case-568) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

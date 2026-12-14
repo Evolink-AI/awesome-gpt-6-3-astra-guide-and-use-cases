@@ -1,7 +1,7 @@
 <a id="case-1173"></a>
 ### 事例 1173: [短編·酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (作者 [@elidlicom](https://x.com/elidlicom))
 
-[一覧に戻る](../../README_ja.md#case-1173) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1173) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

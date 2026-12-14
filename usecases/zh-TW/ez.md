@@ -1,7 +1,7 @@
 <a id="case-539"></a>
 ### 案例 539: [短片·液壓系統](https://x.com/csaba_kissi/status/2131845729417343070) (作者 [@csaba_kissi](https://x.com/csaba_kissi))
 
-[返回畫廊](../../README_zh-TW.md#case-539) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-539) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

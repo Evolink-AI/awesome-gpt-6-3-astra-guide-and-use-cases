@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### Cas 495: [Film·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (par [@chrisfirst](https://x.com/chrisfirst))
 
-[Retour à la galerie](../../README_fr.md#case-495) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

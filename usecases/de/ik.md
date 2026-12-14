@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### Fall 668: [Bewegungsstudie·WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (von [@xyz2maureen](https://x.com/xyz2maureen))
 
-[Zur Galerie](../../README_de.md#case-668) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

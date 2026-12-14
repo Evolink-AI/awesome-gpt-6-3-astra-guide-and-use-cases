@@ -1,7 +1,7 @@
 <a id="case-497"></a>
 ### Caso 497: [Corto·ECG](https://x.com/pridgenmd/status/2131870826349961606) (por [@pridgenmd](https://x.com/pridgenmd))
 
-[Volver a la galería](../../README_es.md#case-497) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-497) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### Пример 1131: [Кино Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (автор [@T1_Faker520](https://x.com/T1_Faker520))
 
-[К галерее](../../README_ru.md#case-1131) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

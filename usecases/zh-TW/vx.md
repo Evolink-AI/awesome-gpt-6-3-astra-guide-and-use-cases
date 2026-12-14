@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### 案例 1149: [短片·If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (作者 [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[返回畫廊](../../README_zh-TW.md#case-1149) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

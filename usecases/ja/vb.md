@@ -1,7 +1,7 @@
 <a id="case-1127"></a>
 ### 事例 1127: [解説·Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (作者 [@cedric_chee](https://x.com/cedric_chee))
 
-[一覧に戻る](../../README_ja.md#case-1127) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1127) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

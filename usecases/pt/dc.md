@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### Caso 480: [Movimento·Train](https://x.com/ryanvogel/status/2131885052086874347) (por [@ryanvogel](https://x.com/ryanvogel))
 
-[Voltar à galeria](../../README_pt.md#case-480) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

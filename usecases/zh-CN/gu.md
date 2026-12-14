@@ -1,7 +1,7 @@
 <a id="case-606"></a>
 ### 案例 606: [短片·Blender @fuckscales](https://x.com/fuckscales/status/2131810880660840745) (作者 [@fuckscales](https://x.com/fuckscales))
 
-[返回画廊](../../README_zh-CN.md#case-606) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-606) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

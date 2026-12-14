@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### Örnek 777: [Video düzenleme·Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (yazan [@miyayu_jp](https://x.com/miyayu_jp))
 
-[Galeriye dön](../../README_tr.md#case-777) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

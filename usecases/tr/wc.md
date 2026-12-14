@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### Örnek 1164: [Teknik deney·Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (yazan [@gokayfem](https://x.com/gokayfem))
 
-[Galeriye dön](../../README_tr.md#case-1164) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

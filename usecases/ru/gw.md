@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### Пример 608: [Мир Industrial hall](https://x.com/dken_w/status/2131810298994819306) (автор [@dken_w](https://x.com/dken_w))
 
-[К галерее](../../README_ru.md#case-608) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

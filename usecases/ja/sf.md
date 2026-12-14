@@ -1,7 +1,7 @@
 <a id="case-1023"></a>
 ### 事例 1023: [ゲーム·Minecraft @Mr_Salio](https://x.com/Mr_Salio/status/2131666174672814251) (作者 [@Mr_Salio](https://x.com/Mr_Salio))
 
-[一覧に戻る](../../README_ja.md#case-1023) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1023) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

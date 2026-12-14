@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### Cas 913: [Décor·C++](https://x.com/wdko/status/2131705534848082161) (par [@wdko](https://x.com/wdko))
 
-[Retour à la galerie](../../README_fr.md#case-913) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

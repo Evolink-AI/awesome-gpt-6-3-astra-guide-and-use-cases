@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### Case 740: [3D environment · Belur](https://x.com/umesh_ai/status/2131756326116114736) (by [@umesh_ai](https://x.com/umesh_ai))
 
-[Back to gallery](../README.md#case-740) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

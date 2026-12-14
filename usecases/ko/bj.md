@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### 사례 415: [광고·Raptor 3](https://x.com/superalesha/status/2131936067129573447) (제작자 [@superalesha](https://x.com/superalesha))
 
-[갤러리로 돌아가기](../../README_ko.md#case-415) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

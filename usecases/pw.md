@@ -1,7 +1,7 @@
 <a id="case-932"></a>
 ### Case 932: [Game demo · Racing @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (by [@Xiemaimai610](https://x.com/Xiemaimai610))
 
-[Back to gallery](../README.md#case-932) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-932) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

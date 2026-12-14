@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### 事例 922: [短編·千里江山](https://x.com/Rainandust/status/2131701062138835011) (作者 [@Rainandust](https://x.com/Rainandust))
 
-[一覧に戻る](../../README_ja.md#case-922) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

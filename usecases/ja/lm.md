@@ -1,7 +1,7 @@
 <a id="case-778"></a>
 ### 事例 778: [背景·Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (作者 [@teddyaisi](https://x.com/teddyaisi))
 
-[一覧に戻る](../../README_ja.md#case-778) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-778) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

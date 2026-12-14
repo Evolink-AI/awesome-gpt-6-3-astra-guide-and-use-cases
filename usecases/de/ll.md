@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### Fall 777: [Videoschnitt·Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (von [@miyayu_jp](https://x.com/miyayu_jp))
 
-[Zur Galerie](../../README_de.md#case-777) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

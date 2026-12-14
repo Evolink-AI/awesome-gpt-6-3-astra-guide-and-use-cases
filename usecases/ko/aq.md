@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### 사례 386: [동작·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (제작자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[갤러리로 돌아가기](../../README_ko.md#case-386) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

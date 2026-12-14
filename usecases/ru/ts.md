@@ -1,7 +1,7 @@
 <a id="case-1072"></a>
 ### Пример 1072: [Опыт 中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (автор [@kaityou0514](https://x.com/kaityou0514))
 
-[К галерее](../../README_ru.md#case-1072) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1072) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

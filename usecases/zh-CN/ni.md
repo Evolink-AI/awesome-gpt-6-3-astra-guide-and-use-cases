@@ -1,7 +1,7 @@
 <a id="case-846"></a>
 ### 案例 846: [游戏·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (作者 [@shub0414](https://x.com/shub0414))
 
-[返回画廊](../../README_zh-CN.md#case-846) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-846) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

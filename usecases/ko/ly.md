@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### 사례 790: [동작·Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (제작자 [@GOROman](https://x.com/GOROman))
 
-[갤러리로 돌아가기](../../README_ko.md#case-790) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

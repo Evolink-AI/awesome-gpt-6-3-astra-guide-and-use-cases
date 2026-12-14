@@ -1,7 +1,7 @@
 <a id="case-456"></a>
 ### Örnek 456: [Oyun demosu·Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (yazan [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
-[Galeriye dön](../../README_tr.md#case-456) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-456) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

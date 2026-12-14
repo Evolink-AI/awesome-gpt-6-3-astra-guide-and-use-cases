@@ -1,7 +1,7 @@
 <a id="case-536"></a>
 ### 事例 536: [ゲーム·Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (作者 [@petergostev](https://x.com/petergostev))
 
-[一覧に戻る](../../README_ja.md#case-536) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-536) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

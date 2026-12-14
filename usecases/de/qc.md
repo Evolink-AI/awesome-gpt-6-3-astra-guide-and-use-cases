@@ -1,7 +1,7 @@
 <a id="case-948"></a>
 ### Fall 948: [Musikvideo·Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (von [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
-[Zur Galerie](../../README_de.md#case-948) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

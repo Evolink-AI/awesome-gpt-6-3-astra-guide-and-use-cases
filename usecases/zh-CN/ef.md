@@ -1,7 +1,7 @@
 <a id="case-519"></a>
 ### 案例 519: [游戏·策略](https://x.com/GergelyOrosz/status/2131858958533181566) (作者 [@GergelyOrosz](https://x.com/GergelyOrosz))
 
-[返回画廊](../../README_zh-CN.md#case-519) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-519) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

@@ -1,7 +1,7 @@
 <a id="case-926"></a>
 ### Fall 926: [3D-Umgebung·Red Fort](https://x.com/KrishnaBuildsAI/status/2131698233122636147) (von [@KrishnaBuildsAI](https://x.com/KrishnaBuildsAI))
 
-[Zur Galerie](../../README_de.md#case-926) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-926) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

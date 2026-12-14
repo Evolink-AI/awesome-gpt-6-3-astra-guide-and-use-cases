@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### Case 525: [Technical experiment · PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (by [@rameadows](https://x.com/rameadows))
 
-[Back to gallery](../README.md#case-525) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

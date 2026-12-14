@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### Caso 1061: [Curta·Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (por [@piyoroppi](https://x.com/piyoroppi))
 
-[Voltar à galeria](../../README_pt.md#case-1061) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

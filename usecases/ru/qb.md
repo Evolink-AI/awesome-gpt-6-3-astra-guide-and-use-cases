@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### Пример 947: [Мир Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (автор [@arsh_goyal](https://x.com/arsh_goyal))
 
-[К галерее](../../README_ru.md#case-947) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

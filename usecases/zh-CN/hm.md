@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### 案例 634: [短片·鹈鹕 @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (作者 [@reach_vb](https://x.com/reach_vb))
 
-[返回画廊](../../README_zh-CN.md#case-634) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

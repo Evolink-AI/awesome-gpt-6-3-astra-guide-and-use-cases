@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### 事例 516: [短編·Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (作者 [@flowersslop](https://x.com/flowersslop))
 
-[一覧に戻る](../../README_ja.md#case-516) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

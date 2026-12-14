@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### Пример 391: [Тест Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (автор [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[К галерее](../../README_ru.md#case-391) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### Fall 816: [3D-Umgebung·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (von [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Zur Galerie](../../README_de.md#case-816) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

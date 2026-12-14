@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### 事例 1020: [短編·Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (作者 [@EianLu](https://x.com/EianLu))
 
-[一覧に戻る](../../README_ja.md#case-1020) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

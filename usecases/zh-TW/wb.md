@@ -1,7 +1,7 @@
 <a id="case-1163"></a>
 ### 案例 1163: [游戲·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (作者 [@misebo2001](https://x.com/misebo2001))
 
-[返回畫廊](../../README_zh-TW.md#case-1163) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-1163) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

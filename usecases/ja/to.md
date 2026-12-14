@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### 事例 1068: [編集·Singularity](https://x.com/1337isnot1337/status/2131622011835154889) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
 
-[一覧に戻る](../../README_ja.md#case-1068) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

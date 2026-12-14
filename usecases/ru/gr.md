@@ -1,7 +1,7 @@
 <a id="case-603"></a>
 ### Пример 603: [Модель Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (автор [@The_Alex](https://x.com/The_Alex))
 
-[К галерее](../../README_ru.md#case-603) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-603) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

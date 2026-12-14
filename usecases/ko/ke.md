@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### 사례 734: [동작·Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (제작자 [@Yobert88ace](https://x.com/Yobert88ace))
 
-[갤러리로 돌아가기](../../README_ko.md#case-734) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

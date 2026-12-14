@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### 事例 1093: [造形·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (作者 [@Justin1219666](https://x.com/Justin1219666))
 
-[一覧に戻る](../../README_ja.md#case-1093) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

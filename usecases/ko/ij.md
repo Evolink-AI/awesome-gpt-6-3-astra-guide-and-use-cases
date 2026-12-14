@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### 사례 667: [단편·玄霆](https://x.com/Dav338876/status/2131786777992257956) (제작자 [@Dav338876](https://x.com/Dav338876))
 
-[갤러리로 돌아가기](../../README_ko.md#case-667) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

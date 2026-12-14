@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### Case 1140: [Short film · Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (by [@gigabit_million](https://x.com/gigabit_million))
 
-[Back to gallery](../README.md#case-1140) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

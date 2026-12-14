@@ -1,7 +1,7 @@
 <a id="case-699"></a>
 ### 案例 699: [游戏·Battlestone](https://x.com/morganlinton/status/2131776439552983229) (作者 [@morganlinton](https://x.com/morganlinton))
 
-[返回画廊](../../README_zh-CN.md#case-699) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-699) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

@@ -1,7 +1,7 @@
 <a id="case-952"></a>
 ### 案例 952: [短片·Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (作者 [@manxlab](https://x.com/manxlab))
 
-[返回画廊](../../README_zh-CN.md#case-952) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-952) · GPT-6.3 Astra
 
 **找出两个版本中的同一处细节，用相同尺度比较。**
 

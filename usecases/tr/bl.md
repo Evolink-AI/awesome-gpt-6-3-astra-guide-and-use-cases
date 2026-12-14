@@ -1,7 +1,7 @@
 <a id="case-417"></a>
 ### Örnek 417: [Oyun demosu·Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (yazan [@KingBootoshi](https://x.com/KingBootoshi))
 
-[Galeriye dön](../../README_tr.md#case-417) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-417) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

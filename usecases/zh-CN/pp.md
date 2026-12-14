@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### 案例 925: [宣传片·Capy](https://x.com/lnkiai/status/2131699738562920888) (作者 [@lnkiai](https://x.com/lnkiai))
 
-[返回画廊](../../README_zh-CN.md#case-925) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

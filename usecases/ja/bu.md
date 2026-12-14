@@ -1,7 +1,7 @@
 <a id="case-426"></a>
 ### 事例 426: [造形·Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (作者 [@DirtyTesLa](https://x.com/DirtyTesLa))
 
-[一覧に戻る](../../README_ja.md#case-426) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-426) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

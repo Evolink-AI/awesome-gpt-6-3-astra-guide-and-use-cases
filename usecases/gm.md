@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### Case 598: [Audiovisual analysis · Three.js](https://x.com/YildizDikme/status/2131815048704057476) (by [@YildizDikme](https://x.com/YildizDikme))
 
-[Back to gallery](../README.md#case-598) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

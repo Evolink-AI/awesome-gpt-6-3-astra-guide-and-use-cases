@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### 事例 479: [造形·Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (作者 [@sibucho_labo](https://x.com/sibucho_labo))
 
-[一覧に戻る](../../README_ja.md#case-479) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

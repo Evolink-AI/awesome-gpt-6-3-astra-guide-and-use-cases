@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### 案例 408: [短片·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (作者 [@studio_yebisu](https://x.com/studio_yebisu))
 
-[返回画廊](../../README_zh-CN.md#case-408) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

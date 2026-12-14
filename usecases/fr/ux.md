@@ -1,7 +1,7 @@
 <a id="case-1113"></a>
 ### Cas 1113: [Clip·Idol](https://x.com/nayuengin/status/2131609650802176153) (par [@nayuengin](https://x.com/nayuengin))
 
-[Retour à la galerie](../../README_fr.md#case-1113) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### Örnek 683: [Kısa film·Chair](https://x.com/Zyphorrl/status/2131781987471921551) (yazan [@Zyphorrl](https://x.com/Zyphorrl))
 
-[Galeriye dön](../../README_tr.md#case-683) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

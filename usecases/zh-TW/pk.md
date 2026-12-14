@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### 案例 920: [場景·浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[返回畫廊](../../README_zh-TW.md#case-920) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

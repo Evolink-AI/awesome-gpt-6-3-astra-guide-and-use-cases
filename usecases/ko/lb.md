@@ -1,7 +1,7 @@
 <a id="case-767"></a>
 ### 사례 767: [화면·Ski](https://x.com/ianneo_ai/status/2131746500971827541) (제작자 [@ianneo_ai](https://x.com/ianneo_ai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-767) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

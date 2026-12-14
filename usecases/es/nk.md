@@ -1,7 +1,7 @@
 <a id="case-848"></a>
 ### Caso 848: [Corto·RhB](https://x.com/kunal_twts/status/2131726114188079181) (por [@kunal_twts](https://x.com/kunal_twts))
 
-[Volver a la galería](../../README_es.md#case-848) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-848) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

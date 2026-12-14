@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### 事例 500: [動作·Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (作者 [@Nekoronda222](https://x.com/Nekoronda222))
 
-[一覧に戻る](../../README_ja.md#case-500) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### Case 528: [Short film · Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (by [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[Back to gallery](../README.md#case-528) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

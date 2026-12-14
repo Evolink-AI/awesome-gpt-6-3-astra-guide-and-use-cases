@@ -1,7 +1,7 @@
 <a id="case-569"></a>
 ### Cas 569: [Film·Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (par [@yasuya_x2](https://x.com/yasuya_x2))
 
-[Retour à la galerie](../../README_fr.md#case-569) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-569) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### Case 1021: [Short film · Creativity](https://x.com/alightinastorm/status/2131667152197583020) (by [@alightinastorm](https://x.com/alightinastorm))
 
-[Back to gallery](../README.md#case-1021) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

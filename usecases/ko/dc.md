@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### 사례 480: [동작·Train](https://x.com/ryanvogel/status/2131885052086874347) (제작자 [@ryanvogel](https://x.com/ryanvogel))
 
-[갤러리로 돌아가기](../../README_ko.md#case-480) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

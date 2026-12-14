@@ -1,7 +1,7 @@
 <a id="case-607"></a>
 ### 案例 607: [短片·时间旅行](https://x.com/AravSrinivas/status/2131810313263882598) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[返回画廊](../../README_zh-CN.md#case-607) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-607) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

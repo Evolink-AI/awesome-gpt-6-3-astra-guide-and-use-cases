@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### Fall 810: [Musikvideo·Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (von [@0ike](https://x.com/0ike))
 
-[Zur Galerie](../../README_de.md#case-810) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

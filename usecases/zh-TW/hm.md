@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### 案例 634: [短片·鵜鶘 @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (作者 [@reach_vb](https://x.com/reach_vb))
 
-[返回畫廊](../../README_zh-TW.md#case-634) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

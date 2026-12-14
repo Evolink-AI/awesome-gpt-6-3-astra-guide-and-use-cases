@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### Caso 891: [Análise·Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (por [@jgsestier](https://x.com/jgsestier))
 
-[Voltar à galeria](../../README_pt.md#case-891) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 

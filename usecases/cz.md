@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### Case 467: [Game demo · RTS](https://x.com/condzxyz/status/2131890806285836466) (by [@condzxyz](https://x.com/condzxyz))
 
-[Back to gallery](../README.md#case-467) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

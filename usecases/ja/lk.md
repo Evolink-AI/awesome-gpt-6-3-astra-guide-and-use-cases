@@ -1,7 +1,7 @@
 <a id="case-776"></a>
 ### 事例 776: [音楽映像·Suno @rei080717689](https://x.com/rei080717689/status/2131744970285695168) (作者 [@rei080717689](https://x.com/rei080717689))
 
-[一覧に戻る](../../README_ja.md#case-776) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-776) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

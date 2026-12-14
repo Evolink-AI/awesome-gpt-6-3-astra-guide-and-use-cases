@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### Fall 707: [3D-Umgebung·Christmas](https://x.com/princess414141/status/2131771811931238722) (von [@princess414141](https://x.com/princess414141))
 
-[Zur Galerie](../../README_de.md#case-707) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

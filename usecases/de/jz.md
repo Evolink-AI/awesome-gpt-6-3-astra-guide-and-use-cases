@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### Fall 719: [3D-Umgebung·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (von [@RezAIT00](https://x.com/RezAIT00))
 
-[Zur Galerie](../../README_de.md#case-719) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

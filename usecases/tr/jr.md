@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### Örnek 711: [Video düzenleme·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (yazan [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[Galeriye dön](../../README_tr.md#case-711) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

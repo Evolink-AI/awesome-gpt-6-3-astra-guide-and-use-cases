@@ -1,7 +1,7 @@
 <a id="case-1127"></a>
 ### Caso 1127: [Análise·Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (por [@cedric_chee](https://x.com/cedric_chee))
 
-[Voltar à galeria](../../README_pt.md#case-1127) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1127) · GPT-6.3 Astra
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 

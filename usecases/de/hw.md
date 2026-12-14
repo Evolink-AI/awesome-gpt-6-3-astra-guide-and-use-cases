@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### Fall 644: [Bewegungsstudie·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (von [@Lumitri_x](https://x.com/Lumitri_x))
 
-[Zur Galerie](../../README_de.md#case-644) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

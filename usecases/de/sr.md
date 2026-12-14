@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### Fall 1035: [Kurzfilm·Stop motion](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (von [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[Zur Galerie](../../README_de.md#case-1035) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

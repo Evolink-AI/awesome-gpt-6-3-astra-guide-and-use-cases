@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### Örnek 419: [Görsel çalışma·Coffee](https://x.com/guilippert_v4/status/2131925733282927105) (yazan [@guilippert_v4](https://x.com/guilippert_v4))
 
-[Galeriye dön](../../README_tr.md#case-419) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

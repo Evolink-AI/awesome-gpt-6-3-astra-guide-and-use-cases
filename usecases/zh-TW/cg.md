@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### 案例 448: [游戲·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (作者 [@dynamicwangs](https://x.com/dynamicwangs))
 
-[返回畫廊](../../README_zh-TW.md#case-448) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

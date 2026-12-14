@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### Fall 572: [Technikversuch·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (von [@Michaelskywal](https://x.com/Michaelskywal))
 
-[Zur Galerie](../../README_de.md#case-572) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **Vergleiche dasselbe Detail beider Versionen im gleichen Maßstab.**
 

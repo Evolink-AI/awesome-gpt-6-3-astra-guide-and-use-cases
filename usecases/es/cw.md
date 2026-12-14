@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### Caso 464: [Modelo·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (por [@ForwardEditor](https://x.com/ForwardEditor))
 
-[Volver a la galería](../../README_es.md#case-464) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

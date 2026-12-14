@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### Cas 444: [Décor·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (par [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[Retour à la galerie](../../README_fr.md#case-444) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

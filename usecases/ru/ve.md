@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### Пример 1130: [Монтаж Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (автор [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[К галерее](../../README_ru.md#case-1130) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

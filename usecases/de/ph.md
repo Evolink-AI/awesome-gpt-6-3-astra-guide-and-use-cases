@@ -1,7 +1,7 @@
 <a id="case-917"></a>
 ### Fall 917: [Technikversuch·Excel](https://x.com/tagami_pq/status/2131704296811151619) (von [@tagami_pq](https://x.com/tagami_pq))
 
-[Zur Galerie](../../README_de.md#case-917) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-917) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

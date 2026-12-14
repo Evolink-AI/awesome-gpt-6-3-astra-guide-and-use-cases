@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### 사례 517: [공간·Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (제작자 [@ramintahbaz](https://x.com/ramintahbaz))
 
-[갤러리로 돌아가기](../../README_ko.md#case-517) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

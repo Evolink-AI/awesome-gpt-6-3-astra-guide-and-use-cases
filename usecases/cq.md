@@ -1,7 +1,7 @@
 <a id="case-458"></a>
 ### Case 458: [Promotional film · Jump](https://x.com/shima_manga/status/2131897992420724971) (by [@shima_manga](https://x.com/shima_manga))
 
-[Back to gallery](../README.md#case-458) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-458) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

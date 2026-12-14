@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### 案例 892: [建模·Splatting](https://x.com/Vochsel/status/2131712056412012927) (作者 [@Vochsel](https://x.com/Vochsel))
 
-[返回畫廊](../../README_zh-TW.md#case-892) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

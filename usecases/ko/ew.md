@@ -1,7 +1,7 @@
 <a id="case-536"></a>
 ### 사례 536: [게임·Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (제작자 [@petergostev](https://x.com/petergostev))
 
-[갤러리로 돌아가기](../../README_ko.md#case-536) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-536) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### Örnek 644: [Hareket canlandırma·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (yazan [@Lumitri_x](https://x.com/Lumitri_x))
 
-[Galeriye dön](../../README_tr.md#case-644) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

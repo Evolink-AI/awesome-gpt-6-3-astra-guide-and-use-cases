@@ -1,7 +1,7 @@
 <a id="case-963"></a>
 ### Пример 963: [Клип Character @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (автор [@neiro_suno05](https://x.com/neiro_suno05))
 
-[К галерее](../../README_ru.md#case-963) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

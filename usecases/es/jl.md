@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### Caso 705: [Escena·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (por [@AndrewGinns](https://x.com/AndrewGinns))
 
-[Volver a la galería](../../README_es.md#case-705) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

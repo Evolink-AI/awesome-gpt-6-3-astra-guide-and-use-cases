@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### Fall 813: [Musikvideo·Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (von [@sacher10610](https://x.com/sacher10610))
 
-[Zur Galerie](../../README_de.md#case-813) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

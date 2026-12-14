@@ -1,7 +1,7 @@
 <a id="case-442"></a>
 ### Caso 442: [Movimiento·Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (por [@grmchn4ai](https://x.com/grmchn4ai))
 
-[Volver a la galería](../../README_es.md#case-442) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-442) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

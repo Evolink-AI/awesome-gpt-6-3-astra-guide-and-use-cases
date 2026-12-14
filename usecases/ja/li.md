@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### 事例 774: [短編·烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (作者 [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[一覧に戻る](../../README_ja.md#case-774) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

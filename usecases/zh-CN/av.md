@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### 案例 391: [实验·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (作者 [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[返回画廊](../../README_zh-CN.md#case-391) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

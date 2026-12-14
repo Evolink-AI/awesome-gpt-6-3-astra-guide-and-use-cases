@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### 事例 521: [音楽·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (作者 [@bomberfish77](https://x.com/bomberfish77))
 
-[一覧に戻る](../../README_ja.md#case-521) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

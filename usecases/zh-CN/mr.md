@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### 案例 819: [建模·水豚](https://x.com/AIMind_Ai/status/2131733074140377093) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[返回画廊](../../README_zh-CN.md#case-819) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

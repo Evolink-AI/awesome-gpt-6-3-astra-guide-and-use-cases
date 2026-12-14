@@ -1,7 +1,7 @@
 <a id="case-393"></a>
 ### 案例 393: [动作·Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (作者 [@misakagogogo](https://x.com/misakagogogo))
 
-[返回画廊](../../README_zh-CN.md#case-393) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-393) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

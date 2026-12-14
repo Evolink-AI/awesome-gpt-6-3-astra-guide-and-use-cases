@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### Örnek 624: [Kısa film·Backrooms](https://x.com/goodside/status/2131802429859750027) (yazan [@goodside](https://x.com/goodside))
 
-[Galeriye dön](../../README_tr.md#case-624) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

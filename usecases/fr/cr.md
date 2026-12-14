@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### Cas 459: [Analyse·Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (par [@TypeNora](https://x.com/TypeNora))
 
-[Retour à la galerie](../../README_fr.md#case-459) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **Arrêtez sur l’action clé et confrontez le commentaire à l’image.**
 

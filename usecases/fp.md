@@ -1,7 +1,7 @@
 <a id="case-565"></a>
 ### Case 565: [Game demo · Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (by [@Smallzero](https://x.com/Smallzero))
 
-[Back to gallery](../README.md#case-565) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-565) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

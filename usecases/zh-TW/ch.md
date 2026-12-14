@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### 案例 449: [場景·莫奈](https://x.com/afrop_afr/status/2131907185756229668) (作者 [@afrop_afr](https://x.com/afrop_afr))
 
-[返回畫廊](../../README_zh-TW.md#case-449) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

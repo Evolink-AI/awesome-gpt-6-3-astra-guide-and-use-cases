@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### 案例 998: [插画·动漫](https://x.com/yygqdkqk/status/2131672577596924182) (作者 [@yygqdkqk](https://x.com/yygqdkqk))
 
-[返回画廊](../../README_zh-CN.md#case-998) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

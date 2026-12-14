@@ -1,7 +1,7 @@
 <a id="case-735"></a>
 ### 사례 735: [미술·Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (제작자 [@developedbyed](https://x.com/developedbyed))
 
-[갤러리로 돌아가기](../../README_ko.md#case-735) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-735) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

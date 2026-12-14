@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### Пример 683: [Кино Chair](https://x.com/Zyphorrl/status/2131781987471921551) (автор [@Zyphorrl](https://x.com/Zyphorrl))
 
-[К галерее](../../README_ru.md#case-683) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

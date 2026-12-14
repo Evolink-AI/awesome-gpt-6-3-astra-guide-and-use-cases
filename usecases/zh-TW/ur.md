@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### 案例 1107: [建模·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (作者 [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[返回畫廊](../../README_zh-TW.md#case-1107) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

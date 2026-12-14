@@ -1,7 +1,7 @@
 <a id="case-716"></a>
 ### 案例 716: [短片·Anatomy of Awe](https://x.com/JasonSilva/status/2131766558091579813) (作者 [@JasonSilva](https://x.com/JasonSilva))
 
-[返回畫廊](../../README_zh-TW.md#case-716) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-716) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

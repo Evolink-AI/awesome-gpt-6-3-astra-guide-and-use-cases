@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### 案例 517: [場景·亞歷山大圖書館](https://x.com/ramintahbaz/status/2131859966751613432) (作者 [@ramintahbaz](https://x.com/ramintahbaz))
 
-[返回畫廊](../../README_zh-TW.md#case-517) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### Пример 526: [Монтаж Open brief](https://x.com/vimjoyer/status/2131852880592179476) (автор [@vimjoyer](https://x.com/vimjoyer))
 
-[К галерее](../../README_ru.md#case-526) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

@@ -1,7 +1,7 @@
 <a id="case-639"></a>
 ### 事例 639: [音楽·Yodel](https://x.com/cocktailpeanut/status/2131795830822572159) (作者 [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[一覧に戻る](../../README_ja.md#case-639) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-639) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

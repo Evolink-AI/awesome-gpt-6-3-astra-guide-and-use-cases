@@ -1,7 +1,7 @@
 <a id="case-854"></a>
 ### Örnek 854: [Oyun demosu·Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (yazan [@PenguinWeb3](https://x.com/PenguinWeb3))
 
-[Galeriye dön](../../README_tr.md#case-854) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-854) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

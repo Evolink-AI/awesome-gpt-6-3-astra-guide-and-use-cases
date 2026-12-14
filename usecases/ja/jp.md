@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### 事例 709: [動作·Monocular](https://x.com/DerekNee/status/2131771166012661948) (作者 [@DerekNee](https://x.com/DerekNee))
 
-[一覧に戻る](../../README_ja.md#case-709) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

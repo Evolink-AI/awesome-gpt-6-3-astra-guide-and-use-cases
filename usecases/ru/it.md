@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### Пример 677: [Игра Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (автор [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[К галерее](../../README_ru.md#case-677) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

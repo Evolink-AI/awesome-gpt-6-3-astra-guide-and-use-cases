@@ -1,7 +1,7 @@
 <a id="case-741"></a>
 ### Cas 741: [Décor·Stanford](https://x.com/tunguz/status/2131755338353279484) (par [@tunguz](https://x.com/tunguz))
 
-[Retour à la galerie](../../README_fr.md#case-741) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-741) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### Case 1107: [3D model · Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (by [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[Back to gallery](../README.md#case-1107) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

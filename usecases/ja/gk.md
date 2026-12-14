@@ -1,7 +1,7 @@
 <a id="case-596"></a>
 ### 事例 596: [広告·Opendesk](https://x.com/meszmatew/status/2131816429435641972) (作者 [@meszmatew](https://x.com/meszmatew))
 
-[一覧に戻る](../../README_ja.md#case-596) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-596) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

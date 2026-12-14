@@ -1,7 +1,7 @@
 <a id="case-741"></a>
 ### Пример 741: [Мир Stanford](https://x.com/tunguz/status/2131755338353279484) (автор [@tunguz](https://x.com/tunguz))
 
-[К галерее](../../README_ru.md#case-741) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-741) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

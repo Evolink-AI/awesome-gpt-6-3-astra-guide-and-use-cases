@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### Fall 820: [Spieldemo·Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (von [@vinaph0t0](https://x.com/vinaph0t0))
 
-[Zur Galerie](../../README_de.md#case-820) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

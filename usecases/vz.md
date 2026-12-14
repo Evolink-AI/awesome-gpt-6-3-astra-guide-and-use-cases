@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### Case 1151: [3D environment · Somme](https://x.com/john__allard/status/2131896385876439300) (by [@john__allard](https://x.com/john__allard))
 
-[Back to gallery](../README.md#case-1151) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### Case 427: [Interface design · PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (by [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[Back to gallery](../README.md#case-427) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

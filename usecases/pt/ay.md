@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### Caso 394: [Teste·Miso](https://x.com/0interestrates/status/2131960796792099179) (por [@0interestrates](https://x.com/0interestrates))
 
-[Voltar à galeria](../../README_pt.md#case-394) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

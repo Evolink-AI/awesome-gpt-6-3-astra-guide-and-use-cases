@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### 사례 813: [뮤직비디오·Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (제작자 [@sacher10610](https://x.com/sacher10610))
 
-[갤러리로 돌아가기](../../README_ko.md#case-813) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

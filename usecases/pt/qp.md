@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Caso 961: [Edição·China](https://x.com/Elleelledu/status/2131686799483548040) (por [@Elleelledu](https://x.com/Elleelledu))
 
-[Voltar à galeria](../../README_pt.md#case-961) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

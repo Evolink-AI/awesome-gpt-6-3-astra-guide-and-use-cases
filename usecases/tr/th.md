@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### Örnek 1061: [Kısa film·Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (yazan [@piyoroppi](https://x.com/piyoroppi))
 
-[Galeriye dön](../../README_tr.md#case-1061) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### 案例 518: [插畫·系統設計](https://x.com/rohandevs/status/2131859743794991114) (作者 [@rohandevs](https://x.com/rohandevs))
 
-[返回畫廊](../../README_zh-TW.md#case-518) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

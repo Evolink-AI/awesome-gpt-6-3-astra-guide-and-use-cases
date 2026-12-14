@@ -1,7 +1,7 @@
 <a id="case-678"></a>
 ### Örnek 678: [Oyun demosu·Fable](https://x.com/GameDevMicah/status/2131783926809272595) (yazan [@GameDevMicah](https://x.com/GameDevMicah))
 
-[Galeriye dön](../../README_tr.md#case-678) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-678) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### 案例 786: [游戏·2v2](https://x.com/Capetlevrai/status/2131742247939133882) (作者 [@Capetlevrai](https://x.com/Capetlevrai))
 
-[返回画廊](../../README_zh-CN.md#case-786) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

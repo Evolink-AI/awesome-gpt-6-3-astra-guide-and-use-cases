@@ -1,7 +1,7 @@
 <a id="case-805"></a>
 ### Пример 805: [Клип Suno @RRRanyu_ai](https://x.com/RRRanyu_ai/status/2131737573668352452) (автор [@RRRanyu_ai](https://x.com/RRRanyu_ai))
 
-[К галерее](../../README_ru.md#case-805) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-805) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

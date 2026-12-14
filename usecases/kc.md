@@ -1,7 +1,7 @@
 <a id="case-732"></a>
 ### Case 732: [Game demo · GU Unchained](https://x.com/tMAIS0N/status/2131760428476928465) (by [@tMAIS0N](https://x.com/tMAIS0N))
 
-[Back to gallery](../README.md#case-732) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-732) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

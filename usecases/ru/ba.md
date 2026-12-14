@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### Пример 406: [Тест Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (автор [@AgentMsgr](https://x.com/AgentMsgr))
 
-[К галерее](../../README_ru.md#case-406) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

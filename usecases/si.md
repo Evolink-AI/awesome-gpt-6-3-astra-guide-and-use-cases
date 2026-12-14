@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### Case 1026: [3D environment · Terracotta](https://x.com/wanxubo/status/2131665505706786894) (by [@wanxubo](https://x.com/wanxubo))
 
-[Back to gallery](../README.md#case-1026) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

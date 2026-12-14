@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### 사례 1025: [단편·Ray tracing](https://x.com/karyabangjumawa/status/2131666078208274535) (제작자 [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1025) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1019"></a>
 ### Case 1019: [Short film · SVG](https://x.com/op7418/status/2131667425284505865) (by [@op7418](https://x.com/op7418))
 
-[Back to gallery](../README.md#case-1019) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1019) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

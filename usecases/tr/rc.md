@@ -1,7 +1,7 @@
 <a id="case-984"></a>
 ### Örnek 984: [Kısa film·Dragon @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (yazan [@0xTanlang](https://x.com/0xTanlang))
 
-[Galeriye dön](../../README_tr.md#case-984) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-984) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

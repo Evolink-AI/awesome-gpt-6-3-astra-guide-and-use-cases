@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### Пример 478: [Жест Sprint](https://x.com/papertoplay/status/2131886823366598800) (автор [@papertoplay](https://x.com/papertoplay))
 
-[К галерее](../../README_ru.md#case-478) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

@@ -1,7 +1,7 @@
 <a id="case-591"></a>
 ### Caso 591: [Modelo·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (por [@conpachi1](https://x.com/conpachi1))
 
-[Volver a la galería](../../README_es.md#case-591) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-591) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### 案例 1102: [短片·長城](https://x.com/liyue_ai/status/2131612240549921218) (作者 [@liyue_ai](https://x.com/liyue_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-1102) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

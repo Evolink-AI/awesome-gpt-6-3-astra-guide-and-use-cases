@@ -1,7 +1,7 @@
 <a id="case-1111"></a>
 ### 案例 1111: [MV剪辑·リーチ](https://x.com/1oveWolfgirl/status/2131609989924184102) (作者 [@1oveWolfgirl](https://x.com/1oveWolfgirl))
 
-[返回画廊](../../README_zh-CN.md#case-1111) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-1111) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

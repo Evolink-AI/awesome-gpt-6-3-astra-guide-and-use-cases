@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### Пример 745: [Игра Map](https://x.com/LumenGameDev/status/2131753865142022325) (автор [@LumenGameDev](https://x.com/LumenGameDev))
 
-[К галерее](../../README_ru.md#case-745) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

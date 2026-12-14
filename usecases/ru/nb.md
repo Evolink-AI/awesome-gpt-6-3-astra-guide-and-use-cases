@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### Пример 839: [Кино Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (автор [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[К галерее](../../README_ru.md#case-839) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### 사례 775: [동작·Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (제작자 [@_MaxBlade](https://x.com/_MaxBlade))
 
-[갤러리로 돌아가기](../../README_ko.md#case-775) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

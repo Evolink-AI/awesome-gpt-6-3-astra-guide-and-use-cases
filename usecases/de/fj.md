@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### Fall 559: [Spieldemo·Shooter](https://x.com/HagovWarhammer/status/2131836690650272155) (von [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[Zur Galerie](../../README_de.md#case-559) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

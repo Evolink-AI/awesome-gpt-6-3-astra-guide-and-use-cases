@@ -1,7 +1,7 @@
 <a id="case-443"></a>
 ### 案例 443: [游戏·开放世界](https://x.com/AshizawaKamome/status/2131911246832419215) (作者 [@AshizawaKamome](https://x.com/AshizawaKamome))
 
-[返回画廊](../../README_zh-CN.md#case-443) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-443) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

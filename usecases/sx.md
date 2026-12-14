@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### Case 1041: [Promotional film · 5000 years](https://x.com/miomm0766/status/2131656787577475471) (by [@miomm0766](https://x.com/miomm0766))
 
-[Back to gallery](../README.md#case-1041) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

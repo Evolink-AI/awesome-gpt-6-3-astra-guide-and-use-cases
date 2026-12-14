@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### Caso 661: [Cena·大稻埕](https://x.com/pirrer/status/2131788345491784027) (por [@pirrer](https://x.com/pirrer))
 
-[Voltar à galeria](../../README_pt.md#case-661) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

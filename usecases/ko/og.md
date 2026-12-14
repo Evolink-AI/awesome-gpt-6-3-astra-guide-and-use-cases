@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### 사례 880: [단편·City](https://x.com/YxzRainy/status/2131715050457182567) (제작자 [@YxzRainy](https://x.com/YxzRainy))
 
-[갤러리로 돌아가기](../../README_ko.md#case-880) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

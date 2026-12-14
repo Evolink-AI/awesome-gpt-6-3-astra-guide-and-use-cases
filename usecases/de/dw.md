@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### Fall 500: [Bewegungsstudie·Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (von [@Nekoronda222](https://x.com/Nekoronda222))
 
-[Zur Galerie](../../README_de.md#case-500) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

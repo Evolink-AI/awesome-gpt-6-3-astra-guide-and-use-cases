@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### Cas 502: [Décor·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (par [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[Retour à la galerie](../../README_fr.md#case-502) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

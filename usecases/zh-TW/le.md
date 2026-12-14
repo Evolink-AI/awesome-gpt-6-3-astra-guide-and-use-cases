@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### 案例 770: [復盤·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (作者 [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[返回畫廊](../../README_zh-TW.md#case-770) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **在關鍵動作處暫停，核對解說與畫面是否吻合。**
 

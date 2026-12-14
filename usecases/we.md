@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### Case 1166: [Video editing · BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (by [@pigeon__s](https://x.com/pigeon__s))
 
-[Back to gallery](../README.md#case-1166) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

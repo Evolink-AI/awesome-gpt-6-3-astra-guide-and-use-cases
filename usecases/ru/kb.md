@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### Пример 731: [Жест VRM](https://x.com/hajimetwi3/status/2131760961291981154) (автор [@hajimetwi3](https://x.com/hajimetwi3))
 
-[К галерее](../../README_ru.md#case-731) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

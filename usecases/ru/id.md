@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### Пример 661: [Мир 大稻埕](https://x.com/pirrer/status/2131788345491784027) (автор [@pirrer](https://x.com/pirrer))
 
-[К галерее](../../README_ru.md#case-661) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

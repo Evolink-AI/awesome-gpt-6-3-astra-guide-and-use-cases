@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### Пример 1041: [Ролик 5000 years](https://x.com/miomm0766/status/2131656787577475471) (автор [@miomm0766](https://x.com/miomm0766))
 
-[К галерее](../../README_ru.md#case-1041) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### 事例 1174: [背景·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (作者 [@nicky_sap](https://x.com/nicky_sap))
 
-[一覧に戻る](../../README_ja.md#case-1174) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

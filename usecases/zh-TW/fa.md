@@ -1,7 +1,7 @@
 <a id="case-550"></a>
 ### 案例 550: [游戲·塔防](https://x.com/alexcooldev/status/2131840938893087001) (作者 [@alexcooldev](https://x.com/alexcooldev))
 
-[返回畫廊](../../README_zh-TW.md#case-550) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-550) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

@@ -1,7 +1,7 @@
 <a id="case-536"></a>
 ### 案例 536: [游戲·Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (作者 [@petergostev](https://x.com/petergostev))
 
-[返回畫廊](../../README_zh-TW.md#case-536) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-536) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

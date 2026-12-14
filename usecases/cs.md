@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### Case 460: [Music video · ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (by [@piyoroppi](https://x.com/piyoroppi))
 
-[Back to gallery](../README.md#case-460) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

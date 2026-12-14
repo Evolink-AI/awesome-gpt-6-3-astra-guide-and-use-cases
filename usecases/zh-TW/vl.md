@@ -1,7 +1,7 @@
 <a id="case-1137"></a>
 ### 案例 1137: [樂譜·歌劇](https://x.com/_redpriest/status/2131603061902897422) (作者 [@_redpriest](https://x.com/_redpriest))
 
-[返回畫廊](../../README_zh-TW.md#case-1137) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

@@ -1,7 +1,7 @@
 <a id="case-854"></a>
 ### Пример 854: [Игра Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (автор [@PenguinWeb3](https://x.com/PenguinWeb3))
 
-[К галерее](../../README_ru.md#case-854) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-854) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

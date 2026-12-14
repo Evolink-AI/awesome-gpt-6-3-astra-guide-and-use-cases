@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### 사례 1131: [단편·Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (제작자 [@T1_Faker520](https://x.com/T1_Faker520))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1131) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

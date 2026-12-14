@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### Örnek 755: [3B ortam·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (yazan [@sepianote](https://x.com/sepianote))
 
-[Galeriye dön](../../README_tr.md#case-755) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### Fall 667: [Kurzfilm·玄霆](https://x.com/Dav338876/status/2131786777992257956) (von [@Dav338876](https://x.com/Dav338876))
 
-[Zur Galerie](../../README_de.md#case-667) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

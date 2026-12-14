@@ -1,7 +1,7 @@
 <a id="case-445"></a>
 ### 案例 445: [模拟·办公室机器人](https://x.com/localghost/status/2131909673792274477) (作者 [@localghost](https://x.com/localghost))
 
-[返回画廊](../../README_zh-CN.md#case-445) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-445) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

@@ -1,7 +1,7 @@
 <a id="case-953"></a>
 ### Örnek 953: [Müzik klibi·Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (yazan [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[Galeriye dön](../../README_tr.md#case-953) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

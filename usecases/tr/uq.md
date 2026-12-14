@@ -1,7 +1,7 @@
 <a id="case-1106"></a>
 ### Örnek 1106: [Kısa film·Möbius](https://x.com/kurumiku0712/status/2131611209661100369) (yazan [@kurumiku0712](https://x.com/kurumiku0712))
 
-[Galeriye dön](../../README_tr.md#case-1106) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1106) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

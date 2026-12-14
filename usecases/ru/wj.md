@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### Пример 1171: [Модель Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (автор [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[К галерее](../../README_ru.md#case-1171) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

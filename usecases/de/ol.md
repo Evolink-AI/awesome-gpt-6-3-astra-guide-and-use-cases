@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### Fall 885: [Bildstudie·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (von [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[Zur Galerie](../../README_de.md#case-885) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### 案例 775: [动作·台阶](https://x.com/_MaxBlade/status/2131744997863031157) (作者 [@_MaxBlade](https://x.com/_MaxBlade))
 
-[返回画廊](../../README_zh-CN.md#case-775) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### 사례 518: [미술·System design](https://x.com/rohandevs/status/2131859743794991114) (제작자 [@rohandevs](https://x.com/rohandevs))
 
-[갤러리로 돌아가기](../../README_ko.md#case-518) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

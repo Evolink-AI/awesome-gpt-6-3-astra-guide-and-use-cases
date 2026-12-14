@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### Örnek 825: [Teknik deney·MSL](https://x.com/paseriINU/status/2131732107584295081) (yazan [@paseriINU](https://x.com/paseriINU))
 
-[Galeriye dön](../../README_tr.md#case-825) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

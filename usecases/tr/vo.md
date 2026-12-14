@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### Örnek 1140: [Kısa film·Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (yazan [@gigabit_million](https://x.com/gigabit_million))
 
-[Galeriye dön](../../README_tr.md#case-1140) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

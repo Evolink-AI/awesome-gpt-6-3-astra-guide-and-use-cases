@@ -1,7 +1,7 @@
 <a id="case-1043"></a>
 ### Пример 1043: [Игра Neon @MMaxFan](https://x.com/MMaxFan/status/2131656233010753642) (автор [@MMaxFan](https://x.com/MMaxFan))
 
-[К галерее](../../README_ru.md#case-1043) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1043) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

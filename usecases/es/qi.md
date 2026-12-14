@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### Caso 954: [Escena·方壶胜境](https://x.com/trentct/status/2131689800948420682) (por [@trentct](https://x.com/trentct))
 
-[Volver a la galería](../../README_es.md#case-954) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

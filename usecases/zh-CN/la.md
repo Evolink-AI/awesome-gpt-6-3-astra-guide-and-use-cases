@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### 案例 766: [模拟·光线追踪](https://x.com/Jaenam97/status/2131746511138480391) (作者 [@Jaenam97](https://x.com/Jaenam97))
 
-[返回画廊](../../README_zh-CN.md#case-766) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

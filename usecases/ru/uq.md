@@ -1,7 +1,7 @@
 <a id="case-1106"></a>
 ### Пример 1106: [Кино Möbius](https://x.com/kurumiku0712/status/2131611209661100369) (автор [@kurumiku0712](https://x.com/kurumiku0712))
 
-[К галерее](../../README_ru.md#case-1106) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1106) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

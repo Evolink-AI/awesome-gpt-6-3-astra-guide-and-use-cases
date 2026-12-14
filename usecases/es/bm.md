@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### Caso 418: [Interfaz·Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (por [@takekapp](https://x.com/takekapp))
 
-[Volver a la galería](../../README_es.md#case-418) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### Örnek 998: [Görsel çalışma·Anime](https://x.com/yygqdkqk/status/2131672577596924182) (yazan [@yygqdkqk](https://x.com/yygqdkqk))
 
-[Galeriye dön](../../README_tr.md#case-998) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

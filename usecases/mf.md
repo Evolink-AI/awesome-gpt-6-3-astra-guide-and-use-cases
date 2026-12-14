@@ -1,7 +1,7 @@
 <a id="case-807"></a>
 ### Case 807: [Gameplay concept · City driving](https://x.com/jl19831113/status/2131737329802834275) (by [@jl19831113](https://x.com/jl19831113))
 
-[Back to gallery](../README.md#case-807) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-807) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

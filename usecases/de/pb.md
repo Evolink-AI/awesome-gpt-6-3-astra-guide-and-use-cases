@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### Fall 911: [3D-Umgebung·Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (von [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Zur Galerie](../../README_de.md#case-911) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

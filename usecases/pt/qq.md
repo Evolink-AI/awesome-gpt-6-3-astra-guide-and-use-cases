@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### Caso 962: [Audiovisual·Coaching](https://x.com/M777G777/status/2131685875834872216) (por [@M777G777](https://x.com/M777G777))
 
-[Voltar à galeria](../../README_pt.md#case-962) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

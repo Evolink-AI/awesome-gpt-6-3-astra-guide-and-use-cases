@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### 事例 492: [背景·Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (作者 [@ghosttyped](https://x.com/ghosttyped))
 
-[一覧に戻る](../../README_ja.md#case-492) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### 事例 790: [動作·Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (作者 [@GOROman](https://x.com/GOROman))
 
-[一覧に戻る](../../README_ja.md#case-790) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

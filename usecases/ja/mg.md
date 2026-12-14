@@ -1,7 +1,7 @@
 <a id="case-808"></a>
 ### 事例 808: [ゲーム·Horror](https://x.com/kimmonismus/status/2131737136378659038) (作者 [@kimmonismus](https://x.com/kimmonismus))
 
-[一覧に戻る](../../README_ja.md#case-808) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-808) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1003"></a>
 ### 案例 1003: [实验·HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (作者 [@ShazXcode](https://x.com/ShazXcode))
 
-[返回画廊](../../README_zh-CN.md#case-1003) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-1003) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

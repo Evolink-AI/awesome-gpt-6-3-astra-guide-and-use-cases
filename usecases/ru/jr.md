@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### Пример 711: [Монтаж Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (автор [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[К галерее](../../README_ru.md#case-711) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

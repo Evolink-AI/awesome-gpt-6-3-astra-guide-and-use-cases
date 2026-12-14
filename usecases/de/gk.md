@@ -1,7 +1,7 @@
 <a id="case-596"></a>
 ### Fall 596: [Werbefilm·Opendesk](https://x.com/meszmatew/status/2131816429435641972) (von [@meszmatew](https://x.com/meszmatew))
 
-[Zur Galerie](../../README_de.md#case-596) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-596) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

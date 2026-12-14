@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### 案例 660: [建模·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (作者 [@GrantSlatton](https://x.com/GrantSlatton))
 
-[返回畫廊](../../README_zh-TW.md#case-660) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

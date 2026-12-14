@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### Fall 563: [Bildstudie·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (von [@shaunralston](https://x.com/shaunralston))
 
-[Zur Galerie](../../README_de.md#case-563) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### Fall 817: [Oberflächendesign·Website](https://x.com/SiftByte/status/2131734375377289498) (von [@SiftByte](https://x.com/SiftByte))
 
-[Zur Galerie](../../README_de.md#case-817) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

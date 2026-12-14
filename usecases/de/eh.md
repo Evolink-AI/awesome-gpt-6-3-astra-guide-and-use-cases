@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### Fall 521: [Klang und Musik·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (von [@bomberfish77](https://x.com/bomberfish77))
 
-[Zur Galerie](../../README_de.md#case-521) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

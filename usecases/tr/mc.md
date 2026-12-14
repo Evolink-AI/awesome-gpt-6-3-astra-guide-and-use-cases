@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### Örnek 804: [Müzik klibi·Dance](https://x.com/Leviwoyun/status/2131737716085911845) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Galeriye dön](../../README_tr.md#case-804) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

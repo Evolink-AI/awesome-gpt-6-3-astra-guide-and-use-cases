@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### Örnek 782: [Simülasyon·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Galeriye dön](../../README_tr.md#case-782) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

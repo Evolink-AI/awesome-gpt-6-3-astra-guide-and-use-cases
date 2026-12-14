@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### Caso 668: [Movimento·WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (por [@xyz2maureen](https://x.com/xyz2maureen))
 
-[Voltar à galeria](../../README_pt.md#case-668) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

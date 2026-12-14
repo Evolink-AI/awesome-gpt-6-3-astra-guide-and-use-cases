@@ -1,7 +1,7 @@
 <a id="case-821"></a>
 ### Caso 821: [Curta·Three.js @Dorianxxbt](https://x.com/Dorianxxbt/status/2131732938689524170) (por [@Dorianxxbt](https://x.com/Dorianxxbt))
 
-[Voltar à galeria](../../README_pt.md#case-821) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-821) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

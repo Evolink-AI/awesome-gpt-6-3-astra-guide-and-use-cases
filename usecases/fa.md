@@ -1,7 +1,7 @@
 <a id="case-550"></a>
 ### Case 550: [Game demo · Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (by [@alexcooldev](https://x.com/alexcooldev))
 
-[Back to gallery](../README.md#case-550) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-550) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

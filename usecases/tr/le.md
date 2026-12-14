@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### Örnek 770: [Tekrar analizi·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (yazan [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[Galeriye dön](../../README_tr.md#case-770) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **Kritik anda durdurup anlatımı görüntüyle karşılaştırın.**
 

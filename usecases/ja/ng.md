@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### 事例 844: [短編·Music theory](https://x.com/rvm0n_/status/2131728130058645597) (作者 [@rvm0n_](https://x.com/rvm0n_))
 
-[一覧に戻る](../../README_ja.md#case-844) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

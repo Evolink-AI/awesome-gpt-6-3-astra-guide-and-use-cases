@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### Case 886: [3D environment · Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (by [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[Back to gallery](../README.md#case-886) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

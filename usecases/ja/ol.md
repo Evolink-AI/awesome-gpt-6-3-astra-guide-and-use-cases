@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### 事例 885: [作画·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (作者 [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[一覧に戻る](../../README_ja.md#case-885) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

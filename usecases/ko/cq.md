@@ -1,7 +1,7 @@
 <a id="case-458"></a>
 ### 사례 458: [광고·Jump](https://x.com/shima_manga/status/2131897992420724971) (제작자 [@shima_manga](https://x.com/shima_manga))
 
-[갤러리로 돌아가기](../../README_ko.md#case-458) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-458) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### Fall 429: [Oberflächendesign·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (von [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[Zur Galerie](../../README_de.md#case-429) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

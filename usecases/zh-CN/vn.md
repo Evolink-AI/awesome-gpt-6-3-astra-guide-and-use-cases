@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### 案例 1139: [短片·黑独山](https://x.com/zdz4vr/status/2131601771957301715) (作者 [@zdz4vr](https://x.com/zdz4vr))
 
-[返回画廊](../../README_zh-CN.md#case-1139) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

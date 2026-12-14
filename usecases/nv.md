@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### Case 859: [3D environment · West Pier](https://x.com/charliejhills/status/2131723139512217715) (by [@charliejhills](https://x.com/charliejhills))
 
-[Back to gallery](../README.md#case-859) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

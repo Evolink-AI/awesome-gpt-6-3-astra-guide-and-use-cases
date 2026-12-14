@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### Örnek 860: [Video düzenleme·After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (yazan [@qinghuanchi](https://x.com/qinghuanchi))
 
-[Galeriye dön](../../README_tr.md#case-860) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

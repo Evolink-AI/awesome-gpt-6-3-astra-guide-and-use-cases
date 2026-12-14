@@ -1,7 +1,7 @@
 <a id="case-716"></a>
 ### Case 716: [Short film · Anatomy of Awe](https://x.com/JasonSilva/status/2131766558091579813) (by [@JasonSilva](https://x.com/JasonSilva))
 
-[Back to gallery](../README.md#case-716) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-716) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

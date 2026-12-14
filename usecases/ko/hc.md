@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### 사례 624: [단편·Backrooms](https://x.com/goodside/status/2131802429859750027) (제작자 [@goodside](https://x.com/goodside))
 
-[갤러리로 돌아가기](../../README_ko.md#case-624) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1028"></a>
 ### 案例 1028: [建模·程序化生成](https://x.com/SamGCoder/status/2131664668850790627) (作者 [@SamGCoder](https://x.com/SamGCoder))
 
-[返回畫廊](../../README_zh-TW.md#case-1028) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1028) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

@@ -1,7 +1,7 @@
 <a id="case-965"></a>
 ### Caso 965: [Modelo·Python](https://x.com/Leviwoyun/status/2131683780322836545) (por [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Voltar à galeria](../../README_pt.md#case-965) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-965) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

@@ -1,7 +1,7 @@
 <a id="case-445"></a>
 ### Örnek 445: [Simülasyon·Office robots](https://x.com/localghost/status/2131909673792274477) (yazan [@localghost](https://x.com/localghost))
 
-[Galeriye dön](../../README_tr.md#case-445) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-445) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

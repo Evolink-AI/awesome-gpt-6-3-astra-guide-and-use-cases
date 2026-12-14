@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### Caso 1035: [Curta·Stop motion](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (por [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[Voltar à galeria](../../README_pt.md#case-1035) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### 案例 708: [建模·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (作者 [@MengTo](https://x.com/MengTo))
 
-[返回画廊](../../README_zh-CN.md#case-708) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

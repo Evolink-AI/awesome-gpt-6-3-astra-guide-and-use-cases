@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### Case 811: [Replay analysis · Manchester United](https://x.com/F_Edits/status/2131736420746182822) (by [@F_Edits](https://x.com/F_Edits))
 
-[Back to gallery](../README.md#case-811) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

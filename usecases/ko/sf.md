@@ -1,7 +1,7 @@
 <a id="case-1023"></a>
 ### 사례 1023: [게임·Minecraft @Mr_Salio](https://x.com/Mr_Salio/status/2131666174672814251) (제작자 [@Mr_Salio](https://x.com/Mr_Salio))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1023) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-1023) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

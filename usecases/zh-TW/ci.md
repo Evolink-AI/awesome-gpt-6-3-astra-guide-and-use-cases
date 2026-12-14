@@ -1,7 +1,7 @@
 <a id="case-450"></a>
 ### 案例 450: [音樂·Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (作者 [@velzied](https://x.com/velzied))
 
-[返回畫廊](../../README_zh-TW.md#case-450) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-450) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

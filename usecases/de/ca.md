@@ -1,7 +1,7 @@
 <a id="case-442"></a>
 ### Fall 442: [Bewegungsstudie·Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (von [@grmchn4ai](https://x.com/grmchn4ai))
 
-[Zur Galerie](../../README_de.md#case-442) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-442) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

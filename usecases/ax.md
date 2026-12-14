@@ -1,7 +1,7 @@
 <a id="case-393"></a>
 ### Case 393: [Motion recreation · Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (by [@misakagogogo](https://x.com/misakagogogo))
 
-[Back to gallery](../README.md#case-393) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-393) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

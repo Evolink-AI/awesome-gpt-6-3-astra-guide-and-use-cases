@@ -1,7 +1,7 @@
 <a id="case-767"></a>
 ### Cas 767: [Interface·Ski](https://x.com/ianneo_ai/status/2131746500971827541) (par [@ianneo_ai](https://x.com/ianneo_ai))
 
-[Retour à la galerie](../../README_fr.md#case-767) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
 **Identifiez la première action proposée et les distractions visuelles.**
 

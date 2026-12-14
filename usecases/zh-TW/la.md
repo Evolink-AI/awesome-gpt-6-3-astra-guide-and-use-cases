@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### 案例 766: [模擬·光線追蹤](https://x.com/Jaenam97/status/2131746511138480391) (作者 [@Jaenam97](https://x.com/Jaenam97))
 
-[返回畫廊](../../README_zh-TW.md#case-766) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

@@ -1,7 +1,7 @@
 <a id="case-883"></a>
 ### Caso 883: [Escena·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (por [@Avenoxai](https://x.com/Avenoxai))
 
-[Volver a la galería](../../README_es.md#case-883) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-883) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

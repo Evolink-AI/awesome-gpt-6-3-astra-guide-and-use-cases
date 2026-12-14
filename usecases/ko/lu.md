@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### 사례 786: [게임·2v2](https://x.com/Capetlevrai/status/2131742247939133882) (제작자 [@Capetlevrai](https://x.com/Capetlevrai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-786) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

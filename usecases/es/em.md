@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### Caso 526: [Montaje·Open brief](https://x.com/vimjoyer/status/2131852880592179476) (por [@vimjoyer](https://x.com/vimjoyer))
 
-[Volver a la galería](../../README_es.md#case-526) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

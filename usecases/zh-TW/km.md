@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### 案例 742: [音樂·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (作者 [@krassenstein](https://x.com/krassenstein))
 
-[返回畫廊](../../README_zh-TW.md#case-742) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

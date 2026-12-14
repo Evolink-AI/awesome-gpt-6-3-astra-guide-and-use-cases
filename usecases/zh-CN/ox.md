@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### 案例 897: [场景·建筑 @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (作者 [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[返回画廊](../../README_zh-CN.md#case-897) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

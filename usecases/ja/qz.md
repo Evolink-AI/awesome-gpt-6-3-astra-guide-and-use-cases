@@ -1,7 +1,7 @@
 <a id="case-971"></a>
 ### 事例 971: [背景·EVE](https://x.com/iamai_omni/status/2131681563251560879) (作者 [@iamai_omni](https://x.com/iamai_omni))
 
-[一覧に戻る](../../README_ja.md#case-971) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-971) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### 事例 528: [短編·Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (作者 [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[一覧に戻る](../../README_ja.md#case-528) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

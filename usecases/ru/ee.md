@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### Пример 518: [Этюд System design](https://x.com/rohandevs/status/2131859743794991114) (автор [@rohandevs](https://x.com/rohandevs))
 
-[К галерее](../../README_ru.md#case-518) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

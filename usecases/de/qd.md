@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### Fall 949: [Musikvideo·Original](https://x.com/COU194982032450/status/2131690775645741126) (von [@COU194982032450](https://x.com/COU194982032450))
 
-[Zur Galerie](../../README_de.md#case-949) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

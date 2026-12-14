@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### 事例 421: [検証·PoE](https://x.com/bherbruckx/status/2131925035610931322) (作者 [@bherbruckx](https://x.com/bherbruckx))
 
-[一覧に戻る](../../README_ja.md#case-421) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

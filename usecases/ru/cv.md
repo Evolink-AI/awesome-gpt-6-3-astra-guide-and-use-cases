@@ -1,7 +1,7 @@
 <a id="case-463"></a>
 ### Пример 463: [Кино Supercomputer](https://x.com/superalesha/status/2131893782291616211) (автор [@superalesha](https://x.com/superalesha))
 
-[К галерее](../../README_ru.md#case-463) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-463) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

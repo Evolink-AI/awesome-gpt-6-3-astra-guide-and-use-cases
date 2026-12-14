@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### Caso 551: [Curta·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (por [@gokayfem](https://x.com/gokayfem))
 
-[Voltar à galeria](../../README_pt.md#case-551) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

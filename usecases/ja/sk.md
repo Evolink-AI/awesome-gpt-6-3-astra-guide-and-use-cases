@@ -1,7 +1,7 @@
 <a id="case-1028"></a>
 ### 事例 1028: [造形·Procedural](https://x.com/SamGCoder/status/2131664668850790627) (作者 [@SamGCoder](https://x.com/SamGCoder))
 
-[一覧に戻る](../../README_ja.md#case-1028) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1028) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

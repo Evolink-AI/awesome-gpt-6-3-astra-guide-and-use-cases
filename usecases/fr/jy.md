@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### Cas 718: [Décor·Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (par [@HimUpreti](https://x.com/HimUpreti))
 
-[Retour à la galerie](../../README_fr.md#case-718) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### Örnek 922: [Kısa film·千里江山](https://x.com/Rainandust/status/2131701062138835011) (yazan [@Rainandust](https://x.com/Rainandust))
 
-[Galeriye dön](../../README_tr.md#case-922) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

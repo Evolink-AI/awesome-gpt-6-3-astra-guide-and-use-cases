@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### Case 951: [Interface design · Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (by [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[Back to gallery](../README.md#case-951) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

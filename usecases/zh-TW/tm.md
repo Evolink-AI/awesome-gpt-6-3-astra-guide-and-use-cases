@@ -1,7 +1,7 @@
 <a id="case-1066"></a>
 ### 案例 1066: [短片·隔壁有海](https://x.com/gengdaJ/status/2131622534596718738) (作者 [@gengdaJ](https://x.com/gengdaJ))
 
-[返回畫廊](../../README_zh-TW.md#case-1066) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1066) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

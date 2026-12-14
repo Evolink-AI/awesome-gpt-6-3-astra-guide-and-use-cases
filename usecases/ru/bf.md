@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### Пример 411: [Кино Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (автор [@DXtR_OW](https://x.com/DXtR_OW))
 
-[К галерее](../../README_ru.md#case-411) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

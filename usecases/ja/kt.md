@@ -1,7 +1,7 @@
 <a id="case-749"></a>
 ### 事例 749: [短編·Space](https://x.com/blueemi99/status/2131751164576149643) (作者 [@blueemi99](https://x.com/blueemi99))
 
-[一覧に戻る](../../README_ja.md#case-749) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-749) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

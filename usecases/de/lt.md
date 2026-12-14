@@ -1,7 +1,7 @@
 <a id="case-785"></a>
 ### Fall 785: [Spielkonzept·Mecha](https://x.com/jl19831113/status/2131742684008108153) (von [@jl19831113](https://x.com/jl19831113))
 
-[Zur Galerie](../../README_de.md#case-785) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-785) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

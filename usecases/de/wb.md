@@ -1,7 +1,7 @@
 <a id="case-1163"></a>
 ### Fall 1163: [Spieldemo·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (von [@misebo2001](https://x.com/misebo2001))
 
-[Zur Galerie](../../README_de.md#case-1163) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1163) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

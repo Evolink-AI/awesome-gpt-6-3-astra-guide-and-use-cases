@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### Case 1146: [Promotional film · Gameplay](https://x.com/clanhj611/status/2131619134916198851) (by [@clanhj611](https://x.com/clanhj611))
 
-[Back to gallery](../README.md#case-1146) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### 案例 1105: [剪辑·Monid](https://x.com/gengdaJ/status/2131611509314752754) (作者 [@gengdaJ](https://x.com/gengdaJ))
 
-[返回画廊](../../README_zh-CN.md#case-1105) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

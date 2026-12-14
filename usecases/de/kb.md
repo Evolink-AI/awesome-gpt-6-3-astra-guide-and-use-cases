@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### Fall 731: [Bewegungsstudie·VRM](https://x.com/hajimetwi3/status/2131760961291981154) (von [@hajimetwi3](https://x.com/hajimetwi3))
 
-[Zur Galerie](../../README_de.md#case-731) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

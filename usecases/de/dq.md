@@ -1,7 +1,7 @@
 <a id="case-494"></a>
 ### Fall 494: [Kurzfilm·Bitcoin](https://x.com/lylepratt/status/2131874343705538688) (von [@lylepratt](https://x.com/lylepratt))
 
-[Zur Galerie](../../README_de.md#case-494) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-494) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

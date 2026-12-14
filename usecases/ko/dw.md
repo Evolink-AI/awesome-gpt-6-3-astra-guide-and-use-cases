@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### 사례 500: [동작·Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (제작자 [@Nekoronda222](https://x.com/Nekoronda222))
 
-[갤러리로 돌아가기](../../README_ko.md#case-500) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

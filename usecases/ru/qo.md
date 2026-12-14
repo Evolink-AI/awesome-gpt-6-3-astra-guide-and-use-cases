@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### Пример 960: [Кино Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (автор [@YxzRainy](https://x.com/YxzRainy))
 
-[К галерее](../../README_ru.md#case-960) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

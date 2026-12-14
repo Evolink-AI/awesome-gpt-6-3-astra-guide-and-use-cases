@@ -1,7 +1,7 @@
 <a id="case-586"></a>
 ### Örnek 586: [Oyun demosu·Twisted Together 2](https://x.com/GameDevMicah/status/2131821298028552269) (yazan [@GameDevMicah](https://x.com/GameDevMicah))
 
-[Galeriye dön](../../README_tr.md#case-586) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-586) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

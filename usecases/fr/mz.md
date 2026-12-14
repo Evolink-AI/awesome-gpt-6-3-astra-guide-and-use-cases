@@ -1,7 +1,7 @@
 <a id="case-827"></a>
 ### Cas 827: [Jeu·烬月](https://x.com/leo114119/status/2131731543391437207) (par [@leo114119](https://x.com/leo114119))
 
-[Retour à la galerie](../../README_fr.md#case-827) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-827) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### 案例 574: [游戲·Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (作者 [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[返回畫廊](../../README_zh-TW.md#case-574) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

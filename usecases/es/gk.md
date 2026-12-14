@@ -1,7 +1,7 @@
 <a id="case-596"></a>
 ### Caso 596: [Anuncio·Opendesk](https://x.com/meszmatew/status/2131816429435641972) (por [@meszmatew](https://x.com/meszmatew))
 
-[Volver a la galería](../../README_es.md#case-596) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-596) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### 사례 789: [편집·Interview](https://x.com/ronkavv/status/2131741740172251508) (제작자 [@ronkavv](https://x.com/ronkavv))
 
-[갤러리로 돌아가기](../../README_ko.md#case-789) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

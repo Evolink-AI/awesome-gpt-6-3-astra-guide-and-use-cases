@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### 사례 674: [악보·Chords](https://x.com/marekl/status/2131784734069932418) (제작자 [@marekl](https://x.com/marekl))
 
-[갤러리로 돌아가기](../../README_ko.md#case-674) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### Caso 1131: [Curta·Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (por [@T1_Faker520](https://x.com/T1_Faker520))
 
-[Voltar à galeria](../../README_pt.md#case-1131) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

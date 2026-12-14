@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### Fall 862: [Bewegungsstudie·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (von [@Canario19XX](https://x.com/Canario19XX))
 
-[Zur Galerie](../../README_de.md#case-862) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

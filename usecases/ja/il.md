@@ -1,7 +1,7 @@
 <a id="case-669"></a>
 ### 事例 669: [短編·Tree](https://x.com/icreatelife/status/2131786153502138770) (作者 [@icreatelife](https://x.com/icreatelife))
 
-[一覧に戻る](../../README_ja.md#case-669) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-669) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

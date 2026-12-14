@@ -1,7 +1,7 @@
 <a id="case-1137"></a>
 ### 事例 1137: [楽譜·Opera](https://x.com/_redpriest/status/2131603061902897422) (作者 [@_redpriest](https://x.com/_redpriest))
 
-[一覧に戻る](../../README_ja.md#case-1137) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

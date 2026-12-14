@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### 事例 568: [短編·Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (作者 [@baran__robin](https://x.com/baran__robin))
 
-[一覧に戻る](../../README_ja.md#case-568) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

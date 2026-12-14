@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### Case 742: [Sound and music · 1990–2020](https://x.com/krassenstein/status/2131755260008087793) (by [@krassenstein](https://x.com/krassenstein))
 
-[Back to gallery](../README.md#case-742) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

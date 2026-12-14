@@ -1,7 +1,7 @@
 <a id="case-884"></a>
 ### 事例 884: [ゲーム·Dungeon](https://x.com/Qusai_Allaham/status/2131713794342621625) (作者 [@Qusai_Allaham](https://x.com/Qusai_Allaham))
 
-[一覧に戻る](../../README_ja.md#case-884) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-884) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

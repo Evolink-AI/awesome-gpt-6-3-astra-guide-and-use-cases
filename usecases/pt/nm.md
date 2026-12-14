@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### Caso 850: [Movimento·Mixar](https://x.com/mixie3D/status/2131725636045779023) (por [@mixie3D](https://x.com/mixie3D))
 
-[Voltar à galeria](../../README_pt.md#case-850) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

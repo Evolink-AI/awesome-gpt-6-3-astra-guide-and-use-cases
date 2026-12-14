@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### Fall 1054: [Werbefilm·MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (von [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[Zur Galerie](../../README_de.md#case-1054) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

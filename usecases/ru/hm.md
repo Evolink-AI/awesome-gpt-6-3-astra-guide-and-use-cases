@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### Пример 634: [Кино Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (автор [@reach_vb](https://x.com/reach_vb))
 
-[К галерее](../../README_ru.md#case-634) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

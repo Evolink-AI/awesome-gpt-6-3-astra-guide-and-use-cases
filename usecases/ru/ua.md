@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### Пример 1090: [Опыт Three.js](https://x.com/SamGCoder/status/2131615865103876527) (автор [@SamGCoder](https://x.com/SamGCoder))
 
-[К галерее](../../README_ru.md#case-1090) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

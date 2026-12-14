@@ -1,7 +1,7 @@
 <a id="case-854"></a>
 ### 事例 854: [ゲーム·Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (作者 [@PenguinWeb3](https://x.com/PenguinWeb3))
 
-[一覧に戻る](../../README_ja.md#case-854) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-854) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

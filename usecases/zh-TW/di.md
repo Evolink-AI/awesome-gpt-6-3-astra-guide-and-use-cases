@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### 案例 486: [短片·誇張 AI 風格 @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (作者 [@justalexoki](https://x.com/justalexoki))
 
-[返回畫廊](../../README_zh-TW.md#case-486) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

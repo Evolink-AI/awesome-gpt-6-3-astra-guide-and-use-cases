@@ -1,7 +1,7 @@
 <a id="case-805"></a>
 ### 案例 805: [MV剪輯·Suno @RRRanyu_ai](https://x.com/RRRanyu_ai/status/2131737573668352452) (作者 [@RRRanyu_ai](https://x.com/RRRanyu_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-805) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-805) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

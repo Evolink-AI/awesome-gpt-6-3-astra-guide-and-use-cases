@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### 案例 812: [場景·Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (作者 [@diegocabezas01](https://x.com/diegocabezas01))
 
-[返回畫廊](../../README_zh-TW.md#case-812) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

@@ -1,7 +1,7 @@
 <a id="case-966"></a>
 ### Örnek 966: [Kısa film·Anime @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (yazan [@athrix_codes](https://x.com/athrix_codes))
 
-[Galeriye dön](../../README_tr.md#case-966) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-966) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

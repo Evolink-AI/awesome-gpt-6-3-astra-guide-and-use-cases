@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### Caso 790: [Movimento·Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (por [@GOROman](https://x.com/GOROman))
 
-[Voltar à galeria](../../README_pt.md#case-790) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

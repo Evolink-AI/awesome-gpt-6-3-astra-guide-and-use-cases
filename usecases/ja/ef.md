@@ -1,7 +1,7 @@
 <a id="case-519"></a>
 ### 事例 519: [ゲーム·Strategy](https://x.com/GergelyOrosz/status/2131858958533181566) (作者 [@GergelyOrosz](https://x.com/GergelyOrosz))
 
-[一覧に戻る](../../README_ja.md#case-519) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-519) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

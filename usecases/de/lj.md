@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### Fall 775: [Bewegungsstudie·Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (von [@_MaxBlade](https://x.com/_MaxBlade))
 
-[Zur Galerie](../../README_de.md#case-775) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

@@ -1,7 +1,7 @@
 <a id="case-746"></a>
 ### Örnek 746: [Tanıtım filmi·Astra](https://x.com/bobolv235824/status/2131752288377061712) (yazan [@bobolv235824](https://x.com/bobolv235824))
 
-[Galeriye dön](../../README_tr.md#case-746) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-746) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

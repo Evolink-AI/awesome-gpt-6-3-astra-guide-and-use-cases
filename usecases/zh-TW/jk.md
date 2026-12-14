@@ -1,7 +1,7 @@
 <a id="case-704"></a>
 ### 案例 704: [界面·Liquid Glass @double_asa](https://x.com/double_asa/status/2131772863501976055) (作者 [@double_asa](https://x.com/double_asa))
 
-[返回畫廊](../../README_zh-TW.md#case-704) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-704) · GPT-6.3 Astra
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 

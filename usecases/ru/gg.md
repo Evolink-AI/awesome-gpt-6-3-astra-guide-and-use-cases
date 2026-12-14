@@ -1,7 +1,7 @@
 <a id="case-592"></a>
 ### Пример 592: [Модель Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (автор [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[К галерее](../../README_ru.md#case-592) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-592) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

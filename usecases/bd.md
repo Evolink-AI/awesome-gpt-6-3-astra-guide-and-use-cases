@@ -1,7 +1,7 @@
 <a id="case-409"></a>
 ### Case 409: [Short film · Fantasy](https://x.com/siantgirl/status/2131947179938107848) (by [@siantgirl](https://x.com/siantgirl))
 
-[Back to gallery](../README.md#case-409) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-409) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

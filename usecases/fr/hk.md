@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### Cas 632: [Décor·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (par [@haydenbleasel](https://x.com/haydenbleasel))
 
-[Retour à la galerie](../../README_fr.md#case-632) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

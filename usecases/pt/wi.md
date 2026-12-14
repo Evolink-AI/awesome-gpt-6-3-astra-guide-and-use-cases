@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### Caso 1170: [Cena·Unity](https://x.com/AmirMushich/status/2131664180268728370) (por [@AmirMushich](https://x.com/AmirMushich))
 
-[Voltar à galeria](../../README_pt.md#case-1170) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

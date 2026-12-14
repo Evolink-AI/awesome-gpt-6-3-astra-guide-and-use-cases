@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### 案例 1112: [场景·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (作者 [@dummerspast39](https://x.com/dummerspast39))
 
-[返回画廊](../../README_zh-CN.md#case-1112) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

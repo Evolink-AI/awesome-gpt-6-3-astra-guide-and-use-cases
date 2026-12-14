@@ -1,7 +1,7 @@
 <a id="case-1127"></a>
 ### 사례 1127: [분석·Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (제작자 [@cedric_chee](https://x.com/cedric_chee))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1127) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1127) · GPT-6.3 Astra
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 

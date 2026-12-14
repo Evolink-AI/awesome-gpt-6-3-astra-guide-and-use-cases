@@ -1,7 +1,7 @@
 <a id="case-443"></a>
 ### Caso 443: [Juego·Open world](https://x.com/AshizawaKamome/status/2131911246832419215) (por [@AshizawaKamome](https://x.com/AshizawaKamome))
 
-[Volver a la galería](../../README_es.md#case-443) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-443) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

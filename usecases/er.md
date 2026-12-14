@@ -1,7 +1,7 @@
 <a id="case-531"></a>
 ### Case 531: [Game demo · Co-op](https://x.com/RezAIT00/status/2131851593683468638) (by [@RezAIT00](https://x.com/RezAIT00))
 
-[Back to gallery](../README.md#case-531) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-531) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

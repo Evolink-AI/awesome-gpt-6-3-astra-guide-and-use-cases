@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### Fall 538: [3D-Umgebung·Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (von [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[Zur Galerie](../../README_de.md#case-538) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

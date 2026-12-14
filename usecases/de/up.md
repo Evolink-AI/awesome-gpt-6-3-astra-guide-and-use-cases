@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### Fall 1105: [Videoschnitt·Monid](https://x.com/gengdaJ/status/2131611509314752754) (von [@gengdaJ](https://x.com/gengdaJ))
 
-[Zur Galerie](../../README_de.md#case-1105) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

@@ -1,7 +1,7 @@
 <a id="case-607"></a>
 ### Caso 607: [Corto·Time travel](https://x.com/AravSrinivas/status/2131810313263882598) (por [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Volver a la galería](../../README_es.md#case-607) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-607) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

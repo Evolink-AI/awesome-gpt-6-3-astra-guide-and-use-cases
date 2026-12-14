@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### Cas 863: [Décor·石垣島](https://x.com/hajimez27/status/2131721454475686079) (par [@hajimez27](https://x.com/hajimez27))
 
-[Retour à la galerie](../../README_fr.md#case-863) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

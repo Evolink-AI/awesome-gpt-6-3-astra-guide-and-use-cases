@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### Örnek 677: [Oyun demosu·Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (yazan [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[Galeriye dön](../../README_tr.md#case-677) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

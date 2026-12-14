@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### Caso 559: [Jogo·Shooter](https://x.com/HagovWarhammer/status/2131836690650272155) (por [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[Voltar à galeria](../../README_pt.md#case-559) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### Cas 624: [Film·Backrooms](https://x.com/goodside/status/2131802429859750027) (par [@goodside](https://x.com/goodside))
 
-[Retour à la galerie](../../README_fr.md#case-624) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

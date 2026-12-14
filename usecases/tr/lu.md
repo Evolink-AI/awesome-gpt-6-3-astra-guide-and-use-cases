@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### Örnek 786: [Oyun demosu·2v2](https://x.com/Capetlevrai/status/2131742247939133882) (yazan [@Capetlevrai](https://x.com/Capetlevrai))
 
-[Galeriye dön](../../README_tr.md#case-786) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

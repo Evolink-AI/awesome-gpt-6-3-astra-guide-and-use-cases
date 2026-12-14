@@ -1,7 +1,7 @@
 <a id="case-558"></a>
 ### Örnek 558: [Tanıtım filmi·Real estate](https://x.com/Eman_graphic/status/2131837626034360676) (yazan [@Eman_graphic](https://x.com/Eman_graphic))
 
-[Galeriye dön](../../README_tr.md#case-558) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-558) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

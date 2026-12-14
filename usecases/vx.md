@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### Case 1149: [Short film · If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (by [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[Back to gallery](../README.md#case-1149) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

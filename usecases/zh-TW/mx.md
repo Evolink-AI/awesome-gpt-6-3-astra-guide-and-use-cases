@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### 案例 825: [實驗·MSL](https://x.com/paseriINU/status/2131732107584295081) (作者 [@paseriINU](https://x.com/paseriINU))
 
-[返回畫廊](../../README_zh-TW.md#case-825) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

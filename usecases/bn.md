@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### Case 419: [Visual study · Coffee](https://x.com/guilippert_v4/status/2131925733282927105) (by [@guilippert_v4](https://x.com/guilippert_v4))
 
-[Back to gallery](../README.md#case-419) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

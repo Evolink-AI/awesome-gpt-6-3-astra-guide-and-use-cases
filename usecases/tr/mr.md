@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### Örnek 819: [3B model·Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (yazan [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[Galeriye dön](../../README_tr.md#case-819) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

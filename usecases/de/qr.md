@@ -1,7 +1,7 @@
 <a id="case-963"></a>
 ### Fall 963: [Musikvideo·Character @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (von [@neiro_suno05](https://x.com/neiro_suno05))
 
-[Zur Galerie](../../README_de.md#case-963) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### Fall 457: [3D-Umgebung·Café](https://x.com/turingou/status/2131898800461816154) (von [@turingou](https://x.com/turingou))
 
-[Zur Galerie](../../README_de.md#case-457) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### Fall 629: [3D-Umgebung·Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (von [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[Zur Galerie](../../README_de.md#case-629) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

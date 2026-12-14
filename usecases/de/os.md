@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### Fall 892: [3D-Modell·Splatting](https://x.com/Vochsel/status/2131712056412012927) (von [@Vochsel](https://x.com/Vochsel))
 
-[Zur Galerie](../../README_de.md#case-892) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

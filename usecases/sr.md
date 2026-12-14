@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### Case 1035: [Short film · Stop motion](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (by [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[Back to gallery](../README.md#case-1035) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

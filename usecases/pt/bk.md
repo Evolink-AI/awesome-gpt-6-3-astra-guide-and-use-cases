@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### Caso 416: [Jogo·Racing @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (por [@vib3coded](https://x.com/vib3coded))
 
-[Voltar à galeria](../../README_pt.md#case-416) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

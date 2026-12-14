@@ -1,7 +1,7 @@
 <a id="case-882"></a>
 ### Caso 882: [Modelo·Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (por [@hayushuu1ft](https://x.com/hayushuu1ft))
 
-[Voltar à galeria](../../README_pt.md#case-882) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-882) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

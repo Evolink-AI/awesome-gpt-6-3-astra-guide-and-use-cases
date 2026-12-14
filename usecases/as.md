@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### Case 388: [Game demo · Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (by [@chunxiangai](https://x.com/chunxiangai))
 
-[Back to gallery](../README.md#case-388) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

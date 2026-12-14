@@ -1,7 +1,7 @@
 <a id="case-555"></a>
 ### Пример 555: [Игра VRChat](https://x.com/pichikyo/status/2131838967578521843) (автор [@pichikyo](https://x.com/pichikyo))
 
-[К галерее](../../README_ru.md#case-555) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-555) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

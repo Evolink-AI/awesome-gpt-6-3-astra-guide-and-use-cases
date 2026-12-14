@@ -1,7 +1,7 @@
 <a id="case-934"></a>
 ### 案例 934: [游戲·Warszawa 2047](https://x.com/Paul__Crow/status/2131694913859268853) (作者 [@Paul__Crow](https://x.com/Paul__Crow))
 
-[返回畫廊](../../README_zh-TW.md#case-934) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-934) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

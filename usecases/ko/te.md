@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### 사례 1058: [음악·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (제작자 [@nakasyou0](https://x.com/nakasyou0))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1058) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

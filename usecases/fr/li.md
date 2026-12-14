@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### Cas 774: [Film·烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (par [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[Retour à la galerie](../../README_fr.md#case-774) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

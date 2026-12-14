@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### Fall 1174: [3D-Umgebung·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (von [@nicky_sap](https://x.com/nicky_sap))
 
-[Zur Galerie](../../README_de.md#case-1174) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-802"></a>
 ### 事例 802: [ゲーム·Rain](https://x.com/0xnormal_/status/2131738267196493849) (作者 [@0xnormal_](https://x.com/0xnormal_))
 
-[一覧に戻る](../../README_ja.md#case-802) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-802) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

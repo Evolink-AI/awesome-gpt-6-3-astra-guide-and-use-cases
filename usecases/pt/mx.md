@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### Caso 825: [Teste·MSL](https://x.com/paseriINU/status/2131732107584295081) (por [@paseriINU](https://x.com/paseriINU))
 
-[Voltar à galeria](../../README_pt.md#case-825) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

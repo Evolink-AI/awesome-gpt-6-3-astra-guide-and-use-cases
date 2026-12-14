@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### Пример 853: [Игра EV racing](https://x.com/DistinctLee/status/2131724303699730654) (автор [@DistinctLee](https://x.com/DistinctLee))
 
-[К галерее](../../README_ru.md#case-853) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

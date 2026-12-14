@@ -1,7 +1,7 @@
 <a id="case-934"></a>
 ### Fall 934: [Spieldemo·Warszawa 2047](https://x.com/Paul__Crow/status/2131694913859268853) (von [@Paul__Crow](https://x.com/Paul__Crow))
 
-[Zur Galerie](../../README_de.md#case-934) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-934) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### Пример 629: [Мир Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (автор [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[К галерее](../../README_ru.md#case-629) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

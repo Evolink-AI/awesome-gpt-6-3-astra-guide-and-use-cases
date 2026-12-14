@@ -1,7 +1,7 @@
 <a id="case-699"></a>
 ### Пример 699: [Игра Battlestone](https://x.com/morganlinton/status/2131776439552983229) (автор [@morganlinton](https://x.com/morganlinton))
 
-[К галерее](../../README_ru.md#case-699) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-699) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

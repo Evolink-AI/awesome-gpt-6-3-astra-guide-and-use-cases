@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### Örnek 775: [Hareket canlandırma·Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (yazan [@_MaxBlade](https://x.com/_MaxBlade))
 
-[Galeriye dön](../../README_tr.md#case-775) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

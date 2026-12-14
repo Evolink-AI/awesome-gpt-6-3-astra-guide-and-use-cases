@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### 사례 954: [공간·方壶胜境](https://x.com/trentct/status/2131689800948420682) (제작자 [@trentct](https://x.com/trentct))
 
-[갤러리로 돌아가기](../../README_ko.md#case-954) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

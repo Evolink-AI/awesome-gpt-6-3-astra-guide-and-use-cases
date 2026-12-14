@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### 事例 1135: [背景·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (作者 [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[一覧に戻る](../../README_ja.md#case-1135) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

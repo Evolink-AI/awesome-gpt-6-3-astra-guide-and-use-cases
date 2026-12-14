@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### 案例 1131: [短片·Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (作者 [@T1_Faker520](https://x.com/T1_Faker520))
 
-[返回畫廊](../../README_zh-TW.md#case-1131) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Fall 961: [Videoschnitt·China](https://x.com/Elleelledu/status/2131686799483548040) (von [@Elleelledu](https://x.com/Elleelledu))
 
-[Zur Galerie](../../README_de.md#case-961) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

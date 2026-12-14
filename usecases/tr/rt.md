@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### Örnek 1001: [Tanıtım filmi·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (yazan [@peculiarvivek](https://x.com/peculiarvivek))
 
-[Galeriye dön](../../README_tr.md#case-1001) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

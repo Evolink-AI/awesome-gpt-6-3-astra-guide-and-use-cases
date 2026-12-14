@@ -1,7 +1,7 @@
 <a id="case-827"></a>
 ### Пример 827: [Игра 烬月](https://x.com/leo114119/status/2131731543391437207) (автор [@leo114119](https://x.com/leo114119))
 
-[К галерее](../../README_ru.md#case-827) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-827) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

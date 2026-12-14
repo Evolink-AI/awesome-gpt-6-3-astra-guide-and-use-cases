@@ -1,7 +1,7 @@
 <a id="case-732"></a>
 ### Пример 732: [Игра GU Unchained](https://x.com/tMAIS0N/status/2131760428476928465) (автор [@tMAIS0N](https://x.com/tMAIS0N))
 
-[К галерее](../../README_ru.md#case-732) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-732) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### Case 673: [Short film · Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (by [@dreamwieber](https://x.com/dreamwieber))
 
-[Back to gallery](../README.md#case-673) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

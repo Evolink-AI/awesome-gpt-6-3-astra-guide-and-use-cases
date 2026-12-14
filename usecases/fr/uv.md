@@ -1,7 +1,7 @@
 <a id="case-1111"></a>
 ### Cas 1111: [Clip·リーチ](https://x.com/1oveWolfgirl/status/2131609989924184102) (par [@1oveWolfgirl](https://x.com/1oveWolfgirl))
 
-[Retour à la galerie](../../README_fr.md#case-1111) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-1111) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

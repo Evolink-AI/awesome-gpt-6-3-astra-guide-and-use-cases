@@ -1,7 +1,7 @@
 <a id="case-1043"></a>
 ### 案例 1043: [游戲·Neon @MMaxFan](https://x.com/MMaxFan/status/2131656233010753642) (作者 [@MMaxFan](https://x.com/MMaxFan))
 
-[返回畫廊](../../README_zh-TW.md#case-1043) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-1043) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

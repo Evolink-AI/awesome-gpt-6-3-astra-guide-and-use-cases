@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### Caso 892: [Modelo·Splatting](https://x.com/Vochsel/status/2131712056412012927) (por [@Vochsel](https://x.com/Vochsel))
 
-[Volver a la galería](../../README_es.md#case-892) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

@@ -1,7 +1,7 @@
 <a id="case-527"></a>
 ### 事例 527: [短編·Three.js @chetaslua](https://x.com/chetaslua/status/2131852695753707870) (作者 [@chetaslua](https://x.com/chetaslua))
 
-[一覧に戻る](../../README_ja.md#case-527) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-527) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

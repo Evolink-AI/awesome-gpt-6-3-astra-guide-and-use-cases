@@ -1,7 +1,7 @@
 <a id="case-1072"></a>
 ### Case 1072: [Simulation · 中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (by [@kaityou0514](https://x.com/kaityou0514))
 
-[Back to gallery](../README.md#case-1072) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1072) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

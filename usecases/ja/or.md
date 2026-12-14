@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### 事例 891: [解説·Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (作者 [@jgsestier](https://x.com/jgsestier))
 
-[一覧に戻る](../../README_ja.md#case-891) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

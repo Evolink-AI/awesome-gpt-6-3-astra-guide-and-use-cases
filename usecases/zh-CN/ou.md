@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### 案例 894: [建模·换装](https://x.com/aruaru_outlaw/status/2131711146742907081) (作者 [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[返回画廊](../../README_zh-CN.md#case-894) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

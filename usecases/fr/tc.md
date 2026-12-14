@@ -1,7 +1,7 @@
 <a id="case-1056"></a>
 ### Cas 1056: [Film·15 s](https://x.com/vincent_ddup/status/2131626576554987698) (par [@vincent_ddup](https://x.com/vincent_ddup))
 
-[Retour à la galerie](../../README_fr.md#case-1056) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1056) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

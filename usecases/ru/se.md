@@ -1,7 +1,7 @@
 <a id="case-1022"></a>
 ### Пример 1022: [Модель Illustration](https://x.com/akakuma0219/status/2131667015366828162) (автор [@akakuma0219](https://x.com/akakuma0219))
 
-[К галерее](../../README_ru.md#case-1022) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1022) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

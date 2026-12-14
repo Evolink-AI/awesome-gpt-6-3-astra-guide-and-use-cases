@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### Case 738: [Promotional film · Essays](https://x.com/packyM/status/2131756994801414183) (by [@packyM](https://x.com/packyM))
 
-[Back to gallery](../README.md#case-738) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

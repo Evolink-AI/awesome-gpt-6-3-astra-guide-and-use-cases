@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### Пример 878: [Мир Koi](https://x.com/notjazii/status/2131715277297787129) (автор [@notjazii](https://x.com/notjazii))
 
-[К галерее](../../README_ru.md#case-878) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

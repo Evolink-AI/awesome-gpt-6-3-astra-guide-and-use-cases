@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### Fall 1141: [Bewegungsstudie·菲比](https://x.com/forgivingbaby/status/2131600749062963609) (von [@forgivingbaby](https://x.com/forgivingbaby))
 
-[Zur Galerie](../../README_de.md#case-1141) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

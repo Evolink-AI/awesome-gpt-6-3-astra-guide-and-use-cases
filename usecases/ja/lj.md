@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### 事例 775: [動作·Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (作者 [@_MaxBlade](https://x.com/_MaxBlade))
 
-[一覧に戻る](../../README_ja.md#case-775) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

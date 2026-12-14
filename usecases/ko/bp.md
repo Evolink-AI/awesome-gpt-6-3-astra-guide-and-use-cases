@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### 사례 421: [실험·PoE](https://x.com/bherbruckx/status/2131925035610931322) (제작자 [@bherbruckx](https://x.com/bherbruckx))
 
-[갤러리로 돌아가기](../../README_ko.md#case-421) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

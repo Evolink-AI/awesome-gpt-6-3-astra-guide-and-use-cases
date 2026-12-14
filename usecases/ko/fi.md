@@ -1,7 +1,7 @@
 <a id="case-558"></a>
 ### 사례 558: [광고·Real estate](https://x.com/Eman_graphic/status/2131837626034360676) (제작자 [@Eman_graphic](https://x.com/Eman_graphic))
 
-[갤러리로 돌아가기](../../README_ko.md#case-558) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-558) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

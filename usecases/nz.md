@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### Case 863: [3D environment · 石垣島](https://x.com/hajimez27/status/2131721454475686079) (by [@hajimez27](https://x.com/hajimez27))
 
-[Back to gallery](../README.md#case-863) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

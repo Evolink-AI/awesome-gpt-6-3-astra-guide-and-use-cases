@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### Cas 789: [Montage·Interview](https://x.com/ronkavv/status/2131741740172251508) (par [@ronkavv](https://x.com/ronkavv))
 
-[Retour à la galerie](../../README_fr.md#case-789) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

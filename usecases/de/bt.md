@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### Fall 425: [Musikvideo·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (von [@notoro_ai](https://x.com/notoro_ai))
 
-[Zur Galerie](../../README_de.md#case-425) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

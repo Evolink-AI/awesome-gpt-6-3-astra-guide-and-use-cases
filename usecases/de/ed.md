@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### Fall 517: [3D-Umgebung·Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (von [@ramintahbaz](https://x.com/ramintahbaz))
 
-[Zur Galerie](../../README_de.md#case-517) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

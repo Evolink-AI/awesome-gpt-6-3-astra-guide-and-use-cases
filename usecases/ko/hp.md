@@ -1,7 +1,7 @@
 <a id="case-637"></a>
 ### 사례 637: [모의·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (제작자 [@nickbaumann_](https://x.com/nickbaumann_))
 
-[갤러리로 돌아가기](../../README_ko.md#case-637) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-637) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

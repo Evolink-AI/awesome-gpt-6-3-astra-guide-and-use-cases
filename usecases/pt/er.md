@@ -1,7 +1,7 @@
 <a id="case-531"></a>
 ### Caso 531: [Jogo·Co-op](https://x.com/RezAIT00/status/2131851593683468638) (por [@RezAIT00](https://x.com/RezAIT00))
 
-[Voltar à galeria](../../README_pt.md#case-531) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-531) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

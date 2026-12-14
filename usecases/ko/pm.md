@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### 사례 922: [단편·千里江山](https://x.com/Rainandust/status/2131701062138835011) (제작자 [@Rainandust](https://x.com/Rainandust))
 
-[갤러리로 돌아가기](../../README_ko.md#case-922) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

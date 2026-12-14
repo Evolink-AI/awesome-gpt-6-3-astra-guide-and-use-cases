@@ -1,7 +1,7 @@
 <a id="case-1094"></a>
 ### Fall 1094: [3D-Umgebung·Voxel](https://x.com/op7418/status/2131614998304841943) (von [@op7418](https://x.com/op7418))
 
-[Zur Galerie](../../README_de.md#case-1094) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1094) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

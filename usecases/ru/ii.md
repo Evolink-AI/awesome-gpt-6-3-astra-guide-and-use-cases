@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### Пример 666: [Мир 24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (автор [@HamidoAI1](https://x.com/HamidoAI1))
 
-[К галерее](../../README_ru.md#case-666) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

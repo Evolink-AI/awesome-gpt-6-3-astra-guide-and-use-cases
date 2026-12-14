@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### Cas 920: [Décor·浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (par [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Retour à la galerie](../../README_fr.md#case-920) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

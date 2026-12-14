@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### 事例 1151: [背景·Somme](https://x.com/john__allard/status/2131896385876439300) (作者 [@john__allard](https://x.com/john__allard))
 
-[一覧に戻る](../../README_ja.md#case-1151) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

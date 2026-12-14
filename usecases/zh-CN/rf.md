@@ -1,7 +1,7 @@
 <a id="case-987"></a>
 ### 案例 987: [界面·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (作者 [@robinebers](https://x.com/robinebers))
 
-[返回画廊](../../README_zh-CN.md#case-987) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 

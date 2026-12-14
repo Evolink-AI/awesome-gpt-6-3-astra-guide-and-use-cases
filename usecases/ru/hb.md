@@ -1,7 +1,7 @@
 <a id="case-623"></a>
 ### Пример 623: [Игра Pocket QB](https://x.com/alexbbritton22/status/2131802898938102259) (автор [@alexbbritton22](https://x.com/alexbbritton22))
 
-[К галерее](../../README_ru.md#case-623) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-623) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

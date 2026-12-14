@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### Fall 886: [3D-Umgebung·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (von [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[Zur Galerie](../../README_de.md#case-886) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

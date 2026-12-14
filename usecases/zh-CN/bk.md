@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### 案例 416: [游戏·赛车 @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (作者 [@vib3coded](https://x.com/vib3coded))
 
-[返回画廊](../../README_zh-CN.md#case-416) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

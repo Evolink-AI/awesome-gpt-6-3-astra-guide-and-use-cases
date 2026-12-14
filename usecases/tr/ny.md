@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### Örnek 862: [Hareket canlandırma·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (yazan [@Canario19XX](https://x.com/Canario19XX))
 
-[Galeriye dön](../../README_tr.md#case-862) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

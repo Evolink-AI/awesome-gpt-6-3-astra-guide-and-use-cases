@@ -1,7 +1,7 @@
 <a id="case-431"></a>
 ### Örnek 431: [Oyun demosu·Fighting](https://x.com/ZryMiller/status/2131918853018144772) (yazan [@ZryMiller](https://x.com/ZryMiller))
 
-[Galeriye dön](../../README_tr.md#case-431) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-431) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

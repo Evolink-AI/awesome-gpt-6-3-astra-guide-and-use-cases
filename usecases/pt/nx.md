@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### Caso 861: [Partitura·Music](https://x.com/farnam_violin/status/2131722419270197731) (por [@farnam_violin](https://x.com/farnam_violin))
 
-[Voltar à galeria](../../README_pt.md#case-861) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 

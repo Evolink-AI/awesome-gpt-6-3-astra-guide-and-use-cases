@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### 事例 420: [短編·Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (作者 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[一覧に戻る](../../README_ja.md#case-420) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

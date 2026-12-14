@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### Cas 782: [Essai de simulation·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (par [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Retour à la galerie](../../README_fr.md#case-782) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

@@ -1,7 +1,7 @@
 <a id="case-1056"></a>
 ### Fall 1056: [Kurzfilm·15 s](https://x.com/vincent_ddup/status/2131626576554987698) (von [@vincent_ddup](https://x.com/vincent_ddup))
 
-[Zur Galerie](../../README_de.md#case-1056) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1056) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

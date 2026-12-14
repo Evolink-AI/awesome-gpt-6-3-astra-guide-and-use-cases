@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### 사례 824: [단편·Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (제작자 [@gota_bara](https://x.com/gota_bara))
 
-[갤러리로 돌아가기](../../README_ko.md#case-824) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

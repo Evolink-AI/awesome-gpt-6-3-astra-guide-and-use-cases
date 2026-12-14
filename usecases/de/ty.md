@@ -1,7 +1,7 @@
 <a id="case-1078"></a>
 ### Fall 1078: [3D-Umgebung·Banff](https://x.com/tokifyi/status/2131618510321385852) (von [@tokifyi](https://x.com/tokifyi))
 
-[Zur Galerie](../../README_de.md#case-1078) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

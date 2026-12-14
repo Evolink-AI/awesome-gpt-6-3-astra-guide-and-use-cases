@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### 案例 850: [动作·Mixar](https://x.com/mixie3D/status/2131725636045779023) (作者 [@mixie3D](https://x.com/mixie3D))
 
-[返回画廊](../../README_zh-CN.md#case-850) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

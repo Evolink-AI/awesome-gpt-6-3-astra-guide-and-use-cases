@@ -1,7 +1,7 @@
 <a id="case-1030"></a>
 ### 案例 1030: [場景·作品集](https://x.com/MengTo/status/2131663119051350087) (作者 [@MengTo](https://x.com/MengTo))
 
-[返回畫廊](../../README_zh-TW.md#case-1030) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1030) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

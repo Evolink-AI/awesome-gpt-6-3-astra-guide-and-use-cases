@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### 案例 750: [建模·數字孿生](https://x.com/erik_kokalj/status/2131750932090343431) (作者 [@erik_kokalj](https://x.com/erik_kokalj))
 
-[返回畫廊](../../README_zh-TW.md#case-750) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

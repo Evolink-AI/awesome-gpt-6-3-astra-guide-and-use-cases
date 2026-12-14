@@ -1,7 +1,7 @@
 <a id="case-889"></a>
 ### 事例 889: [短編·Spring](https://x.com/leo114119/status/2131713172155277497) (作者 [@leo114119](https://x.com/leo114119))
 
-[一覧に戻る](../../README_ja.md#case-889) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-889) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

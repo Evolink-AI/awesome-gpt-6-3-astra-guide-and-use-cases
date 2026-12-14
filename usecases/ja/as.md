@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### 事例 388: [ゲーム·Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (作者 [@chunxiangai](https://x.com/chunxiangai))
 
-[一覧に戻る](../../README_ja.md#case-388) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

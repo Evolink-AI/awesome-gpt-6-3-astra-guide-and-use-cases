@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### 案例 991: [场景·东京塔](https://x.com/hak/status/2131675526834348206) (作者 [@hak](https://x.com/hak))
 
-[返回画廊](../../README_zh-CN.md#case-991) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

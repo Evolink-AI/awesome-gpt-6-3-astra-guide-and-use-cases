@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### Caso 750: [Modelo·Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (por [@erik_kokalj](https://x.com/erik_kokalj))
 
-[Voltar à galeria](../../README_pt.md#case-750) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

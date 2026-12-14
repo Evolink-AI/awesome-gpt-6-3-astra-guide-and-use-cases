@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### Пример 718: [Мир Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (автор [@HimUpreti](https://x.com/HimUpreti))
 
-[К галерее](../../README_ru.md#case-718) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

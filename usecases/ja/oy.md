@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### 事例 898: [短編·Cat](https://x.com/apple_ai_club1/status/2131710393009803682) (作者 [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[一覧に戻る](../../README_ja.md#case-898) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

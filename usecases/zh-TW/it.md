@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### 案例 677: [游戲·飛梭競速](https://x.com/MelihKarakelle/status/2131783967187890384) (作者 [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[返回畫廊](../../README_zh-TW.md#case-677) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

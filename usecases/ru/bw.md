@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### Пример 428: [Ролик StackChan](https://x.com/cgnot996/status/2131920692832796901) (автор [@cgnot996](https://x.com/cgnot996))
 
-[К галерее](../../README_ru.md#case-428) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

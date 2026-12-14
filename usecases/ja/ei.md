@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### 事例 522: [造形·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (作者 [@alexgilev](https://x.com/alexgilev))
 
-[一覧に戻る](../../README_ja.md#case-522) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

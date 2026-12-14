@@ -1,7 +1,7 @@
 <a id="case-1092"></a>
 ### Case 1092: [Video editing · Script](https://x.com/jamisafari/status/2131615258536235100) (by [@jamisafari](https://x.com/jamisafari))
 
-[Back to gallery](../README.md#case-1092) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1092) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

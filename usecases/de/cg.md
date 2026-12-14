@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### Fall 448: [Spieldemo·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (von [@dynamicwangs](https://x.com/dynamicwangs))
 
-[Zur Galerie](../../README_de.md#case-448) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

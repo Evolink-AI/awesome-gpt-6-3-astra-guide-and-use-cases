@@ -1,7 +1,7 @@
 <a id="case-887"></a>
 ### Caso 887: [Corto·Sound design](https://x.com/birdabo/status/2131713577698672935) (por [@birdabo](https://x.com/birdabo))
 
-[Volver a la galería](../../README_es.md#case-887) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-887) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

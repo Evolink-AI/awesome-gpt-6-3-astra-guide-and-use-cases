@@ -1,7 +1,7 @@
 <a id="case-814"></a>
 ### Caso 814: [Interfaz·Bento](https://x.com/emanueledpt/status/2131736092382826542) (por [@emanueledpt](https://x.com/emanueledpt))
 
-[Volver a la galería](../../README_es.md#case-814) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-814) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

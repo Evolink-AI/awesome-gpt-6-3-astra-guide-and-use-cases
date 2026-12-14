@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### Caso 408: [Curta·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (por [@studio_yebisu](https://x.com/studio_yebisu))
 
-[Voltar à galeria](../../README_pt.md#case-408) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

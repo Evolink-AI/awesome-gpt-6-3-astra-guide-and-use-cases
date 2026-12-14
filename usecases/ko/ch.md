@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### 사례 449: [공간·Monet](https://x.com/afrop_afr/status/2131907185756229668) (제작자 [@afrop_afr](https://x.com/afrop_afr))
 
-[갤러리로 돌아가기](../../README_ko.md#case-449) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

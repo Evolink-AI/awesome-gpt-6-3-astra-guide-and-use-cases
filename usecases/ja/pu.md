@@ -1,7 +1,7 @@
 <a id="case-930"></a>
 ### 事例 930: [短編·Gacha @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (作者 [@haru_yanagi](https://x.com/haru_yanagi))
 
-[一覧に戻る](../../README_ja.md#case-930) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-930) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

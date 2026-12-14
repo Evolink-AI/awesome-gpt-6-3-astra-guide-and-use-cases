@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### Cas 893: [Décor·Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (par [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Retour à la galerie](../../README_fr.md#case-893) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

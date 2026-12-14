@@ -1,7 +1,7 @@
 <a id="case-917"></a>
 ### Caso 917: [Teste·Excel](https://x.com/tagami_pq/status/2131704296811151619) (por [@tagami_pq](https://x.com/tagami_pq))
 
-[Voltar à galeria](../../README_pt.md#case-917) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-917) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

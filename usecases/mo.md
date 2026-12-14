@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### Case 816: [3D environment · Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (by [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Back to gallery](../README.md#case-816) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

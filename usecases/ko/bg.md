@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### 사례 412: [공간·West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (제작자 [@Nutllwhy](https://x.com/Nutllwhy))
 
-[갤러리로 돌아가기](../../README_ko.md#case-412) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

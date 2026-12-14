@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### Case 675: [Promotional film · Podcast](https://x.com/stalman/status/2131784187539787913) (by [@stalman](https://x.com/stalman))
 
-[Back to gallery](../README.md#case-675) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

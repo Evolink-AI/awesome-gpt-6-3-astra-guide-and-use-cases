@@ -1,7 +1,7 @@
 <a id="case-1043"></a>
 ### Cas 1043: [Jeu·Neon @MMaxFan](https://x.com/MMaxFan/status/2131656233010753642) (par [@MMaxFan](https://x.com/MMaxFan))
 
-[Retour à la galerie](../../README_fr.md#case-1043) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-1043) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

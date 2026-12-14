@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### 사례 1149: [단편·If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (제작자 [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1149) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

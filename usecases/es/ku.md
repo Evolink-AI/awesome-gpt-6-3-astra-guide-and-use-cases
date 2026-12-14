@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### Caso 750: [Modelo·Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (por [@erik_kokalj](https://x.com/erik_kokalj))
 
-[Volver a la galería](../../README_es.md#case-750) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

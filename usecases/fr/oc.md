@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### Cas 876: [Jeu·Six chapters](https://x.com/chongdashu/status/2131715650477584773) (par [@chongdashu](https://x.com/chongdashu))
 
-[Retour à la galerie](../../README_fr.md#case-876) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

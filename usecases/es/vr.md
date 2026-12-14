@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### Caso 1143: [Modelo·Lamp](https://x.com/csodafactory/status/2131600344660717881) (por [@csodafactory](https://x.com/csodafactory))
 
-[Volver a la galería](../../README_es.md#case-1143) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

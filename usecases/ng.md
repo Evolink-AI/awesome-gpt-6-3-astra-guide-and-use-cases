@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### Case 844: [Short film · Music theory](https://x.com/rvm0n_/status/2131728130058645597) (by [@rvm0n_](https://x.com/rvm0n_))
 
-[Back to gallery](../README.md#case-844) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

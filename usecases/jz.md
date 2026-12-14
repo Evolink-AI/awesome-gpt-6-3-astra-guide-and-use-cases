@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### Case 719: [3D environment · World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (by [@RezAIT00](https://x.com/RezAIT00))
 
-[Back to gallery](../README.md#case-719) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

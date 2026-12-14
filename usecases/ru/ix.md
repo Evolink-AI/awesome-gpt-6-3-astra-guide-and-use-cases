@@ -1,7 +1,7 @@
 <a id="case-681"></a>
 ### Пример 681: [Опыт RL](https://x.com/Angaisb_/status/2131782398870217077) (автор [@Angaisb_](https://x.com/Angaisb_))
 
-[К галерее](../../README_ru.md#case-681) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-681) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

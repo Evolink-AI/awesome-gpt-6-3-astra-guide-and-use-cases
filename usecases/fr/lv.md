@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### Cas 787: [Interface·Agents](https://x.com/wescld/status/2131742070947856746) (par [@wescld](https://x.com/wescld))
 
-[Retour à la galerie](../../README_fr.md#case-787) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **Identifiez la première action proposée et les distractions visuelles.**
 

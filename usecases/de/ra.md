@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### Fall 982: [3D-Umgebung·圆明园](https://x.com/Delroy715/status/2131678339857625329) (von [@Delroy715](https://x.com/Delroy715))
 
-[Zur Galerie](../../README_de.md#case-982) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

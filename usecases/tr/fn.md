@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### Örnek 563: [Görsel çalışma·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (yazan [@shaunralston](https://x.com/shaunralston))
 
-[Galeriye dön](../../README_tr.md#case-563) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

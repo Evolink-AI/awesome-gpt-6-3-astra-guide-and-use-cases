@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### Пример 538: [Мир Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (автор [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[К галерее](../../README_ru.md#case-538) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

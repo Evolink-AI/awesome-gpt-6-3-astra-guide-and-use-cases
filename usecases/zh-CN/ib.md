@@ -1,7 +1,7 @@
 <a id="case-659"></a>
 ### 案例 659: [游戏·浏览器 @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (作者 [@ryma_jp](https://x.com/ryma_jp))
 
-[返回画廊](../../README_zh-CN.md#case-659) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-659) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

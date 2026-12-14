@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### Örnek 495: [Kısa film·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (yazan [@chrisfirst](https://x.com/chrisfirst))
 
-[Galeriye dön](../../README_tr.md#case-495) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

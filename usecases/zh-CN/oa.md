@@ -1,7 +1,7 @@
 <a id="case-874"></a>
 ### 案例 874: [复盘·Tennis × 7](https://x.com/coolish/status/2131717019678712177) (作者 [@coolish](https://x.com/coolish))
 
-[返回画廊](../../README_zh-CN.md#case-874) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-874) · GPT-6.3 Astra
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 

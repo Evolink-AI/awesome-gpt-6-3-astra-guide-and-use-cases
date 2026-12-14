@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### Fall 877: [Kurzfilm·Chips](https://x.com/mikepat711/status/2131715575730561401) (von [@mikepat711](https://x.com/mikepat711))
 
-[Zur Galerie](../../README_de.md#case-877) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

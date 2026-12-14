@@ -1,7 +1,7 @@
 <a id="case-1078"></a>
 ### Caso 1078: [Escena·Banff](https://x.com/tokifyi/status/2131618510321385852) (por [@tokifyi](https://x.com/tokifyi))
 
-[Volver a la galería](../../README_es.md#case-1078) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

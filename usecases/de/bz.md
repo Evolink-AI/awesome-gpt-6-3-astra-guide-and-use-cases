@@ -1,7 +1,7 @@
 <a id="case-431"></a>
 ### Fall 431: [Spieldemo·Fighting](https://x.com/ZryMiller/status/2131918853018144772) (von [@ZryMiller](https://x.com/ZryMiller))
 
-[Zur Galerie](../../README_de.md#case-431) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-431) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

@@ -1,7 +1,7 @@
 <a id="case-1033"></a>
 ### 事例 1033: [短編·Dragon @j4kcdq](https://x.com/j4kcdq/status/2131661044225614059) (作者 [@j4kcdq](https://x.com/j4kcdq))
 
-[一覧に戻る](../../README_ja.md#case-1033) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1033) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### 事例 1149: [短編·If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (作者 [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[一覧に戻る](../../README_ja.md#case-1149) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

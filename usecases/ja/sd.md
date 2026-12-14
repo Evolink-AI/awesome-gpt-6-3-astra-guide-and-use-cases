@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### 事例 1021: [短編·Creativity](https://x.com/alightinastorm/status/2131667152197583020) (作者 [@alightinastorm](https://x.com/alightinastorm))
 
-[一覧に戻る](../../README_ja.md#case-1021) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

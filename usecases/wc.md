@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### Case 1164: [Technical experiment · Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (by [@gokayfem](https://x.com/gokayfem))
 
-[Back to gallery](../README.md#case-1164) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

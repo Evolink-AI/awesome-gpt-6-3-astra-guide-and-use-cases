@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### Fall 1070: [3D-Umgebung·Python](https://x.com/Leviwoyun/status/2131620077044994372) (von [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Zur Galerie](../../README_de.md#case-1070) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

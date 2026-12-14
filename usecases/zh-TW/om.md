@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### 案例 886: [場景·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (作者 [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[返回畫廊](../../README_zh-TW.md#case-886) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

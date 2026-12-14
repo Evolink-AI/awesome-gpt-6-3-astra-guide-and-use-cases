@@ -1,7 +1,7 @@
 <a id="case-989"></a>
 ### Case 989: [Replay analysis · Zenless](https://x.com/norishibaken/status/2131676493558554897) (by [@norishibaken](https://x.com/norishibaken))
 
-[Back to gallery](../README.md#case-989) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-989) · GPT-6.3 Astra
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 

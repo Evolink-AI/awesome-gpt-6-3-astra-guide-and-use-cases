@@ -1,7 +1,7 @@
 <a id="case-1106"></a>
 ### 事例 1106: [短編·Möbius](https://x.com/kurumiku0712/status/2131611209661100369) (作者 [@kurumiku0712](https://x.com/kurumiku0712))
 
-[一覧に戻る](../../README_ja.md#case-1106) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1106) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

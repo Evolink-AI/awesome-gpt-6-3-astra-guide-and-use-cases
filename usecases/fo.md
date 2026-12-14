@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### Case 564: [Interface design · Apps](https://x.com/soareso/status/2131835196043595877) (by [@soareso](https://x.com/soareso))
 
-[Back to gallery](../README.md#case-564) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

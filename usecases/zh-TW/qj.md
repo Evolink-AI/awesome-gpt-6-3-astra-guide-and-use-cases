@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### 案例 955: [剪輯·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
 
-[返回畫廊](../../README_zh-TW.md#case-955) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

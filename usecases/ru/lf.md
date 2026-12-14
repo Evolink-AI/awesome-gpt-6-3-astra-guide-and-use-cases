@@ -1,7 +1,7 @@
 <a id="case-771"></a>
 ### Пример 771: [Кино Ultra](https://x.com/Vtuber7144/status/2131745372427169933) (автор [@Vtuber7144](https://x.com/Vtuber7144))
 
-[К галерее](../../README_ru.md#case-771) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-771) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

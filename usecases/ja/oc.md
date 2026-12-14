@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### 事例 876: [ゲーム·Six chapters](https://x.com/chongdashu/status/2131715650477584773) (作者 [@chongdashu](https://x.com/chongdashu))
 
-[一覧に戻る](../../README_ja.md#case-876) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

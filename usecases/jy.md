@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### Case 718: [3D environment · Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (by [@HimUpreti](https://x.com/HimUpreti))
 
-[Back to gallery](../README.md#case-718) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

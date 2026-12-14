@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### 案例 1170: [場景·Unity](https://x.com/AmirMushich/status/2131664180268728370) (作者 [@AmirMushich](https://x.com/AmirMushich))
 
-[返回畫廊](../../README_zh-TW.md#case-1170) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

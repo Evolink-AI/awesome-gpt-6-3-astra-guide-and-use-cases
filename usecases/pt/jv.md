@@ -1,7 +1,7 @@
 <a id="case-715"></a>
 ### Caso 715: [Curta·Three.js @Liuhua](https://x.com/Liuhua/status/2131767279247663524) (por [@Liuhua](https://x.com/Liuhua))
 
-[Voltar à galeria](../../README_pt.md#case-715) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-715) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

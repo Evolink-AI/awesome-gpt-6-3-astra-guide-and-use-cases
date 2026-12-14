@@ -1,7 +1,7 @@
 <a id="case-779"></a>
 ### 사례 779: [분석·PUBG](https://x.com/abaranche/status/2131743890059477141) (제작자 [@abaranche](https://x.com/abaranche))
 
-[갤러리로 돌아가기](../../README_ko.md#case-779) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

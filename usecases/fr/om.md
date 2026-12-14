@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### Cas 886: [Décor·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (par [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[Retour à la galerie](../../README_fr.md#case-886) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

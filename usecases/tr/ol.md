@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### Örnek 885: [Görsel çalışma·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (yazan [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[Galeriye dön](../../README_tr.md#case-885) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

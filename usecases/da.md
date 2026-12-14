@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### Case 478: [Motion recreation · Sprint](https://x.com/papertoplay/status/2131886823366598800) (by [@papertoplay](https://x.com/papertoplay))
 
-[Back to gallery](../README.md#case-478) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

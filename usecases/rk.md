@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### Case 992: [3D environment · New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Back to gallery](../README.md#case-992) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

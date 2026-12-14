@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### 案例 386: [動作·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[返回畫廊](../../README_zh-TW.md#case-386) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

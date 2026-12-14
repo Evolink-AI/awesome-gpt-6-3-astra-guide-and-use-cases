@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### Case 449: [3D environment · Monet](https://x.com/afrop_afr/status/2131907185756229668) (by [@afrop_afr](https://x.com/afrop_afr))
 
-[Back to gallery](../README.md#case-449) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

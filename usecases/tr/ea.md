@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### Örnek 514: [Ses ve müzik·DJ](https://x.com/GuliMoreno/status/2131861655885652026) (yazan [@GuliMoreno](https://x.com/GuliMoreno))
 
-[Galeriye dön](../../README_tr.md#case-514) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

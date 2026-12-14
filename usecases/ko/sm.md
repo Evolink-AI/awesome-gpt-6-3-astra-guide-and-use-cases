@@ -1,7 +1,7 @@
 <a id="case-1030"></a>
 ### 사례 1030: [공간·Portfolio](https://x.com/MengTo/status/2131663119051350087) (제작자 [@MengTo](https://x.com/MengTo))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1030) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1030) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-807"></a>
 ### 案例 807: [概念片·城市驾驶](https://x.com/jl19831113/status/2131737329802834275) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[返回画廊](../../README_zh-CN.md#case-807) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-807) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

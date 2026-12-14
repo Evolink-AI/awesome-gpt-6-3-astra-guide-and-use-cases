@@ -1,7 +1,7 @@
 <a id="case-447"></a>
 ### Caso 447: [Corto·Cyberpunk @hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) (por [@hanghuang_](https://x.com/hanghuang_))
 
-[Volver a la galería](../../README_es.md#case-447) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-447) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

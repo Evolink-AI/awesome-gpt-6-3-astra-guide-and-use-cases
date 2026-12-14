@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### 事例 1147: [ゲーム·Zelda](https://x.com/intheworldofai/status/2131619101118193714) (作者 [@intheworldofai](https://x.com/intheworldofai))
 
-[一覧に戻る](../../README_ja.md#case-1147) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

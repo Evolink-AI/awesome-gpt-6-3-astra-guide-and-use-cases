@@ -1,7 +1,7 @@
 <a id="case-805"></a>
 ### 事例 805: [音楽映像·Suno @RRRanyu_ai](https://x.com/RRRanyu_ai/status/2131737573668352452) (作者 [@RRRanyu_ai](https://x.com/RRRanyu_ai))
 
-[一覧に戻る](../../README_ja.md#case-805) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-805) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### Пример 993: [Модель Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (автор [@ErenAILab](https://x.com/ErenAILab))
 
-[К галерее](../../README_ru.md#case-993) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

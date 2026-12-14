@@ -1,7 +1,7 @@
 <a id="case-744"></a>
 ### Пример 744: [Игра TPS](https://x.com/medal_kuro/status/2131753965520027709) (автор [@medal_kuro](https://x.com/medal_kuro))
 
-[К галерее](../../README_ru.md#case-744) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-744) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

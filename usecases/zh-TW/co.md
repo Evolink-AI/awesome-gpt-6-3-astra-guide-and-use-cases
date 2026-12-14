@@ -1,7 +1,7 @@
 <a id="case-456"></a>
 ### 案例 456: [游戲·Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (作者 [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
-[返回畫廊](../../README_zh-TW.md#case-456) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-456) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

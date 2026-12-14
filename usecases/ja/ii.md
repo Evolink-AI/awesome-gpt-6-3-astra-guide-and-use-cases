@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### 事例 666: [背景·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (作者 [@HamidoAI1](https://x.com/HamidoAI1))
 
-[一覧に戻る](../../README_ja.md#case-666) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### Пример 574: [Игра Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (автор [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[К галерее](../../README_ru.md#case-574) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

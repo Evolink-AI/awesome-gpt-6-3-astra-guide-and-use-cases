@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### 案例 1174: [场景·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (作者 [@nicky_sap](https://x.com/nicky_sap))
 
-[返回画廊](../../README_zh-CN.md#case-1174) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

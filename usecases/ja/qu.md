@@ -1,7 +1,7 @@
 <a id="case-966"></a>
 ### 事例 966: [短編·Anime @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (作者 [@athrix_codes](https://x.com/athrix_codes))
 
-[一覧に戻る](../../README_ja.md#case-966) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-966) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

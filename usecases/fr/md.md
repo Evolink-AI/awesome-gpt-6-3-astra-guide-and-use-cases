@@ -1,7 +1,7 @@
 <a id="case-805"></a>
 ### Cas 805: [Clip·Suno @RRRanyu_ai](https://x.com/RRRanyu_ai/status/2131737573668352452) (par [@RRRanyu_ai](https://x.com/RRRanyu_ai))
 
-[Retour à la galerie](../../README_fr.md#case-805) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-805) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

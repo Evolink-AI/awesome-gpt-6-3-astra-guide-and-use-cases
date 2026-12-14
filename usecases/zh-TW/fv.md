@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### 案例 571: [實驗·1654](https://x.com/DannyIO/status/2131831380246134890) (作者 [@DannyIO](https://x.com/DannyIO))
 
-[返回畫廊](../../README_zh-TW.md#case-571) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

@@ -1,7 +1,7 @@
 <a id="case-934"></a>
 ### Cas 934: [Jeu·Warszawa 2047](https://x.com/Paul__Crow/status/2131694913859268853) (par [@Paul__Crow](https://x.com/Paul__Crow))
 
-[Retour à la galerie](../../README_fr.md#case-934) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-934) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

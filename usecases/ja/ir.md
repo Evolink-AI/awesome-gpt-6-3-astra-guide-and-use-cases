@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### 事例 675: [広告·Podcast](https://x.com/stalman/status/2131784187539787913) (作者 [@stalman](https://x.com/stalman))
 
-[一覧に戻る](../../README_ja.md#case-675) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

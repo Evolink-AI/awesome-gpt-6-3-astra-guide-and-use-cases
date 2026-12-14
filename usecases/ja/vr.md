@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### 事例 1143: [造形·Lamp](https://x.com/csodafactory/status/2131600344660717881) (作者 [@csodafactory](https://x.com/csodafactory))
 
-[一覧に戻る](../../README_ja.md#case-1143) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### Fall 748: [3D-Modell·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (von [@ukihiro41](https://x.com/ukihiro41))
 
-[Zur Galerie](../../README_de.md#case-748) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

@@ -1,7 +1,7 @@
 <a id="case-1006"></a>
 ### Fall 1006: [Spieldemo·Racing @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (von [@mylifcc](https://x.com/mylifcc))
 
-[Zur Galerie](../../README_de.md#case-1006) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1006) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

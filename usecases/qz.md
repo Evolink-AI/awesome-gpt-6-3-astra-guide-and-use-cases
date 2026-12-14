@@ -1,7 +1,7 @@
 <a id="case-971"></a>
 ### Case 971: [3D environment · EVE](https://x.com/iamai_omni/status/2131681563251560879) (by [@iamai_omni](https://x.com/iamai_omni))
 
-[Back to gallery](../README.md#case-971) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-971) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

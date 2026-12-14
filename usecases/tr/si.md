@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### Örnek 1026: [3B ortam·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (yazan [@wanxubo](https://x.com/wanxubo))
 
-[Galeriye dön](../../README_tr.md#case-1026) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

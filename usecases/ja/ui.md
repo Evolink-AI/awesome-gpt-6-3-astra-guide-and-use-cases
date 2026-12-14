@@ -1,7 +1,7 @@
 <a id="case-1098"></a>
 ### 事例 1098: [背景·Revision](https://x.com/alin_zone/status/2131613273611247986) (作者 [@alin_zone](https://x.com/alin_zone))
 
-[一覧に戻る](../../README_ja.md#case-1098) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1098) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### Fall 421: [Technikversuch·PoE](https://x.com/bherbruckx/status/2131925035610931322) (von [@bherbruckx](https://x.com/bherbruckx))
 
-[Zur Galerie](../../README_de.md#case-421) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

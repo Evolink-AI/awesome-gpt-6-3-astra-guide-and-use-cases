@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### Пример 850: [Жест Mixar](https://x.com/mixie3D/status/2131725636045779023) (автор [@mixie3D](https://x.com/mixie3D))
 
-[К галерее](../../README_ru.md#case-850) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

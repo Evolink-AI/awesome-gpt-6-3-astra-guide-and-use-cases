@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### 案例 810: [MV剪辑·Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (作者 [@0ike](https://x.com/0ike))
 
-[返回画廊](../../README_zh-CN.md#case-810) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

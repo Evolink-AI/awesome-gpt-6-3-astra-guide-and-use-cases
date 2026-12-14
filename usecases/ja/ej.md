@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### 事例 523: [広告·Launch video](https://x.com/backnotprop/status/2131854235465912698) (作者 [@backnotprop](https://x.com/backnotprop))
 
-[一覧に戻る](../../README_ja.md#case-523) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

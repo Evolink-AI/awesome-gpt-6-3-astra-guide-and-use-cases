@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### 사례 820: [게임·Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (제작자 [@vinaph0t0](https://x.com/vinaph0t0))
 
-[갤러리로 돌아가기](../../README_ko.md#case-820) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

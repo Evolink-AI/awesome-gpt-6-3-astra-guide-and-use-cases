@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### Пример 876: [Игра Six chapters](https://x.com/chongdashu/status/2131715650477584773) (автор [@chongdashu](https://x.com/chongdashu))
 
-[К галерее](../../README_ru.md#case-876) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

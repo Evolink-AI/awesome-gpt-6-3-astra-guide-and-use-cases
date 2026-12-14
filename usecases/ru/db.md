@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### Пример 479: [Модель Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (автор [@sibucho_labo](https://x.com/sibucho_labo))
 
-[К галерее](../../README_ru.md#case-479) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

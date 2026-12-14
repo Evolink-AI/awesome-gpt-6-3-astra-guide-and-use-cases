@@ -1,7 +1,7 @@
 <a id="case-1094"></a>
 ### 案例 1094: [场景·体素](https://x.com/op7418/status/2131614998304841943) (作者 [@op7418](https://x.com/op7418))
 
-[返回画廊](../../README_zh-CN.md#case-1094) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1094) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

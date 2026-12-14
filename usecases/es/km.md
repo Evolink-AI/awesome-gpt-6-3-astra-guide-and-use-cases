@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### Caso 742: [Música·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (por [@krassenstein](https://x.com/krassenstein))
 
-[Volver a la galería](../../README_es.md#case-742) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **Sigue una frase musical y marca los cambios de ritmo o acento.**
 

@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### Пример 1144: [Кино 权谋](https://x.com/xiangning0/status/2131600177840415118) (автор [@xiangning0](https://x.com/xiangning0))
 
-[К галерее](../../README_ru.md#case-1144) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

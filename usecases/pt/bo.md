@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### Caso 420: [Curta·Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (por [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[Voltar à galeria](../../README_pt.md#case-420) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

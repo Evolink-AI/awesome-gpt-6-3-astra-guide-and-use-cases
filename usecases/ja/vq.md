@@ -1,7 +1,7 @@
 <a id="case-1142"></a>
 ### 事例 1142: [短編·はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (作者 [@EARL_med_tw](https://x.com/EARL_med_tw))
 
-[一覧に戻る](../../README_ja.md#case-1142) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1142) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

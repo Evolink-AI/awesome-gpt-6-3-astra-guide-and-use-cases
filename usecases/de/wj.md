@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### Fall 1171: [3D-Modell·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (von [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[Zur Galerie](../../README_de.md#case-1171) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

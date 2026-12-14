@@ -1,7 +1,7 @@
 <a id="case-779"></a>
 ### Case 779: [Replay analysis · PUBG](https://x.com/abaranche/status/2131743890059477141) (by [@abaranche](https://x.com/abaranche))
 
-[Back to gallery](../README.md#case-779) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

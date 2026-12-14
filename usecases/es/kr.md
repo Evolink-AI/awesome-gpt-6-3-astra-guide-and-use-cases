@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### Caso 747: [Modelo·Depth](https://x.com/AmirMushich/status/2131752179845546132) (por [@AmirMushich](https://x.com/AmirMushich))
 
-[Volver a la galería](../../README_es.md#case-747) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

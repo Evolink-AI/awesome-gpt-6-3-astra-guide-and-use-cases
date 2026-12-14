@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### 사례 680: [미술·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (제작자 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[갤러리로 돌아가기](../../README_ko.md#case-680) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

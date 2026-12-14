@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### Fall 562: [Klang und Musik·Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (von [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[Zur Galerie](../../README_de.md#case-562) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

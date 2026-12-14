@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### 사례 418: [화면·Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (제작자 [@takekapp](https://x.com/takekapp))
 
-[갤러리로 돌아가기](../../README_ko.md#case-418) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

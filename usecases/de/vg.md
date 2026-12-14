@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### Fall 1132: [Kurzfilm·武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (von [@nicekate8888](https://x.com/nicekate8888))
 
-[Zur Galerie](../../README_de.md#case-1132) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

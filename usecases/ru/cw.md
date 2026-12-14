@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### Пример 464: [Модель Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (автор [@ForwardEditor](https://x.com/ForwardEditor))
 
-[К галерее](../../README_ru.md#case-464) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

@@ -1,7 +1,7 @@
 <a id="case-848"></a>
 ### 事例 848: [短編·RhB](https://x.com/kunal_twts/status/2131726114188079181) (作者 [@kunal_twts](https://x.com/kunal_twts))
 
-[一覧に戻る](../../README_ja.md#case-848) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-848) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### 案例 675: [宣传片·播客](https://x.com/stalman/status/2131784187539787913) (作者 [@stalman](https://x.com/stalman))
 
-[返回画廊](../../README_zh-CN.md#case-675) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

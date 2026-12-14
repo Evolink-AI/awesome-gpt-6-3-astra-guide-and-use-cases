@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### 事例 892: [造形·Splatting](https://x.com/Vochsel/status/2131712056412012927) (作者 [@Vochsel](https://x.com/Vochsel))
 
-[一覧に戻る](../../README_ja.md#case-892) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

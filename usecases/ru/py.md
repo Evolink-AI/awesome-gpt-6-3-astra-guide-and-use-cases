@@ -1,7 +1,7 @@
 <a id="case-934"></a>
 ### Пример 934: [Игра Warszawa 2047](https://x.com/Paul__Crow/status/2131694913859268853) (автор [@Paul__Crow](https://x.com/Paul__Crow))
 
-[К галерее](../../README_ru.md#case-934) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-934) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

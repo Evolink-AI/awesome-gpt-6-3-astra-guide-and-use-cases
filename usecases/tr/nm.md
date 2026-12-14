@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### Örnek 850: [Hareket canlandırma·Mixar](https://x.com/mixie3D/status/2131725636045779023) (yazan [@mixie3D](https://x.com/mixie3D))
 
-[Galeriye dön](../../README_tr.md#case-850) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

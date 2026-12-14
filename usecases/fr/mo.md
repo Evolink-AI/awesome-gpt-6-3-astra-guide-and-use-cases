@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### Cas 816: [Décor·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (par [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Retour à la galerie](../../README_fr.md#case-816) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

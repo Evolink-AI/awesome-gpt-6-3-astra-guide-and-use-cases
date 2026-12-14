@@ -1,7 +1,7 @@
 <a id="case-852"></a>
 ### Örnek 852: [Simülasyon·Collapse](https://x.com/PhotoGarrido/status/2131724472788857105) (yazan [@PhotoGarrido](https://x.com/PhotoGarrido))
 
-[Galeriye dön](../../README_tr.md#case-852) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-852) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

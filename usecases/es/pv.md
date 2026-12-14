@@ -1,7 +1,7 @@
 <a id="case-931"></a>
 ### Caso 931: [Corto·Three.js @lucian__03](https://x.com/lucian__03/status/2131695712278819034) (por [@lucian__03](https://x.com/lucian__03))
 
-[Volver a la galería](../../README_es.md#case-931) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-931) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

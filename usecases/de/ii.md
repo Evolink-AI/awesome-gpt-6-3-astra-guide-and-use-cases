@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### Fall 666: [3D-Umgebung·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (von [@HamidoAI1](https://x.com/HamidoAI1))
 
-[Zur Galerie](../../README_de.md#case-666) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### 案例 863: [场景·石垣島](https://x.com/hajimez27/status/2131721454475686079) (作者 [@hajimez27](https://x.com/hajimez27))
 
-[返回画廊](../../README_zh-CN.md#case-863) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### Пример 1020: [Кино Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (автор [@EianLu](https://x.com/EianLu))
 
-[К галерее](../../README_ru.md#case-1020) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

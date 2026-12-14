@@ -1,7 +1,7 @@
 <a id="case-986"></a>
 ### 事例 986: [背景·Three.js @_3912657840](https://x.com/_3912657840/status/2131677338085753129) (作者 [@_3912657840](https://x.com/_3912657840))
 
-[一覧に戻る](../../README_ja.md#case-986) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-986) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

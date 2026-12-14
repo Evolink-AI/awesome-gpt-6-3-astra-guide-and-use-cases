@@ -1,7 +1,7 @@
 <a id="case-852"></a>
 ### Пример 852: [Опыт Collapse](https://x.com/PhotoGarrido/status/2131724472788857105) (автор [@PhotoGarrido](https://x.com/PhotoGarrido))
 
-[К галерее](../../README_ru.md#case-852) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-852) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

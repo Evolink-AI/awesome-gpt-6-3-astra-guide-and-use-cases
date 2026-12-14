@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### Пример 1135: [Мир Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (автор [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[К галерее](../../README_ru.md#case-1135) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

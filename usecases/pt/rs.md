@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### Caso 1000: [Curta·BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (por [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Voltar à galeria](../../README_pt.md#case-1000) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

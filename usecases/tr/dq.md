@@ -1,7 +1,7 @@
 <a id="case-494"></a>
 ### Örnek 494: [Kısa film·Bitcoin](https://x.com/lylepratt/status/2131874343705538688) (yazan [@lylepratt](https://x.com/lylepratt))
 
-[Galeriye dön](../../README_tr.md#case-494) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-494) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

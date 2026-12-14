@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### 事例 913: [背景·C++](https://x.com/wdko/status/2131705534848082161) (作者 [@wdko](https://x.com/wdko))
 
-[一覧に戻る](../../README_ja.md#case-913) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

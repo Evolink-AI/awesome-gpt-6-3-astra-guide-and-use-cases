@@ -1,7 +1,7 @@
 <a id="case-1023"></a>
 ### 案例 1023: [游戏·Minecraft @Mr_Salio](https://x.com/Mr_Salio/status/2131666174672814251) (作者 [@Mr_Salio](https://x.com/Mr_Salio))
 
-[返回画廊](../../README_zh-CN.md#case-1023) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-1023) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

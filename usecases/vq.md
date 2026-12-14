@@ -1,7 +1,7 @@
 <a id="case-1142"></a>
 ### Case 1142: [Short film · はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (by [@EARL_med_tw](https://x.com/EARL_med_tw))
 
-[Back to gallery](../README.md#case-1142) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1142) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

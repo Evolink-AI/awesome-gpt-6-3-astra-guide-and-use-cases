@@ -1,7 +1,7 @@
 <a id="case-704"></a>
 ### Caso 704: [Interfaz·Liquid Glass @double_asa](https://x.com/double_asa/status/2131772863501976055) (por [@double_asa](https://x.com/double_asa))
 
-[Volver a la galería](../../README_es.md#case-704) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-704) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

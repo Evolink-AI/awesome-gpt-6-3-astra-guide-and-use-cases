@@ -1,7 +1,7 @@
 <a id="case-1113"></a>
 ### 案例 1113: [MV剪輯·偶像](https://x.com/nayuengin/status/2131609650802176153) (作者 [@nayuengin](https://x.com/nayuengin))
 
-[返回畫廊](../../README_zh-TW.md#case-1113) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

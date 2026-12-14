@@ -1,7 +1,7 @@
 <a id="case-808"></a>
 ### Örnek 808: [Oyun demosu·Horror](https://x.com/kimmonismus/status/2131737136378659038) (yazan [@kimmonismus](https://x.com/kimmonismus))
 
-[Galeriye dön](../../README_tr.md#case-808) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-808) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

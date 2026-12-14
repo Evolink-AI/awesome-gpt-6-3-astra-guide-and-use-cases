@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### Fall 1058: [Klang und Musik·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (von [@nakasyou0](https://x.com/nakasyou0))
 
-[Zur Galerie](../../README_de.md#case-1058) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

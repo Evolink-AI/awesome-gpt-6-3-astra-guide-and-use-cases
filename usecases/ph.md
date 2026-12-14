@@ -1,7 +1,7 @@
 <a id="case-917"></a>
 ### Case 917: [Technical experiment · Excel](https://x.com/tagami_pq/status/2131704296811151619) (by [@tagami_pq](https://x.com/tagami_pq))
 
-[Back to gallery](../README.md#case-917) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-917) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

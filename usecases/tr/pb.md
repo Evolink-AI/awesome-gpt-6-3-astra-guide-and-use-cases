@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### Örnek 911: [3B ortam·Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (yazan [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Galeriye dön](../../README_tr.md#case-911) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

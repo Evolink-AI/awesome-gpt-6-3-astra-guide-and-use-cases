@@ -1,7 +1,7 @@
 <a id="case-917"></a>
 ### 事例 917: [検証·Excel](https://x.com/tagami_pq/status/2131704296811151619) (作者 [@tagami_pq](https://x.com/tagami_pq))
 
-[一覧に戻る](../../README_ja.md#case-917) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-917) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

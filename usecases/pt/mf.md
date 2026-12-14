@@ -1,7 +1,7 @@
 <a id="case-807"></a>
 ### Caso 807: [Conceito·City driving](https://x.com/jl19831113/status/2131737329802834275) (por [@jl19831113](https://x.com/jl19831113))
 
-[Voltar à galeria](../../README_pt.md#case-807) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-807) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

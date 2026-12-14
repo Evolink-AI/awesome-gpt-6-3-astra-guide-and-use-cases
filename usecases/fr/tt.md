@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### Cas 1073: [Décor·Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (par [@pragyamisra](https://x.com/pragyamisra))
 
-[Retour à la galerie](../../README_fr.md#case-1073) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

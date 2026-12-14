@@ -1,7 +1,7 @@
 <a id="case-988"></a>
 ### Caso 988: [Jogo·Pixelcore](https://x.com/aiiii498/status/2131676905854353818) (por [@aiiii498](https://x.com/aiiii498))
 
-[Voltar à galeria](../../README_pt.md#case-988) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-988) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

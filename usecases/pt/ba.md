@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### Caso 406: [Teste·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (por [@AgentMsgr](https://x.com/AgentMsgr))
 
-[Voltar à galeria](../../README_pt.md#case-406) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

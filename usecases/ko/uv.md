@@ -1,7 +1,7 @@
 <a id="case-1111"></a>
 ### 사례 1111: [뮤직비디오·リーチ](https://x.com/1oveWolfgirl/status/2131609989924184102) (제작자 [@1oveWolfgirl](https://x.com/1oveWolfgirl))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1111) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1111) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

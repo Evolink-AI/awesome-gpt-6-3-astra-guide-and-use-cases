@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### Cas 1105: [Montage·Monid](https://x.com/gengdaJ/status/2131611509314752754) (par [@gengdaJ](https://x.com/gengdaJ))
 
-[Retour à la galerie](../../README_fr.md#case-1105) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

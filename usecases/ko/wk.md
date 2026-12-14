@@ -1,7 +1,7 @@
 <a id="case-1172"></a>
 ### 사례 1172: [단편·Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (제작자 [@xiaoyuboi](https://x.com/xiaoyuboi))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1172) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

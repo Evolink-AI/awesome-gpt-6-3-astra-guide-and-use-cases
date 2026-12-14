@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### 사례 877: [단편·Chips](https://x.com/mikepat711/status/2131715575730561401) (제작자 [@mikepat711](https://x.com/mikepat711))
 
-[갤러리로 돌아가기](../../README_ko.md#case-877) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

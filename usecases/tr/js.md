@@ -1,7 +1,7 @@
 <a id="case-712"></a>
 ### Örnek 712: [Oyun demosu·Three.js @majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) (yazan [@majidmanzarpour](https://x.com/majidmanzarpour))
 
-[Galeriye dön](../../README_tr.md#case-712) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-712) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

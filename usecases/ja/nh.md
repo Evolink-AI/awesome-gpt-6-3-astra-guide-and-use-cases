@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### 事例 845: [背景·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (作者 [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[一覧に戻る](../../README_ja.md#case-845) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

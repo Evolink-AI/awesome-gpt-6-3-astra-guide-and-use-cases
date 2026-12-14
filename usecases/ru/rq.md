@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### Пример 998: [Этюд Anime](https://x.com/yygqdkqk/status/2131672577596924182) (автор [@yygqdkqk](https://x.com/yygqdkqk))
 
-[К галерее](../../README_ru.md#case-998) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

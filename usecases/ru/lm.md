@@ -1,7 +1,7 @@
 <a id="case-778"></a>
 ### Пример 778: [Мир Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (автор [@teddyaisi](https://x.com/teddyaisi))
 
-[К галерее](../../README_ru.md#case-778) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-778) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

@@ -1,7 +1,7 @@
 <a id="case-963"></a>
 ### 事例 963: [音楽映像·Character @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (作者 [@neiro_suno05](https://x.com/neiro_suno05))
 
-[一覧に戻る](../../README_ja.md#case-963) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

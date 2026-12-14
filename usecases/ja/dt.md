@@ -1,7 +1,7 @@
 <a id="case-497"></a>
 ### 事例 497: [短編·ECG](https://x.com/pridgenmd/status/2131870826349961606) (作者 [@pridgenmd](https://x.com/pridgenmd))
 
-[一覧に戻る](../../README_ja.md#case-497) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-497) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

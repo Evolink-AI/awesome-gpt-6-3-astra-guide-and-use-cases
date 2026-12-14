@@ -1,7 +1,7 @@
 <a id="case-843"></a>
 ### Fall 843: [Kurzfilm·C++](https://x.com/LanzhiAI/status/2131728564194340971) (von [@LanzhiAI](https://x.com/LanzhiAI))
 
-[Zur Galerie](../../README_de.md#case-843) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-843) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

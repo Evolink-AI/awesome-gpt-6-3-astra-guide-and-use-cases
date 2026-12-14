@@ -1,7 +1,7 @@
 <a id="case-1098"></a>
 ### Cas 1098: [Décor·Revision](https://x.com/alin_zone/status/2131613273611247986) (par [@alin_zone](https://x.com/alin_zone))
 
-[Retour à la galerie](../../README_fr.md#case-1098) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1098) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

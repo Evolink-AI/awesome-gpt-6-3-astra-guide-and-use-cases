@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### Case 635: [Game demo · Rio](https://x.com/magdiel_rb/status/2131796517593682083) (by [@magdiel_rb](https://x.com/magdiel_rb))
 
-[Back to gallery](../README.md#case-635) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

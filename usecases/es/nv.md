@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### Caso 859: [Escena·West Pier](https://x.com/charliejhills/status/2131723139512217715) (por [@charliejhills](https://x.com/charliejhills))
 
-[Volver a la galería](../../README_es.md#case-859) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

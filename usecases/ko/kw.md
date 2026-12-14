@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### 사례 752: [광고·見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (제작자 [@junhagemay](https://x.com/junhagemay))
 
-[갤러리로 돌아가기](../../README_ko.md#case-752) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

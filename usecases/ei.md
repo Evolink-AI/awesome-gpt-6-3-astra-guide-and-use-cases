@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### Case 522: [3D model · Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (by [@alexgilev](https://x.com/alexgilev))
 
-[Back to gallery](../README.md#case-522) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

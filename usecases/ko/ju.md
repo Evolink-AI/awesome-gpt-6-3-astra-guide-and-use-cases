@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### 사례 714: [게임·Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (제작자 [@Lummox_eth](https://x.com/Lummox_eth))
 
-[갤러리로 돌아가기](../../README_ko.md#case-714) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

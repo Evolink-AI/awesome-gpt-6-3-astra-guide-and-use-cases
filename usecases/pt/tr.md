@@ -1,7 +1,7 @@
 <a id="case-1071"></a>
 ### Caso 1071: [Curta·Blender @cccch1mneyyyy](https://x.com/cccch1mneyyyy/status/2131620056899719638) (por [@cccch1mneyyyy](https://x.com/cccch1mneyyyy))
 
-[Voltar à galeria](../../README_pt.md#case-1071) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1071) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

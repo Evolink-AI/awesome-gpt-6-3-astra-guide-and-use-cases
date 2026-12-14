@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### Case 683: [Short film · Chair](https://x.com/Zyphorrl/status/2131781987471921551) (by [@Zyphorrl](https://x.com/Zyphorrl))
 
-[Back to gallery](../README.md#case-683) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

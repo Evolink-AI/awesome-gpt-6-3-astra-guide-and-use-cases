@@ -1,7 +1,7 @@
 <a id="case-1030"></a>
 ### 事例 1030: [背景·Portfolio](https://x.com/MengTo/status/2131663119051350087) (作者 [@MengTo](https://x.com/MengTo))
 
-[一覧に戻る](../../README_ja.md#case-1030) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1030) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

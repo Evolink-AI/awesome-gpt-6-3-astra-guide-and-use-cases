@@ -1,7 +1,7 @@
 <a id="case-802"></a>
 ### Örnek 802: [Oyun demosu·Rain](https://x.com/0xnormal_/status/2131738267196493849) (yazan [@0xnormal_](https://x.com/0xnormal_))
 
-[Galeriye dön](../../README_tr.md#case-802) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-802) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### 사례 718: [공간·Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (제작자 [@HimUpreti](https://x.com/HimUpreti))
 
-[갤러리로 돌아가기](../../README_ko.md#case-718) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

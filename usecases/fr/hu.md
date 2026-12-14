@@ -1,7 +1,7 @@
 <a id="case-642"></a>
 ### Cas 642: [Jeu·SkyRift](https://x.com/PlayAstrocade/status/2131795096723206491) (par [@PlayAstrocade](https://x.com/PlayAstrocade))
 
-[Retour à la galerie](../../README_fr.md#case-642) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-642) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

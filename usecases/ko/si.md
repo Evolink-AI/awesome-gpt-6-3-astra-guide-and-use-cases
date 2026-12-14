@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### 사례 1026: [공간·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (제작자 [@wanxubo](https://x.com/wanxubo))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1026) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

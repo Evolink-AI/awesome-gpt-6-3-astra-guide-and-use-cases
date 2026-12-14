@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### 案例 673: [短片·Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (作者 [@dreamwieber](https://x.com/dreamwieber))
 
-[返回画廊](../../README_zh-CN.md#case-673) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

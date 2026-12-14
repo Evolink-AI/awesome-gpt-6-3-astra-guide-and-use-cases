@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### Caso 770: [Análise·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (por [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[Voltar à galeria](../../README_pt.md#case-770) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 

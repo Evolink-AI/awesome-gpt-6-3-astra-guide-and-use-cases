@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### Пример 707: [Мир Christmas](https://x.com/princess414141/status/2131771811931238722) (автор [@princess414141](https://x.com/princess414141))
 
-[К галерее](../../README_ru.md#case-707) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

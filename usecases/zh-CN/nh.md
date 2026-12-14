@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### 案例 845: [场景·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (作者 [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[返回画廊](../../README_zh-CN.md#case-845) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

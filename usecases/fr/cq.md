@@ -1,7 +1,7 @@
 <a id="case-458"></a>
 ### Cas 458: [Publicité·Jump](https://x.com/shima_manga/status/2131897992420724971) (par [@shima_manga](https://x.com/shima_manga))
 
-[Retour à la galerie](../../README_fr.md#case-458) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-458) · GPT-6.3 Astra
 
 **Regardez sans son et notez quand le sujet devient clair.**
 

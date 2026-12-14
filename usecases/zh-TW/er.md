@@ -1,7 +1,7 @@
 <a id="case-531"></a>
 ### 案例 531: [游戲·多人合作](https://x.com/RezAIT00/status/2131851593683468638) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
-[返回畫廊](../../README_zh-TW.md#case-531) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-531) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

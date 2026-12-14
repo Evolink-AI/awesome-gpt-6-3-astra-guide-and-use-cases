@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### 사례 406: [실험·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (제작자 [@AgentMsgr](https://x.com/AgentMsgr))
 
-[갤러리로 돌아가기](../../README_ko.md#case-406) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### Case 482: [3D model · MagSafe](https://x.com/samrags_/status/2131880777180692490) (by [@samrags_](https://x.com/samrags_))
 
-[Back to gallery](../README.md#case-482) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

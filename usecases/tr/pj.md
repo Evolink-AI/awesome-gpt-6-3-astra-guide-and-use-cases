@@ -1,7 +1,7 @@
 <a id="case-919"></a>
 ### Örnek 919: [Simülasyon·Town](https://x.com/AnikaCodes/status/2131702614626812082) (yazan [@AnikaCodes](https://x.com/AnikaCodes))
 
-[Galeriye dön](../../README_tr.md#case-919) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-919) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

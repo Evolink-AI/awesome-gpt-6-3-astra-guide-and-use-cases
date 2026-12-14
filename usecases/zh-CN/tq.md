@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### 案例 1070: [场景·Python](https://x.com/Leviwoyun/status/2131620077044994372) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
 
-[返回画廊](../../README_zh-CN.md#case-1070) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

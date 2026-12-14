@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### Case 783: [Short film · Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (by [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[Back to gallery](../README.md#case-783) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

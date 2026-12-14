@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### Caso 572: [Teste·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (por [@Michaelskywal](https://x.com/Michaelskywal))
 
-[Voltar à galeria](../../README_pt.md#case-572) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 

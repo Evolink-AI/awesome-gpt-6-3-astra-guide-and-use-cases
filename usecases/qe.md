@@ -1,7 +1,7 @@
 <a id="case-950"></a>
 ### Case 950: [Game demo · Neon @0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) (by [@0xTanlang](https://x.com/0xTanlang))
 
-[Back to gallery](../README.md#case-950) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-950) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

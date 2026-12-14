@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### Örnek 663: [Kısa film·AI slop @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (yazan [@jasonemkay](https://x.com/jasonemkay))
 
-[Galeriye dön](../../README_tr.md#case-663) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

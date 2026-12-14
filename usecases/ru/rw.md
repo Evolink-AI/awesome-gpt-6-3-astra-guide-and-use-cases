@@ -1,7 +1,7 @@
 <a id="case-1004"></a>
 ### Пример 1004: [Кино Presentation](https://x.com/dougbotapp/status/2131670229734633810) (автор [@dougbotapp](https://x.com/dougbotapp))
 
-[К галерее](../../README_ru.md#case-1004) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1004) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

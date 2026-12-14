@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### Fall 845: [3D-Umgebung·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (von [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[Zur Galerie](../../README_de.md#case-845) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

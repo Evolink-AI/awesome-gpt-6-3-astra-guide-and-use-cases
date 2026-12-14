@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### 案例 1166: [剪辑·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (作者 [@pigeon__s](https://x.com/pigeon__s))
 
-[返回画廊](../../README_zh-CN.md#case-1166) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### Örnek 394: [Teknik deney·Miso](https://x.com/0interestrates/status/2131960796792099179) (yazan [@0interestrates](https://x.com/0interestrates))
 
-[Galeriye dön](../../README_tr.md#case-394) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

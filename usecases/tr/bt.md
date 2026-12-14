@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### Örnek 425: [Müzik klibi·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (yazan [@notoro_ai](https://x.com/notoro_ai))
 
-[Galeriye dön](../../README_tr.md#case-425) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

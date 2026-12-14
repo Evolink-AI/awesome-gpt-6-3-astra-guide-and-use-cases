@@ -1,7 +1,7 @@
 <a id="case-1028"></a>
 ### Пример 1028: [Модель Procedural](https://x.com/SamGCoder/status/2131664668850790627) (автор [@SamGCoder](https://x.com/SamGCoder))
 
-[К галерее](../../README_ru.md#case-1028) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1028) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

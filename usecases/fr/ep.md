@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### Cas 529: [Décor·NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (par [@zengtao197](https://x.com/zengtao197))
 
-[Retour à la galerie](../../README_fr.md#case-529) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

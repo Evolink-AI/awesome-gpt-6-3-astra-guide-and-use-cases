@@ -1,7 +1,7 @@
 <a id="case-1148"></a>
 ### 事例 1148: [ゲーム·Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
-[一覧に戻る](../../README_ja.md#case-1148) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### Örnek 418: [Arayüz tasarımı·Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (yazan [@takekapp](https://x.com/takekapp))
 
-[Galeriye dön](../../README_tr.md#case-418) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

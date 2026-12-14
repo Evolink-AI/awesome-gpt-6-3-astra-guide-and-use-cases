@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### Örnek 876: [Oyun demosu·Six chapters](https://x.com/chongdashu/status/2131715650477584773) (yazan [@chongdashu](https://x.com/chongdashu))
 
-[Galeriye dön](../../README_tr.md#case-876) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

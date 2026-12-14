@@ -1,7 +1,7 @@
 <a id="case-958"></a>
 ### Caso 958: [Corto·Sky](https://x.com/m_ferreira28/status/2131687256788545581) (por [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Volver a la galería](../../README_es.md#case-958) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-958) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

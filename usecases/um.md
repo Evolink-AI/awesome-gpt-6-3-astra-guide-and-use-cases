@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### Case 1102: [Short film · Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (by [@liyue_ai](https://x.com/liyue_ai))
 
-[Back to gallery](../README.md#case-1102) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

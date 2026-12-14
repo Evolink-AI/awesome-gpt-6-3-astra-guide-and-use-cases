@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### Fall 1166: [Videoschnitt·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (von [@pigeon__s](https://x.com/pigeon__s))
 
-[Zur Galerie](../../README_de.md#case-1166) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

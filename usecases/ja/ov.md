@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### 事例 895: [短編·Cyberpunk @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (作者 [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[一覧に戻る](../../README_ja.md#case-895) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

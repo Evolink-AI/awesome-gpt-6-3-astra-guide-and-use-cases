@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### Cas 427: [Interface·PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (par [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[Retour à la galerie](../../README_fr.md#case-427) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **Identifiez la première action proposée et les distractions visuelles.**
 

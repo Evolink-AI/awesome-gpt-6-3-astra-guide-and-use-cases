@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### Örnek 893: [3B ortam·Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Galeriye dön](../../README_tr.md#case-893) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

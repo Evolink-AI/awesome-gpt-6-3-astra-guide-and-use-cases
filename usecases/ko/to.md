@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### 사례 1068: [편집·Singularity](https://x.com/1337isnot1337/status/2131622011835154889) (제작자 [@1337isnot1337](https://x.com/1337isnot1337))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1068) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

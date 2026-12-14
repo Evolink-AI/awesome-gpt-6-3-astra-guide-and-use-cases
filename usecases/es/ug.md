@@ -1,7 +1,7 @@
 <a id="case-1096"></a>
 ### Caso 1096: [Corto·三体](https://x.com/FiniYang/status/2131614281733185743) (por [@FiniYang](https://x.com/FiniYang))
 
-[Volver a la galería](../../README_es.md#case-1096) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1096) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

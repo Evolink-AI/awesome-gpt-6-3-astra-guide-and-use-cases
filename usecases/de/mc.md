@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### Fall 804: [Musikvideo·Dance](https://x.com/Leviwoyun/status/2131737716085911845) (von [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Zur Galerie](../../README_de.md#case-804) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

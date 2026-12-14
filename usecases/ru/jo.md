@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### Пример 708: [Модель Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (автор [@MengTo](https://x.com/MengTo))
 
-[К галерее](../../README_ru.md#case-708) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

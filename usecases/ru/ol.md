@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### Пример 885: [Этюд Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (автор [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[К галерее](../../README_ru.md#case-885) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

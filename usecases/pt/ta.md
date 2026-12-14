@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### Caso 1054: [Anúncio·MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (por [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[Voltar à galeria](../../README_pt.md#case-1054) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **Assista sem som e marque quando o tema fica claro.**
 

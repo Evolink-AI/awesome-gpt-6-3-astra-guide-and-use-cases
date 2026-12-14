@@ -1,7 +1,7 @@
 <a id="case-591"></a>
 ### Fall 591: [3D-Modell·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (von [@conpachi1](https://x.com/conpachi1))
 
-[Zur Galerie](../../README_de.md#case-591) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-591) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

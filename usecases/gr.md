@@ -1,7 +1,7 @@
 <a id="case-603"></a>
 ### Case 603: [3D model · Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (by [@The_Alex](https://x.com/The_Alex))
 
-[Back to gallery](../README.md#case-603) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-603) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

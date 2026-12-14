@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### Fall 663: [Kurzfilm·AI slop @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (von [@jasonemkay](https://x.com/jasonemkay))
 
-[Zur Galerie](../../README_de.md#case-663) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

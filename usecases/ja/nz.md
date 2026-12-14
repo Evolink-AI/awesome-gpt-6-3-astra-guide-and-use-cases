@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### 事例 863: [背景·石垣島](https://x.com/hajimez27/status/2131721454475686079) (作者 [@hajimez27](https://x.com/hajimez27))
 
-[一覧に戻る](../../README_ja.md#case-863) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

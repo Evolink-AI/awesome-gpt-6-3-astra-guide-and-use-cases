@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### Örnek 1115: [Hareket canlandırma·Catchlight](https://x.com/rickye55/status/2131609515237744753) (yazan [@rickye55](https://x.com/rickye55))
 
-[Galeriye dön](../../README_tr.md#case-1115) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

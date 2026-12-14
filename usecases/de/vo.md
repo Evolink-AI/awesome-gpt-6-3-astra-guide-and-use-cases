@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### Fall 1140: [Kurzfilm·Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (von [@gigabit_million](https://x.com/gigabit_million))
 
-[Zur Galerie](../../README_de.md#case-1140) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### Пример 1115: [Жест Catchlight](https://x.com/rickye55/status/2131609515237744753) (автор [@rickye55](https://x.com/rickye55))
 
-[К галерее](../../README_ru.md#case-1115) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### 사례 1104: [광고·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (제작자 [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1104) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

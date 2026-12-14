@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### 案例 568: [短片·自我介绍](https://x.com/baran__robin/status/2131832887301329112) (作者 [@baran__robin](https://x.com/baran__robin))
 
-[返回画廊](../../README_zh-CN.md#case-568) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

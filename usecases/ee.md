@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### Case 518: [Visual study · System design](https://x.com/rohandevs/status/2131859743794991114) (by [@rohandevs](https://x.com/rohandevs))
 
-[Back to gallery](../README.md#case-518) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

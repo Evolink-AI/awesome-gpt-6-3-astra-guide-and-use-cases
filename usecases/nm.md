@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### Case 850: [Motion recreation · Mixar](https://x.com/mixie3D/status/2131725636045779023) (by [@mixie3D](https://x.com/mixie3D))
 
-[Back to gallery](../README.md#case-850) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

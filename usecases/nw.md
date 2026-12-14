@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### Case 860: [Video editing · After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (by [@qinghuanchi](https://x.com/qinghuanchi))
 
-[Back to gallery](../README.md#case-860) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

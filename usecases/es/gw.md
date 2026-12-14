@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### Caso 608: [Escena·Industrial hall](https://x.com/dken_w/status/2131810298994819306) (por [@dken_w](https://x.com/dken_w))
 
-[Volver a la galería](../../README_es.md#case-608) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

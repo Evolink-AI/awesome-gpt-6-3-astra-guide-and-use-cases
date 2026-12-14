@@ -1,7 +1,7 @@
 <a id="case-1004"></a>
 ### 事例 1004: [短編·Presentation](https://x.com/dougbotapp/status/2131670229734633810) (作者 [@dougbotapp](https://x.com/dougbotapp))
 
-[一覧に戻る](../../README_ja.md#case-1004) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1004) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

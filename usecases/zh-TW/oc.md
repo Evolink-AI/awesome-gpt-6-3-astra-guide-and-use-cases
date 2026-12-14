@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### 案例 876: [游戲·六個章節](https://x.com/chongdashu/status/2131715650477584773) (作者 [@chongdashu](https://x.com/chongdashu))
 
-[返回畫廊](../../README_zh-TW.md#case-876) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

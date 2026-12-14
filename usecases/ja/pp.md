@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### 事例 925: [広告·Capy](https://x.com/lnkiai/status/2131699738562920888) (作者 [@lnkiai](https://x.com/lnkiai))
 
-[一覧に戻る](../../README_ja.md#case-925) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

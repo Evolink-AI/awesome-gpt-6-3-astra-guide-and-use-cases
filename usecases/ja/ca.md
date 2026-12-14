@@ -1,7 +1,7 @@
 <a id="case-442"></a>
 ### 事例 442: [動作·Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (作者 [@grmchn4ai](https://x.com/grmchn4ai))
 
-[一覧に戻る](../../README_ja.md#case-442) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-442) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

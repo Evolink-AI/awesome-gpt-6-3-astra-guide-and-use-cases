@@ -1,7 +1,7 @@
 <a id="case-637"></a>
 ### 事例 637: [模擬·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (作者 [@nickbaumann_](https://x.com/nickbaumann_))
 
-[一覧に戻る](../../README_ja.md#case-637) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-637) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

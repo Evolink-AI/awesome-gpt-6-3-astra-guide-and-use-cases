@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### Case 677: [Game demo · Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (by [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[Back to gallery](../README.md#case-677) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

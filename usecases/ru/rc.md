@@ -1,7 +1,7 @@
 <a id="case-984"></a>
 ### Пример 984: [Кино Dragon @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (автор [@0xTanlang](https://x.com/0xTanlang))
 
-[К галерее](../../README_ru.md#case-984) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-984) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

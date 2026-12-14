@@ -1,7 +1,7 @@
 <a id="case-1096"></a>
 ### 案例 1096: [短片·三体](https://x.com/FiniYang/status/2131614281733185743) (作者 [@FiniYang](https://x.com/FiniYang))
 
-[返回画廊](../../README_zh-CN.md#case-1096) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1096) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

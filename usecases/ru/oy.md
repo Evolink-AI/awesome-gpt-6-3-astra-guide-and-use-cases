@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### Пример 898: [Кино Cat](https://x.com/apple_ai_club1/status/2131710393009803682) (автор [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[К галерее](../../README_ru.md#case-898) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

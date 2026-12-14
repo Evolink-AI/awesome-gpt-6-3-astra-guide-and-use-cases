@@ -1,7 +1,7 @@
 <a id="case-846"></a>
 ### Cas 846: [Jeu·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (par [@shub0414](https://x.com/shub0414))
 
-[Retour à la galerie](../../README_fr.md#case-846) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-846) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

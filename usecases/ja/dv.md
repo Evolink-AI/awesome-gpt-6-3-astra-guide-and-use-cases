@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### 事例 499: [造形·Serenity](https://x.com/martin_casado/status/2131870214698778818) (作者 [@martin_casado](https://x.com/martin_casado))
 
-[一覧に戻る](../../README_ja.md#case-499) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

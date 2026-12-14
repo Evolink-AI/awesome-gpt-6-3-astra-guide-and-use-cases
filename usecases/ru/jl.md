@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### Пример 705: [Мир Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (автор [@AndrewGinns](https://x.com/AndrewGinns))
 
-[К галерее](../../README_ru.md#case-705) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

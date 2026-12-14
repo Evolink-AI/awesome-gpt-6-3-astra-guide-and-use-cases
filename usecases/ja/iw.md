@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### 事例 680: [作画·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (作者 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[一覧に戻る](../../README_ja.md#case-680) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

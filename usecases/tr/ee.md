@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### Örnek 518: [Görsel çalışma·System design](https://x.com/rohandevs/status/2131859743794991114) (yazan [@rohandevs](https://x.com/rohandevs))
 
-[Galeriye dön](../../README_tr.md#case-518) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### Caso 740: [Escena·Belur](https://x.com/umesh_ai/status/2131756326116114736) (por [@umesh_ai](https://x.com/umesh_ai))
 
-[Volver a la galería](../../README_es.md#case-740) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

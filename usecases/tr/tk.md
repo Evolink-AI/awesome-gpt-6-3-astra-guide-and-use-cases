@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### Örnek 1064: [Teknik deney·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (yazan [@AILogDev](https://x.com/AILogDev))
 
-[Galeriye dön](../../README_tr.md#case-1064) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

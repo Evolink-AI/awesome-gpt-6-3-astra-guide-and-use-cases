@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### Cas 600: [Décor·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (par [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Retour à la galerie](../../README_fr.md#case-600) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **Comparez le même détail des deux versions à la même échelle.**
 

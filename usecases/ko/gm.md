@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### 사례 598: [시청각·Three.js](https://x.com/YildizDikme/status/2131815048704057476) (제작자 [@YildizDikme](https://x.com/YildizDikme))
 
-[갤러리로 돌아가기](../../README_ko.md#case-598) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-417"></a>
 ### 事例 417: [ゲーム·Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (作者 [@KingBootoshi](https://x.com/KingBootoshi))
 
-[一覧に戻る](../../README_ja.md#case-417) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-417) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

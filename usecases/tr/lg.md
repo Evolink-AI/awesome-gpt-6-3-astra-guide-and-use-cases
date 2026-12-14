@@ -1,7 +1,7 @@
 <a id="case-772"></a>
 ### Örnek 772: [Kısa film·Dial-up](https://x.com/amirhossein693/status/2131745367762842043) (yazan [@amirhossein693](https://x.com/amirhossein693))
 
-[Galeriye dön](../../README_tr.md#case-772) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-772) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

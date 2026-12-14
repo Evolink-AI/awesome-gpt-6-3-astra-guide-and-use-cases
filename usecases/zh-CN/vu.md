@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### 案例 1146: [宣传片·游戏实录](https://x.com/clanhj611/status/2131619134916198851) (作者 [@clanhj611](https://x.com/clanhj611))
 
-[返回画廊](../../README_zh-CN.md#case-1146) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

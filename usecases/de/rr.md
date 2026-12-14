@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### Fall 999: [Kurzfilm·Fireball](https://x.com/masato_51/status/2131671571995750495) (von [@masato_51](https://x.com/masato_51))
 
-[Zur Galerie](../../README_de.md#case-999) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

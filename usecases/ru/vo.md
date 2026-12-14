@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### Пример 1140: [Кино Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (автор [@gigabit_million](https://x.com/gigabit_million))
 
-[К галерее](../../README_ru.md#case-1140) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

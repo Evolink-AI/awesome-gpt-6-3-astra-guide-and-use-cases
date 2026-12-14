@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### Caso 955: [Edição·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (por [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Voltar à galeria](../../README_pt.md#case-955) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

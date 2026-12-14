@@ -1,7 +1,7 @@
 <a id="case-768"></a>
 ### Case 768: [Short film · Humanity](https://x.com/ivanainai/status/2131746050108998072) (by [@ivanainai](https://x.com/ivanainai))
 
-[Back to gallery](../README.md#case-768) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-768) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

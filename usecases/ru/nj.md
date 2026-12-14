@@ -1,7 +1,7 @@
 <a id="case-847"></a>
 ### Пример 847: [Игра Racing @fekdaoui](https://x.com/fekdaoui/status/2131727164479361045) (автор [@fekdaoui](https://x.com/fekdaoui))
 
-[К галерее](../../README_ru.md#case-847) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-847) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

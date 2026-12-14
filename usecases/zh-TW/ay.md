@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### 案例 394: [實驗·Miso](https://x.com/0interestrates/status/2131960796792099179) (作者 [@0interestrates](https://x.com/0interestrates))
 
-[返回畫廊](../../README_zh-TW.md#case-394) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

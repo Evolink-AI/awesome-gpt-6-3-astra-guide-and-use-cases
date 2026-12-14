@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### Caso 629: [Escena·Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (por [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[Volver a la galería](../../README_es.md#case-629) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

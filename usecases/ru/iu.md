@@ -1,7 +1,7 @@
 <a id="case-678"></a>
 ### Пример 678: [Игра Fable](https://x.com/GameDevMicah/status/2131783926809272595) (автор [@GameDevMicah](https://x.com/GameDevMicah))
 
-[К галерее](../../README_ru.md#case-678) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-678) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

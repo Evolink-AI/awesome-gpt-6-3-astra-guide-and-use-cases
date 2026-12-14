@@ -1,7 +1,7 @@
 <a id="case-934"></a>
 ### Örnek 934: [Oyun demosu·Warszawa 2047](https://x.com/Paul__Crow/status/2131694913859268853) (yazan [@Paul__Crow](https://x.com/Paul__Crow))
 
-[Galeriye dön](../../README_tr.md#case-934) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-934) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

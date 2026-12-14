@@ -1,7 +1,7 @@
 <a id="case-950"></a>
 ### 事例 950: [ゲーム·Neon @0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) (作者 [@0xTanlang](https://x.com/0xTanlang))
 
-[一覧に戻る](../../README_ja.md#case-950) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-950) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

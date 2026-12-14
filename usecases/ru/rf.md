@@ -1,7 +1,7 @@
 <a id="case-987"></a>
 ### Пример 987: [Макет OpenUsage](https://x.com/robinebers/status/2131677313012220390) (автор [@robinebers](https://x.com/robinebers))
 
-[К галерее](../../README_ru.md#case-987) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

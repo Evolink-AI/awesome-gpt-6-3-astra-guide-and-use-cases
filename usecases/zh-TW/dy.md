@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### 案例 502: [場景·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (作者 [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[返回畫廊](../../README_zh-TW.md#case-502) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

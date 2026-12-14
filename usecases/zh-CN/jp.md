@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### 案例 709: [动作·单目重建](https://x.com/DerekNee/status/2131771166012661948) (作者 [@DerekNee](https://x.com/DerekNee))
 
-[返回画廊](../../README_zh-CN.md#case-709) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

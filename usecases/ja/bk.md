@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### 事例 416: [ゲーム·Racing @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (作者 [@vib3coded](https://x.com/vib3coded))
 
-[一覧に戻る](../../README_ja.md#case-416) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

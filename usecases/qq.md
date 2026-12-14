@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### Case 962: [Audiovisual analysis · Coaching](https://x.com/M777G777/status/2131685875834872216) (by [@M777G777](https://x.com/M777G777))
 
-[Back to gallery](../README.md#case-962) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### 事例 1165: [短編·Rice fields](https://x.com/neetman3/status/2131690568376045983) (作者 [@neetman3](https://x.com/neetman3))
 
-[一覧に戻る](../../README_ja.md#case-1165) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

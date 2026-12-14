@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### 사례 1107: [모델·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (제작자 [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1107) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

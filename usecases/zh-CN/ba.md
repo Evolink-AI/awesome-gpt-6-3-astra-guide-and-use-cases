@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### 案例 406: [实验·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (作者 [@AgentMsgr](https://x.com/AgentMsgr))
 
-[返回画廊](../../README_zh-CN.md#case-406) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

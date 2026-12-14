@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### Case 896: [Short film · ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (by [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[Back to gallery](../README.md#case-896) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

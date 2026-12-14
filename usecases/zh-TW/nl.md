@@ -1,7 +1,7 @@
 <a id="case-849"></a>
 ### 案例 849: [短片·動漫 @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (作者 [@nnanchi_uma](https://x.com/nnanchi_uma))
 
-[返回畫廊](../../README_zh-TW.md#case-849) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-849) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

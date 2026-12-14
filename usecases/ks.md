@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### Case 748: [3D model · iPhone](https://x.com/ukihiro41/status/2131752040527540347) (by [@ukihiro41](https://x.com/ukihiro41))
 
-[Back to gallery](../README.md#case-748) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

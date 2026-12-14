@@ -1,7 +1,7 @@
 <a id="case-950"></a>
 ### Fall 950: [Spieldemo·Neon @0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) (von [@0xTanlang](https://x.com/0xTanlang))
 
-[Zur Galerie](../../README_de.md#case-950) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-950) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

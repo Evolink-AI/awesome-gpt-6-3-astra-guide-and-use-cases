@@ -1,7 +1,7 @@
 <a id="case-487"></a>
 ### Örnek 487: [Oyun demosu·Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (yazan [@Rubzem](https://x.com/Rubzem))
 
-[Galeriye dön](../../README_tr.md#case-487) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-487) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

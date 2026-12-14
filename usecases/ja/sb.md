@@ -1,7 +1,7 @@
 <a id="case-1019"></a>
 ### 事例 1019: [短編·SVG](https://x.com/op7418/status/2131667425284505865) (作者 [@op7418](https://x.com/op7418))
 
-[一覧に戻る](../../README_ja.md#case-1019) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1019) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

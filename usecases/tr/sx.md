@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### Örnek 1041: [Tanıtım filmi·5000 years](https://x.com/miomm0766/status/2131656787577475471) (yazan [@miomm0766](https://x.com/miomm0766))
 
-[Galeriye dön](../../README_tr.md#case-1041) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

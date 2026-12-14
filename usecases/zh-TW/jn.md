@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### 案例 707: [場景·聖誕節](https://x.com/princess414141/status/2131771811931238722) (作者 [@princess414141](https://x.com/princess414141))
 
-[返回畫廊](../../README_zh-TW.md#case-707) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### 사례 634: [단편·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (제작자 [@reach_vb](https://x.com/reach_vb))
 
-[갤러리로 돌아가기](../../README_ko.md#case-634) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

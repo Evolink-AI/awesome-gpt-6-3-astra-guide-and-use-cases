@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### Caso 1166: [Montaje·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (por [@pigeon__s](https://x.com/pigeon__s))
 
-[Volver a la galería](../../README_es.md#case-1166) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1127"></a>
 ### Пример 1127: [Обзор Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (автор [@cedric_chee](https://x.com/cedric_chee))
 
-[К галерее](../../README_ru.md#case-1127) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1127) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

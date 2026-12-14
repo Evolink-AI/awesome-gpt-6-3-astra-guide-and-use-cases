@@ -1,7 +1,7 @@
 <a id="case-569"></a>
 ### Örnek 569: [Kısa film·Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (yazan [@yasuya_x2](https://x.com/yasuya_x2))
 
-[Galeriye dön](../../README_tr.md#case-569) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-569) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

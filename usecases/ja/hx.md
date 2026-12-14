@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### 事例 645: [背景·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (作者 [@VeniceAI](https://x.com/VeniceAI))
 
-[一覧に戻る](../../README_ja.md#case-645) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

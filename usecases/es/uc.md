@@ -1,7 +1,7 @@
 <a id="case-1092"></a>
 ### Caso 1092: [Montaje·Script](https://x.com/jamisafari/status/2131615258536235100) (por [@jamisafari](https://x.com/jamisafari))
 
-[Volver a la galería](../../README_es.md#case-1092) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-1092) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-569"></a>
 ### Case 569: [Short film · Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (by [@yasuya_x2](https://x.com/yasuya_x2))
 
-[Back to gallery](../README.md#case-569) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-569) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

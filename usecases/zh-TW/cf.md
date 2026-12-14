@@ -1,7 +1,7 @@
 <a id="case-447"></a>
 ### 案例 447: [短片·賽博朋克 @hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) (作者 [@hanghuang_](https://x.com/hanghuang_))
 
-[返回畫廊](../../README_zh-TW.md#case-447) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-447) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

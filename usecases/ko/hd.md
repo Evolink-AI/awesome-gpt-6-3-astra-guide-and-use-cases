@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### 사례 625: [게임·Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (제작자 [@cahwar413](https://x.com/cahwar413))
 
-[갤러리로 돌아가기](../../README_ko.md#case-625) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

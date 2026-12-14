@@ -1,7 +1,7 @@
 <a id="case-1022"></a>
 ### Caso 1022: [Modelo·Illustration](https://x.com/akakuma0219/status/2131667015366828162) (por [@akakuma0219](https://x.com/akakuma0219))
 
-[Volver a la galería](../../README_es.md#case-1022) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1022) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

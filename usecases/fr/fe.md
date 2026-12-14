@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### Cas 554: [Décor·Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (par [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[Retour à la galerie](../../README_fr.md#case-554) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

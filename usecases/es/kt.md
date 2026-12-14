@@ -1,7 +1,7 @@
 <a id="case-749"></a>
 ### Caso 749: [Corto·Space](https://x.com/blueemi99/status/2131751164576149643) (por [@blueemi99](https://x.com/blueemi99))
 
-[Volver a la galería](../../README_es.md#case-749) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-749) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

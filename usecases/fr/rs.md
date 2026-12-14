@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### Cas 1000: [Film·BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (par [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Retour à la galerie](../../README_fr.md#case-1000) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

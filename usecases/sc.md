@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### Case 1020: [Short film · Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (by [@EianLu](https://x.com/EianLu))
 
-[Back to gallery](../README.md#case-1020) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

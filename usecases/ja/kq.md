@@ -1,7 +1,7 @@
 <a id="case-746"></a>
 ### 事例 746: [広告·Astra](https://x.com/bobolv235824/status/2131752288377061712) (作者 [@bobolv235824](https://x.com/bobolv235824))
 
-[一覧に戻る](../../README_ja.md#case-746) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-746) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-772"></a>
 ### Case 772: [Short film · Dial-up](https://x.com/amirhossein693/status/2131745367762842043) (by [@amirhossein693](https://x.com/amirhossein693))
 
-[Back to gallery](../README.md#case-772) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-772) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

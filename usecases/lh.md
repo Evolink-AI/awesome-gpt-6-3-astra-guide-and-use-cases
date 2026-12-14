@@ -1,7 +1,7 @@
 <a id="case-773"></a>
 ### Case 773: [Game demo · Three.js @prasenx](https://x.com/prasenx/status/2131745326801498354) (by [@prasenx](https://x.com/prasenx))
 
-[Back to gallery](../README.md#case-773) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-773) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

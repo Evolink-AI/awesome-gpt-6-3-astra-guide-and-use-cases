@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### Fall 923: [Bildstudie·Layers](https://x.com/korodesign/status/2131700335127515530) (von [@korodesign](https://x.com/korodesign))
 
-[Zur Galerie](../../README_de.md#case-923) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

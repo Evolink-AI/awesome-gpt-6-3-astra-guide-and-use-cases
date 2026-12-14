@@ -1,7 +1,7 @@
 <a id="case-487"></a>
 ### Fall 487: [Spieldemo·Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (von [@Rubzem](https://x.com/Rubzem))
 
-[Zur Galerie](../../README_de.md#case-487) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-487) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### Fall 916: [3D-Umgebung·Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (von [@TypingMindApp](https://x.com/TypingMindApp))
 
-[Zur Galerie](../../README_de.md#case-916) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **Vergleiche dasselbe Detail beider Versionen im gleichen Maßstab.**
 

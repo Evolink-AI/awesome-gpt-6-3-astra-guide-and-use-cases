@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### Cas 1026: [Décor·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (par [@wanxubo](https://x.com/wanxubo))
 
-[Retour à la galerie](../../README_fr.md#case-1026) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

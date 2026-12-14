@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### Fall 755: [3D-Umgebung·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (von [@sepianote](https://x.com/sepianote))
 
-[Zur Galerie](../../README_de.md#case-755) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

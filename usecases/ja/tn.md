@@ -1,7 +1,7 @@
 <a id="case-1067"></a>
 ### 事例 1067: [模擬·Gravity](https://x.com/xiangning0/status/2131622323467718861) (作者 [@xiangning0](https://x.com/xiangning0))
 
-[一覧に戻る](../../README_ja.md#case-1067) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1067) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### Caso 875: [Modelo·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (por [@hectorVFX](https://x.com/hectorVFX))
 
-[Volver a la galería](../../README_es.md#case-875) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

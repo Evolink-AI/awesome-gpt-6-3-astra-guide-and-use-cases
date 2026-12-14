@@ -1,7 +1,7 @@
 <a id="case-567"></a>
 ### Fall 567: [Spieldemo·Minecraft @Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) (von [@Angaisb_](https://x.com/Angaisb_))
 
-[Zur Galerie](../../README_de.md#case-567) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-567) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

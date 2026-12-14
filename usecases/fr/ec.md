@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### Cas 516: [Film·Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (par [@flowersslop](https://x.com/flowersslop))
 
-[Retour à la galerie](../../README_fr.md#case-516) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

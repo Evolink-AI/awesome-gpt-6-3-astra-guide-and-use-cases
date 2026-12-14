@@ -1,7 +1,7 @@
 <a id="case-959"></a>
 ### Пример 959: [Клип Guitar](https://x.com/brandyrs0802/status/2131687197820723502) (автор [@brandyrs0802](https://x.com/brandyrs0802))
 
-[К галерее](../../README_ru.md#case-959) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

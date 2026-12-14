@@ -1,7 +1,7 @@
 <a id="case-754"></a>
 ### Пример 754: [Модель Blender @SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) (автор [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
 
-[К галерее](../../README_ru.md#case-754) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-754) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

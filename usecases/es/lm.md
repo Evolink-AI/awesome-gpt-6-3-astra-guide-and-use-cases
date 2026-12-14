@@ -1,7 +1,7 @@
 <a id="case-778"></a>
 ### Caso 778: [Escena·Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (por [@teddyaisi](https://x.com/teddyaisi))
 
-[Volver a la galería](../../README_es.md#case-778) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-778) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

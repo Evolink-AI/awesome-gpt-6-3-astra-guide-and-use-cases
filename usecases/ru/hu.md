@@ -1,7 +1,7 @@
 <a id="case-642"></a>
 ### Пример 642: [Игра SkyRift](https://x.com/PlayAstrocade/status/2131795096723206491) (автор [@PlayAstrocade](https://x.com/PlayAstrocade))
 
-[К галерее](../../README_ru.md#case-642) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-642) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

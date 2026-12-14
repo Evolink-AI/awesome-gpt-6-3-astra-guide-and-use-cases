@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### Fall 625: [Spieldemo·Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (von [@cahwar413](https://x.com/cahwar413))
 
-[Zur Galerie](../../README_de.md#case-625) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

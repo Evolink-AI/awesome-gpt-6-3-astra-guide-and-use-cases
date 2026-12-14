@@ -1,7 +1,7 @@
 <a id="case-1079"></a>
 ### Caso 1079: [Modelo·WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (por [@teddyaisi](https://x.com/teddyaisi))
 
-[Voltar à galeria](../../README_pt.md#case-1079) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 

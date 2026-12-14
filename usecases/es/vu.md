@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### Caso 1146: [Anuncio·Gameplay](https://x.com/clanhj611/status/2131619134916198851) (por [@clanhj611](https://x.com/clanhj611))
 
-[Volver a la galería](../../README_es.md#case-1146) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### Пример 819: [Модель Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (автор [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[К галерее](../../README_ru.md#case-819) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

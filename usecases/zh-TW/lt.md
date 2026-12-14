@@ -1,7 +1,7 @@
 <a id="case-785"></a>
 ### 案例 785: [概念片·機甲](https://x.com/jl19831113/status/2131742684008108153) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[返回畫廊](../../README_zh-TW.md#case-785) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-785) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

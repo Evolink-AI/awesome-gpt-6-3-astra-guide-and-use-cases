@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### Fall 529: [3D-Umgebung·NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (von [@zengtao197](https://x.com/zengtao197))
 
-[Zur Galerie](../../README_de.md#case-529) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

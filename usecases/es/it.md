@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### Caso 677: [Juego·Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (por [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[Volver a la galería](../../README_es.md#case-677) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

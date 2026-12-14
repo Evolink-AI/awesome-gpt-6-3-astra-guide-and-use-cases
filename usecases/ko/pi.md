@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### 사례 918: [악보·Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (제작자 [@tirthaexe](https://x.com/tirthaexe))
 
-[갤러리로 돌아가기](../../README_ko.md#case-918) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

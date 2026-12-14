@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### 案例 743: [建模·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (作者 [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[返回画廊](../../README_zh-CN.md#case-743) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

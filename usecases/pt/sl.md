@@ -1,7 +1,7 @@
 <a id="case-1029"></a>
 ### Caso 1029: [Análise·Tennis × 3](https://x.com/coolish/status/2131664006205341734) (por [@coolish](https://x.com/coolish))
 
-[Voltar à galeria](../../README_pt.md#case-1029) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 

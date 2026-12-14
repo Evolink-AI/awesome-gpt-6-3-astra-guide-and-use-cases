@@ -1,7 +1,7 @@
 <a id="case-456"></a>
 ### 事例 456: [ゲーム·Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (作者 [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
-[一覧に戻る](../../README_ja.md#case-456) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-456) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

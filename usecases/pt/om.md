@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### Caso 886: [Cena·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (por [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[Voltar à galeria](../../README_pt.md#case-886) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

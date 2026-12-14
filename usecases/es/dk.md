@@ -1,7 +1,7 @@
 <a id="case-488"></a>
 ### Caso 488: [Juego·Racing @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (por [@DeryaTR_](https://x.com/DeryaTR_))
 
-[Volver a la galería](../../README_es.md#case-488) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-488) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

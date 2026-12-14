@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### 事例 1062: [短編·2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (作者 [@noahsolomon](https://x.com/noahsolomon))
 
-[一覧に戻る](../../README_ja.md#case-1062) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

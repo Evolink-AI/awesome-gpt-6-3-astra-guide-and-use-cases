@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### 事例 745: [ゲーム·Map](https://x.com/LumenGameDev/status/2131753865142022325) (作者 [@LumenGameDev](https://x.com/LumenGameDev))
 
-[一覧に戻る](../../README_ja.md#case-745) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

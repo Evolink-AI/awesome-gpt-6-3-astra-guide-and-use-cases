@@ -1,7 +1,7 @@
 <a id="case-749"></a>
 ### Case 749: [Short film · Space](https://x.com/blueemi99/status/2131751164576149643) (by [@blueemi99](https://x.com/blueemi99))
 
-[Back to gallery](../README.md#case-749) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-749) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

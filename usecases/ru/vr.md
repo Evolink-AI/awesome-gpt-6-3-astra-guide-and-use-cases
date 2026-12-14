@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### Пример 1143: [Модель Lamp](https://x.com/csodafactory/status/2131600344660717881) (автор [@csodafactory](https://x.com/csodafactory))
 
-[К галерее](../../README_ru.md#case-1143) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

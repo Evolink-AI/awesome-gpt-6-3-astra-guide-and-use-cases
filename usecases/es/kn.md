@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### Caso 743: [Modelo·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (por [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[Volver a la galería](../../README_es.md#case-743) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

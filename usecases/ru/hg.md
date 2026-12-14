@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### Пример 628: [Мир Expo](https://x.com/AI_News_KACKY/status/2131799858927620380) (автор [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[К галерее](../../README_ru.md#case-628) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

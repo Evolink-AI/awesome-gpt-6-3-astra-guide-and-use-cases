@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### 事例 1035: [短編·Stop motion](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (作者 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[一覧に戻る](../../README_ja.md#case-1035) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

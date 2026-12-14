@@ -1,7 +1,7 @@
 <a id="case-996"></a>
 ### Caso 996: [Concepto·仙侠](https://x.com/jl19831113/status/2131672927460540677) (por [@jl19831113](https://x.com/jl19831113))
 
-[Volver a la galería](../../README_es.md#case-996) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-996) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

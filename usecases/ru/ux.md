@@ -1,7 +1,7 @@
 <a id="case-1113"></a>
 ### Пример 1113: [Клип Idol](https://x.com/nayuengin/status/2131609650802176153) (автор [@nayuengin](https://x.com/nayuengin))
 
-[К галерее](../../README_ru.md#case-1113) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

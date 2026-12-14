@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### Örnek 738: [Tanıtım filmi·Essays](https://x.com/packyM/status/2131756994801414183) (yazan [@packyM](https://x.com/packyM))
 
-[Galeriye dön](../../README_tr.md#case-738) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

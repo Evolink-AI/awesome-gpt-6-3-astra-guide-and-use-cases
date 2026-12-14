@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### 事例 880: [短編·City](https://x.com/YxzRainy/status/2131715050457182567) (作者 [@YxzRainy](https://x.com/YxzRainy))
 
-[一覧に戻る](../../README_ja.md#case-880) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

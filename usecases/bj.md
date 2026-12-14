@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### Case 415: [Promotional film · Raptor 3](https://x.com/superalesha/status/2131936067129573447) (by [@superalesha](https://x.com/superalesha))
 
-[Back to gallery](../README.md#case-415) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

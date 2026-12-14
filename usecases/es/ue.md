@@ -1,7 +1,7 @@
 <a id="case-1094"></a>
 ### Caso 1094: [Escena·Voxel](https://x.com/op7418/status/2131614998304841943) (por [@op7418](https://x.com/op7418))
 
-[Volver a la galería](../../README_es.md#case-1094) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1094) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

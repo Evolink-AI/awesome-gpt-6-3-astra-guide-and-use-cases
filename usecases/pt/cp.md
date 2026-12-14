@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### Caso 457: [Cena·Café](https://x.com/turingou/status/2131898800461816154) (por [@turingou](https://x.com/turingou))
 
-[Voltar à galeria](../../README_pt.md#case-457) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

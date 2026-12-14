@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### 사례 947: [공간·Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (제작자 [@arsh_goyal](https://x.com/arsh_goyal))
 
-[갤러리로 돌아가기](../../README_ko.md#case-947) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

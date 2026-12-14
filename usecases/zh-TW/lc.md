@@ -1,7 +1,7 @@
 <a id="case-768"></a>
 ### 案例 768: [短片·人類](https://x.com/ivanainai/status/2131746050108998072) (作者 [@ivanainai](https://x.com/ivanainai))
 
-[返回畫廊](../../README_zh-TW.md#case-768) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-768) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

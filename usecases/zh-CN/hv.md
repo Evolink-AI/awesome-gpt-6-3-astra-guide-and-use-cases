@@ -1,7 +1,7 @@
 <a id="case-643"></a>
 ### 案例 643: [MV剪辑·Suno @tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) (作者 [@tsuchinao83](https://x.com/tsuchinao83))
 
-[返回画廊](../../README_zh-CN.md#case-643) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-643) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

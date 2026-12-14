@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### 事例 755: [背景·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (作者 [@sepianote](https://x.com/sepianote))
 
-[一覧に戻る](../../README_ja.md#case-755) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

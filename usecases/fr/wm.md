@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### Cas 1174: [Décor·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (par [@nicky_sap](https://x.com/nicky_sap))
 
-[Retour à la galerie](../../README_fr.md#case-1174) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

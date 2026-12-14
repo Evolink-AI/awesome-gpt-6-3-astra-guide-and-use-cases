@@ -1,7 +1,7 @@
 <a id="case-928"></a>
 ### 사례 928: [공간·Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (제작자 [@ann_nnng](https://x.com/ann_nnng))
 
-[갤러리로 돌아가기](../../README_ko.md#case-928) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-928) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

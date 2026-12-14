@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### Örnek 411: [Kısa film·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (yazan [@DXtR_OW](https://x.com/DXtR_OW))
 
-[Galeriye dön](../../README_tr.md#case-411) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

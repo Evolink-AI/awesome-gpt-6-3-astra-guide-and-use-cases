@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### Пример 644: [Жест Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (автор [@Lumitri_x](https://x.com/Lumitri_x))
 
-[К галерее](../../README_ru.md#case-644) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

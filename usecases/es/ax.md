@@ -1,7 +1,7 @@
 <a id="case-393"></a>
 ### Caso 393: [Movimiento·Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (por [@misakagogogo](https://x.com/misakagogogo))
 
-[Volver a la galería](../../README_es.md#case-393) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-393) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

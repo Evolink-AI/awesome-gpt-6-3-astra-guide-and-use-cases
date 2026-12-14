@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### Fall 444: [3D-Umgebung·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (von [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[Zur Galerie](../../README_de.md#case-444) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### 사례 811: [분석·Manchester United](https://x.com/F_Edits/status/2131736420746182822) (제작자 [@F_Edits](https://x.com/F_Edits))
 
-[갤러리로 돌아가기](../../README_ko.md#case-811) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### 事例 817: [画面·Website](https://x.com/SiftByte/status/2131734375377289498) (作者 [@SiftByte](https://x.com/SiftByte))
 
-[一覧に戻る](../../README_ja.md#case-817) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

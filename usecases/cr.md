@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### Case 459: [Replay analysis · Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (by [@TypeNora](https://x.com/TypeNora))
 
-[Back to gallery](../README.md#case-459) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 

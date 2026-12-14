@@ -1,7 +1,7 @@
 <a id="case-534"></a>
 ### Case 534: [Game demo · Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (by [@SamGCoder](https://x.com/SamGCoder))
 
-[Back to gallery](../README.md#case-534) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-534) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

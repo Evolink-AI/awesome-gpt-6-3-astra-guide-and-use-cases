@@ -1,7 +1,7 @@
 <a id="case-930"></a>
 ### Пример 930: [Кино Gacha @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (автор [@haru_yanagi](https://x.com/haru_yanagi))
 
-[К галерее](../../README_ru.md#case-930) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-930) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### Case 667: [Short film · 玄霆](https://x.com/Dav338876/status/2131786777992257956) (by [@Dav338876](https://x.com/Dav338876))
 
-[Back to gallery](../README.md#case-667) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

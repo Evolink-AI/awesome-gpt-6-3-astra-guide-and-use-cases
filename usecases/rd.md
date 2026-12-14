@@ -1,7 +1,7 @@
 <a id="case-985"></a>
 ### Case 985: [Motion recreation · きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (by [@spiral_666_life](https://x.com/spiral_666_life))
 
-[Back to gallery](../README.md#case-985) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-985) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

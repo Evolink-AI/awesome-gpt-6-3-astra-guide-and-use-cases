@@ -1,7 +1,7 @@
 <a id="case-932"></a>
 ### 事例 932: [ゲーム·Racing @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (作者 [@Xiemaimai610](https://x.com/Xiemaimai610))
 
-[一覧に戻る](../../README_ja.md#case-932) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-932) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

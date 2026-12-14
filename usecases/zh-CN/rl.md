@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### 案例 993: [建模·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (作者 [@ErenAILab](https://x.com/ErenAILab))
 
-[返回画廊](../../README_zh-CN.md#case-993) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

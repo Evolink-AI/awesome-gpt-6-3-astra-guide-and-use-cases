@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### Caso 1041: [Anúncio·5000 years](https://x.com/miomm0766/status/2131656787577475471) (por [@miomm0766](https://x.com/miomm0766))
 
-[Voltar à galeria](../../README_pt.md#case-1041) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **Assista sem som e marque quando o tema fica claro.**
 

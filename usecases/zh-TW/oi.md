@@ -1,7 +1,7 @@
 <a id="case-882"></a>
 ### 案例 882: [建模·Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (作者 [@hayushuu1ft](https://x.com/hayushuu1ft))
 
-[返回畫廊](../../README_zh-TW.md#case-882) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-882) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

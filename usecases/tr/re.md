@@ -1,7 +1,7 @@
 <a id="case-986"></a>
 ### Örnek 986: [3B ortam·Three.js @_3912657840](https://x.com/_3912657840/status/2131677338085753129) (yazan [@_3912657840](https://x.com/_3912657840))
 
-[Galeriye dön](../../README_tr.md#case-986) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-986) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

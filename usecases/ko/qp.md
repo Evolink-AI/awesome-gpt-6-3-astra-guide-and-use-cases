@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### 사례 961: [편집·China](https://x.com/Elleelledu/status/2131686799483548040) (제작자 [@Elleelledu](https://x.com/Elleelledu))
 
-[갤러리로 돌아가기](../../README_ko.md#case-961) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

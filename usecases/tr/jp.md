@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### Örnek 709: [Hareket canlandırma·Monocular](https://x.com/DerekNee/status/2131771166012661948) (yazan [@DerekNee](https://x.com/DerekNee))
 
-[Galeriye dön](../../README_tr.md#case-709) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

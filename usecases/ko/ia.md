@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### 사례 658: [미술·Rain](https://x.com/argofowl/status/2131788938046246978) (제작자 [@argofowl](https://x.com/argofowl))
 
-[갤러리로 돌아가기](../../README_ko.md#case-658) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

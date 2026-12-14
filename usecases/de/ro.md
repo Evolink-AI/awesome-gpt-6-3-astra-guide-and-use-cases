@@ -1,7 +1,7 @@
 <a id="case-996"></a>
 ### Fall 996: [Spielkonzept·仙侠](https://x.com/jl19831113/status/2131672927460540677) (von [@jl19831113](https://x.com/jl19831113))
 
-[Zur Galerie](../../README_de.md#case-996) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-996) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

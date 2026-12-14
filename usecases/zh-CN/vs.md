@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### 案例 1144: [短片·权谋](https://x.com/xiangning0/status/2131600177840415118) (作者 [@xiangning0](https://x.com/xiangning0))
 
-[返回画廊](../../README_zh-CN.md#case-1144) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

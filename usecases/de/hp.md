@@ -1,7 +1,7 @@
 <a id="case-637"></a>
 ### Fall 637: [Simulationsversuch·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (von [@nickbaumann_](https://x.com/nickbaumann_))
 
-[Zur Galerie](../../README_de.md#case-637) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-637) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

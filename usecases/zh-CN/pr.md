@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### 案例 927: [短片·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (作者 [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[返回画廊](../../README_zh-CN.md#case-927) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

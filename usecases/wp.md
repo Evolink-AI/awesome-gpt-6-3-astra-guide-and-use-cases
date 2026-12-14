@@ -1,7 +1,7 @@
 <a id="case-1177"></a>
 ### Case 1177: [Game demo · Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (by [@CHAPTER0423](https://x.com/CHAPTER0423))
 
-[Back to gallery](../README.md#case-1177) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

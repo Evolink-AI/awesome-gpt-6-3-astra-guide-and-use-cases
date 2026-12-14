@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### 案例 683: [短片·木椅](https://x.com/Zyphorrl/status/2131781987471921551) (作者 [@Zyphorrl](https://x.com/Zyphorrl))
 
-[返回畫廊](../../README_zh-TW.md#case-683) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

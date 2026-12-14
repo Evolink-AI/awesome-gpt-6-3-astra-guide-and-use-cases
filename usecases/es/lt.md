@@ -1,7 +1,7 @@
 <a id="case-785"></a>
 ### Caso 785: [Concepto·Mecha](https://x.com/jl19831113/status/2131742684008108153) (por [@jl19831113](https://x.com/jl19831113))
 
-[Volver a la galería](../../README_es.md#case-785) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-785) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

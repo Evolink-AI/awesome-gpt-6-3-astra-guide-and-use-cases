@@ -1,7 +1,7 @@
 <a id="case-1111"></a>
 ### Fall 1111: [Musikvideo·リーチ](https://x.com/1oveWolfgirl/status/2131609989924184102) (von [@1oveWolfgirl](https://x.com/1oveWolfgirl))
 
-[Zur Galerie](../../README_de.md#case-1111) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1111) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

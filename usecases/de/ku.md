@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### Fall 750: [3D-Modell·Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (von [@erik_kokalj](https://x.com/erik_kokalj))
 
-[Zur Galerie](../../README_de.md#case-750) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

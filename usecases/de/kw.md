@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### Fall 752: [Werbefilm·見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (von [@junhagemay](https://x.com/junhagemay))
 
-[Zur Galerie](../../README_de.md#case-752) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

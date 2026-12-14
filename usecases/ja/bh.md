@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### 事例 413: [背景·Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (作者 [@realEstateTrent](https://x.com/realEstateTrent))
 
-[一覧に戻る](../../README_ja.md#case-413) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

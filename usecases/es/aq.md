@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### Caso 386: [Movimiento·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Volver a la galería](../../README_es.md#case-386) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

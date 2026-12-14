@@ -1,7 +1,7 @@
 <a id="case-702"></a>
 ### Case 702: [Game demo · Rooftop](https://x.com/ChaosWalk3r/status/2131775253349269734) (by [@ChaosWalk3r](https://x.com/ChaosWalk3r))
 
-[Back to gallery](../README.md#case-702) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-702) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

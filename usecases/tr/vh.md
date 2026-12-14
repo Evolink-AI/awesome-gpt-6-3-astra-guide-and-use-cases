@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### Örnek 1133: [Oyun demosu·VFX](https://x.com/morizou12011/status/2131604032494108868) (yazan [@morizou12011](https://x.com/morizou12011))
 
-[Galeriye dön](../../README_tr.md#case-1133) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-671"></a>
 ### Пример 671: [Кино Mirror symmetry](https://x.com/morinomichi_311/status/2131785484749938703) (автор [@morinomichi_311](https://x.com/morinomichi_311))
 
-[К галерее](../../README_ru.md#case-671) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-671) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

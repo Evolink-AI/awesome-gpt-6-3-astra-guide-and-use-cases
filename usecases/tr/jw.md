@@ -1,7 +1,7 @@
 <a id="case-716"></a>
 ### Örnek 716: [Kısa film·Anatomy of Awe](https://x.com/JasonSilva/status/2131766558091579813) (yazan [@JasonSilva](https://x.com/JasonSilva))
 
-[Galeriye dön](../../README_tr.md#case-716) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-716) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

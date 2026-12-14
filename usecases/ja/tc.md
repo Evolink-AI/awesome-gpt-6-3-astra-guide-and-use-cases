@@ -1,7 +1,7 @@
 <a id="case-1056"></a>
 ### 事例 1056: [短編·15 s](https://x.com/vincent_ddup/status/2131626576554987698) (作者 [@vincent_ddup](https://x.com/vincent_ddup))
 
-[一覧に戻る](../../README_ja.md#case-1056) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1056) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

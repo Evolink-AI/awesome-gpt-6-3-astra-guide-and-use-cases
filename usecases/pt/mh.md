@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### Caso 809: [Interface·Chat](https://x.com/kanon_chikin/status/2131736933298848128) (por [@kanon_chikin](https://x.com/kanon_chikin))
 
-[Voltar à galeria](../../README_pt.md#case-809) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 

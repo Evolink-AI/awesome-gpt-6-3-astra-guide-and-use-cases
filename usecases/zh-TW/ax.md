@@ -1,7 +1,7 @@
 <a id="case-393"></a>
 ### 案例 393: [動作·Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (作者 [@misakagogogo](https://x.com/misakagogogo))
 
-[返回畫廊](../../README_zh-TW.md#case-393) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-393) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

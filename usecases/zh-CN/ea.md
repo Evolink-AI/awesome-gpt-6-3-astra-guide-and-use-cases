@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### 案例 514: [音乐·DJ](https://x.com/GuliMoreno/status/2131861655885652026) (作者 [@GuliMoreno](https://x.com/GuliMoreno))
 
-[返回画廊](../../README_zh-CN.md#case-514) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 

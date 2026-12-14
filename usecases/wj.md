@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### Case 1171: [3D model · Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (by [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[Back to gallery](../README.md#case-1171) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

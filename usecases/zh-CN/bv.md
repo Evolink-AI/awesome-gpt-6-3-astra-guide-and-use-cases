@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### 案例 427: [界面·PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (作者 [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[返回画廊](../../README_zh-CN.md#case-427) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 

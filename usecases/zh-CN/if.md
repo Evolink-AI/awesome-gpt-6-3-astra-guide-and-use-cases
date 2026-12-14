@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### 案例 663: [短片·夸张 AI 风格 @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (作者 [@jasonemkay](https://x.com/jasonemkay))
 
-[返回画廊](../../README_zh-CN.md#case-663) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### 案例 1110: [短片·星际穿梭](https://x.com/j4kcdq/status/2131609992218202535) (作者 [@j4kcdq](https://x.com/j4kcdq))
 
-[返回画廊](../../README_zh-CN.md#case-1110) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

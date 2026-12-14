@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### 事例 449: [背景·Monet](https://x.com/afrop_afr/status/2131907185756229668) (作者 [@afrop_afr](https://x.com/afrop_afr))
 
-[一覧に戻る](../../README_ja.md#case-449) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

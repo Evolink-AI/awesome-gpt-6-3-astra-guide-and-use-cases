@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### 사례 660: [모델·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (제작자 [@GrantSlatton](https://x.com/GrantSlatton))
 
-[갤러리로 돌아가기](../../README_ko.md#case-660) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

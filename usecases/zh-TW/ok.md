@@ -1,7 +1,7 @@
 <a id="case-884"></a>
 ### 案例 884: [游戲·地牢](https://x.com/Qusai_Allaham/status/2131713794342621625) (作者 [@Qusai_Allaham](https://x.com/Qusai_Allaham))
 
-[返回畫廊](../../README_zh-TW.md#case-884) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-884) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

@@ -1,7 +1,7 @@
 <a id="case-985"></a>
 ### Пример 985: [Жест きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (автор [@spiral_666_life](https://x.com/spiral_666_life))
 
-[К галерее](../../README_ru.md#case-985) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-985) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

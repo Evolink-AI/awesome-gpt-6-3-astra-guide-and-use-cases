@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### Cas 911: [Décor·Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (par [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Retour à la galerie](../../README_fr.md#case-911) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

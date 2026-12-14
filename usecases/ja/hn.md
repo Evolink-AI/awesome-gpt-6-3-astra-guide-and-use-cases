@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### 事例 635: [ゲーム·Rio](https://x.com/magdiel_rb/status/2131796517593682083) (作者 [@magdiel_rb](https://x.com/magdiel_rb))
 
-[一覧に戻る](../../README_ja.md#case-635) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

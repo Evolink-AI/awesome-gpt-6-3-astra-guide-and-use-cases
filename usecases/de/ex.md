@@ -1,7 +1,7 @@
 <a id="case-537"></a>
 ### Fall 537: [Spielanalyse·Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (von [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
-[Zur Galerie](../../README_de.md#case-537) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-537) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

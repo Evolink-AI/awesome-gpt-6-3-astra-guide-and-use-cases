@@ -1,7 +1,7 @@
 <a id="case-746"></a>
 ### Case 746: [Promotional film · Astra](https://x.com/bobolv235824/status/2131752288377061712) (by [@bobolv235824](https://x.com/bobolv235824))
 
-[Back to gallery](../README.md#case-746) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-746) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### Case 517: [3D environment · Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (by [@ramintahbaz](https://x.com/ramintahbaz))
 
-[Back to gallery](../README.md#case-517) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

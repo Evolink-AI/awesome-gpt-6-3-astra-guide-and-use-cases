@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### 案例 982: [場景·圆明园](https://x.com/Delroy715/status/2131678339857625329) (作者 [@Delroy715](https://x.com/Delroy715))
 
-[返回畫廊](../../README_zh-TW.md#case-982) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

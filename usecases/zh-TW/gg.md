@@ -1,7 +1,7 @@
 <a id="case-592"></a>
 ### 案例 592: [建模·Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (作者 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[返回畫廊](../../README_zh-TW.md#case-592) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-592) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

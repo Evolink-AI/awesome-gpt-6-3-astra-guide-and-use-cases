@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### Fall 921: [3D-Umgebung·Bosch](https://x.com/odin_free/status/2131701352963137971) (von [@odin_free](https://x.com/odin_free))
 
-[Zur Galerie](../../README_de.md#case-921) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

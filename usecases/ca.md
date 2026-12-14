@@ -1,7 +1,7 @@
 <a id="case-442"></a>
 ### Case 442: [Motion recreation · Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (by [@grmchn4ai](https://x.com/grmchn4ai))
 
-[Back to gallery](../README.md#case-442) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-442) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

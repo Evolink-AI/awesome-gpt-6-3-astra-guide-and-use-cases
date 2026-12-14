@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### 사례 1141: [동작·菲比](https://x.com/forgivingbaby/status/2131600749062963609) (제작자 [@forgivingbaby](https://x.com/forgivingbaby))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1141) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

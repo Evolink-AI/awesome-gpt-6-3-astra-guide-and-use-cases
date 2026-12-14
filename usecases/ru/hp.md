@@ -1,7 +1,7 @@
 <a id="case-637"></a>
 ### Пример 637: [Опыт 3v3](https://x.com/nickbaumann_/status/2131796222448894131) (автор [@nickbaumann_](https://x.com/nickbaumann_))
 
-[К галерее](../../README_ru.md#case-637) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-637) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

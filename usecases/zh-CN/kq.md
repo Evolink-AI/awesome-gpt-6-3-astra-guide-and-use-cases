@@ -1,7 +1,7 @@
 <a id="case-746"></a>
 ### 案例 746: [宣传片·Astra](https://x.com/bobolv235824/status/2131752288377061712) (作者 [@bobolv235824](https://x.com/bobolv235824))
 
-[返回画廊](../../README_zh-CN.md#case-746) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-746) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

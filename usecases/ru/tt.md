@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### Пример 1073: [Мир Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (автор [@pragyamisra](https://x.com/pragyamisra))
 
-[К галерее](../../README_ru.md#case-1073) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

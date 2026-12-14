@@ -1,7 +1,7 @@
 <a id="case-591"></a>
 ### Пример 591: [Модель Photomatch](https://x.com/conpachi1/status/2131818493117125062) (автор [@conpachi1](https://x.com/conpachi1))
 
-[К галерее](../../README_ru.md#case-591) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-591) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

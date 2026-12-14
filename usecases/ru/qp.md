@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Пример 961: [Монтаж China](https://x.com/Elleelledu/status/2131686799483548040) (автор [@Elleelledu](https://x.com/Elleelledu))
 
-[К галерее](../../README_ru.md#case-961) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

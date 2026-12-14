@@ -1,7 +1,7 @@
 <a id="case-715"></a>
 ### 事例 715: [短編·Three.js @Liuhua](https://x.com/Liuhua/status/2131767279247663524) (作者 [@Liuhua](https://x.com/Liuhua))
 
-[一覧に戻る](../../README_ja.md#case-715) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-715) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

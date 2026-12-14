@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### Örnek 766: [Simülasyon·Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (yazan [@Jaenam97](https://x.com/Jaenam97))
 
-[Galeriye dön](../../README_tr.md#case-766) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

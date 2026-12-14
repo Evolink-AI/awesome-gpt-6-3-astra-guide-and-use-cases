@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### 事例 742: [音楽·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (作者 [@krassenstein](https://x.com/krassenstein))
 
-[一覧に戻る](../../README_ja.md#case-742) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

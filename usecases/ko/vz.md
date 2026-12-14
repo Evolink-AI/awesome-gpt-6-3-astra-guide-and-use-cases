@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### 사례 1151: [공간·Somme](https://x.com/john__allard/status/2131896385876439300) (제작자 [@john__allard](https://x.com/john__allard))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1151) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

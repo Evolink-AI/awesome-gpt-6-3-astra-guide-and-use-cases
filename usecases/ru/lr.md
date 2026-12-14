@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### Пример 783: [Кино Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (автор [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[К галерее](../../README_ru.md#case-783) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

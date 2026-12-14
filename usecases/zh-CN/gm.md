@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### 案例 598: [视听·Three.js](https://x.com/YildizDikme/status/2131815048704057476) (作者 [@YildizDikme](https://x.com/YildizDikme))
 
-[返回画廊](../../README_zh-CN.md#case-598) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

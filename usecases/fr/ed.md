@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### Cas 517: [Décor·Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (par [@ramintahbaz](https://x.com/ramintahbaz))
 
-[Retour à la galerie](../../README_fr.md#case-517) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

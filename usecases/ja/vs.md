@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### 事例 1144: [短編·权谋](https://x.com/xiangning0/status/2131600177840415118) (作者 [@xiangning0](https://x.com/xiangning0))
 
-[一覧に戻る](../../README_ja.md#case-1144) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

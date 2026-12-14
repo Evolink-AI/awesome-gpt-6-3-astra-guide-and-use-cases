@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### Case 922: [Short film · 千里江山](https://x.com/Rainandust/status/2131701062138835011) (by [@Rainandust](https://x.com/Rainandust))
 
-[Back to gallery](../README.md#case-922) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

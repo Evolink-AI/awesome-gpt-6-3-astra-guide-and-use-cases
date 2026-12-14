@@ -1,7 +1,7 @@
 <a id="case-1037"></a>
 ### 事例 1037: [背景·Blender @MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) (作者 [@MarcileneO61550](https://x.com/MarcileneO61550))
 
-[一覧に戻る](../../README_ja.md#case-1037) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1037) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

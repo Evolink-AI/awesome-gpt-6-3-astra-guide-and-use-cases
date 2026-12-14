@@ -1,7 +1,7 @@
 <a id="case-610"></a>
 ### 事例 610: [音楽映像·Reference material](https://x.com/rai_kotonoha/status/2131809451514683473) (作者 [@rai_kotonoha](https://x.com/rai_kotonoha))
 
-[一覧に戻る](../../README_ja.md#case-610) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-610) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

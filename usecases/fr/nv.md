@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### Cas 859: [Décor·West Pier](https://x.com/charliejhills/status/2131723139512217715) (par [@charliejhills](https://x.com/charliejhills))
 
-[Retour à la galerie](../../README_fr.md#case-859) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

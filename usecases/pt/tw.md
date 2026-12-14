@@ -1,7 +1,7 @@
 <a id="case-1076"></a>
 ### Caso 1076: [Cena·Home @Dimillian](https://x.com/Dimillian/status/2131619082755555557) (por [@Dimillian](https://x.com/Dimillian))
 
-[Voltar à galeria](../../README_pt.md#case-1076) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1076) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

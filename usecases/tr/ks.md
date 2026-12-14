@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### Örnek 748: [3B model·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (yazan [@ukihiro41](https://x.com/ukihiro41))
 
-[Galeriye dön](../../README_tr.md#case-748) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

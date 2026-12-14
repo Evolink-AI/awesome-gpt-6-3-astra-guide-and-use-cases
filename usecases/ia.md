@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### Case 658: [Visual study · Rain](https://x.com/argofowl/status/2131788938046246978) (by [@argofowl](https://x.com/argofowl))
 
-[Back to gallery](../README.md#case-658) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

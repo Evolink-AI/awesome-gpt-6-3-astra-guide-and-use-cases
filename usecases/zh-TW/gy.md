@@ -1,7 +1,7 @@
 <a id="case-610"></a>
 ### 案例 610: [MV剪輯·參考素材](https://x.com/rai_kotonoha/status/2131809451514683473) (作者 [@rai_kotonoha](https://x.com/rai_kotonoha))
 
-[返回畫廊](../../README_zh-TW.md#case-610) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-610) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

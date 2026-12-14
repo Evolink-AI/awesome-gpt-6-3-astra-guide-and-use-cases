@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### Пример 444: [Мир IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (автор [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[К галерее](../../README_ru.md#case-444) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

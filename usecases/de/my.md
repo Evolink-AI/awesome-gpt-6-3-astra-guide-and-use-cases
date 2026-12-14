@@ -1,7 +1,7 @@
 <a id="case-826"></a>
 ### Fall 826: [Kurzfilm·武蔵小山](https://x.com/musashi_koyama/status/2131731625939816725) (von [@musashi_koyama](https://x.com/musashi_koyama))
 
-[Zur Galerie](../../README_de.md#case-826) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-826) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

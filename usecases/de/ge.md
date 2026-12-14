@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### Fall 590: [Videoschnitt·Python](https://x.com/reach_vb/status/2131819093120471546) (von [@reach_vb](https://x.com/reach_vb))
 
-[Zur Galerie](../../README_de.md#case-590) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

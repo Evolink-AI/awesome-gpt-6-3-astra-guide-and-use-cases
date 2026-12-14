@@ -1,7 +1,7 @@
 <a id="case-958"></a>
 ### Cas 958: [Film·Sky](https://x.com/m_ferreira28/status/2131687256788545581) (par [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Retour à la galerie](../../README_fr.md#case-958) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-958) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

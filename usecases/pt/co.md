@@ -1,7 +1,7 @@
 <a id="case-456"></a>
 ### Caso 456: [Jogo·Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (por [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
-[Voltar à galeria](../../README_pt.md#case-456) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-456) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

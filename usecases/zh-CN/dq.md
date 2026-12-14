@@ -1,7 +1,7 @@
 <a id="case-494"></a>
 ### 案例 494: [短片·Bitcoin](https://x.com/lylepratt/status/2131874343705538688) (作者 [@lylepratt](https://x.com/lylepratt))
 
-[返回画廊](../../README_zh-CN.md#case-494) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-494) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

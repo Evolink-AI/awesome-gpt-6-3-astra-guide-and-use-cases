@@ -1,7 +1,7 @@
 <a id="case-488"></a>
 ### 事例 488: [ゲーム·Racing @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
-[一覧に戻る](../../README_ja.md#case-488) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-488) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

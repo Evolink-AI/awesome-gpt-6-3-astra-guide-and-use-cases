@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### Пример 714: [Игра Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (автор [@Lummox_eth](https://x.com/Lummox_eth))
 
-[К галерее](../../README_ru.md#case-714) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

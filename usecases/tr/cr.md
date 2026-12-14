@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### Örnek 459: [Tekrar analizi·Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (yazan [@TypeNora](https://x.com/TypeNora))
 
-[Galeriye dön](../../README_tr.md#case-459) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **Kritik anda durdurup anlatımı görüntüyle karşılaştırın.**
 

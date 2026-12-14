@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### Case 897: [3D environment · Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (by [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[Back to gallery](../README.md#case-897) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

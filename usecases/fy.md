@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### Case 574: [Game demo · Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (by [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[Back to gallery](../README.md#case-574) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

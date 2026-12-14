@@ -1,7 +1,7 @@
 <a id="case-854"></a>
 ### Cas 854: [Jeu·Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (par [@PenguinWeb3](https://x.com/PenguinWeb3))
 
-[Retour à la galerie](../../README_fr.md#case-854) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-854) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

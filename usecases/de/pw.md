@@ -1,7 +1,7 @@
 <a id="case-932"></a>
 ### Fall 932: [Spieldemo·Racing @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (von [@Xiemaimai610](https://x.com/Xiemaimai610))
 
-[Zur Galerie](../../README_de.md#case-932) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-932) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

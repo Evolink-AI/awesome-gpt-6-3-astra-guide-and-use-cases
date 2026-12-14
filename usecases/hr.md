@@ -1,7 +1,7 @@
 <a id="case-639"></a>
 ### Case 639: [Sound and music · Yodel](https://x.com/cocktailpeanut/status/2131795830822572159) (by [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[Back to gallery](../README.md#case-639) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-639) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

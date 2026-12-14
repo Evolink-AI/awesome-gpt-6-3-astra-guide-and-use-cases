@@ -1,7 +1,7 @@
 <a id="case-704"></a>
 ### Пример 704: [Макет Liquid Glass @double_asa](https://x.com/double_asa/status/2131772863501976055) (автор [@double_asa](https://x.com/double_asa))
 
-[К галерее](../../README_ru.md#case-704) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-704) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

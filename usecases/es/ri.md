@@ -1,7 +1,7 @@
 <a id="case-990"></a>
 ### Caso 990: [Interfaz·Portfolio @Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) (por [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
-[Volver a la galería](../../README_es.md#case-990) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

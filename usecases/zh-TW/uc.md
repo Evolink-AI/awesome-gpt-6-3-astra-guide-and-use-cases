@@ -1,7 +1,7 @@
 <a id="case-1092"></a>
 ### 案例 1092: [剪輯·腳本](https://x.com/jamisafari/status/2131615258536235100) (作者 [@jamisafari](https://x.com/jamisafari))
 
-[返回畫廊](../../README_zh-TW.md#case-1092) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1092) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

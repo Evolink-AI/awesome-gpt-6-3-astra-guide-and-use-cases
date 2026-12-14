@@ -1,7 +1,7 @@
 <a id="case-1163"></a>
 ### Örnek 1163: [Oyun demosu·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (yazan [@misebo2001](https://x.com/misebo2001))
 
-[Galeriye dön](../../README_tr.md#case-1163) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1163) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### Cas 661: [Décor·大稻埕](https://x.com/pirrer/status/2131788345491784027) (par [@pirrer](https://x.com/pirrer))
 
-[Retour à la galerie](../../README_fr.md#case-661) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

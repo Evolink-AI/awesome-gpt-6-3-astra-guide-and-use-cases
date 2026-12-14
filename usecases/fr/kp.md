@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### Cas 745: [Jeu·Map](https://x.com/LumenGameDev/status/2131753865142022325) (par [@LumenGameDev](https://x.com/LumenGameDev))
 
-[Retour à la galerie](../../README_fr.md#case-745) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

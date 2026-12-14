@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### Пример 782: [Опыт Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (автор [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[К галерее](../../README_ru.md#case-782) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

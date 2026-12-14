@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### Case 1104: [Promotional film · レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (by [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[Back to gallery](../README.md#case-1104) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

@@ -1,7 +1,7 @@
 <a id="case-1071"></a>
 ### Case 1071: [Short film · Blender @cccch1mneyyyy](https://x.com/cccch1mneyyyy/status/2131620056899719638) (by [@cccch1mneyyyy](https://x.com/cccch1mneyyyy))
 
-[Back to gallery](../README.md#case-1071) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1071) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

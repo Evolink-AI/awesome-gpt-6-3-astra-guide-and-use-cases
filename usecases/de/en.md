@@ -1,7 +1,7 @@
 <a id="case-527"></a>
 ### Fall 527: [Kurzfilm·Three.js @chetaslua](https://x.com/chetaslua/status/2131852695753707870) (von [@chetaslua](https://x.com/chetaslua))
 
-[Zur Galerie](../../README_de.md#case-527) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-527) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### 사례 949: [뮤직비디오·Original](https://x.com/COU194982032450/status/2131690775645741126) (제작자 [@COU194982032450](https://x.com/COU194982032450))
 
-[갤러리로 돌아가기](../../README_ko.md#case-949) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

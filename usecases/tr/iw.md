@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### Örnek 680: [Görsel çalışma·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (yazan [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[Galeriye dön](../../README_tr.md#case-680) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

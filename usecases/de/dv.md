@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### Fall 499: [3D-Modell·Serenity](https://x.com/martin_casado/status/2131870214698778818) (von [@martin_casado](https://x.com/martin_casado))
 
-[Zur Galerie](../../README_de.md#case-499) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### 案例 1026: [場景·兵馬俑](https://x.com/wanxubo/status/2131665505706786894) (作者 [@wanxubo](https://x.com/wanxubo))
 
-[返回畫廊](../../README_zh-TW.md#case-1026) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

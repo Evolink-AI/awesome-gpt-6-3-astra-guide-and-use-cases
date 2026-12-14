@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### Örnek 1149: [Kısa film·If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (yazan [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[Galeriye dön](../../README_tr.md#case-1149) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

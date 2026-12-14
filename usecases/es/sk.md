@@ -1,7 +1,7 @@
 <a id="case-1028"></a>
 ### Caso 1028: [Modelo·Procedural](https://x.com/SamGCoder/status/2131664668850790627) (por [@SamGCoder](https://x.com/SamGCoder))
 
-[Volver a la galería](../../README_es.md#case-1028) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1028) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### Caso 1025: [Corto·Ray tracing](https://x.com/karyabangjumawa/status/2131666078208274535) (por [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[Volver a la galería](../../README_es.md#case-1025) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

@@ -1,7 +1,7 @@
 <a id="case-827"></a>
 ### 案例 827: [游戏·烬月](https://x.com/leo114119/status/2131731543391437207) (作者 [@leo114119](https://x.com/leo114119))
 
-[返回画廊](../../README_zh-CN.md#case-827) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-827) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

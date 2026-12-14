@@ -1,7 +1,7 @@
 <a id="case-847"></a>
 ### 事例 847: [ゲーム·Racing @fekdaoui](https://x.com/fekdaoui/status/2131727164479361045) (作者 [@fekdaoui](https://x.com/fekdaoui))
 
-[一覧に戻る](../../README_ja.md#case-847) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-847) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

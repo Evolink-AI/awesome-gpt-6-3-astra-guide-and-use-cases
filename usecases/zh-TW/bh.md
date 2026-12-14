@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### 案例 413: [場景·查理·芒格](https://x.com/realEstateTrent/status/2131938811169132587) (作者 [@realEstateTrent](https://x.com/realEstateTrent))
 
-[返回畫廊](../../README_zh-TW.md#case-413) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

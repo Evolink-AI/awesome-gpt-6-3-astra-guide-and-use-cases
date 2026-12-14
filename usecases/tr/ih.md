@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### Örnek 665: [Video düzenleme·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (yazan [@AIWarper](https://x.com/AIWarper))
 
-[Galeriye dön](../../README_tr.md#case-665) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

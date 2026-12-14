@@ -1,7 +1,7 @@
 <a id="case-965"></a>
 ### Case 965: [3D model · Python](https://x.com/Leviwoyun/status/2131683780322836545) (by [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Back to gallery](../README.md#case-965) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-965) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

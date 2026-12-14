@@ -1,7 +1,7 @@
 <a id="case-463"></a>
 ### 事例 463: [短編·Supercomputer](https://x.com/superalesha/status/2131893782291616211) (作者 [@superalesha](https://x.com/superalesha))
 
-[一覧に戻る](../../README_ja.md#case-463) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-463) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

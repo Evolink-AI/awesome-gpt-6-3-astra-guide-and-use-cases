@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### Örnek 999: [Kısa film·Fireball](https://x.com/masato_51/status/2131671571995750495) (yazan [@masato_51](https://x.com/masato_51))
 
-[Galeriye dön](../../README_tr.md#case-999) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

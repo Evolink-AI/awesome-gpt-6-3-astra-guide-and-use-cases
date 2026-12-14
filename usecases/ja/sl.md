@@ -1,7 +1,7 @@
 <a id="case-1029"></a>
 ### 事例 1029: [解説·Tennis × 3](https://x.com/coolish/status/2131664006205341734) (作者 [@coolish](https://x.com/coolish))
 
-[一覧に戻る](../../README_ja.md#case-1029) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

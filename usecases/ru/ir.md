@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### Пример 675: [Ролик Podcast](https://x.com/stalman/status/2131784187539787913) (автор [@stalman](https://x.com/stalman))
 
-[К галерее](../../README_ru.md#case-675) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

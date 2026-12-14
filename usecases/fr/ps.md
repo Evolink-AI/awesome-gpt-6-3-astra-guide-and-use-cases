@@ -1,7 +1,7 @@
 <a id="case-928"></a>
 ### Cas 928: [Décor·Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (par [@ann_nnng](https://x.com/ann_nnng))
 
-[Retour à la galerie](../../README_fr.md#case-928) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-928) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

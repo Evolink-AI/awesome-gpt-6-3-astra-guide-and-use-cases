@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### Örnek 502: [3B ortam·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (yazan [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[Galeriye dön](../../README_tr.md#case-502) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

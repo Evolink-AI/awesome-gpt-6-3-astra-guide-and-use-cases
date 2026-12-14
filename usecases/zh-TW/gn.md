@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### 案例 599: [場景·住宅 @doomdave](https://x.com/doomdave/status/2131814818164424718) (作者 [@doomdave](https://x.com/doomdave))
 
-[返回畫廊](../../README_zh-TW.md#case-599) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

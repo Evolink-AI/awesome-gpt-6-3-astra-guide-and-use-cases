@@ -1,7 +1,7 @@
 <a id="case-890"></a>
 ### Örnek 890: [Simülasyon·Ocean](https://x.com/painn_x/status/2131712900297289810) (yazan [@painn_x](https://x.com/painn_x))
 
-[Galeriye dön](../../README_tr.md#case-890) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-890) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

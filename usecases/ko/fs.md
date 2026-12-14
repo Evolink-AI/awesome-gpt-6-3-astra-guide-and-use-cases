@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### 사례 568: [단편·Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (제작자 [@baran__robin](https://x.com/baran__robin))
 
-[갤러리로 돌아가기](../../README_ko.md#case-568) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

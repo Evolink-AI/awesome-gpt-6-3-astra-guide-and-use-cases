@@ -1,7 +1,7 @@
 <a id="case-969"></a>
 ### Caso 969: [Curta·Warehouse](https://x.com/xKaka1456/status/2131681992953737587) (por [@xKaka1456](https://x.com/xKaka1456))
 
-[Voltar à galeria](../../README_pt.md#case-969) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-969) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

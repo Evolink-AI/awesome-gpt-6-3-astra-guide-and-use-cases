@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Caso 961: [Montaje·China](https://x.com/Elleelledu/status/2131686799483548040) (por [@Elleelledu](https://x.com/Elleelledu))
 
-[Volver a la galería](../../README_es.md#case-961) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

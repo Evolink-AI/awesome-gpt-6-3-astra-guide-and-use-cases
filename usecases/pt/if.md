@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### Caso 663: [Curta·AI slop @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (por [@jasonemkay](https://x.com/jasonemkay))
 
-[Voltar à galeria](../../README_pt.md#case-663) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

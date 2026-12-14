@@ -1,7 +1,7 @@
 <a id="case-556"></a>
 ### Пример 556: [Ноты Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (автор [@aug5thmusic](https://x.com/aug5thmusic))
 
-[К галерее](../../README_ru.md#case-556) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

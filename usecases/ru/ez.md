@@ -1,7 +1,7 @@
 <a id="case-539"></a>
 ### Пример 539: [Кино Hydraulics](https://x.com/csaba_kissi/status/2131845729417343070) (автор [@csaba_kissi](https://x.com/csaba_kissi))
 
-[К галерее](../../README_ru.md#case-539) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-539) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

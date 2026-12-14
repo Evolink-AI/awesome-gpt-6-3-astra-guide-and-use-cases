@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### 案例 625: [游戏·Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (作者 [@cahwar413](https://x.com/cahwar413))
 
-[返回画廊](../../README_zh-CN.md#case-625) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

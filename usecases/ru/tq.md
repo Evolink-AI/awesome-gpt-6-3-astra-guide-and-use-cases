@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### Пример 1070: [Мир Python](https://x.com/Leviwoyun/status/2131620077044994372) (автор [@Leviwoyun](https://x.com/Leviwoyun))
 
-[К галерее](../../README_ru.md#case-1070) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

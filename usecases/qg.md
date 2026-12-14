@@ -1,7 +1,7 @@
 <a id="case-952"></a>
 ### Case 952: [Short film · Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (by [@manxlab](https://x.com/manxlab))
 
-[Back to gallery](../README.md#case-952) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-952) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

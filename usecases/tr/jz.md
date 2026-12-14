@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### Örnek 719: [3B ortam·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (yazan [@RezAIT00](https://x.com/RezAIT00))
 
-[Galeriye dön](../../README_tr.md#case-719) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

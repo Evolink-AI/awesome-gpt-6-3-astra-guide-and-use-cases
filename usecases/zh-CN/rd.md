@@ -1,7 +1,7 @@
 <a id="case-985"></a>
 ### 案例 985: [动作·きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (作者 [@spiral_666_life](https://x.com/spiral_666_life))
 
-[返回画廊](../../README_zh-CN.md#case-985) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-985) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

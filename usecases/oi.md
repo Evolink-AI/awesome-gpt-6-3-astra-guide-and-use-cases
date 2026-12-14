@@ -1,7 +1,7 @@
 <a id="case-882"></a>
 ### Case 882: [3D model · Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (by [@hayushuu1ft](https://x.com/hayushuu1ft))
 
-[Back to gallery](../README.md#case-882) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-882) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

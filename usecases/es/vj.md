@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### Caso 1135: [Escena·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (por [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[Volver a la galería](../../README_es.md#case-1135) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

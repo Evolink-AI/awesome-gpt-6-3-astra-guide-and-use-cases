@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### Case 411: [Short film · Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (by [@DXtR_OW](https://x.com/DXtR_OW))
 
-[Back to gallery](../README.md#case-411) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

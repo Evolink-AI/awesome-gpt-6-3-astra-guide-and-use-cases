@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### 案例 632: [场景·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (作者 [@haydenbleasel](https://x.com/haydenbleasel))
 
-[返回画廊](../../README_zh-CN.md#case-632) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

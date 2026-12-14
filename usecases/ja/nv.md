@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### 事例 859: [背景·West Pier](https://x.com/charliejhills/status/2131723139512217715) (作者 [@charliejhills](https://x.com/charliejhills))
 
-[一覧に戻る](../../README_ja.md#case-859) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

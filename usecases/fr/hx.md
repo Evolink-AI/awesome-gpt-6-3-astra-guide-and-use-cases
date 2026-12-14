@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### Cas 645: [Décor·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (par [@VeniceAI](https://x.com/VeniceAI))
 
-[Retour à la galerie](../../README_fr.md#case-645) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

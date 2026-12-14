@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### 사례 574: [게임·Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (제작자 [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[갤러리로 돌아가기](../../README_ko.md#case-574) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

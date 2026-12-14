@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### Fall 1068: [Videoschnitt·Singularity](https://x.com/1337isnot1337/status/2131622011835154889) (von [@1337isnot1337](https://x.com/1337isnot1337))
 
-[Zur Galerie](../../README_de.md#case-1068) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

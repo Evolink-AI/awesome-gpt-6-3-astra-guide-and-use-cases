@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### 사례 885: [미술·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (제작자 [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[갤러리로 돌아가기](../../README_ko.md#case-885) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

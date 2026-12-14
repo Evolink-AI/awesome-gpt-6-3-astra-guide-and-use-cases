@@ -1,7 +1,7 @@
 <a id="case-987"></a>
 ### 事例 987: [画面·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (作者 [@robinebers](https://x.com/robinebers))
 
-[一覧に戻る](../../README_ja.md#case-987) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-567"></a>
 ### Case 567: [Game demo · Minecraft @Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) (by [@Angaisb_](https://x.com/Angaisb_))
 
-[Back to gallery](../README.md#case-567) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-567) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

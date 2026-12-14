@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### Case 994: [3D environment · PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (by [@29meat_ai](https://x.com/29meat_ai))
 
-[Back to gallery](../README.md#case-994) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

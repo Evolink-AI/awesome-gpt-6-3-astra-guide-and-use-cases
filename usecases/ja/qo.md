@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### 事例 960: [短編·Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (作者 [@YxzRainy](https://x.com/YxzRainy))
 
-[一覧に戻る](../../README_ja.md#case-960) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

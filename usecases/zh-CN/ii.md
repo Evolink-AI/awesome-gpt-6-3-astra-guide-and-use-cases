@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### 案例 666: [场景·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (作者 [@HamidoAI1](https://x.com/HamidoAI1))
 
-[返回画廊](../../README_zh-CN.md#case-666) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

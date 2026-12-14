@@ -1,7 +1,7 @@
 <a id="case-1003"></a>
 ### 事例 1003: [検証·HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (作者 [@ShazXcode](https://x.com/ShazXcode))
 
-[一覧に戻る](../../README_ja.md#case-1003) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1003) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

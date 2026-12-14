@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### Fall 896: [Kurzfilm·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (von [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[Zur Galerie](../../README_de.md#case-896) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

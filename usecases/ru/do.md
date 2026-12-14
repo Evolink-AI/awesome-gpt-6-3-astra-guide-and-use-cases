@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### Пример 492: [Мир Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (автор [@ghosttyped](https://x.com/ghosttyped))
 
-[К галерее](../../README_ru.md#case-492) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

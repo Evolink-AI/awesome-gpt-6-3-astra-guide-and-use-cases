@@ -1,7 +1,7 @@
 <a id="case-591"></a>
 ### Case 591: [3D model · Photomatch](https://x.com/conpachi1/status/2131818493117125062) (by [@conpachi1](https://x.com/conpachi1))
 
-[Back to gallery](../README.md#case-591) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-591) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

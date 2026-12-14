@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### Fall 1143: [3D-Modell·Lamp](https://x.com/csodafactory/status/2131600344660717881) (von [@csodafactory](https://x.com/csodafactory))
 
-[Zur Galerie](../../README_de.md#case-1143) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

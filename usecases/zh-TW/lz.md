@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### 案例 791: [游戲·經營模擬](https://x.com/nateliason/status/2131740942574973122) (作者 [@nateliason](https://x.com/nateliason))
 
-[返回畫廊](../../README_zh-TW.md#case-791) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

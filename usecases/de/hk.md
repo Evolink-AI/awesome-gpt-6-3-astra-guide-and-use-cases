@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### Fall 632: [3D-Umgebung·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (von [@haydenbleasel](https://x.com/haydenbleasel))
 
-[Zur Galerie](../../README_de.md#case-632) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

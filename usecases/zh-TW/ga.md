@@ -1,7 +1,7 @@
 <a id="case-586"></a>
 ### 案例 586: [游戲·Twisted Together 2](https://x.com/GameDevMicah/status/2131821298028552269) (作者 [@GameDevMicah](https://x.com/GameDevMicah))
 
-[返回畫廊](../../README_zh-TW.md#case-586) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-586) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

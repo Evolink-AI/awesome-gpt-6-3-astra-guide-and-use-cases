@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### 案例 1147: [游戲·Zelda](https://x.com/intheworldofai/status/2131619101118193714) (作者 [@intheworldofai](https://x.com/intheworldofai))
 
-[返回畫廊](../../README_zh-TW.md#case-1147) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

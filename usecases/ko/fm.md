@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### 사례 562: [음악·Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (제작자 [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[갤러리로 돌아가기](../../README_ko.md#case-562) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1004"></a>
 ### Örnek 1004: [Kısa film·Presentation](https://x.com/dougbotapp/status/2131670229734633810) (yazan [@dougbotapp](https://x.com/dougbotapp))
 
-[Galeriye dön](../../README_tr.md#case-1004) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1004) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

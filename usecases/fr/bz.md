@@ -1,7 +1,7 @@
 <a id="case-431"></a>
 ### Cas 431: [Jeu·Fighting](https://x.com/ZryMiller/status/2131918853018144772) (par [@ZryMiller](https://x.com/ZryMiller))
 
-[Retour à la galerie](../../README_fr.md#case-431) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-431) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

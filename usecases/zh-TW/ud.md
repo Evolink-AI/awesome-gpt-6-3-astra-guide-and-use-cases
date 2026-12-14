@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### 案例 1093: [建模·宇宙飛船](https://x.com/Justin1219666/status/2131615137572491426) (作者 [@Justin1219666](https://x.com/Justin1219666))
 
-[返回畫廊](../../README_zh-TW.md#case-1093) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

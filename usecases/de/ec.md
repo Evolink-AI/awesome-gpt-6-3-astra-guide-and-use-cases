@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### Fall 516: [Kurzfilm·Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (von [@flowersslop](https://x.com/flowersslop))
 
-[Zur Galerie](../../README_de.md#case-516) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

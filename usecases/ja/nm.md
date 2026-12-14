@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### 事例 850: [動作·Mixar](https://x.com/mixie3D/status/2131725636045779023) (作者 [@mixie3D](https://x.com/mixie3D))
 
-[一覧に戻る](../../README_ja.md#case-850) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

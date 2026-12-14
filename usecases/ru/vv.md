@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### Пример 1147: [Игра Zelda](https://x.com/intheworldofai/status/2131619101118193714) (автор [@intheworldofai](https://x.com/intheworldofai))
 
-[К галерее](../../README_ru.md#case-1147) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

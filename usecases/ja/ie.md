@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### 事例 662: [背景·Dining room](https://x.com/notjazii/status/2131788331474399324) (作者 [@notjazii](https://x.com/notjazii))
 
-[一覧に戻る](../../README_ja.md#case-662) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

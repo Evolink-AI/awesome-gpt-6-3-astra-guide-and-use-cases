@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### Caso 632: [Escena·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (por [@haydenbleasel](https://x.com/haydenbleasel))
 
-[Volver a la galería](../../README_es.md#case-632) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### Case 824: [Short film · Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (by [@gota_bara](https://x.com/gota_bara))
 
-[Back to gallery](../README.md#case-824) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

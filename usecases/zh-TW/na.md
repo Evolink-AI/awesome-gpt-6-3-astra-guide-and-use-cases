@@ -1,7 +1,7 @@
 <a id="case-838"></a>
 ### 案例 838: [短片·KİRALIK](https://x.com/oguzhankocakli/status/2131730391631380871) (作者 [@oguzhankocakli](https://x.com/oguzhankocakli))
 
-[返回畫廊](../../README_zh-TW.md#case-838) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-838) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

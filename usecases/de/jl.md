@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### Fall 705: [3D-Umgebung·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (von [@AndrewGinns](https://x.com/AndrewGinns))
 
-[Zur Galerie](../../README_de.md#case-705) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

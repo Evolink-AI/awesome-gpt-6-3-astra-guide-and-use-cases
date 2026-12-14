@@ -1,7 +1,7 @@
 <a id="case-1097"></a>
 ### Fall 1097: [3D-Umgebung·Crystal Palace @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (von [@Dimillian](https://x.com/Dimillian))
 
-[Zur Galerie](../../README_de.md#case-1097) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1097) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-703"></a>
 ### Fall 703: [Spieldemo·Paper Snow](https://x.com/k2sbhai/status/2131773419624796487) (von [@k2sbhai](https://x.com/k2sbhai))
 
-[Zur Galerie](../../README_de.md#case-703) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-703) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

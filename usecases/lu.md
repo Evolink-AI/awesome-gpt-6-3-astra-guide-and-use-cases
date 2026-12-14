@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### Case 786: [Game demo · 2v2](https://x.com/Capetlevrai/status/2131742247939133882) (by [@Capetlevrai](https://x.com/Capetlevrai))
 
-[Back to gallery](../README.md#case-786) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

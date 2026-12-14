@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### 사례 452: [게임·San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (제작자 [@dimapyanov](https://x.com/dimapyanov))
 
-[갤러리로 돌아가기](../../README_ko.md#case-452) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

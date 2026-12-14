@@ -1,7 +1,7 @@
 <a id="case-430"></a>
 ### Case 430: [Simulation · Fabric](https://x.com/Da7_Tech/status/2131919942597349687) (by [@Da7_Tech](https://x.com/Da7_Tech))
 
-[Back to gallery](../README.md#case-430) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-430) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

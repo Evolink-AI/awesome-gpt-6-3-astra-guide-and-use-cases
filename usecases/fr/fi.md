@@ -1,7 +1,7 @@
 <a id="case-558"></a>
 ### Cas 558: [Publicité·Real estate](https://x.com/Eman_graphic/status/2131837626034360676) (par [@Eman_graphic](https://x.com/Eman_graphic))
 
-[Retour à la galerie](../../README_fr.md#case-558) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-558) · GPT-6.3 Astra
 
 **Regardez sans son et notez quand le sujet devient clair.**
 

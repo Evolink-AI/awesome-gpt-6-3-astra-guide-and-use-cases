@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### Cas 683: [Film·Chair](https://x.com/Zyphorrl/status/2131781987471921551) (par [@Zyphorrl](https://x.com/Zyphorrl))
 
-[Retour à la galerie](../../README_fr.md#case-683) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

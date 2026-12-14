@@ -1,7 +1,7 @@
 <a id="case-537"></a>
 ### 案例 537: [复盘·足球 @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (作者 [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
-[返回画廊](../../README_zh-CN.md#case-537) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-537) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

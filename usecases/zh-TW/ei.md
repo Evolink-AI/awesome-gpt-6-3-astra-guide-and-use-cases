@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### 案例 522: [建模·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (作者 [@alexgilev](https://x.com/alexgilev))
 
-[返回畫廊](../../README_zh-TW.md#case-522) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

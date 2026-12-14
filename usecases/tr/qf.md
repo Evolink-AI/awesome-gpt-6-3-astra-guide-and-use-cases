@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### Örnek 951: [Arayüz tasarımı·Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (yazan [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[Galeriye dön](../../README_tr.md#case-951) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

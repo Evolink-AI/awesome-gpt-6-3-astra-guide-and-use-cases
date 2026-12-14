@@ -1,7 +1,7 @@
 <a id="case-732"></a>
 ### Cas 732: [Jeu·GU Unchained](https://x.com/tMAIS0N/status/2131760428476928465) (par [@tMAIS0N](https://x.com/tMAIS0N))
 
-[Retour à la galerie](../../README_fr.md#case-732) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-732) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

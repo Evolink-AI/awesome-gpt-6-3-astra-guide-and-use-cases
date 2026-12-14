@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### Örnek 589: [Görsel çalışma·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (yazan [@aliceisplaying](https://x.com/aliceisplaying))
 
-[Galeriye dön](../../README_tr.md#case-589) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### 事例 961: [編集·China](https://x.com/Elleelledu/status/2131686799483548040) (作者 [@Elleelledu](https://x.com/Elleelledu))
 
-[一覧に戻る](../../README_ja.md#case-961) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

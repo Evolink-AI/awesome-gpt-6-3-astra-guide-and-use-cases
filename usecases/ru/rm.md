@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### Пример 994: [Мир PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (автор [@29meat_ai](https://x.com/29meat_ai))
 
-[К галерее](../../README_ru.md#case-994) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

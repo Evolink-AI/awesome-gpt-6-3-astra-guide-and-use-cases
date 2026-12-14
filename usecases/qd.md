@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### Case 949: [Music video · Original](https://x.com/COU194982032450/status/2131690775645741126) (by [@COU194982032450](https://x.com/COU194982032450))
 
-[Back to gallery](../README.md#case-949) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

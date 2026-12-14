@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### 사례 992: [공간·New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (제작자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-992) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

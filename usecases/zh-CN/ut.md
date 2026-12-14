@@ -1,7 +1,7 @@
 <a id="case-1109"></a>
 ### 案例 1109: [游戏·TypeGPU](https://x.com/reczko_konrad/status/2131610510432842090) (作者 [@reczko_konrad](https://x.com/reczko_konrad))
 
-[返回画廊](../../README_zh-CN.md#case-1109) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-1109) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

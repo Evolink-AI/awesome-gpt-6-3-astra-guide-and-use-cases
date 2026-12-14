@@ -1,7 +1,7 @@
 <a id="case-430"></a>
 ### 案例 430: [模拟·布料](https://x.com/Da7_Tech/status/2131919942597349687) (作者 [@Da7_Tech](https://x.com/Da7_Tech))
 
-[返回画廊](../../README_zh-CN.md#case-430) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-430) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

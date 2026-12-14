@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### Cas 665: [Montage·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (par [@AIWarper](https://x.com/AIWarper))
 
-[Retour à la galerie](../../README_fr.md#case-665) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

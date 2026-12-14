@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### Пример 811: [Обзор Manchester United](https://x.com/F_Edits/status/2131736420746182822) (автор [@F_Edits](https://x.com/F_Edits))
 
-[К галерее](../../README_ru.md#case-811) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

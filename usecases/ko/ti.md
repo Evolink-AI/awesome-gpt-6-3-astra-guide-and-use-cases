@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### 사례 1062: [단편·2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (제작자 [@noahsolomon](https://x.com/noahsolomon))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1062) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

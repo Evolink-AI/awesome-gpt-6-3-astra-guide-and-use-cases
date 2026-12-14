@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### Caso 1090: [Simulación·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (por [@SamGCoder](https://x.com/SamGCoder))
 
-[Volver a la galería](../../README_es.md#case-1090) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 

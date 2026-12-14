@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### Case 679: [Short film · Cookie knights](https://x.com/0X_Vetra/status/2131783510503346576) (by [@0X_Vetra](https://x.com/0X_Vetra))
 
-[Back to gallery](../README.md#case-679) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

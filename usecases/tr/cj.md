@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### Örnek 451: [Kısa film·Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (yazan [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[Galeriye dön](../../README_tr.md#case-451) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

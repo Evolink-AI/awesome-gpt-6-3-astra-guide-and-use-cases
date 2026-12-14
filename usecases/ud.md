@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### Case 1093: [3D model · Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (by [@Justin1219666](https://x.com/Justin1219666))
 
-[Back to gallery](../README.md#case-1093) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

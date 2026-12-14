@@ -1,7 +1,7 @@
 <a id="case-926"></a>
 ### Caso 926: [Cena·Red Fort](https://x.com/KrishnaBuildsAI/status/2131698233122636147) (por [@KrishnaBuildsAI](https://x.com/KrishnaBuildsAI))
 
-[Voltar à galeria](../../README_pt.md#case-926) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-926) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

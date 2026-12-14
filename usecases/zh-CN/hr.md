@@ -1,7 +1,7 @@
 <a id="case-639"></a>
 ### 案例 639: [音乐·约德尔调](https://x.com/cocktailpeanut/status/2131795830822572159) (作者 [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[返回画廊](../../README_zh-CN.md#case-639) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-639) · GPT-6.3 Astra
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 

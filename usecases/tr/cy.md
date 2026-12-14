@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### Örnek 466: [Nota yazımı·Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (yazan [@aug5thmusic](https://x.com/aug5thmusic))
 
-[Galeriye dön](../../README_tr.md#case-466) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

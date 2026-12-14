@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### Örnek 745: [Oyun demosu·Map](https://x.com/LumenGameDev/status/2131753865142022325) (yazan [@LumenGameDev](https://x.com/LumenGameDev))
 
-[Galeriye dön](../../README_tr.md#case-745) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

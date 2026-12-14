@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### Fall 660: [3D-Modell·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (von [@GrantSlatton](https://x.com/GrantSlatton))
 
-[Zur Galerie](../../README_de.md#case-660) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### Case 625: [Game demo · Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (by [@cahwar413](https://x.com/cahwar413))
 
-[Back to gallery](../README.md#case-625) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

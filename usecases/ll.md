@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### Case 777: [Video editing · Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (by [@miyayu_jp](https://x.com/miyayu_jp))
 
-[Back to gallery](../README.md#case-777) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

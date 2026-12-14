@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### Пример 660: [Модель CAD](https://x.com/GrantSlatton/status/2131788682478944436) (автор [@GrantSlatton](https://x.com/GrantSlatton))
 
-[К галерее](../../README_ru.md#case-660) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

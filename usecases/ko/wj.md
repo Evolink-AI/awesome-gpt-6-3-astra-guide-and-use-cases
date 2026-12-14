@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### 사례 1171: [모델·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (제작자 [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1171) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

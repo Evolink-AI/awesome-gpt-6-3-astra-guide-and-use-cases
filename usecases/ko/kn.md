@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### 사례 743: [모델·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (제작자 [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[갤러리로 돌아가기](../../README_ko.md#case-743) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

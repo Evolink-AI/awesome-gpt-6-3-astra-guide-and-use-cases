@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### Caso 774: [Corto·烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (por [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[Volver a la galería](../../README_es.md#case-774) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

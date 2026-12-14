@@ -1,7 +1,7 @@
 <a id="case-531"></a>
 ### Пример 531: [Игра Co-op](https://x.com/RezAIT00/status/2131851593683468638) (автор [@RezAIT00](https://x.com/RezAIT00))
 
-[К галерее](../../README_ru.md#case-531) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-531) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

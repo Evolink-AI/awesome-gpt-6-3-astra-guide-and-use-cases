@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### Örnek 811: [Tekrar analizi·Manchester United](https://x.com/F_Edits/status/2131736420746182822) (yazan [@F_Edits](https://x.com/F_Edits))
 
-[Galeriye dön](../../README_tr.md#case-811) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

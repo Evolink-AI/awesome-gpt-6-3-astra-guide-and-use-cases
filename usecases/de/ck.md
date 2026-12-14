@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### Fall 452: [Spieldemo·San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (von [@dimapyanov](https://x.com/dimapyanov))
 
-[Zur Galerie](../../README_de.md#case-452) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

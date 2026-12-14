@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### Örnek 783: [Kısa film·Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (yazan [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[Galeriye dön](../../README_tr.md#case-783) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

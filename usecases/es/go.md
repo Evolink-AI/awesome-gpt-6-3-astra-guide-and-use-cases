@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### Caso 600: [Escena·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (por [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Volver a la galería](../../README_es.md#case-600) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **Compara el mismo detalle de las dos versiones a la misma escala.**
 

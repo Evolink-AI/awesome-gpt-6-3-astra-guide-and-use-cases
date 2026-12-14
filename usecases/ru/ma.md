@@ -1,7 +1,7 @@
 <a id="case-802"></a>
 ### Пример 802: [Игра Rain](https://x.com/0xnormal_/status/2131738267196493849) (автор [@0xnormal_](https://x.com/0xnormal_))
 
-[К галерее](../../README_ru.md#case-802) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-802) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

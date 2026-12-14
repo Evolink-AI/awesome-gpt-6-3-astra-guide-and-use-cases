@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### 사례 590: [편집·Python](https://x.com/reach_vb/status/2131819093120471546) (제작자 [@reach_vb](https://x.com/reach_vb))
 
-[갤러리로 돌아가기](../../README_ko.md#case-590) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

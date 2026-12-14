@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### Cas 574: [Jeu·Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (par [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[Retour à la galerie](../../README_fr.md#case-574) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

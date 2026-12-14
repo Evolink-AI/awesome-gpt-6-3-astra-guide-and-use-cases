@@ -1,7 +1,7 @@
 <a id="case-884"></a>
 ### Caso 884: [Jogo·Dungeon](https://x.com/Qusai_Allaham/status/2131713794342621625) (por [@Qusai_Allaham](https://x.com/Qusai_Allaham))
 
-[Voltar à galeria](../../README_pt.md#case-884) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-884) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### Fall 514: [Klang und Musik·DJ](https://x.com/GuliMoreno/status/2131861655885652026) (von [@GuliMoreno](https://x.com/GuliMoreno))
 
-[Zur Galerie](../../README_de.md#case-514) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### 事例 894: [造形·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (作者 [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[一覧に戻る](../../README_ja.md#case-894) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

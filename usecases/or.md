@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### Case 891: [Replay analysis · Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (by [@jgsestier](https://x.com/jgsestier))
 
-[Back to gallery](../README.md#case-891) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 

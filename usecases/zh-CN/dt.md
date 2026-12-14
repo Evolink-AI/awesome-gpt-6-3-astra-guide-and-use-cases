@@ -1,7 +1,7 @@
 <a id="case-497"></a>
 ### 案例 497: [短片·ECG](https://x.com/pridgenmd/status/2131870826349961606) (作者 [@pridgenmd](https://x.com/pridgenmd))
 
-[返回画廊](../../README_zh-CN.md#case-497) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-497) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

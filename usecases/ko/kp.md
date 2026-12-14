@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### 사례 745: [게임·Map](https://x.com/LumenGameDev/status/2131753865142022325) (제작자 [@LumenGameDev](https://x.com/LumenGameDev))
 
-[갤러리로 돌아가기](../../README_ko.md#case-745) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

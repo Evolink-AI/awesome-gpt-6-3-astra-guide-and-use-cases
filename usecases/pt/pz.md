@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### Caso 935: [Curta·Dragon @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (por [@RJasonHA](https://x.com/RJasonHA))
 
-[Voltar à galeria](../../README_pt.md#case-935) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

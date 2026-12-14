@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### 事例 947: [背景·Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (作者 [@arsh_goyal](https://x.com/arsh_goyal))
 
-[一覧に戻る](../../README_ja.md#case-947) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

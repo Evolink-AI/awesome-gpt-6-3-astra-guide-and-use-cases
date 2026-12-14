@@ -1,7 +1,7 @@
 <a id="case-849"></a>
 ### Örnek 849: [Kısa film·Anime @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (yazan [@nnanchi_uma](https://x.com/nnanchi_uma))
 
-[Galeriye dön](../../README_tr.md#case-849) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-849) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-771"></a>
 ### 案例 771: [短片·Ultra](https://x.com/Vtuber7144/status/2131745372427169933) (作者 [@Vtuber7144](https://x.com/Vtuber7144))
 
-[返回画廊](../../README_zh-CN.md#case-771) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-771) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

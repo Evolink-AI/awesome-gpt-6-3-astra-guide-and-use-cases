@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### Case 752: [Promotional film · 見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (by [@junhagemay](https://x.com/junhagemay))
 
-[Back to gallery](../README.md#case-752) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

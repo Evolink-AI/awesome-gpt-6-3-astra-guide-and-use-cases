@@ -1,7 +1,7 @@
 <a id="case-917"></a>
 ### Пример 917: [Тест Excel](https://x.com/tagami_pq/status/2131704296811151619) (автор [@tagami_pq](https://x.com/tagami_pq))
 
-[К галерее](../../README_ru.md#case-917) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-917) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

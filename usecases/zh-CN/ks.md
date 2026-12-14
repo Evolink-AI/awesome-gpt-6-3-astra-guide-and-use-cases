@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### 案例 748: [建模·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (作者 [@ukihiro41](https://x.com/ukihiro41))
 
-[返回画廊](../../README_zh-CN.md#case-748) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

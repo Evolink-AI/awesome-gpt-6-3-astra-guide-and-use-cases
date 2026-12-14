@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### Caso 499: [Modelo·Serenity](https://x.com/martin_casado/status/2131870214698778818) (por [@martin_casado](https://x.com/martin_casado))
 
-[Volver a la galería](../../README_es.md#case-499) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

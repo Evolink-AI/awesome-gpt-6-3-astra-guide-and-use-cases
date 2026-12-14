@@ -1,7 +1,7 @@
 <a id="case-706"></a>
 ### Fall 706: [Kurzfilm·Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (von [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Zur Galerie](../../README_de.md#case-706) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-706) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-1108"></a>
 ### Пример 1108: [Игра Elden Ring](https://x.com/intheworldofai/status/2131610999903920218) (автор [@intheworldofai](https://x.com/intheworldofai))
 
-[К галерее](../../README_ru.md#case-1108) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1108) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

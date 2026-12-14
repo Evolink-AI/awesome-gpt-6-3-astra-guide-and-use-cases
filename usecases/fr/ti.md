@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### Cas 1062: [Film·2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (par [@noahsolomon](https://x.com/noahsolomon))
 
-[Retour à la galerie](../../README_fr.md#case-1062) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

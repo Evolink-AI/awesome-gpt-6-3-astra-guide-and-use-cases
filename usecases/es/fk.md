@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### Caso 560: [Corto·Attention](https://x.com/omarsar0/status/2131836634903801925) (por [@omarsar0](https://x.com/omarsar0))
 
-[Volver a la galería](../../README_es.md#case-560) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### Пример 1035: [Кино Stop motion](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (автор [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[К галерее](../../README_ru.md#case-1035) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

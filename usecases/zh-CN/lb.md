@@ -1,7 +1,7 @@
 <a id="case-767"></a>
 ### 案例 767: [界面·滑雪](https://x.com/ianneo_ai/status/2131746500971827541) (作者 [@ianneo_ai](https://x.com/ianneo_ai))
 
-[返回画廊](../../README_zh-CN.md#case-767) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 

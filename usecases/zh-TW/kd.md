@@ -1,7 +1,7 @@
 <a id="case-733"></a>
 ### 案例 733: [短片·Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (作者 [@abxxai](https://x.com/abxxai))
 
-[返回畫廊](../../README_zh-TW.md#case-733) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-733) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

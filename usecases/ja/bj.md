@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### 事例 415: [広告·Raptor 3](https://x.com/superalesha/status/2131936067129573447) (作者 [@superalesha](https://x.com/superalesha))
 
-[一覧に戻る](../../README_ja.md#case-415) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

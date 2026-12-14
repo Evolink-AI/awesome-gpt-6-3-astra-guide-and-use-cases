@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### Cas 896: [Film·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (par [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[Retour à la galerie](../../README_fr.md#case-896) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

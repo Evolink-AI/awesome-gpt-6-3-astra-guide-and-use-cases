@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### Fall 1103: [Kurzfilm·Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (von [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[Zur Galerie](../../README_de.md#case-1103) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

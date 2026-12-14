@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### Örnek 812: [3B ortam·Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (yazan [@diegocabezas01](https://x.com/diegocabezas01))
 
-[Galeriye dön](../../README_tr.md#case-812) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

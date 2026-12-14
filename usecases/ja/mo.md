@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### 事例 816: [背景·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
 
-[一覧に戻る](../../README_ja.md#case-816) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

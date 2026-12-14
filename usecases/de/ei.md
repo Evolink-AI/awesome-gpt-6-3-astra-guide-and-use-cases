@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### Fall 522: [3D-Modell·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (von [@alexgilev](https://x.com/alexgilev))
 
-[Zur Galerie](../../README_de.md#case-522) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### 사례 1105: [편집·Monid](https://x.com/gengdaJ/status/2131611509314752754) (제작자 [@gengdaJ](https://x.com/gengdaJ))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1105) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

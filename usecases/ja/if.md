@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### 事例 663: [短編·AI slop @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (作者 [@jasonemkay](https://x.com/jasonemkay))
 
-[一覧に戻る](../../README_ja.md#case-663) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

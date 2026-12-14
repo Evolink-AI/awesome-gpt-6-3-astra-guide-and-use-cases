@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### Case 911: [3D environment · Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (by [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Back to gallery](../README.md#case-911) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

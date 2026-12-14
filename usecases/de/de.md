@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### Fall 482: [3D-Modell·MagSafe](https://x.com/samrags_/status/2131880777180692490) (von [@samrags_](https://x.com/samrags_))
 
-[Zur Galerie](../../README_de.md#case-482) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

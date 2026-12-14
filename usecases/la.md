@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### Case 766: [Simulation · Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (by [@Jaenam97](https://x.com/Jaenam97))
 
-[Back to gallery](../README.md#case-766) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

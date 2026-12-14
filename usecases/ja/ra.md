@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### 事例 982: [背景·圆明园](https://x.com/Delroy715/status/2131678339857625329) (作者 [@Delroy715](https://x.com/Delroy715))
 
-[一覧に戻る](../../README_ja.md#case-982) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

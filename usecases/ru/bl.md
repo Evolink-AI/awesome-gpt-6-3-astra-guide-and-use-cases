@@ -1,7 +1,7 @@
 <a id="case-417"></a>
 ### Пример 417: [Игра Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (автор [@KingBootoshi](https://x.com/KingBootoshi))
 
-[К галерее](../../README_ru.md#case-417) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-417) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

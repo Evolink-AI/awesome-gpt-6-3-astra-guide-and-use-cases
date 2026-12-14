@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### Case 495: [Short film · Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (by [@chrisfirst](https://x.com/chrisfirst))
 
-[Back to gallery](../README.md#case-495) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### Fall 413: [3D-Umgebung·Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (von [@realEstateTrent](https://x.com/realEstateTrent))
 
-[Zur Galerie](../../README_de.md#case-413) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

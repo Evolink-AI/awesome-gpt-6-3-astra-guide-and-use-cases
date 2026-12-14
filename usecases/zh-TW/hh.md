@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### 案例 629: [場景·東京站](https://x.com/danikkk_wqs/status/2131799712676127208) (作者 [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[返回畫廊](../../README_zh-TW.md#case-629) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

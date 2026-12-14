@@ -1,7 +1,7 @@
 <a id="case-1127"></a>
 ### 案例 1127: [復盤·回放 @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (作者 [@cedric_chee](https://x.com/cedric_chee))
 
-[返回畫廊](../../README_zh-TW.md#case-1127) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1127) · GPT-6.3 Astra
 
 **在關鍵動作處暫停，核對解說與畫面是否吻合。**
 

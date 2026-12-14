@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### Пример 1103: [Кино Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (автор [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[К галерее](../../README_ru.md#case-1103) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

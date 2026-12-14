@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### Cas 522: [Modèle·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (par [@alexgilev](https://x.com/alexgilev))
 
-[Retour à la galerie](../../README_fr.md#case-522) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

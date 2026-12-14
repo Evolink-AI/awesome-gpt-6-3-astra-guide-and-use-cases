@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### Caso 813: [Videoclipe·Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (por [@sacher10610](https://x.com/sacher10610))
 
-[Voltar à galeria](../../README_pt.md#case-813) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

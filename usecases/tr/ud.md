@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### Örnek 1093: [3B model·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (yazan [@Justin1219666](https://x.com/Justin1219666))
 
-[Galeriye dön](../../README_tr.md#case-1093) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

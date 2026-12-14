@@ -1,7 +1,7 @@
 <a id="case-856"></a>
 ### Case 856: [Game demo · Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (by [@BerithPress](https://x.com/BerithPress))
 
-[Back to gallery](../README.md#case-856) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-856) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

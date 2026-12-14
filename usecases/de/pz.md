@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### Fall 935: [Kurzfilm·Dragon @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (von [@RJasonHA](https://x.com/RJasonHA))
 
-[Zur Galerie](../../README_de.md#case-935) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

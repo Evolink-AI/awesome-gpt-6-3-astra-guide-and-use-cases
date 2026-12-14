@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### Örnek 993: [3B model·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (yazan [@ErenAILab](https://x.com/ErenAILab))
 
-[Galeriye dön](../../README_tr.md#case-993) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

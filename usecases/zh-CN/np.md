@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### 案例 853: [游戏·电动赛车](https://x.com/DistinctLee/status/2131724303699730654) (作者 [@DistinctLee](https://x.com/DistinctLee))
 
-[返回画廊](../../README_zh-CN.md#case-853) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

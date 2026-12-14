@@ -1,7 +1,7 @@
 <a id="case-1003"></a>
 ### Пример 1003: [Тест HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (автор [@ShazXcode](https://x.com/ShazXcode))
 
-[К галерее](../../README_ru.md#case-1003) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1003) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

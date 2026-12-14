@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### 案例 672: [宣传片·极简风格](https://x.com/jaesmail/status/2131785325962035277) (作者 [@jaesmail](https://x.com/jaesmail))
 
-[返回画廊](../../README_zh-CN.md#case-672) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

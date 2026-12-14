@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### 事例 1110: [短編·Interstellar](https://x.com/j4kcdq/status/2131609992218202535) (作者 [@j4kcdq](https://x.com/j4kcdq))
 
-[一覧に戻る](../../README_ja.md#case-1110) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

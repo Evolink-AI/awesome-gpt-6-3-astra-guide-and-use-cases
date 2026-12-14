@@ -1,7 +1,7 @@
 <a id="case-744"></a>
 ### Örnek 744: [Oyun demosu·TPS](https://x.com/medal_kuro/status/2131753965520027709) (yazan [@medal_kuro](https://x.com/medal_kuro))
 
-[Galeriye dön](../../README_tr.md#case-744) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-744) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

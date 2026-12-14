@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### 사례 551: [단편·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (제작자 [@gokayfem](https://x.com/gokayfem))
 
-[갤러리로 돌아가기](../../README_ko.md#case-551) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

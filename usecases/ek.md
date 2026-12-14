@@ -1,7 +1,7 @@
 <a id="case-524"></a>
 ### Case 524: [Short film · LEGO](https://x.com/cshapiro/status/2131853995526504647) (by [@cshapiro](https://x.com/cshapiro))
 
-[Back to gallery](../README.md#case-524) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-524) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

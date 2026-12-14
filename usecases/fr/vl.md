@@ -1,7 +1,7 @@
 <a id="case-1137"></a>
 ### Cas 1137: [Partition·Opera](https://x.com/_redpriest/status/2131603061902897422) (par [@_redpriest](https://x.com/_redpriest))
 
-[Retour à la galerie](../../README_fr.md#case-1137) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

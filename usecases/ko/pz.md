@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### 사례 935: [단편·Dragon @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (제작자 [@RJasonHA](https://x.com/RJasonHA))
 
-[갤러리로 돌아가기](../../README_ko.md#case-935) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

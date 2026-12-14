@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### Örnek 861: [Nota yazımı·Music](https://x.com/farnam_violin/status/2131722419270197731) (yazan [@farnam_violin](https://x.com/farnam_violin))
 
-[Galeriye dön](../../README_tr.md#case-861) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

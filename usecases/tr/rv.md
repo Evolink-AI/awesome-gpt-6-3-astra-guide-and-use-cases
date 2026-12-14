@@ -1,7 +1,7 @@
 <a id="case-1003"></a>
 ### Örnek 1003: [Teknik deney·HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (yazan [@ShazXcode](https://x.com/ShazXcode))
 
-[Galeriye dön](../../README_tr.md#case-1003) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1003) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

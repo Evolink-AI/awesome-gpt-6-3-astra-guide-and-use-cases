@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### 案例 740: [場景·Belur](https://x.com/umesh_ai/status/2131756326116114736) (作者 [@umesh_ai](https://x.com/umesh_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-740) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

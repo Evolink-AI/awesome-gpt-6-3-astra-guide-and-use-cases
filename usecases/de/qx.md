@@ -1,7 +1,7 @@
 <a id="case-969"></a>
 ### Fall 969: [Kurzfilm·Warehouse](https://x.com/xKaka1456/status/2131681992953737587) (von [@xKaka1456](https://x.com/xKaka1456))
 
-[Zur Galerie](../../README_de.md#case-969) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-969) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

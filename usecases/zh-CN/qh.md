@@ -1,7 +1,7 @@
 <a id="case-953"></a>
 ### 案例 953: [MV剪辑·Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (作者 [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[返回画廊](../../README_zh-CN.md#case-953) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

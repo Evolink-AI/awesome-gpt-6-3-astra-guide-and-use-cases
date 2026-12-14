@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### 事例 517: [背景·Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (作者 [@ramintahbaz](https://x.com/ramintahbaz))
 
-[一覧に戻る](../../README_ja.md#case-517) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

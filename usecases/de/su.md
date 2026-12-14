@@ -1,7 +1,7 @@
 <a id="case-1038"></a>
 ### Fall 1038: [3D-Umgebung·Materials](https://x.com/higgsfield_ai/status/2131659460141879553) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Zur Galerie](../../README_de.md#case-1038) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1038) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

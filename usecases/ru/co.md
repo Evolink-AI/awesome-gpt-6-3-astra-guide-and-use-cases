@@ -1,7 +1,7 @@
 <a id="case-456"></a>
 ### Пример 456: [Игра Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (автор [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
-[К галерее](../../README_ru.md#case-456) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-456) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

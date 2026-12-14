@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### Fall 674: [Musiknotation·Chords](https://x.com/marekl/status/2131784734069932418) (von [@marekl](https://x.com/marekl))
 
-[Zur Galerie](../../README_de.md#case-674) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

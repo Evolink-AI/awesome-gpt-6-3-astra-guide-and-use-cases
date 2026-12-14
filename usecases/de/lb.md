@@ -1,7 +1,7 @@
 <a id="case-767"></a>
 ### Fall 767: [Oberflächendesign·Ski](https://x.com/ianneo_ai/status/2131746500971827541) (von [@ianneo_ai](https://x.com/ianneo_ai))
 
-[Zur Galerie](../../README_de.md#case-767) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

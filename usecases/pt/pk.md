@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### Caso 920: [Cena·浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Voltar à galeria](../../README_pt.md#case-920) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

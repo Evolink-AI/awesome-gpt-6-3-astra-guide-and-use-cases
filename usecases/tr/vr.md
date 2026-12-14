@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### Örnek 1143: [3B model·Lamp](https://x.com/csodafactory/status/2131600344660717881) (yazan [@csodafactory](https://x.com/csodafactory))
 
-[Galeriye dön](../../README_tr.md#case-1143) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

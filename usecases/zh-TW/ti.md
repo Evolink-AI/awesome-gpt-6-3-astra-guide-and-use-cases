@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### 案例 1062: [短片·2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (作者 [@noahsolomon](https://x.com/noahsolomon))
 
-[返回畫廊](../../README_zh-TW.md#case-1062) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

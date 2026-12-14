@@ -1,7 +1,7 @@
 <a id="case-1006"></a>
 ### Case 1006: [Game demo · Racing @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (by [@mylifcc](https://x.com/mylifcc))
 
-[Back to gallery](../README.md#case-1006) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-1006) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

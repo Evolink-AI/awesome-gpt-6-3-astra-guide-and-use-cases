@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### 案例 1020: [短片·Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (作者 [@EianLu](https://x.com/EianLu))
 
-[返回畫廊](../../README_zh-TW.md#case-1020) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

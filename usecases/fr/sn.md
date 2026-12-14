@@ -1,7 +1,7 @@
 <a id="case-1031"></a>
 ### Cas 1031: [Décor·Maze](https://x.com/Aprilzz423/status/2131662439364354217) (par [@Aprilzz423](https://x.com/Aprilzz423))
 
-[Retour à la galerie](../../README_fr.md#case-1031) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1031) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

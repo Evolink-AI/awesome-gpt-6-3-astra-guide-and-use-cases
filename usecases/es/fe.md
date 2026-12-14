@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### Caso 554: [Escena·Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (por [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[Volver a la galería](../../README_es.md#case-554) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

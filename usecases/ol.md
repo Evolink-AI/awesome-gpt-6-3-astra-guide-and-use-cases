@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### Case 885: [Visual study · Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (by [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[Back to gallery](../README.md#case-885) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

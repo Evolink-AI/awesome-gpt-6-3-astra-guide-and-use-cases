@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### Case 1100: [Sound and music · Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (by [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[Back to gallery](../README.md#case-1100) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

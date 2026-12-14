@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### 사례 429: [화면·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (제작자 [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[갤러리로 돌아가기](../../README_ko.md#case-429) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

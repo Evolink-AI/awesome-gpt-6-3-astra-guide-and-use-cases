@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### 案例 559: [游戲·射擊](https://x.com/HagovWarhammer/status/2131836690650272155) (作者 [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[返回畫廊](../../README_zh-TW.md#case-559) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

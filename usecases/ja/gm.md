@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### 事例 598: [解析·Three.js](https://x.com/YildizDikme/status/2131815048704057476) (作者 [@YildizDikme](https://x.com/YildizDikme))
 
-[一覧に戻る](../../README_ja.md#case-598) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### 案例 951: [界面·Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (作者 [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[返回画廊](../../README_zh-CN.md#case-951) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 

@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### Caso 412: [Escena·West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (por [@Nutllwhy](https://x.com/Nutllwhy))
 
-[Volver a la galería](../../README_es.md#case-412) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

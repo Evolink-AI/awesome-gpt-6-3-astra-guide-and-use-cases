@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### Caso 738: [Anuncio·Essays](https://x.com/packyM/status/2131756994801414183) (por [@packyM](https://x.com/packyM))
 
-[Volver a la galería](../../README_es.md#case-738) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

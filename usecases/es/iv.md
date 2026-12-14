@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### Caso 679: [Corto·Cookie knights](https://x.com/0X_Vetra/status/2131783510503346576) (por [@0X_Vetra](https://x.com/0X_Vetra))
 
-[Volver a la galería](../../README_es.md#case-679) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

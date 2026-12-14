@@ -1,7 +1,7 @@
 <a id="case-609"></a>
 ### Cas 609: [Décor·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (par [@Dimillian](https://x.com/Dimillian))
 
-[Retour à la galerie](../../README_fr.md#case-609) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-609) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

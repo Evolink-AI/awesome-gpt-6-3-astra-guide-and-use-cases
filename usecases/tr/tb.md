@@ -1,7 +1,7 @@
 <a id="case-1055"></a>
 ### Örnek 1055: [Video düzenleme·Neon](https://x.com/369Serena/status/2131626759481180169) (yazan [@369Serena](https://x.com/369Serena))
 
-[Galeriye dön](../../README_tr.md#case-1055) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

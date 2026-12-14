@@ -1,7 +1,7 @@
 <a id="case-623"></a>
 ### Caso 623: [Juego·Pocket QB](https://x.com/alexbbritton22/status/2131802898938102259) (por [@alexbbritton22](https://x.com/alexbbritton22))
 
-[Volver a la galería](../../README_es.md#case-623) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-623) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### 案例 752: [宣传片·見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (作者 [@junhagemay](https://x.com/junhagemay))
 
-[返回画廊](../../README_zh-CN.md#case-752) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

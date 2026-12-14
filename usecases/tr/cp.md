@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### Örnek 457: [3B ortam·Café](https://x.com/turingou/status/2131898800461816154) (yazan [@turingou](https://x.com/turingou))
 
-[Galeriye dön](../../README_tr.md#case-457) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

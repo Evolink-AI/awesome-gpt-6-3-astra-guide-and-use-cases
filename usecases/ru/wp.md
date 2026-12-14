@@ -1,7 +1,7 @@
 <a id="case-1177"></a>
 ### Пример 1177: [Игра Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (автор [@CHAPTER0423](https://x.com/CHAPTER0423))
 
-[К галерее](../../README_ru.md#case-1177) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

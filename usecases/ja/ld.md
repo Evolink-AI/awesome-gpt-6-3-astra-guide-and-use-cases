@@ -1,7 +1,7 @@
 <a id="case-769"></a>
 ### 事例 769: [音楽映像·洛天依](https://x.com/lionman888888/status/2131745889836552693) (作者 [@lionman888888](https://x.com/lionman888888))
 
-[一覧に戻る](../../README_ja.md#case-769) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

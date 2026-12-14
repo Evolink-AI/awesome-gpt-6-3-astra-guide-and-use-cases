@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### Fall 968: [Kurzfilm·History](https://x.com/HarveenChadha/status/2131683015575400528) (von [@HarveenChadha](https://x.com/HarveenChadha))
 
-[Zur Galerie](../../README_de.md#case-968) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

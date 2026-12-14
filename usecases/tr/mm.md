@@ -1,7 +1,7 @@
 <a id="case-814"></a>
 ### Örnek 814: [Arayüz tasarımı·Bento](https://x.com/emanueledpt/status/2131736092382826542) (yazan [@emanueledpt](https://x.com/emanueledpt))
 
-[Galeriye dön](../../README_tr.md#case-814) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-814) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

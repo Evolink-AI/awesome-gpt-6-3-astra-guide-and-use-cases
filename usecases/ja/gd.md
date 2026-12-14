@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### 事例 589: [作画·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (作者 [@aliceisplaying](https://x.com/aliceisplaying))
 
-[一覧に戻る](../../README_ja.md#case-589) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

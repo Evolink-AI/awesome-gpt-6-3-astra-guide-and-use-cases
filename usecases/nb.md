@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### Case 839: [Short film · Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (by [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Back to gallery](../README.md#case-839) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

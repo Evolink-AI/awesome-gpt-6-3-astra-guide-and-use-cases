@@ -1,7 +1,7 @@
 <a id="case-496"></a>
 ### Fall 496: [Simulationsversuch·Water](https://x.com/BlendiByl/status/2131872051397062794) (von [@BlendiByl](https://x.com/BlendiByl))
 
-[Zur Galerie](../../README_de.md#case-496) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-496) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

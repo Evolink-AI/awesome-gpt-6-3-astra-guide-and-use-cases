@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### 案例 1090: [模拟·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (作者 [@SamGCoder](https://x.com/SamGCoder))
 
-[返回画廊](../../README_zh-CN.md#case-1090) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

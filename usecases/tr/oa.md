@@ -1,7 +1,7 @@
 <a id="case-874"></a>
 ### Örnek 874: [Tekrar analizi·Tennis × 7](https://x.com/coolish/status/2131717019678712177) (yazan [@coolish](https://x.com/coolish))
 
-[Galeriye dön](../../README_tr.md#case-874) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-874) · GPT-6.3 Astra
 
 **Kritik anda durdurup anlatımı görüntüyle karşılaştırın.**
 

@@ -1,7 +1,7 @@
 <a id="case-735"></a>
 ### 案例 735: [插畫·像素畫 @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (作者 [@developedbyed](https://x.com/developedbyed))
 
-[返回畫廊](../../README_zh-TW.md#case-735) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-735) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### Caso 444: [Cena·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (por [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[Voltar à galeria](../../README_pt.md#case-444) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

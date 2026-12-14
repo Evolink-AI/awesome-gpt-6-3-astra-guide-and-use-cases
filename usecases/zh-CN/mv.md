@@ -1,7 +1,7 @@
 <a id="case-823"></a>
 ### 案例 823: [场景·Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (作者 [@chandraiyengar9](https://x.com/chandraiyengar9))
 
-[返回画廊](../../README_zh-CN.md#case-823) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-823) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

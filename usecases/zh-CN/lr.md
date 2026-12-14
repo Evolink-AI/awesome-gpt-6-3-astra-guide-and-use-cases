@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### 案例 783: [短片·外包](https://x.com/SyntheticBeef/status/2131742955312730260) (作者 [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[返回画廊](../../README_zh-CN.md#case-783) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

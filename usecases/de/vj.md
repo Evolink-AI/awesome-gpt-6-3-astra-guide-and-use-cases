@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### Fall 1135: [3D-Umgebung·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (von [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[Zur Galerie](../../README_de.md#case-1135) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### Caso 1165: [Curta·Rice fields](https://x.com/neetman3/status/2131690568376045983) (por [@neetman3](https://x.com/neetman3))
 
-[Voltar à galeria](../../README_pt.md#case-1165) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

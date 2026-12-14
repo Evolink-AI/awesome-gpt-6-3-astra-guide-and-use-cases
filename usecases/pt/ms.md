@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### Caso 820: [Jogo·Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (por [@vinaph0t0](https://x.com/vinaph0t0))
 
-[Voltar à galeria](../../README_pt.md#case-820) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

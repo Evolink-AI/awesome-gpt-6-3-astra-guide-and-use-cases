@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### Fall 893: [3D-Umgebung·Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (von [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Zur Galerie](../../README_de.md#case-893) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

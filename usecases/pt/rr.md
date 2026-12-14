@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### Caso 999: [Curta·Fireball](https://x.com/masato_51/status/2131671571995750495) (por [@masato_51](https://x.com/masato_51))
 
-[Voltar à galeria](../../README_pt.md#case-999) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

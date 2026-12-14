@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### Пример 927: [Кино 3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (автор [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[К галерее](../../README_ru.md#case-927) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

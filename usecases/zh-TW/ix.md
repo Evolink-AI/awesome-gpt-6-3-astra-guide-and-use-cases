@@ -1,7 +1,7 @@
 <a id="case-681"></a>
 ### 案例 681: [模擬·RL](https://x.com/Angaisb_/status/2131782398870217077) (作者 [@Angaisb_](https://x.com/Angaisb_))
 
-[返回畫廊](../../README_zh-TW.md#case-681) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-681) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

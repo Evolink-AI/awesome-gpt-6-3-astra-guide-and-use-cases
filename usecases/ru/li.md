@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### Пример 774: [Кино 烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (автор [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[К галерее](../../README_ru.md#case-774) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

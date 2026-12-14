@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### Fall 863: [3D-Umgebung·石垣島](https://x.com/hajimez27/status/2131721454475686079) (von [@hajimez27](https://x.com/hajimez27))
 
-[Zur Galerie](../../README_de.md#case-863) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

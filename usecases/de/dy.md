@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### Fall 502: [3D-Umgebung·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (von [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[Zur Galerie](../../README_de.md#case-502) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

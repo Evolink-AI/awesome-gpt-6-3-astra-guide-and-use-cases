@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### Cas 644: [Mouvement·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (par [@Lumitri_x](https://x.com/Lumitri_x))
 
-[Retour à la galerie](../../README_fr.md#case-644) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 

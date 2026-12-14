@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### Case 775: [Motion recreation · Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (by [@_MaxBlade](https://x.com/_MaxBlade))
 
-[Back to gallery](../README.md#case-775) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

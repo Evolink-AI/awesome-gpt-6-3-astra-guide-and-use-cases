@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### Case 813: [Music video · Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (by [@sacher10610](https://x.com/sacher10610))
 
-[Back to gallery](../README.md#case-813) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

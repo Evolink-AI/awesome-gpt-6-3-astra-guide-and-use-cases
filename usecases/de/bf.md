@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### Fall 411: [Kurzfilm·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (von [@DXtR_OW](https://x.com/DXtR_OW))
 
-[Zur Galerie](../../README_de.md#case-411) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

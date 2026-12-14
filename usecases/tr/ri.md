@@ -1,7 +1,7 @@
 <a id="case-990"></a>
 ### Örnek 990: [Arayüz tasarımı·Portfolio @Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) (yazan [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
-[Galeriye dön](../../README_tr.md#case-990) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### 事例 665: [編集·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (作者 [@AIWarper](https://x.com/AIWarper))
 
-[一覧に戻る](../../README_ja.md#case-665) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

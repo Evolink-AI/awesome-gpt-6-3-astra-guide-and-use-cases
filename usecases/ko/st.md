@@ -1,7 +1,7 @@
 <a id="case-1037"></a>
 ### 사례 1037: [공간·Blender @MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) (제작자 [@MarcileneO61550](https://x.com/MarcileneO61550))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1037) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1037) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

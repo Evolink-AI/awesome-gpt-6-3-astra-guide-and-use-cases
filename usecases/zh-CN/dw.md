@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### 案例 500: [动作·模型车](https://x.com/Nekoronda222/status/2131870047694110869) (作者 [@Nekoronda222](https://x.com/Nekoronda222))
 
-[返回画廊](../../README_zh-CN.md#case-500) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

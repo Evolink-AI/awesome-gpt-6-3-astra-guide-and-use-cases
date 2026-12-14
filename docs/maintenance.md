@@ -27,3 +27,9 @@ With the Model Repo Pipeline and external review files available, run these chec
 python3 "$PIPELINE_ROOT/bundled-skills/usecase-update-loop/scripts/verify_usecase_update.py" --repo . --config "$ASTRA_EVIDENCE_DIR/namespace.json" --inventory "$ASTRA_EVIDENCE_DIR/inventory.json"
 python3 "$PIPELINE_ROOT/scripts/verify_localized_readmes.py" --repo . --shape usecase --run-mode recurring-update --inventory "$ASTRA_EVIDENCE_DIR/inventory.json" --usecase-schema "$ASTRA_EVIDENCE_DIR/gallery-schema.json" --usecase-schema-sha256 "$SCHEMA_SHA256"
 ```
+
+## Ranked galleries
+
+Show up to 50 previews per category in the README. Keep the original three-column cards. Sort by X likes, breaking ties by ascending case number. The snapshot in data/gallery-pages.json records the 14 December 2026 counts. The seven IDs under previous_snapshot use the last available count from 13 December. Sources without X counts appear last. Preserve every case number and its individual page across all eleven editions.
+
+Link the remaining cards from their category to its continuation. Keep the case index on the README and point the detail page back to the card. Check counts, recent additions, tools, links and the 450 KiB limit on each page. Keep the nine category reels in Chinese for both Chinese editions and English elsewhere.

@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### 사례 822: [동작·60 fps](https://x.com/lkzxst/status/2131732711031402751) (제작자 [@lkzxst](https://x.com/lkzxst))
 
-[갤러리로 돌아가기](../../README_ko.md#case-822) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

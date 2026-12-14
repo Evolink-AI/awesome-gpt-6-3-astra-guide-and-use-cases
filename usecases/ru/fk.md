@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### Пример 560: [Кино Attention](https://x.com/omarsar0/status/2131836634903801925) (автор [@omarsar0](https://x.com/omarsar0))
 
-[К галерее](../../README_ru.md#case-560) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

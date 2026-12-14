@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### 사례 492: [공간·Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (제작자 [@ghosttyped](https://x.com/ghosttyped))
 
-[갤러리로 돌아가기](../../README_ko.md#case-492) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

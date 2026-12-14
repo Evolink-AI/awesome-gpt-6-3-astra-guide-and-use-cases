@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### 事例 743: [造形·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (作者 [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[一覧に戻る](../../README_ja.md#case-743) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

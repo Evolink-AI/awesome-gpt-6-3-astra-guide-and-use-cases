@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### Caso 634: [Corto·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (por [@reach_vb](https://x.com/reach_vb))
 
-[Volver a la galería](../../README_es.md#case-634) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

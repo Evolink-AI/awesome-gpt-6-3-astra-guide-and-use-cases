@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### 事例 783: [短編·Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (作者 [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[一覧に戻る](../../README_ja.md#case-783) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

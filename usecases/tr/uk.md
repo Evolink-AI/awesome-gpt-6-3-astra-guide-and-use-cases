@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### Örnek 1100: [Ses ve müzik·Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (yazan [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[Galeriye dön](../../README_tr.md#case-1100) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

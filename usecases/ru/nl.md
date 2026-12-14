@@ -1,7 +1,7 @@
 <a id="case-849"></a>
 ### Пример 849: [Кино Anime @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (автор [@nnanchi_uma](https://x.com/nnanchi_uma))
 
-[К галерее](../../README_ru.md#case-849) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-849) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

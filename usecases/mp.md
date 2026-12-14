@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### Case 817: [Interface design · Website](https://x.com/SiftByte/status/2131734375377289498) (by [@SiftByte](https://x.com/SiftByte))
 
-[Back to gallery](../README.md#case-817) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

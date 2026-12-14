@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### Örnek 560: [Kısa film·Attention](https://x.com/omarsar0/status/2131836634903801925) (yazan [@omarsar0](https://x.com/omarsar0))
 
-[Galeriye dön](../../README_tr.md#case-560) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### Case 672: [Promotional film · Minimalism](https://x.com/jaesmail/status/2131785325962035277) (by [@jaesmail](https://x.com/jaesmail))
 
-[Back to gallery](../README.md#case-672) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

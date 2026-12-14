@@ -1,7 +1,7 @@
 <a id="case-1172"></a>
 ### Caso 1172: [Corto·Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (por [@xiaoyuboi](https://x.com/xiaoyuboi))
 
-[Volver a la galería](../../README_es.md#case-1172) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

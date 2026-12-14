@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### Case 499: [3D model · Serenity](https://x.com/martin_casado/status/2131870214698778818) (by [@martin_casado](https://x.com/martin_casado))
 
-[Back to gallery](../README.md#case-499) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

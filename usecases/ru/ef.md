@@ -1,7 +1,7 @@
 <a id="case-519"></a>
 ### Пример 519: [Игра Strategy](https://x.com/GergelyOrosz/status/2131858958533181566) (автор [@GergelyOrosz](https://x.com/GergelyOrosz))
 
-[К галерее](../../README_ru.md#case-519) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-519) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

@@ -1,7 +1,7 @@
 <a id="case-1172"></a>
 ### 案例 1172: [短片·Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (作者 [@xiaoyuboi](https://x.com/xiaoyuboi))
 
-[返回畫廊](../../README_zh-TW.md#case-1172) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

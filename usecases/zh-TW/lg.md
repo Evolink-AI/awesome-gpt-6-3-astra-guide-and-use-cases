@@ -1,7 +1,7 @@
 <a id="case-772"></a>
 ### 案例 772: [短片·撥號上網](https://x.com/amirhossein693/status/2131745367762842043) (作者 [@amirhossein693](https://x.com/amirhossein693))
 
-[返回畫廊](../../README_zh-TW.md#case-772) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-772) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

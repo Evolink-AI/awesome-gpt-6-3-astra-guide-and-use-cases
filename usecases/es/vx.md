@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### Caso 1149: [Corto·If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (por [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[Volver a la galería](../../README_es.md#case-1149) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

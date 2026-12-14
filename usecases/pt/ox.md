@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### Caso 897: [Cena·Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (por [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[Voltar à galeria](../../README_pt.md#case-897) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

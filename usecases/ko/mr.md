@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### 사례 819: [모델·Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (제작자 [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-819) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

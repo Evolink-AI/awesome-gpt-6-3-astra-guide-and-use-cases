@@ -1,7 +1,7 @@
 <a id="case-1098"></a>
 ### Fall 1098: [3D-Umgebung·Revision](https://x.com/alin_zone/status/2131613273611247986) (von [@alin_zone](https://x.com/alin_zone))
 
-[Zur Galerie](../../README_de.md#case-1098) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1098) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

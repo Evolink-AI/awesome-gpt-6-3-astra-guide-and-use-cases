@@ -1,7 +1,7 @@
 <a id="case-732"></a>
 ### Örnek 732: [Oyun demosu·GU Unchained](https://x.com/tMAIS0N/status/2131760428476928465) (yazan [@tMAIS0N](https://x.com/tMAIS0N))
 
-[Galeriye dön](../../README_tr.md#case-732) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-732) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### 案例 921: [场景·Bosch](https://x.com/odin_free/status/2131701352963137971) (作者 [@odin_free](https://x.com/odin_free))
 
-[返回画廊](../../README_zh-CN.md#case-921) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

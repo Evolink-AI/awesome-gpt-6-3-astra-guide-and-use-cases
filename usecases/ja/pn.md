@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### 事例 923: [作画·Layers](https://x.com/korodesign/status/2131700335127515530) (作者 [@korodesign](https://x.com/korodesign))
 
-[一覧に戻る](../../README_ja.md#case-923) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

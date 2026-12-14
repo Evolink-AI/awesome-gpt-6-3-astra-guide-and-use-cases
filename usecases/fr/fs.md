@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### Cas 568: [Film·Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (par [@baran__robin](https://x.com/baran__robin))
 
-[Retour à la galerie](../../README_fr.md#case-568) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

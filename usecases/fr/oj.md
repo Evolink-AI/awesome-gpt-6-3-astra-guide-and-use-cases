@@ -1,7 +1,7 @@
 <a id="case-883"></a>
 ### Cas 883: [Décor·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (par [@Avenoxai](https://x.com/Avenoxai))
 
-[Retour à la galerie](../../README_fr.md#case-883) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-883) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

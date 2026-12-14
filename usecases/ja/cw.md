@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### 事例 464: [造形·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
 
-[一覧に戻る](../../README_ja.md#case-464) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

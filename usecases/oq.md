@@ -1,7 +1,7 @@
 <a id="case-890"></a>
 ### Case 890: [Simulation · Ocean](https://x.com/painn_x/status/2131712900297289810) (by [@painn_x](https://x.com/painn_x))
 
-[Back to gallery](../README.md#case-890) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-890) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

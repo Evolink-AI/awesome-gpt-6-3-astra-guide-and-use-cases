@@ -1,7 +1,7 @@
 <a id="case-769"></a>
 ### Case 769: [Music video · 洛天依](https://x.com/lionman888888/status/2131745889836552693) (by [@lionman888888](https://x.com/lionman888888))
 
-[Back to gallery](../README.md#case-769) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

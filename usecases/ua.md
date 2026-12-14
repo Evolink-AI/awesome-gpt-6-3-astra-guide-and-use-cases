@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### Case 1090: [Simulation · Three.js](https://x.com/SamGCoder/status/2131615865103876527) (by [@SamGCoder](https://x.com/SamGCoder))
 
-[Back to gallery](../README.md#case-1090) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### 案例 668: [動作·WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (作者 [@xyz2maureen](https://x.com/xyz2maureen))
 
-[返回畫廊](../../README_zh-TW.md#case-668) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

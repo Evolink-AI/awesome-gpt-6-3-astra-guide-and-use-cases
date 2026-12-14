@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### Caso 1151: [Cena·Somme](https://x.com/john__allard/status/2131896385876439300) (por [@john__allard](https://x.com/john__allard))
 
-[Voltar à galeria](../../README_pt.md#case-1151) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

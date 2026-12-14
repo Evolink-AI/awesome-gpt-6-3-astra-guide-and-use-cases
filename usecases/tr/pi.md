@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### Örnek 918: [Nota yazımı·Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (yazan [@tirthaexe](https://x.com/tirthaexe))
 
-[Galeriye dön](../../README_tr.md#case-918) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

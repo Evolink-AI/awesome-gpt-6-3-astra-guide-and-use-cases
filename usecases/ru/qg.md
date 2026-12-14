@@ -1,7 +1,7 @@
 <a id="case-952"></a>
 ### Пример 952: [Кино Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (автор [@manxlab](https://x.com/manxlab))
 
-[К галерее](../../README_ru.md#case-952) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-952) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

@@ -1,7 +1,7 @@
 <a id="case-883"></a>
 ### Fall 883: [3D-Umgebung·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (von [@Avenoxai](https://x.com/Avenoxai))
 
-[Zur Galerie](../../README_de.md#case-883) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-883) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

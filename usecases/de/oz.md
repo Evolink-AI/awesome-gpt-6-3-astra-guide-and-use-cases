@@ -1,7 +1,7 @@
 <a id="case-899"></a>
 ### Fall 899: [Spielkonzept·Robot RPG](https://x.com/jl19831113/status/2131710380787515518) (von [@jl19831113](https://x.com/jl19831113))
 
-[Zur Galerie](../../README_de.md#case-899) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-899) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

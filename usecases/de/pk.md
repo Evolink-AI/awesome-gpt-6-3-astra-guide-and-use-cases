@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### Fall 920: [3D-Umgebung·浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (von [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Zur Galerie](../../README_de.md#case-920) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### Caso 635: [Juego·Rio](https://x.com/magdiel_rb/status/2131796517593682083) (por [@magdiel_rb](https://x.com/magdiel_rb))
 
-[Volver a la galería](../../README_es.md#case-635) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

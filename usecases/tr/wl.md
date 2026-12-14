@@ -1,7 +1,7 @@
 <a id="case-1173"></a>
 ### Örnek 1173: [Kısa film·酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (yazan [@elidlicom](https://x.com/elidlicom))
 
-[Galeriye dön](../../README_tr.md#case-1173) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1173) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

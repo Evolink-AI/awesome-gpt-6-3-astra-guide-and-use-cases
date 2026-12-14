@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### Örnek 949: [Müzik klibi·Original](https://x.com/COU194982032450/status/2131690775645741126) (yazan [@COU194982032450](https://x.com/COU194982032450))
 
-[Galeriye dön](../../README_tr.md#case-949) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

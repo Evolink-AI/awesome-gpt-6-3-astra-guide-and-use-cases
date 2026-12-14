@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### 사례 1001: [광고·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (제작자 [@peculiarvivek](https://x.com/peculiarvivek))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1001) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

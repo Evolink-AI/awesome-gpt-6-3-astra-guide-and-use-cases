@@ -1,7 +1,7 @@
 <a id="case-1148"></a>
 ### Caso 1148: [Juego·Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
-[Volver a la galería](../../README_es.md#case-1148) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

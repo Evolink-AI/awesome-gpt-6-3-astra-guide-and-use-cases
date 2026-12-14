@@ -1,7 +1,7 @@
 <a id="case-771"></a>
 ### Case 771: [Short film · Ultra](https://x.com/Vtuber7144/status/2131745372427169933) (by [@Vtuber7144](https://x.com/Vtuber7144))
 
-[Back to gallery](../README.md#case-771) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-771) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

@@ -1,7 +1,7 @@
 <a id="case-733"></a>
 ### Caso 733: [Curta·Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (por [@abxxai](https://x.com/abxxai))
 
-[Voltar à galeria](../../README_pt.md#case-733) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-733) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

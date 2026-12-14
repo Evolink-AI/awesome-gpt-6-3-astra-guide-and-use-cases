@@ -1,7 +1,7 @@
 <a id="case-950"></a>
 ### Örnek 950: [Oyun demosu·Neon @0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) (yazan [@0xTanlang](https://x.com/0xTanlang))
 
-[Galeriye dön](../../README_tr.md#case-950) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-950) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

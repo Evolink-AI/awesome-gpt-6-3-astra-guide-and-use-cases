@@ -1,7 +1,7 @@
 <a id="case-676"></a>
 ### Örnek 676: [Oyun demosu·YoruguaSoccer](https://x.com/dacelmomac/status/2131784017552756944) (yazan [@dacelmomac](https://x.com/dacelmomac))
 
-[Galeriye dön](../../README_tr.md#case-676) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-676) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

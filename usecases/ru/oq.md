@@ -1,7 +1,7 @@
 <a id="case-890"></a>
 ### Пример 890: [Опыт Ocean](https://x.com/painn_x/status/2131712900297289810) (автор [@painn_x](https://x.com/painn_x))
 
-[К галерее](../../README_ru.md#case-890) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-890) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

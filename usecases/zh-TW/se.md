@@ -1,7 +1,7 @@
 <a id="case-1022"></a>
 ### 案例 1022: [建模·插畫](https://x.com/akakuma0219/status/2131667015366828162) (作者 [@akakuma0219](https://x.com/akakuma0219))
 
-[返回畫廊](../../README_zh-TW.md#case-1022) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1022) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

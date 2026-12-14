@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### Пример 466: [Ноты Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (автор [@aug5thmusic](https://x.com/aug5thmusic))
 
-[К галерее](../../README_ru.md#case-466) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

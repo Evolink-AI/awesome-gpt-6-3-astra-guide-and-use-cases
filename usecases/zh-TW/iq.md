@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### 案例 674: [樂譜·和弦](https://x.com/marekl/status/2131784734069932418) (作者 [@marekl](https://x.com/marekl))
 
-[返回畫廊](../../README_zh-TW.md#case-674) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

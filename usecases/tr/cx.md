@@ -1,7 +1,7 @@
 <a id="case-465"></a>
 ### Örnek 465: [Kısa film·AI @Nik7517](https://x.com/Nik7517/status/2131891849992552930) (yazan [@Nik7517](https://x.com/Nik7517))
 
-[Galeriye dön](../../README_tr.md#case-465) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-465) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-1023"></a>
 ### Пример 1023: [Игра Minecraft @Mr_Salio](https://x.com/Mr_Salio/status/2131666174672814251) (автор [@Mr_Salio](https://x.com/Mr_Salio))
 
-[К галерее](../../README_ru.md#case-1023) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1023) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

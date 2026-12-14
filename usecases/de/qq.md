@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### Fall 962: [Bild- und Tonanalyse·Coaching](https://x.com/M777G777/status/2131685875834872216) (von [@M777G777](https://x.com/M777G777))
 
-[Zur Galerie](../../README_de.md#case-962) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

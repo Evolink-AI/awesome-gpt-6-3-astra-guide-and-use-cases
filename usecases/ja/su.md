@@ -1,7 +1,7 @@
 <a id="case-1038"></a>
 ### 事例 1038: [背景·Materials](https://x.com/higgsfield_ai/status/2131659460141879553) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[一覧に戻る](../../README_ja.md#case-1038) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1038) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

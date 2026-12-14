@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### Örnek 674: [Nota yazımı·Chords](https://x.com/marekl/status/2131784734069932418) (yazan [@marekl](https://x.com/marekl))
 
-[Galeriye dön](../../README_tr.md#case-674) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

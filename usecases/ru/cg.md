@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### Пример 448: [Игра 墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (автор [@dynamicwangs](https://x.com/dynamicwangs))
 
-[К галерее](../../README_ru.md#case-448) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

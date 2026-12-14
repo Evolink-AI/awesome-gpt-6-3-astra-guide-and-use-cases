@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### Case 444: [3D environment · IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (by [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[Back to gallery](../README.md#case-444) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

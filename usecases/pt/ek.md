@@ -1,7 +1,7 @@
 <a id="case-524"></a>
 ### Caso 524: [Curta·LEGO](https://x.com/cshapiro/status/2131853995526504647) (por [@cshapiro](https://x.com/cshapiro))
 
-[Voltar à galeria](../../README_pt.md#case-524) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-524) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

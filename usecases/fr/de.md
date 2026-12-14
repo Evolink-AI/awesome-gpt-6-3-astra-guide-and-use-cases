@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### Cas 482: [Modèle·MagSafe](https://x.com/samrags_/status/2131880777180692490) (par [@samrags_](https://x.com/samrags_))
 
-[Retour à la galerie](../../README_fr.md#case-482) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

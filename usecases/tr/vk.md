@@ -1,7 +1,7 @@
 <a id="case-1136"></a>
 ### Örnek 1136: [Kısa film·Milky Way](https://x.com/softpoo/status/2131603154680848591) (yazan [@softpoo](https://x.com/softpoo))
 
-[Galeriye dön](../../README_tr.md#case-1136) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1136) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### Fall 568: [Kurzfilm·Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (von [@baran__robin](https://x.com/baran__robin))
 
-[Zur Galerie](../../README_de.md#case-568) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

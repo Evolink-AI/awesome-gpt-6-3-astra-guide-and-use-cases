@@ -1,7 +1,7 @@
 <a id="case-966"></a>
 ### Case 966: [Short film · Anime @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (by [@athrix_codes](https://x.com/athrix_codes))
 
-[Back to gallery](../README.md#case-966) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-966) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

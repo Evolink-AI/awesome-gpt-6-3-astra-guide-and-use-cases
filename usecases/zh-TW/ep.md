@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### 案例 529: [場景·NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (作者 [@zengtao197](https://x.com/zengtao197))
 
-[返回畫廊](../../README_zh-TW.md#case-529) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### Cas 998: [Dessin·Anime](https://x.com/yygqdkqk/status/2131672577596924182) (par [@yygqdkqk](https://x.com/yygqdkqk))
 
-[Retour à la galerie](../../README_fr.md#case-998) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **Examinez deux échelles pour distinguer composition et texture.**
 

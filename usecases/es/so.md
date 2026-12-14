@@ -1,7 +1,7 @@
 <a id="case-1032"></a>
 ### Caso 1032: [Modelo·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (por [@oran_ge](https://x.com/oran_ge))
 
-[Volver a la galería](../../README_es.md#case-1032) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

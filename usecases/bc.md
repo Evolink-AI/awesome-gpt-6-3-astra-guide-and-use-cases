@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### Case 408: [Short film · explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (by [@studio_yebisu](https://x.com/studio_yebisu))
 
-[Back to gallery](../README.md#case-408) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

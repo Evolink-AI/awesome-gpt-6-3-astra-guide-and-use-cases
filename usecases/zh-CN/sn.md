@@ -1,7 +1,7 @@
 <a id="case-1031"></a>
 ### 案例 1031: [场景·迷宫](https://x.com/Aprilzz423/status/2131662439364354217) (作者 [@Aprilzz423](https://x.com/Aprilzz423))
 
-[返回画廊](../../README_zh-CN.md#case-1031) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1031) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

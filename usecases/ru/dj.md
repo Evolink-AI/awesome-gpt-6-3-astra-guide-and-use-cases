@@ -1,7 +1,7 @@
 <a id="case-487"></a>
 ### Пример 487: [Игра Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (автор [@Rubzem](https://x.com/Rubzem))
 
-[К галерее](../../README_ru.md#case-487) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-487) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

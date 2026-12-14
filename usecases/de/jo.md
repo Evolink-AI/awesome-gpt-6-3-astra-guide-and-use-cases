@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### Fall 708: [3D-Modell·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (von [@MengTo](https://x.com/MengTo))
 
-[Zur Galerie](../../README_de.md#case-708) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

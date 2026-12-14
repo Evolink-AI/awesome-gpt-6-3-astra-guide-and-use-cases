@@ -1,7 +1,7 @@
 <a id="case-569"></a>
 ### 案例 569: [短片·视口特效](https://x.com/yasuya_x2/status/2131832290917720185) (作者 [@yasuya_x2](https://x.com/yasuya_x2))
 
-[返回画廊](../../README_zh-CN.md#case-569) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-569) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

@@ -1,7 +1,7 @@
 <a id="case-1079"></a>
 ### 案例 1079: [建模·WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (作者 [@teddyaisi](https://x.com/teddyaisi))
 
-[返回畫廊](../../README_zh-TW.md#case-1079) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

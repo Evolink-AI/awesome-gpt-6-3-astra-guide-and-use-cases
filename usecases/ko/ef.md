@@ -1,7 +1,7 @@
 <a id="case-519"></a>
 ### 사례 519: [게임·Strategy](https://x.com/GergelyOrosz/status/2131858958533181566) (제작자 [@GergelyOrosz](https://x.com/GergelyOrosz))
 
-[갤러리로 돌아가기](../../README_ko.md#case-519) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-519) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

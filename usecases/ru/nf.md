@@ -1,7 +1,7 @@
 <a id="case-843"></a>
 ### Пример 843: [Кино C++](https://x.com/LanzhiAI/status/2131728564194340971) (автор [@LanzhiAI](https://x.com/LanzhiAI))
 
-[К галерее](../../README_ru.md#case-843) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-843) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

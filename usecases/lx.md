@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### Case 789: [Video editing · Interview](https://x.com/ronkavv/status/2131741740172251508) (by [@ronkavv](https://x.com/ronkavv))
 
-[Back to gallery](../README.md#case-789) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

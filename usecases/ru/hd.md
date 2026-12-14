@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### Пример 625: [Игра Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (автор [@cahwar413](https://x.com/cahwar413))
 
-[К галерее](../../README_ru.md#case-625) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

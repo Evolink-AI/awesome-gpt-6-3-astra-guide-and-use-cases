@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### Caso 811: [Análise·Manchester United](https://x.com/F_Edits/status/2131736420746182822) (por [@F_Edits](https://x.com/F_Edits))
 
-[Voltar à galeria](../../README_pt.md#case-811) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **Use duas escalas para distinguir composição e textura.**
 

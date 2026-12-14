@@ -1,7 +1,7 @@
 <a id="case-823"></a>
 ### Fall 823: [3D-Umgebung·Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (von [@chandraiyengar9](https://x.com/chandraiyengar9))
 
-[Zur Galerie](../../README_de.md#case-823) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-823) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

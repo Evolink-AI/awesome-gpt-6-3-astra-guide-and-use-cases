@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### Caso 1140: [Corto·Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (por [@gigabit_million](https://x.com/gigabit_million))
 
-[Volver a la galería](../../README_es.md#case-1140) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

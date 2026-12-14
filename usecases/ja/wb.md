@@ -1,7 +1,7 @@
 <a id="case-1163"></a>
 ### 事例 1163: [ゲーム·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (作者 [@misebo2001](https://x.com/misebo2001))
 
-[一覧に戻る](../../README_ja.md#case-1163) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1163) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

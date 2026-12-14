@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### 事例 935: [短編·Dragon @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (作者 [@RJasonHA](https://x.com/RJasonHA))
 
-[一覧に戻る](../../README_ja.md#case-935) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

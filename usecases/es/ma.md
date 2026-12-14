@@ -1,7 +1,7 @@
 <a id="case-802"></a>
 ### Caso 802: [Juego·Rain](https://x.com/0xnormal_/status/2131738267196493849) (por [@0xnormal_](https://x.com/0xnormal_))
 
-[Volver a la galería](../../README_es.md#case-802) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-802) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

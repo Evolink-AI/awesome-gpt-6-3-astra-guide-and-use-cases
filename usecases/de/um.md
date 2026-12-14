@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### Fall 1102: [Kurzfilm·Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (von [@liyue_ai](https://x.com/liyue_ai))
 
-[Zur Galerie](../../README_de.md#case-1102) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

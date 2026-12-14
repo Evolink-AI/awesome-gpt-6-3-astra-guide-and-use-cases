@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### 事例 916: [背景·Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (作者 [@TypingMindApp](https://x.com/TypingMindApp))
 
-[一覧に戻る](../../README_ja.md#case-916) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

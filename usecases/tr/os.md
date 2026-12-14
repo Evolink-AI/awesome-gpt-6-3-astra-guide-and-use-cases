@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### Örnek 892: [3B model·Splatting](https://x.com/Vochsel/status/2131712056412012927) (yazan [@Vochsel](https://x.com/Vochsel))
 
-[Galeriye dön](../../README_tr.md#case-892) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

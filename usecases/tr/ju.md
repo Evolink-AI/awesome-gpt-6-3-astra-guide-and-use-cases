@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### Örnek 714: [Oyun demosu·Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (yazan [@Lummox_eth](https://x.com/Lummox_eth))
 
-[Galeriye dön](../../README_tr.md#case-714) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

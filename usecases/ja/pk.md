@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### 事例 920: [背景·浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[一覧に戻る](../../README_ja.md#case-920) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

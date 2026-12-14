@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### Örnek 551: [Kısa film·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (yazan [@gokayfem](https://x.com/gokayfem))
 
-[Galeriye dön](../../README_tr.md#case-551) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

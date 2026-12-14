@@ -1,7 +1,7 @@
 <a id="case-1078"></a>
 ### 案例 1078: [场景·班夫](https://x.com/tokifyi/status/2131618510321385852) (作者 [@tokifyi](https://x.com/tokifyi))
 
-[返回画廊](../../README_zh-CN.md#case-1078) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

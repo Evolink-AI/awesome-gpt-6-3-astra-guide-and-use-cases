@@ -1,7 +1,7 @@
 <a id="case-681"></a>
 ### 事例 681: [模擬·RL](https://x.com/Angaisb_/status/2131782398870217077) (作者 [@Angaisb_](https://x.com/Angaisb_))
 
-[一覧に戻る](../../README_ja.md#case-681) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-681) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

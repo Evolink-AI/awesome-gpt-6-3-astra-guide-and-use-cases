@@ -1,7 +1,7 @@
 <a id="case-1113"></a>
 ### Fall 1113: [Musikvideo·Idol](https://x.com/nayuengin/status/2131609650802176153) (von [@nayuengin](https://x.com/nayuengin))
 
-[Zur Galerie](../../README_de.md#case-1113) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

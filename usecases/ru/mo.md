@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### Пример 816: [Мир Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (автор [@m_ferreira28](https://x.com/m_ferreira28))
 
-[К галерее](../../README_ru.md#case-816) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

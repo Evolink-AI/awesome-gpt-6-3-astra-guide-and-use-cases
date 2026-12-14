@@ -1,7 +1,7 @@
 <a id="case-735"></a>
 ### Örnek 735: [Görsel çalışma·Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (yazan [@developedbyed](https://x.com/developedbyed))
 
-[Galeriye dön](../../README_tr.md#case-735) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-735) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

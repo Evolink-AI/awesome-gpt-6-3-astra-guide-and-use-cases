@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### 案例 747: [建模·深度扫描](https://x.com/AmirMushich/status/2131752179845546132) (作者 [@AmirMushich](https://x.com/AmirMushich))
 
-[返回画廊](../../README_zh-CN.md#case-747) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

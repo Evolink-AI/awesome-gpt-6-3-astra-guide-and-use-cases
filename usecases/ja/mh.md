@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### 事例 809: [画面·Chat](https://x.com/kanon_chikin/status/2131736933298848128) (作者 [@kanon_chikin](https://x.com/kanon_chikin))
 
-[一覧に戻る](../../README_ja.md#case-809) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

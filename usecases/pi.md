@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### Case 918: [Music notation · Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (by [@tirthaexe](https://x.com/tirthaexe))
 
-[Back to gallery](../README.md#case-918) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

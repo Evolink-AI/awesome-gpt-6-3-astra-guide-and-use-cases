@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### Örnek 460: [Müzik klibi·ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (yazan [@piyoroppi](https://x.com/piyoroppi))
 
-[Galeriye dön](../../README_tr.md#case-460) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

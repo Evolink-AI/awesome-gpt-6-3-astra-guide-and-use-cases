@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### Caso 535: [Juego·Indie](https://x.com/angelbrodin/status/2131849794754908369) (por [@angelbrodin](https://x.com/angelbrodin))
 
-[Volver a la galería](../../README_es.md#case-535) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

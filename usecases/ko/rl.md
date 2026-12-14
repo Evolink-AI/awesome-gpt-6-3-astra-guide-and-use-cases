@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### 사례 993: [모델·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (제작자 [@ErenAILab](https://x.com/ErenAILab))
 
-[갤러리로 돌아가기](../../README_ko.md#case-993) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

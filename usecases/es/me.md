@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### Caso 806: [Juego·Pelican](https://x.com/MacArray/status/2131737379740496167) (por [@MacArray](https://x.com/MacArray))
 
-[Volver a la galería](../../README_es.md#case-806) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

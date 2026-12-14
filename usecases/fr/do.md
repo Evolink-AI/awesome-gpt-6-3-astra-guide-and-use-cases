@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### Cas 492: [Décor·Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (par [@ghosttyped](https://x.com/ghosttyped))
 
-[Retour à la galerie](../../README_fr.md#case-492) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

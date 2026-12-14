@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### Cas 897: [Décor·Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (par [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[Retour à la galerie](../../README_fr.md#case-897) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

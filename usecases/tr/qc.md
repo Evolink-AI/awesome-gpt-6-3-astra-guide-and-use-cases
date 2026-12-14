@@ -1,7 +1,7 @@
 <a id="case-948"></a>
 ### Örnek 948: [Müzik klibi·Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (yazan [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
-[Galeriye dön](../../README_tr.md#case-948) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### Fall 1112: [3D-Umgebung·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (von [@dummerspast39](https://x.com/dummerspast39))
 
-[Zur Galerie](../../README_de.md#case-1112) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

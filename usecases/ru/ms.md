@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### Пример 820: [Игра Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (автор [@vinaph0t0](https://x.com/vinaph0t0))
 
-[К галерее](../../README_ru.md#case-820) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### 事例 738: [広告·Essays](https://x.com/packyM/status/2131756994801414183) (作者 [@packyM](https://x.com/packyM))
 
-[一覧に戻る](../../README_ja.md#case-738) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

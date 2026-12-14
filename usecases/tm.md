@@ -1,7 +1,7 @@
 <a id="case-1066"></a>
 ### Case 1066: [Short film · 隔壁有海](https://x.com/gengdaJ/status/2131622534596718738) (by [@gengdaJ](https://x.com/gengdaJ))
 
-[Back to gallery](../README.md#case-1066) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1066) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

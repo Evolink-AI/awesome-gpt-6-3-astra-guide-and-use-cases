@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### 事例 1090: [模擬·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (作者 [@SamGCoder](https://x.com/SamGCoder))
 
-[一覧に戻る](../../README_ja.md#case-1090) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

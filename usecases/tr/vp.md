@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### Örnek 1141: [Hareket canlandırma·菲比](https://x.com/forgivingbaby/status/2131600749062963609) (yazan [@forgivingbaby](https://x.com/forgivingbaby))
 
-[Galeriye dön](../../README_tr.md#case-1141) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

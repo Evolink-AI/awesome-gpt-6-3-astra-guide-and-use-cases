@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### 案例 878: [場景·錦鯉](https://x.com/notjazii/status/2131715277297787129) (作者 [@notjazii](https://x.com/notjazii))
 
-[返回畫廊](../../README_zh-TW.md#case-878) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

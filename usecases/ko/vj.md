@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### 사례 1135: [공간·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (제작자 [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1135) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

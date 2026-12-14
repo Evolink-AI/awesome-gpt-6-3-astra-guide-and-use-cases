@@ -1,7 +1,7 @@
 <a id="case-607"></a>
 ### 案例 607: [短片·時間旅行](https://x.com/AravSrinivas/status/2131810313263882598) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[返回畫廊](../../README_zh-TW.md#case-607) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-607) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

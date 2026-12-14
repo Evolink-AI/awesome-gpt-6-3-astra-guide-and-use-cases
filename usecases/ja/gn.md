@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### 事例 599: [背景·Home @doomdave](https://x.com/doomdave/status/2131814818164424718) (作者 [@doomdave](https://x.com/doomdave))
 
-[一覧に戻る](../../README_ja.md#case-599) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

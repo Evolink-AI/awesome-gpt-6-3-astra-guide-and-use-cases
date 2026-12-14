@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### 案例 994: [場景·PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (作者 [@29meat_ai](https://x.com/29meat_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-994) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

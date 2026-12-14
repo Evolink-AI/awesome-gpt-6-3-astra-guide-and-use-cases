@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### 事例 777: [編集·Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (作者 [@miyayu_jp](https://x.com/miyayu_jp))
 
-[一覧に戻る](../../README_ja.md#case-777) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### Case 1139: [Short film · 黑独山](https://x.com/zdz4vr/status/2131601771957301715) (by [@zdz4vr](https://x.com/zdz4vr))
 
-[Back to gallery](../README.md#case-1139) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

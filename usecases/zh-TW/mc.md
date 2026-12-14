@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### 案例 804: [MV剪輯·舞蹈](https://x.com/Leviwoyun/status/2131737716085911845) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
 
-[返回畫廊](../../README_zh-TW.md#case-804) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

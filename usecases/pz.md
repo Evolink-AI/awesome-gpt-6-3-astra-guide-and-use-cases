@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### Case 935: [Short film · Dragon @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (by [@RJasonHA](https://x.com/RJasonHA))
 
-[Back to gallery](../README.md#case-935) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

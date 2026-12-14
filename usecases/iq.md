@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### Case 674: [Music notation · Chords](https://x.com/marekl/status/2131784734069932418) (by [@marekl](https://x.com/marekl))
 
-[Back to gallery](../README.md#case-674) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

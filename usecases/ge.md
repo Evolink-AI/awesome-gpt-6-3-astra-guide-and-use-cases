@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### Case 590: [Video editing · Python](https://x.com/reach_vb/status/2131819093120471546) (by [@reach_vb](https://x.com/reach_vb))
 
-[Back to gallery](../README.md#case-590) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

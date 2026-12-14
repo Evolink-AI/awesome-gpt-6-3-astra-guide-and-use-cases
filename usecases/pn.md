@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### Case 923: [Visual study · Layers](https://x.com/korodesign/status/2131700335127515530) (by [@korodesign](https://x.com/korodesign))
 
-[Back to gallery](../README.md#case-923) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

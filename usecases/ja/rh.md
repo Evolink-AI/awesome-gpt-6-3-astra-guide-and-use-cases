@@ -1,7 +1,7 @@
 <a id="case-989"></a>
 ### 事例 989: [解説·Zenless](https://x.com/norishibaken/status/2131676493558554897) (作者 [@norishibaken](https://x.com/norishibaken))
 
-[一覧に戻る](../../README_ja.md#case-989) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-989) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

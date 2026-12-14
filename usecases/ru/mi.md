@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### Пример 810: [Клип Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (автор [@0ike](https://x.com/0ike))
 
-[К галерее](../../README_ru.md#case-810) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

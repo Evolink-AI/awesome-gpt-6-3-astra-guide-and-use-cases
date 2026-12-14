@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### Cas 673: [Film·Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (par [@dreamwieber](https://x.com/dreamwieber))
 
-[Retour à la galerie](../../README_fr.md#case-673) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

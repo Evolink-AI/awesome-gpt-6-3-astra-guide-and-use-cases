@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### 事例 893: [背景·Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[一覧に戻る](../../README_ja.md#case-893) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

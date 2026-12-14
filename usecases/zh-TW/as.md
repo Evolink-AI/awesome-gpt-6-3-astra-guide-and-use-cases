@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### 案例 388: [游戲·像素畫](https://x.com/chunxiangai/status/2131966943485919579) (作者 [@chunxiangai](https://x.com/chunxiangai))
 
-[返回畫廊](../../README_zh-TW.md#case-388) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

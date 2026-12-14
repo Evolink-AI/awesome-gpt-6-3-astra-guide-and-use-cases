@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### Örnek 858: [Video düzenleme·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (yazan [@Aonox3](https://x.com/Aonox3))
 
-[Galeriye dön](../../README_tr.md#case-858) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

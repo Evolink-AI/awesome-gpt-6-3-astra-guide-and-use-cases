@@ -1,7 +1,7 @@
 <a id="case-643"></a>
 ### Cas 643: [Clip·Suno @tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) (par [@tsuchinao83](https://x.com/tsuchinao83))
 
-[Retour à la galerie](../../README_fr.md#case-643) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-643) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

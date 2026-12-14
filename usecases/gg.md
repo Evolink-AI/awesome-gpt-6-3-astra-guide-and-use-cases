@@ -1,7 +1,7 @@
 <a id="case-592"></a>
 ### Case 592: [3D model · Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (by [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Back to gallery](../README.md#case-592) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-592) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

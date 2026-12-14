@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### Case 466: [Music notation · Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (by [@aug5thmusic](https://x.com/aug5thmusic))
 
-[Back to gallery](../README.md#case-466) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

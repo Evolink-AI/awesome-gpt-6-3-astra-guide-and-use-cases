@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### Caso 841: [Edição·Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (por [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Voltar à galeria](../../README_pt.md#case-841) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### 案例 695: [樂譜·MIDI](https://x.com/danniepicks/status/2131777772129251669) (作者 [@danniepicks](https://x.com/danniepicks))
 
-[返回畫廊](../../README_zh-TW.md#case-695) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

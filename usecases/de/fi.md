@@ -1,7 +1,7 @@
 <a id="case-558"></a>
 ### Fall 558: [Werbefilm·Real estate](https://x.com/Eman_graphic/status/2131837626034360676) (von [@Eman_graphic](https://x.com/Eman_graphic))
 
-[Zur Galerie](../../README_de.md#case-558) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-558) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

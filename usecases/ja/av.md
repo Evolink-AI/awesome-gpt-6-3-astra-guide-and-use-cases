@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### 事例 391: [検証·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (作者 [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[一覧に戻る](../../README_ja.md#case-391) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

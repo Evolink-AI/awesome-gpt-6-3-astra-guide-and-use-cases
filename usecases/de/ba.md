@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### Fall 406: [Technikversuch·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (von [@AgentMsgr](https://x.com/AgentMsgr))
 
-[Zur Galerie](../../README_de.md#case-406) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

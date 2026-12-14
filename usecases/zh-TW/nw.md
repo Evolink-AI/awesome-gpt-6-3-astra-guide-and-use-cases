@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### 案例 860: [剪輯·After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (作者 [@qinghuanchi](https://x.com/qinghuanchi))
 
-[返回畫廊](../../README_zh-TW.md#case-860) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

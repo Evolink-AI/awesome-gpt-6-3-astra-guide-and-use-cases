@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### 사례 875: [모델·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (제작자 [@hectorVFX](https://x.com/hectorVFX))
 
-[갤러리로 돌아가기](../../README_ko.md#case-875) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

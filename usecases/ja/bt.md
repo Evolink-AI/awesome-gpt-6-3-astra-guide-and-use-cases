@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### 事例 425: [音楽映像·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (作者 [@notoro_ai](https://x.com/notoro_ai))
 
-[一覧に戻る](../../README_ja.md#case-425) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

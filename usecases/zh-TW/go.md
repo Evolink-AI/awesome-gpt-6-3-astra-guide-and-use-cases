@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### 案例 600: [場景·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[返回畫廊](../../README_zh-TW.md#case-600) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

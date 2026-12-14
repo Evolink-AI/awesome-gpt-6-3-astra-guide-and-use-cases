@@ -1,7 +1,7 @@
 <a id="case-899"></a>
 ### 事例 899: [構想·Robot RPG](https://x.com/jl19831113/status/2131710380787515518) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[一覧に戻る](../../README_ja.md#case-899) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-899) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

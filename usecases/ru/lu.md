@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### Пример 786: [Игра 2v2](https://x.com/Capetlevrai/status/2131742247939133882) (автор [@Capetlevrai](https://x.com/Capetlevrai))
 
-[К галерее](../../README_ru.md#case-786) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

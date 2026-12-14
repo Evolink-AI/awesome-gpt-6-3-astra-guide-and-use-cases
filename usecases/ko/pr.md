@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### 사례 927: [단편·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (제작자 [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[갤러리로 돌아가기](../../README_ko.md#case-927) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

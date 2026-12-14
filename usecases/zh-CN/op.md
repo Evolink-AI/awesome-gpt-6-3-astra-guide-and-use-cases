@@ -1,7 +1,7 @@
 <a id="case-889"></a>
 ### 案例 889: [短片·春日](https://x.com/leo114119/status/2131713172155277497) (作者 [@leo114119](https://x.com/leo114119))
 
-[返回画廊](../../README_zh-CN.md#case-889) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-889) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### Fall 861: [Musiknotation·Music](https://x.com/farnam_violin/status/2131722419270197731) (von [@farnam_violin](https://x.com/farnam_violin))
 
-[Zur Galerie](../../README_de.md#case-861) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

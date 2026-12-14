@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### Пример 517: [Мир Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (автор [@ramintahbaz](https://x.com/ramintahbaz))
 
-[К галерее](../../README_ru.md#case-517) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

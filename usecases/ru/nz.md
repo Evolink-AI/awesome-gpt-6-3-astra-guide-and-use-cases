@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### Пример 863: [Мир 石垣島](https://x.com/hajimez27/status/2131721454475686079) (автор [@hajimez27](https://x.com/hajimez27))
 
-[К галерее](../../README_ru.md#case-863) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

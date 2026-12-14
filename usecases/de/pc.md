@@ -1,7 +1,7 @@
 <a id="case-912"></a>
 ### Fall 912: [Spieldemo·Fight Club](https://x.com/DonPudgy/status/2131706585340580264) (von [@DonPudgy](https://x.com/DonPudgy))
 
-[Zur Galerie](../../README_de.md#case-912) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-912) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

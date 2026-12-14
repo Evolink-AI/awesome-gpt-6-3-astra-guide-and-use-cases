@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### Case 1132: [Short film · 武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (by [@nicekate8888](https://x.com/nicekate8888))
 
-[Back to gallery](../README.md#case-1132) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

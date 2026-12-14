@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### Örnek 391: [Teknik deney·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (yazan [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[Galeriye dön](../../README_tr.md#case-391) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

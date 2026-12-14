@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### Örnek 444: [3B ortam·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (yazan [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[Galeriye dön](../../README_tr.md#case-444) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

@@ -1,7 +1,7 @@
 <a id="case-664"></a>
 ### Cas 664: [Partition·Piano @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (par [@WestRootGSO](https://x.com/WestRootGSO))
 
-[Retour à la galerie](../../README_fr.md#case-664) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-664) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

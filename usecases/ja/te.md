@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### 事例 1058: [音楽·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (作者 [@nakasyou0](https://x.com/nakasyou0))
 
-[一覧に戻る](../../README_ja.md#case-1058) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

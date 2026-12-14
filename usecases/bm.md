@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### Case 418: [Interface design · Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (by [@takekapp](https://x.com/takekapp))
 
-[Back to gallery](../README.md#case-418) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

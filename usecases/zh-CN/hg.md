@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### 案例 628: [场景·世博会](https://x.com/AI_News_KACKY/status/2131799858927620380) (作者 [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[返回画廊](../../README_zh-CN.md#case-628) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### 사례 644: [동작·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (제작자 [@Lumitri_x](https://x.com/Lumitri_x))
 
-[갤러리로 돌아가기](../../README_ko.md#case-644) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

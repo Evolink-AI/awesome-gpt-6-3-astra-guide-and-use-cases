@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### Case 406: [Technical experiment · Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (by [@AgentMsgr](https://x.com/AgentMsgr))
 
-[Back to gallery](../README.md#case-406) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

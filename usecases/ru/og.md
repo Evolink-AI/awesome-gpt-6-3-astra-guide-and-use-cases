@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### Пример 880: [Кино City](https://x.com/YxzRainy/status/2131715050457182567) (автор [@YxzRainy](https://x.com/YxzRainy))
 
-[К галерее](../../README_ru.md#case-880) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

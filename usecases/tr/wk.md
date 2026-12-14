@@ -1,7 +1,7 @@
 <a id="case-1172"></a>
 ### Örnek 1172: [Kısa film·Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (yazan [@xiaoyuboi](https://x.com/xiaoyuboi))
 
-[Galeriye dön](../../README_tr.md#case-1172) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

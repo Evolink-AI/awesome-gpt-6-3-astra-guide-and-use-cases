@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### 事例 677: [ゲーム·Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (作者 [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[一覧に戻る](../../README_ja.md#case-677) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

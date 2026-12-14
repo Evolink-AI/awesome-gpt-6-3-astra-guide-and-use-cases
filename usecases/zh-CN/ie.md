@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### 案例 662: [场景·餐厅](https://x.com/notjazii/status/2131788331474399324) (作者 [@notjazii](https://x.com/notjazii))
 
-[返回画廊](../../README_zh-CN.md#case-662) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

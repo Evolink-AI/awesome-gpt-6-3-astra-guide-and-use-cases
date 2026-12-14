@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### Örnek 844: [Kısa film·Music theory](https://x.com/rvm0n_/status/2131728130058645597) (yazan [@rvm0n_](https://x.com/rvm0n_))
 
-[Galeriye dön](../../README_tr.md#case-844) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

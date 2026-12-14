@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### 事例 668: [動作·WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (作者 [@xyz2maureen](https://x.com/xyz2maureen))
 
-[一覧に戻る](../../README_ja.md#case-668) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

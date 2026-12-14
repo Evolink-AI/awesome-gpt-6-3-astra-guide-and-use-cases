@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### 事例 861: [楽譜·Music](https://x.com/farnam_violin/status/2131722419270197731) (作者 [@farnam_violin](https://x.com/farnam_violin))
 
-[一覧に戻る](../../README_ja.md#case-861) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

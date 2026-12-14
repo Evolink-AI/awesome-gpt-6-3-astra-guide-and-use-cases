@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### 사례 860: [편집·After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (제작자 [@qinghuanchi](https://x.com/qinghuanchi))
 
-[갤러리로 돌아가기](../../README_ko.md#case-860) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

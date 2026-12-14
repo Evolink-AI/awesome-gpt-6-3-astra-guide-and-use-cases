@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### 事例 822: [動作·60 fps](https://x.com/lkzxst/status/2131732711031402751) (作者 [@lkzxst](https://x.com/lkzxst))
 
-[一覧に戻る](../../README_ja.md#case-822) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

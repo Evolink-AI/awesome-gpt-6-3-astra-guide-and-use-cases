@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### Caso 538: [Cena·Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (por [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[Voltar à galeria](../../README_pt.md#case-538) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

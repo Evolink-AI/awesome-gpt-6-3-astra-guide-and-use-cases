@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### Fall 806: [Spieldemo·Pelican](https://x.com/MacArray/status/2131737379740496167) (von [@MacArray](https://x.com/MacArray))
 
-[Zur Galerie](../../README_de.md#case-806) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

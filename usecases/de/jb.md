@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### Fall 695: [Musiknotation·MIDI](https://x.com/danniepicks/status/2131777772129251669) (von [@danniepicks](https://x.com/danniepicks))
 
-[Zur Galerie](../../README_de.md#case-695) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

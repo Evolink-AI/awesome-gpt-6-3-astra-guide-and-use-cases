@@ -1,7 +1,7 @@
 <a id="case-814"></a>
 ### 案例 814: [界面·Bento](https://x.com/emanueledpt/status/2131736092382826542) (作者 [@emanueledpt](https://x.com/emanueledpt))
 
-[返回画廊](../../README_zh-CN.md#case-814) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-814) · GPT-6.3 Astra
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 

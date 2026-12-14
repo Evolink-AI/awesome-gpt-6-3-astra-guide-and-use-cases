@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### Örnek 1035: [Kısa film·Stop motion](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (yazan [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[Galeriye dön](../../README_tr.md#case-1035) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

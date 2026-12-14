@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### 事例 411: [短編·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (作者 [@DXtR_OW](https://x.com/DXtR_OW))
 
-[一覧に戻る](../../README_ja.md#case-411) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

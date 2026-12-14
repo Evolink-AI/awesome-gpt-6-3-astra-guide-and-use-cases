@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### Caso 810: [Videoclipe·Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (por [@0ike](https://x.com/0ike))
 
-[Voltar à galeria](../../README_pt.md#case-810) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

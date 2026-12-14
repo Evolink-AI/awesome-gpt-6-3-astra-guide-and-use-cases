@@ -1,7 +1,7 @@
 <a id="case-840"></a>
 ### Örnek 840: [Oyun demosu·GTA @j4kcdq](https://x.com/j4kcdq/status/2131729804835885274) (yazan [@j4kcdq](https://x.com/j4kcdq))
 
-[Galeriye dön](../../README_tr.md#case-840) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-840) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

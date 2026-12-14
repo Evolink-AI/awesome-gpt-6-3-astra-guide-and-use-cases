@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### Örnek 731: [Hareket canlandırma·VRM](https://x.com/hajimetwi3/status/2131760961291981154) (yazan [@hajimetwi3](https://x.com/hajimetwi3))
 
-[Galeriye dön](../../README_tr.md#case-731) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

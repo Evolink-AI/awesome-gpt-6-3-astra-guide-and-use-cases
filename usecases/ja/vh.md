@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### 事例 1133: [ゲーム·VFX](https://x.com/morizou12011/status/2131604032494108868) (作者 [@morizou12011](https://x.com/morizou12011))
 
-[一覧に戻る](../../README_ja.md#case-1133) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

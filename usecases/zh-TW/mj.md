@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### 案例 811: [復盤·Manchester United](https://x.com/F_Edits/status/2131736420746182822) (作者 [@F_Edits](https://x.com/F_Edits))
 
-[返回畫廊](../../README_zh-TW.md#case-811) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

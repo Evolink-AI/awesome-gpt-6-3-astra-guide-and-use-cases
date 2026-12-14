@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### Fall 747: [3D-Modell·Depth](https://x.com/AmirMushich/status/2131752179845546132) (von [@AmirMushich](https://x.com/AmirMushich))
 
-[Zur Galerie](../../README_de.md#case-747) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

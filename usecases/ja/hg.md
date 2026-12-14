@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### 事例 628: [背景·Expo](https://x.com/AI_News_KACKY/status/2131799858927620380) (作者 [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[一覧に戻る](../../README_ja.md#case-628) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

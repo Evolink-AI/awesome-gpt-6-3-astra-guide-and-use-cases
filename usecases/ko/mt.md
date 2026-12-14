@@ -1,7 +1,7 @@
 <a id="case-821"></a>
 ### 사례 821: [단편·Three.js @Dorianxxbt](https://x.com/Dorianxxbt/status/2131732938689524170) (제작자 [@Dorianxxbt](https://x.com/Dorianxxbt))
 
-[갤러리로 돌아가기](../../README_ko.md#case-821) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-821) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

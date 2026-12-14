@@ -1,7 +1,7 @@
 <a id="case-669"></a>
 ### Fall 669: [Kurzfilm·Tree](https://x.com/icreatelife/status/2131786153502138770) (von [@icreatelife](https://x.com/icreatelife))
 
-[Zur Galerie](../../README_de.md#case-669) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-669) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

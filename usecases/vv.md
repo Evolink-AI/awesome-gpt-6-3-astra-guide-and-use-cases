@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### Case 1147: [Game demo · Zelda](https://x.com/intheworldofai/status/2131619101118193714) (by [@intheworldofai](https://x.com/intheworldofai))
 
-[Back to gallery](../README.md#case-1147) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

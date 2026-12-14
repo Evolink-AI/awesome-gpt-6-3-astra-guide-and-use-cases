@@ -1,7 +1,7 @@
 <a id="case-879"></a>
 ### Fall 879: [Musikvideo·Workshop](https://x.com/koch0/status/2131715147886633115) (von [@koch0](https://x.com/koch0))
 
-[Zur Galerie](../../README_de.md#case-879) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-879) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

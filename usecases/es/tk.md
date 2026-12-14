@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### Caso 1064: [Prueba·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (por [@AILogDev](https://x.com/AILogDev))
 
-[Volver a la galería](../../README_es.md#case-1064) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 

@@ -1,7 +1,7 @@
 <a id="case-463"></a>
 ### Örnek 463: [Kısa film·Supercomputer](https://x.com/superalesha/status/2131893782291616211) (yazan [@superalesha](https://x.com/superalesha))
 
-[Galeriye dön](../../README_tr.md#case-463) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-463) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-915"></a>
 ### Fall 915: [Musikvideo·ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (von [@liliacyber](https://x.com/liliacyber))
 
-[Zur Galerie](../../README_de.md#case-915) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-915) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

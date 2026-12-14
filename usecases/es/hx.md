@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### Caso 645: [Escena·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (por [@VeniceAI](https://x.com/VeniceAI))
 
-[Volver a la galería](../../README_es.md#case-645) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### Fall 1131: [Kurzfilm·Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (von [@T1_Faker520](https://x.com/T1_Faker520))
 
-[Zur Galerie](../../README_de.md#case-1131) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

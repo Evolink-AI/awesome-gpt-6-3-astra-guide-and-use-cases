@@ -1,7 +1,7 @@
 <a id="case-987"></a>
 ### 사례 987: [화면·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (제작자 [@robinebers](https://x.com/robinebers))
 
-[갤러리로 돌아가기](../../README_ko.md#case-987) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

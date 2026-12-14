@@ -1,7 +1,7 @@
 <a id="case-555"></a>
 ### Caso 555: [Jogo·VRChat](https://x.com/pichikyo/status/2131838967578521843) (por [@pichikyo](https://x.com/pichikyo))
 
-[Voltar à galeria](../../README_pt.md#case-555) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-555) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

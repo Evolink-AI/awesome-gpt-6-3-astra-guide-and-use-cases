@@ -1,7 +1,7 @@
 <a id="case-702"></a>
 ### 案例 702: [游戏·屋顶](https://x.com/ChaosWalk3r/status/2131775253349269734) (作者 [@ChaosWalk3r](https://x.com/ChaosWalk3r))
 
-[返回画廊](../../README_zh-CN.md#case-702) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-702) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

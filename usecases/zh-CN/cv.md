@@ -1,7 +1,7 @@
 <a id="case-463"></a>
 ### 案例 463: [短片·超级计算机](https://x.com/superalesha/status/2131893782291616211) (作者 [@superalesha](https://x.com/superalesha))
 
-[返回画廊](../../README_zh-CN.md#case-463) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-463) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

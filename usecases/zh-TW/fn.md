@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### 案例 563: [插畫·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (作者 [@shaunralston](https://x.com/shaunralston))
 
-[返回畫廊](../../README_zh-TW.md#case-563) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

@@ -1,7 +1,7 @@
 <a id="case-671"></a>
 ### Örnek 671: [Kısa film·Mirror symmetry](https://x.com/morinomichi_311/status/2131785484749938703) (yazan [@morinomichi_311](https://x.com/morinomichi_311))
 
-[Galeriye dön](../../README_tr.md#case-671) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-671) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

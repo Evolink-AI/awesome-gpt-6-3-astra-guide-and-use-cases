@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### Case 589: [Visual study · Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (by [@aliceisplaying](https://x.com/aliceisplaying))
 
-[Back to gallery](../README.md#case-589) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

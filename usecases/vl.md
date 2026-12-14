@@ -1,7 +1,7 @@
 <a id="case-1137"></a>
 ### Case 1137: [Music notation · Opera](https://x.com/_redpriest/status/2131603061902897422) (by [@_redpriest](https://x.com/_redpriest))
 
-[Back to gallery](../README.md#case-1137) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

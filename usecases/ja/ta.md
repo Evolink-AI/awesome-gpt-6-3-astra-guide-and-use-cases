@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### 事例 1054: [広告·MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (作者 [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[一覧に戻る](../../README_ja.md#case-1054) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

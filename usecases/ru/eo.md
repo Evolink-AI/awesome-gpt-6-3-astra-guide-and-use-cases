@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### Пример 528: [Кино Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (автор [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[К галерее](../../README_ru.md#case-528) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

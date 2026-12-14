@@ -1,7 +1,7 @@
 <a id="case-772"></a>
 ### Пример 772: [Кино Dial-up](https://x.com/amirhossein693/status/2131745367762842043) (автор [@amirhossein693](https://x.com/amirhossein693))
 
-[К галерее](../../README_ru.md#case-772) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-772) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

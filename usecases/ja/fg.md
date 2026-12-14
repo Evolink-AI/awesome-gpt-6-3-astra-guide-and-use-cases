@@ -1,7 +1,7 @@
 <a id="case-556"></a>
 ### 事例 556: [楽譜·Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
 
-[一覧に戻る](../../README_ja.md#case-556) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

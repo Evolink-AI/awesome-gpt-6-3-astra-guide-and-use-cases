@@ -1,7 +1,7 @@
 <a id="case-1019"></a>
 ### 案例 1019: [短片·SVG](https://x.com/op7418/status/2131667425284505865) (作者 [@op7418](https://x.com/op7418))
 
-[返回畫廊](../../README_zh-TW.md#case-1019) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1019) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

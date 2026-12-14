@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### 事例 787: [画面·Agents](https://x.com/wescld/status/2131742070947856746) (作者 [@wescld](https://x.com/wescld))
 
-[一覧に戻る](../../README_ja.md#case-787) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

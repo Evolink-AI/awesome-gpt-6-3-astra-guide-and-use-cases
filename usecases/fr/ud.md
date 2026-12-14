@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### Cas 1093: [Modèle·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (par [@Justin1219666](https://x.com/Justin1219666))
 
-[Retour à la galerie](../../README_fr.md#case-1093) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

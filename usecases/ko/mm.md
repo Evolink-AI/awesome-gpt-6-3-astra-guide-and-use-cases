@@ -1,7 +1,7 @@
 <a id="case-814"></a>
 ### 사례 814: [화면·Bento](https://x.com/emanueledpt/status/2131736092382826542) (제작자 [@emanueledpt](https://x.com/emanueledpt))
 
-[갤러리로 돌아가기](../../README_ko.md#case-814) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-814) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

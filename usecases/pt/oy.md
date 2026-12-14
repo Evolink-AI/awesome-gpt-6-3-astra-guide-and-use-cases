@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### Caso 898: [Curta·Cat](https://x.com/apple_ai_club1/status/2131710393009803682) (por [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[Voltar à galeria](../../README_pt.md#case-898) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

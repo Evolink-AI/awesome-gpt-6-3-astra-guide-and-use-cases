@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### Örnek 810: [Müzik klibi·Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (yazan [@0ike](https://x.com/0ike))
 
-[Galeriye dön](../../README_tr.md#case-810) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

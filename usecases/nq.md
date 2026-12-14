@@ -1,7 +1,7 @@
 <a id="case-854"></a>
 ### Case 854: [Game demo · Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (by [@PenguinWeb3](https://x.com/PenguinWeb3))
 
-[Back to gallery](../README.md#case-854) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-854) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

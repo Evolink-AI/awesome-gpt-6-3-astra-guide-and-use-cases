@@ -1,7 +1,7 @@
 <a id="case-533"></a>
 ### Caso 533: [Jogo·Mecha @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (por [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Voltar à galeria](../../README_pt.md#case-533) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-533) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

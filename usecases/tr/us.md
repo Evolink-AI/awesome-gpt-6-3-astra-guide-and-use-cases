@@ -1,7 +1,7 @@
 <a id="case-1108"></a>
 ### Örnek 1108: [Oyun demosu·Elden Ring](https://x.com/intheworldofai/status/2131610999903920218) (yazan [@intheworldofai](https://x.com/intheworldofai))
 
-[Galeriye dön](../../README_tr.md#case-1108) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1108) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

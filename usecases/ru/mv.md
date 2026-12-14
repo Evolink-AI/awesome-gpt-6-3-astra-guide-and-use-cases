@@ -1,7 +1,7 @@
 <a id="case-823"></a>
 ### Пример 823: [Мир Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (автор [@chandraiyengar9](https://x.com/chandraiyengar9))
 
-[К галерее](../../README_ru.md#case-823) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-823) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

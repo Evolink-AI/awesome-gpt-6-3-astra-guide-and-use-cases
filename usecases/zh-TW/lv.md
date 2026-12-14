@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### 案例 787: [界面·Agents](https://x.com/wescld/status/2131742070947856746) (作者 [@wescld](https://x.com/wescld))
 
-[返回畫廊](../../README_zh-TW.md#case-787) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 

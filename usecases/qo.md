@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### Case 960: [Short film · Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (by [@YxzRainy](https://x.com/YxzRainy))
 
-[Back to gallery](../README.md#case-960) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

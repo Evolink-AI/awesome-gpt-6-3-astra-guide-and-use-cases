@@ -1,7 +1,7 @@
 <a id="case-1149"></a>
 ### Пример 1149: [Кино If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (автор [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
-[К галерее](../../README_ru.md#case-1149) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1149) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

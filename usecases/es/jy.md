@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### Caso 718: [Escena·Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (por [@HimUpreti](https://x.com/HimUpreti))
 
-[Volver a la galería](../../README_es.md#case-718) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

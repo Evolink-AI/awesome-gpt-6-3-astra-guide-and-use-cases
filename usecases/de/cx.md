@@ -1,7 +1,7 @@
 <a id="case-465"></a>
 ### Fall 465: [Kurzfilm·AI @Nik7517](https://x.com/Nik7517/status/2131891849992552930) (von [@Nik7517](https://x.com/Nik7517))
 
-[Zur Galerie](../../README_de.md#case-465) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-465) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

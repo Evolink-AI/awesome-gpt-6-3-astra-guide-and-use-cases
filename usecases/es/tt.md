@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### Caso 1073: [Escena·Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (por [@pragyamisra](https://x.com/pragyamisra))
 
-[Volver a la galería](../../README_es.md#case-1073) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

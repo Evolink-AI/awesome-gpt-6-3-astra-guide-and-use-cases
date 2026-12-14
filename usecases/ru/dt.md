@@ -1,7 +1,7 @@
 <a id="case-497"></a>
 ### Пример 497: [Кино ECG](https://x.com/pridgenmd/status/2131870826349961606) (автор [@pridgenmd](https://x.com/pridgenmd))
 
-[К галерее](../../README_ru.md#case-497) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-497) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

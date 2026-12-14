@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### Caso 419: [Ilustração·Coffee](https://x.com/guilippert_v4/status/2131925733282927105) (por [@guilippert_v4](https://x.com/guilippert_v4))
 
-[Voltar à galeria](../../README_pt.md#case-419) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **Use duas escalas para distinguir composição e textura.**
 

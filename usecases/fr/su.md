@@ -1,7 +1,7 @@
 <a id="case-1038"></a>
 ### Cas 1038: [Décor·Materials](https://x.com/higgsfield_ai/status/2131659460141879553) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Retour à la galerie](../../README_fr.md#case-1038) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1038) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

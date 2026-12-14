@@ -1,7 +1,7 @@
 <a id="case-849"></a>
 ### Caso 849: [Curta·Anime @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (por [@nnanchi_uma](https://x.com/nnanchi_uma))
 
-[Voltar à galeria](../../README_pt.md#case-849) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-849) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

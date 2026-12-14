@@ -1,7 +1,7 @@
 <a id="case-826"></a>
 ### Örnek 826: [Kısa film·武蔵小山](https://x.com/musashi_koyama/status/2131731625939816725) (yazan [@musashi_koyama](https://x.com/musashi_koyama))
 
-[Galeriye dön](../../README_tr.md#case-826) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-826) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### Пример 892: [Модель Splatting](https://x.com/Vochsel/status/2131712056412012927) (автор [@Vochsel](https://x.com/Vochsel))
 
-[К галерее](../../README_ru.md#case-892) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

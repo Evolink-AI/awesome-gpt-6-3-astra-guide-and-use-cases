@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### Cas 452: [Jeu·San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (par [@dimapyanov](https://x.com/dimapyanov))
 
-[Retour à la galerie](../../README_fr.md#case-452) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

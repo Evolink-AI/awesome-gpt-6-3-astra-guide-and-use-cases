@@ -1,7 +1,7 @@
 <a id="case-856"></a>
 ### 案例 856: [游戲·Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (作者 [@BerithPress](https://x.com/BerithPress))
 
-[返回畫廊](../../README_zh-TW.md#case-856) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-856) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

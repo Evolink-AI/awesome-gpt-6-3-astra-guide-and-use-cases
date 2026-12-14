@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### Case 819: [3D model · Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (by [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[Back to gallery](../README.md#case-819) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### 사례 998: [미술·Anime](https://x.com/yygqdkqk/status/2131672577596924182) (제작자 [@yygqdkqk](https://x.com/yygqdkqk))
 
-[갤러리로 돌아가기](../../README_ko.md#case-998) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

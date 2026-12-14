@@ -1,7 +1,7 @@
 <a id="case-1067"></a>
 ### Пример 1067: [Опыт Gravity](https://x.com/xiangning0/status/2131622323467718861) (автор [@xiangning0](https://x.com/xiangning0))
 
-[К галерее](../../README_ru.md#case-1067) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1067) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

@@ -1,7 +1,7 @@
 <a id="case-948"></a>
 ### Case 948: [Music video · Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (by [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
-[Back to gallery](../README.md#case-948) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

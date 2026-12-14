@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### Örnek 571: [Teknik deney·1654](https://x.com/DannyIO/status/2131831380246134890) (yazan [@DannyIO](https://x.com/DannyIO))
 
-[Galeriye dön](../../README_tr.md#case-571) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

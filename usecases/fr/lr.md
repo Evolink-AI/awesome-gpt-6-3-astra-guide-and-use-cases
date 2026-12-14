@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### Cas 783: [Film·Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (par [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[Retour à la galerie](../../README_fr.md#case-783) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

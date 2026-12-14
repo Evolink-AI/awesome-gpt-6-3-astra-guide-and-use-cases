@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### Fall 467: [Spieldemo·RTS](https://x.com/condzxyz/status/2131890806285836466) (von [@condzxyz](https://x.com/condzxyz))
 
-[Zur Galerie](../../README_de.md#case-467) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

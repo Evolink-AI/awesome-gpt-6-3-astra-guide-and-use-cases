@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### 事例 877: [短編·Chips](https://x.com/mikepat711/status/2131715575730561401) (作者 [@mikepat711](https://x.com/mikepat711))
 
-[一覧に戻る](../../README_ja.md#case-877) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

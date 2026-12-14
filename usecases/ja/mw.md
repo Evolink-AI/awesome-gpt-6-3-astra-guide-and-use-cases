@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### 事例 824: [短編·Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (作者 [@gota_bara](https://x.com/gota_bara))
 
-[一覧に戻る](../../README_ja.md#case-824) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

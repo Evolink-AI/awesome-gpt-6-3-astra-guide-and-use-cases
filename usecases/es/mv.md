@@ -1,7 +1,7 @@
 <a id="case-823"></a>
 ### Caso 823: [Escena·Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (por [@chandraiyengar9](https://x.com/chandraiyengar9))
 
-[Volver a la galería](../../README_es.md#case-823) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-823) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

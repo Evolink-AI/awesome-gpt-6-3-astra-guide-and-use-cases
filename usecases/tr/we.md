@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### Örnek 1166: [Video düzenleme·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (yazan [@pigeon__s](https://x.com/pigeon__s))
 
-[Galeriye dön](../../README_tr.md#case-1166) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

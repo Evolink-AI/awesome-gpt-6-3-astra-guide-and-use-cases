@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### Caso 1001: [Anuncio·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (por [@peculiarvivek](https://x.com/peculiarvivek))
 
-[Volver a la galería](../../README_es.md#case-1001) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

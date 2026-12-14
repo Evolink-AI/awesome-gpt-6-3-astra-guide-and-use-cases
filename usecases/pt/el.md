@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### Caso 525: [Teste·PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (por [@rameadows](https://x.com/rameadows))
 
-[Voltar à galeria](../../README_pt.md#case-525) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

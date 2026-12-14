@@ -1,7 +1,7 @@
 <a id="case-1098"></a>
 ### Пример 1098: [Мир Revision](https://x.com/alin_zone/status/2131613273611247986) (автор [@alin_zone](https://x.com/alin_zone))
 
-[К галерее](../../README_ru.md#case-1098) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1098) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

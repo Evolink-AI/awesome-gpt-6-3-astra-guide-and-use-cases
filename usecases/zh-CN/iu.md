@@ -1,7 +1,7 @@
 <a id="case-678"></a>
 ### 案例 678: [游戏·Fable](https://x.com/GameDevMicah/status/2131783926809272595) (作者 [@GameDevMicah](https://x.com/GameDevMicah))
 
-[返回画廊](../../README_zh-CN.md#case-678) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-678) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

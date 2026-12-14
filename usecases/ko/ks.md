@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### 사례 748: [모델·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (제작자 [@ukihiro41](https://x.com/ukihiro41))
 
-[갤러리로 돌아가기](../../README_ko.md#case-748) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### Cas 662: [Décor·Dining room](https://x.com/notjazii/status/2131788331474399324) (par [@notjazii](https://x.com/notjazii))
 
-[Retour à la galerie](../../README_fr.md#case-662) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

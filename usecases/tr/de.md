@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### Örnek 482: [3B model·MagSafe](https://x.com/samrags_/status/2131880777180692490) (yazan [@samrags_](https://x.com/samrags_))
 
-[Galeriye dön](../../README_tr.md#case-482) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

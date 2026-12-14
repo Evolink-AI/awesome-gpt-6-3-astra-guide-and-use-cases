@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### Case 1141: [Motion recreation · 菲比](https://x.com/forgivingbaby/status/2131600749062963609) (by [@forgivingbaby](https://x.com/forgivingbaby))
 
-[Back to gallery](../README.md#case-1141) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

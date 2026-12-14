@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### 事例 1061: [短編·Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (作者 [@piyoroppi](https://x.com/piyoroppi))
 
-[一覧に戻る](../../README_ja.md#case-1061) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

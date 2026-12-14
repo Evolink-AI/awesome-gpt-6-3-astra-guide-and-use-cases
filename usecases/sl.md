@@ -1,7 +1,7 @@
 <a id="case-1029"></a>
 ### Case 1029: [Replay analysis · Tennis × 3](https://x.com/coolish/status/2131664006205341734) (by [@coolish](https://x.com/coolish))
 
-[Back to gallery](../README.md#case-1029) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 

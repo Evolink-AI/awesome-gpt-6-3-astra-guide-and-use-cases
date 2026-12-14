@@ -1,7 +1,7 @@
 <a id="case-863"></a>
 ### Caso 863: [Escena·石垣島](https://x.com/hajimez27/status/2131721454475686079) (por [@hajimez27](https://x.com/hajimez27))
 
-[Volver a la galería](../../README_es.md#case-863) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-863) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

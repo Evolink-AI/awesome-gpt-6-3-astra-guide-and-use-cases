@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### Пример 1164: [Тест Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (автор [@gokayfem](https://x.com/gokayfem))
 
-[К галерее](../../README_ru.md#case-1164) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

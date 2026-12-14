@@ -1,7 +1,7 @@
 <a id="case-431"></a>
 ### Пример 431: [Игра Fighting](https://x.com/ZryMiller/status/2131918853018144772) (автор [@ZryMiller](https://x.com/ZryMiller))
 
-[К галерее](../../README_ru.md#case-431) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-431) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

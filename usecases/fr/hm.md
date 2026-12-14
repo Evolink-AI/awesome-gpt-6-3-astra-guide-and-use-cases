@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### Cas 634: [Film·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (par [@reach_vb](https://x.com/reach_vb))
 
-[Retour à la galerie](../../README_fr.md#case-634) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

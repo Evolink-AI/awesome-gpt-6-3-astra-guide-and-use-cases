@@ -1,7 +1,7 @@
 <a id="case-556"></a>
 ### 사례 556: [악보·Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (제작자 [@aug5thmusic](https://x.com/aug5thmusic))
 
-[갤러리로 돌아가기](../../README_ko.md#case-556) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

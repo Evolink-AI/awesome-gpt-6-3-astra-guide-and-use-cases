@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### Case 711: [Video editing · Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (by [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[Back to gallery](../README.md#case-711) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

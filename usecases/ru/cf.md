@@ -1,7 +1,7 @@
 <a id="case-447"></a>
 ### Пример 447: [Кино Cyberpunk @hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) (автор [@hanghuang_](https://x.com/hanghuang_))
 
-[К галерее](../../README_ru.md#case-447) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-447) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

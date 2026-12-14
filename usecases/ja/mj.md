@@ -1,7 +1,7 @@
 <a id="case-811"></a>
 ### 事例 811: [解説·Manchester United](https://x.com/F_Edits/status/2131736420746182822) (作者 [@F_Edits](https://x.com/F_Edits))
 
-[一覧に戻る](../../README_ja.md#case-811) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-811) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

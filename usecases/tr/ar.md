@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### Örnek 387: [Teknik deney·FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (yazan [@0xfflock](https://x.com/0xfflock))
 
-[Galeriye dön](../../README_tr.md#case-387) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

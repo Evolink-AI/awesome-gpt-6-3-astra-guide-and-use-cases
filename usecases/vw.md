@@ -1,7 +1,7 @@
 <a id="case-1148"></a>
 ### Case 1148: [Game demo · Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
-[Back to gallery](../README.md#case-1148) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

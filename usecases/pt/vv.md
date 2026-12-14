@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### Caso 1147: [Jogo·Zelda](https://x.com/intheworldofai/status/2131619101118193714) (por [@intheworldofai](https://x.com/intheworldofai))
 
-[Voltar à galeria](../../README_pt.md#case-1147) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

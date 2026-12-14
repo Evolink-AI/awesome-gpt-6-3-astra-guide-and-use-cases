@@ -1,7 +1,7 @@
 <a id="case-1038"></a>
 ### Caso 1038: [Escena·Materials](https://x.com/higgsfield_ai/status/2131659460141879553) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Volver a la galería](../../README_es.md#case-1038) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1038) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

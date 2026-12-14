@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### Пример 554: [Мир Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (автор [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[К галерее](../../README_ru.md#case-554) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

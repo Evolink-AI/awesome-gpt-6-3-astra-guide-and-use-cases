@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### Fall 464: [3D-Modell·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (von [@ForwardEditor](https://x.com/ForwardEditor))
 
-[Zur Galerie](../../README_de.md#case-464) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

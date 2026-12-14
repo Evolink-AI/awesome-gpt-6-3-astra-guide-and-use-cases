@@ -1,7 +1,7 @@
 <a id="case-986"></a>
 ### Caso 986: [Escena·Three.js @_3912657840](https://x.com/_3912657840/status/2131677338085753129) (por [@_3912657840](https://x.com/_3912657840))
 
-[Volver a la galería](../../README_es.md#case-986) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-986) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

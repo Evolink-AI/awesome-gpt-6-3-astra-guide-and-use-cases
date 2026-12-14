@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### Cas 675: [Publicité·Podcast](https://x.com/stalman/status/2131784187539787913) (par [@stalman](https://x.com/stalman))
 
-[Retour à la galerie](../../README_fr.md#case-675) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **Regardez sans son et notez quand le sujet devient clair.**
 

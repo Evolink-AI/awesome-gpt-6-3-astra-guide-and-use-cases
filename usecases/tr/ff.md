@@ -1,7 +1,7 @@
 <a id="case-555"></a>
 ### Örnek 555: [Oyun demosu·VRChat](https://x.com/pichikyo/status/2131838967578521843) (yazan [@pichikyo](https://x.com/pichikyo))
 
-[Galeriye dön](../../README_tr.md#case-555) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-555) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-1109"></a>
 ### Fall 1109: [Spieldemo·TypeGPU](https://x.com/reczko_konrad/status/2131610510432842090) (von [@reczko_konrad](https://x.com/reczko_konrad))
 
-[Zur Galerie](../../README_de.md#case-1109) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1109) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

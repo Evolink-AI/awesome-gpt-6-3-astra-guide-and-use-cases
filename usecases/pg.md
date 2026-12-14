@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### Case 916: [3D environment · Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (by [@TypingMindApp](https://x.com/TypingMindApp))
 
-[Back to gallery](../README.md#case-916) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

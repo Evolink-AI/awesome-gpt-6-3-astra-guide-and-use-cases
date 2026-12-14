@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### Пример 529: [Мир NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (автор [@zengtao197](https://x.com/zengtao197))
 
-[К галерее](../../README_ru.md#case-529) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

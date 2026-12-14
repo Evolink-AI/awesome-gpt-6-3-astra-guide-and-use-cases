@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### Пример 920: [Мир 浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (автор [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[К галерее](../../README_ru.md#case-920) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

@@ -1,7 +1,7 @@
 <a id="case-565"></a>
 ### 案例 565: [游戲·賽車 @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (作者 [@Smallzero](https://x.com/Smallzero))
 
-[返回畫廊](../../README_zh-TW.md#case-565) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-565) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

@@ -1,7 +1,7 @@
 <a id="case-534"></a>
 ### Пример 534: [Игра Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (автор [@SamGCoder](https://x.com/SamGCoder))
 
-[К галерее](../../README_ru.md#case-534) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-534) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

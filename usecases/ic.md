@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### Case 660: [3D model · CAD](https://x.com/GrantSlatton/status/2131788682478944436) (by [@GrantSlatton](https://x.com/GrantSlatton))
 
-[Back to gallery](../README.md#case-660) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

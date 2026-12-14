@@ -1,7 +1,7 @@
 <a id="case-450"></a>
 ### 사례 450: [음악·Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (제작자 [@velzied](https://x.com/velzied))
 
-[갤러리로 돌아가기](../../README_ko.md#case-450) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-450) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

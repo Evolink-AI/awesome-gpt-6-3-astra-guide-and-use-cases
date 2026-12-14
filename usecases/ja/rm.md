@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### 事例 994: [背景·PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (作者 [@29meat_ai](https://x.com/29meat_ai))
 
-[一覧に戻る](../../README_ja.md#case-994) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

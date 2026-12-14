@@ -1,7 +1,7 @@
 <a id="case-607"></a>
 ### Пример 607: [Кино Time travel](https://x.com/AravSrinivas/status/2131810313263882598) (автор [@AravSrinivas](https://x.com/AravSrinivas))
 
-[К галерее](../../README_ru.md#case-607) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-607) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

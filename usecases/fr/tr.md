@@ -1,7 +1,7 @@
 <a id="case-1071"></a>
 ### Cas 1071: [Film·Blender @cccch1mneyyyy](https://x.com/cccch1mneyyyy/status/2131620056899719638) (par [@cccch1mneyyyy](https://x.com/cccch1mneyyyy))
 
-[Retour à la galerie](../../README_fr.md#case-1071) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1071) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

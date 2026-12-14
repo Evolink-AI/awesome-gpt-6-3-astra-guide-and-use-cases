@@ -1,7 +1,7 @@
 <a id="case-1019"></a>
 ### Örnek 1019: [Kısa film·SVG](https://x.com/op7418/status/2131667425284505865) (yazan [@op7418](https://x.com/op7418))
 
-[Galeriye dön](../../README_tr.md#case-1019) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1019) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

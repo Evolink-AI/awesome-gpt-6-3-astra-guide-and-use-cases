@@ -1,7 +1,7 @@
 <a id="case-768"></a>
 ### 事例 768: [短編·Humanity](https://x.com/ivanainai/status/2131746050108998072) (作者 [@ivanainai](https://x.com/ivanainai))
 
-[一覧に戻る](../../README_ja.md#case-768) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-768) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

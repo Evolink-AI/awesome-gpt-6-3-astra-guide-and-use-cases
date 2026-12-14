@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### 事例 791: [ゲーム·Tycoon](https://x.com/nateliason/status/2131740942574973122) (作者 [@nateliason](https://x.com/nateliason))
 
-[一覧に戻る](../../README_ja.md#case-791) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

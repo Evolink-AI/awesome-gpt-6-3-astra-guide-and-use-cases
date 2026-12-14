@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### Örnek 554: [3B ortam·Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (yazan [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[Galeriye dön](../../README_tr.md#case-554) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

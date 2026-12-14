@@ -1,7 +1,7 @@
 <a id="case-958"></a>
 ### 案例 958: [短片·天空](https://x.com/m_ferreira28/status/2131687256788545581) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
 
-[返回畫廊](../../README_zh-TW.md#case-958) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-958) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

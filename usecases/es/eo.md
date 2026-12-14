@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### Caso 528: [Corto·Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (por [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[Volver a la galería](../../README_es.md#case-528) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

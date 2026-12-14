@@ -1,7 +1,7 @@
 <a id="case-930"></a>
 ### Cas 930: [Film·Gacha @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (par [@haru_yanagi](https://x.com/haru_yanagi))
 
-[Retour à la galerie](../../README_fr.md#case-930) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-930) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-1106"></a>
 ### Caso 1106: [Corto·Möbius](https://x.com/kurumiku0712/status/2131611209661100369) (por [@kurumiku0712](https://x.com/kurumiku0712))
 
-[Volver a la galería](../../README_es.md#case-1106) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1106) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

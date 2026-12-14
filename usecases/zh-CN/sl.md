@@ -1,7 +1,7 @@
 <a id="case-1029"></a>
 ### 案例 1029: [复盘·Tennis × 3](https://x.com/coolish/status/2131664006205341734) (作者 [@coolish](https://x.com/coolish))
 
-[返回画廊](../../README_zh-CN.md#case-1029) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 

@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### Örnek 1021: [Kısa film·Creativity](https://x.com/alightinastorm/status/2131667152197583020) (yazan [@alightinastorm](https://x.com/alightinastorm))
 
-[Galeriye dön](../../README_tr.md#case-1021) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

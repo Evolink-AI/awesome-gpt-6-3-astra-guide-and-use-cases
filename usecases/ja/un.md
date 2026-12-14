@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### 事例 1103: [短編·Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (作者 [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[一覧に戻る](../../README_ja.md#case-1103) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

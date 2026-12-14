@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### Пример 845: [Мир Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (автор [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[К галерее](../../README_ru.md#case-845) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

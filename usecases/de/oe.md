@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### Fall 878: [3D-Umgebung·Koi](https://x.com/notjazii/status/2131715277297787129) (von [@notjazii](https://x.com/notjazii))
 
-[Zur Galerie](../../README_de.md#case-878) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

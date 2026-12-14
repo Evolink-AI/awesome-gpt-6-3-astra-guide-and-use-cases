@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### 사례 916: [공간·Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (제작자 [@TypingMindApp](https://x.com/TypingMindApp))
 
-[갤러리로 돌아가기](../../README_ko.md#case-916) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

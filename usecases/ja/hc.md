@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### 事例 624: [短編·Backrooms](https://x.com/goodside/status/2131802429859750027) (作者 [@goodside](https://x.com/goodside))
 
-[一覧に戻る](../../README_ja.md#case-624) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

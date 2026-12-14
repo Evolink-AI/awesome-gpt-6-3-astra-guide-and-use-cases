@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### Örnek 572: [Teknik deney·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (yazan [@Michaelskywal](https://x.com/Michaelskywal))
 
-[Galeriye dön](../../README_tr.md#case-572) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

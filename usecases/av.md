@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### Case 391: [Technical experiment · Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (by [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[Back to gallery](../README.md#case-391) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

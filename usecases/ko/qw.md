@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### 사례 968: [단편·History](https://x.com/HarveenChadha/status/2131683015575400528) (제작자 [@HarveenChadha](https://x.com/HarveenChadha))
 
-[갤러리로 돌아가기](../../README_ko.md#case-968) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

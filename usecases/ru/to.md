@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### Пример 1068: [Монтаж Singularity](https://x.com/1337isnot1337/status/2131622011835154889) (автор [@1337isnot1337](https://x.com/1337isnot1337))
 
-[К галерее](../../README_ru.md#case-1068) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

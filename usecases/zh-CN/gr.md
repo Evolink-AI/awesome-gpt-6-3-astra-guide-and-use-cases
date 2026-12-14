@@ -1,7 +1,7 @@
 <a id="case-603"></a>
 ### 案例 603: [建模·Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (作者 [@The_Alex](https://x.com/The_Alex))
 
-[返回画廊](../../README_zh-CN.md#case-603) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-603) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

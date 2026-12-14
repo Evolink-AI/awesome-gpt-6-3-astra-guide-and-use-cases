@@ -1,7 +1,7 @@
 <a id="case-458"></a>
 ### Örnek 458: [Tanıtım filmi·Jump](https://x.com/shima_manga/status/2131897992420724971) (yazan [@shima_manga](https://x.com/shima_manga))
 
-[Galeriye dön](../../README_tr.md#case-458) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-458) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

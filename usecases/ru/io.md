@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### Пример 672: [Ролик Minimalism](https://x.com/jaesmail/status/2131785325962035277) (автор [@jaesmail](https://x.com/jaesmail))
 
-[К галерее](../../README_ru.md#case-672) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

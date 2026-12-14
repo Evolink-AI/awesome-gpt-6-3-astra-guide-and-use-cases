@@ -1,7 +1,7 @@
 <a id="case-912"></a>
 ### Case 912: [Game demo · Fight Club](https://x.com/DonPudgy/status/2131706585340580264) (by [@DonPudgy](https://x.com/DonPudgy))
 
-[Back to gallery](../README.md#case-912) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-912) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

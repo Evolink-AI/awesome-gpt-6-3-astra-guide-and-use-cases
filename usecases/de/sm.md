@@ -1,7 +1,7 @@
 <a id="case-1030"></a>
 ### Fall 1030: [3D-Umgebung·Portfolio](https://x.com/MengTo/status/2131663119051350087) (von [@MengTo](https://x.com/MengTo))
 
-[Zur Galerie](../../README_de.md#case-1030) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1030) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

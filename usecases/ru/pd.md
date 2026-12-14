@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### Пример 913: [Мир C++](https://x.com/wdko/status/2131705534848082161) (автор [@wdko](https://x.com/wdko))
 
-[К галерее](../../README_ru.md#case-913) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### 案例 419: [插画·咖啡](https://x.com/guilippert_v4/status/2131925733282927105) (作者 [@guilippert_v4](https://x.com/guilippert_v4))
 
-[返回画廊](../../README_zh-CN.md#case-419) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

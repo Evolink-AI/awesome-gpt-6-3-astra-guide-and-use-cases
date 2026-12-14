@@ -1,7 +1,7 @@
 <a id="case-986"></a>
 ### Case 986: [3D environment · Three.js @_3912657840](https://x.com/_3912657840/status/2131677338085753129) (by [@_3912657840](https://x.com/_3912657840))
 
-[Back to gallery](../README.md#case-986) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-986) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### Пример 635: [Игра Rio](https://x.com/magdiel_rb/status/2131796517593682083) (автор [@magdiel_rb](https://x.com/magdiel_rb))
 
-[К галерее](../../README_ru.md#case-635) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

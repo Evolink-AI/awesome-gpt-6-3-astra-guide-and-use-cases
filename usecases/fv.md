@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### Case 571: [Technical experiment · 1654](https://x.com/DannyIO/status/2131831380246134890) (by [@DannyIO](https://x.com/DannyIO))
 
-[Back to gallery](../README.md#case-571) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

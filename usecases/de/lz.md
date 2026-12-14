@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### Fall 791: [Spieldemo·Tycoon](https://x.com/nateliason/status/2131740942574973122) (von [@nateliason](https://x.com/nateliason))
 
-[Zur Galerie](../../README_de.md#case-791) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

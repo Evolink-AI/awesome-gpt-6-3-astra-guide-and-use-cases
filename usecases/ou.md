@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### Case 894: [3D model · Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (by [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[Back to gallery](../README.md#case-894) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

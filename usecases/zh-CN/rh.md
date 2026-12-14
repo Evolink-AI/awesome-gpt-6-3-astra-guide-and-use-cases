@@ -1,7 +1,7 @@
 <a id="case-989"></a>
 ### 案例 989: [复盘·Zenless](https://x.com/norishibaken/status/2131676493558554897) (作者 [@norishibaken](https://x.com/norishibaken))
 
-[返回画廊](../../README_zh-CN.md#case-989) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-989) · GPT-6.3 Astra
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 

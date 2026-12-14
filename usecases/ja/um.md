@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### 事例 1102: [短編·Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (作者 [@liyue_ai](https://x.com/liyue_ai))
 
-[一覧に戻る](../../README_ja.md#case-1102) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### Cas 860: [Montage·After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (par [@qinghuanchi](https://x.com/qinghuanchi))
 
-[Retour à la galerie](../../README_fr.md#case-860) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

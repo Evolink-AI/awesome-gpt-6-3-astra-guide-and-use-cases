@@ -1,7 +1,7 @@
 <a id="case-1127"></a>
 ### Case 1127: [Replay analysis · Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (by [@cedric_chee](https://x.com/cedric_chee))
 
-[Back to gallery](../README.md#case-1127) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1127) · GPT-6.3 Astra
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 

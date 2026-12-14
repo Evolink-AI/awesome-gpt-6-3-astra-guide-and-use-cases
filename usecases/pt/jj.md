@@ -1,7 +1,7 @@
 <a id="case-703"></a>
 ### Caso 703: [Jogo·Paper Snow](https://x.com/k2sbhai/status/2131773419624796487) (por [@k2sbhai](https://x.com/k2sbhai))
 
-[Voltar à galeria](../../README_pt.md#case-703) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-703) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

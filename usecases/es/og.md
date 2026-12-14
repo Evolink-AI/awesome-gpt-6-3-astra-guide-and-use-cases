@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### Caso 880: [Corto·City](https://x.com/YxzRainy/status/2131715050457182567) (por [@YxzRainy](https://x.com/YxzRainy))
 
-[Volver a la galería](../../README_es.md#case-880) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

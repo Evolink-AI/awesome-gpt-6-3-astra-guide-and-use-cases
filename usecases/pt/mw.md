@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### Caso 824: [Curta·Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (por [@gota_bara](https://x.com/gota_bara))
 
-[Voltar à galeria](../../README_pt.md#case-824) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

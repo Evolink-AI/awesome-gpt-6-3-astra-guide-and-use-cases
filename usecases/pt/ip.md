@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### Caso 673: [Curta·Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (por [@dreamwieber](https://x.com/dreamwieber))
 
-[Voltar à galeria](../../README_pt.md#case-673) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

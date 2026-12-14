@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### 事例 459: [解説·Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (作者 [@TypeNora](https://x.com/TypeNora))
 
-[一覧に戻る](../../README_ja.md#case-459) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

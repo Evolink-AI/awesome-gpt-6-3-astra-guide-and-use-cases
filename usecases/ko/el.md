@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### 사례 525: [실험·PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (제작자 [@rameadows](https://x.com/rameadows))
 
-[갤러리로 돌아가기](../../README_ko.md#case-525) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

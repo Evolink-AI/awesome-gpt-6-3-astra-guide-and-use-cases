@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### 案例 718: [場景·Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (作者 [@HimUpreti](https://x.com/HimUpreti))
 
-[返回畫廊](../../README_zh-TW.md#case-718) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

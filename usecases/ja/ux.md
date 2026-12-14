@@ -1,7 +1,7 @@
 <a id="case-1113"></a>
 ### 事例 1113: [音楽映像·Idol](https://x.com/nayuengin/status/2131609650802176153) (作者 [@nayuengin](https://x.com/nayuengin))
 
-[一覧に戻る](../../README_ja.md#case-1113) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

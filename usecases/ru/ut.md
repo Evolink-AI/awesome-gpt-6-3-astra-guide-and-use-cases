@@ -1,7 +1,7 @@
 <a id="case-1109"></a>
 ### Пример 1109: [Игра TypeGPU](https://x.com/reczko_konrad/status/2131610510432842090) (автор [@reczko_konrad](https://x.com/reczko_konrad))
 
-[К галерее](../../README_ru.md#case-1109) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1109) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

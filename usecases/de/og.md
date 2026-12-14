@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### Fall 880: [Kurzfilm·City](https://x.com/YxzRainy/status/2131715050457182567) (von [@YxzRainy](https://x.com/YxzRainy))
 
-[Zur Galerie](../../README_de.md#case-880) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

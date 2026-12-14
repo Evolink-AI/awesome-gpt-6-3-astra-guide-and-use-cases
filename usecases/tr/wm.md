@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### Örnek 1174: [3B ortam·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (yazan [@nicky_sap](https://x.com/nicky_sap))
 
-[Galeriye dön](../../README_tr.md#case-1174) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

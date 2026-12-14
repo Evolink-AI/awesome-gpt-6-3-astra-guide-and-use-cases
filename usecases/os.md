@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### Case 892: [3D model · Splatting](https://x.com/Vochsel/status/2131712056412012927) (by [@Vochsel](https://x.com/Vochsel))
 
-[Back to gallery](../README.md#case-892) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

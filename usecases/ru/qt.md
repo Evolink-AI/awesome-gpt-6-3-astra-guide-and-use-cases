@@ -1,7 +1,7 @@
 <a id="case-965"></a>
 ### Пример 965: [Модель Python](https://x.com/Leviwoyun/status/2131683780322836545) (автор [@Leviwoyun](https://x.com/Leviwoyun))
 
-[К галерее](../../README_ru.md#case-965) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-965) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### Case 968: [Short film · History](https://x.com/HarveenChadha/status/2131683015575400528) (by [@HarveenChadha](https://x.com/HarveenChadha))
 
-[Back to gallery](../README.md#case-968) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

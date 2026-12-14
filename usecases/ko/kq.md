@@ -1,7 +1,7 @@
 <a id="case-746"></a>
 ### 사례 746: [광고·Astra](https://x.com/bobolv235824/status/2131752288377061712) (제작자 [@bobolv235824](https://x.com/bobolv235824))
 
-[갤러리로 돌아가기](../../README_ko.md#case-746) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-746) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

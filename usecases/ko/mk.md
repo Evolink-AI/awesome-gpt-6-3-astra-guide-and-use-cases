@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### 사례 812: [공간·Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (제작자 [@diegocabezas01](https://x.com/diegocabezas01))
 
-[갤러리로 돌아가기](../../README_ko.md#case-812) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

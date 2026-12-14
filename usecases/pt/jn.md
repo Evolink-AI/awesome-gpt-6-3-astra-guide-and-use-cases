@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### Caso 707: [Cena·Christmas](https://x.com/princess414141/status/2131771811931238722) (por [@princess414141](https://x.com/princess414141))
 
-[Voltar à galeria](../../README_pt.md#case-707) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

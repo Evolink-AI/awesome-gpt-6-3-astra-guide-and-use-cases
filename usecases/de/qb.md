@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### Fall 947: [3D-Umgebung·Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (von [@arsh_goyal](https://x.com/arsh_goyal))
 
-[Zur Galerie](../../README_de.md#case-947) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

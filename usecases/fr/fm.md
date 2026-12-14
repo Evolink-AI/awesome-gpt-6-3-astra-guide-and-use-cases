@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### Cas 562: [Musique·Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (par [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[Retour à la galerie](../../README_fr.md#case-562) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

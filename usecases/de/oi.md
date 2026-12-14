@@ -1,7 +1,7 @@
 <a id="case-882"></a>
 ### Fall 882: [3D-Modell·Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (von [@hayushuu1ft](https://x.com/hayushuu1ft))
 
-[Zur Galerie](../../README_de.md#case-882) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-882) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

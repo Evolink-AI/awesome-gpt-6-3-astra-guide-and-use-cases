@@ -1,7 +1,7 @@
 <a id="case-1033"></a>
 ### Örnek 1033: [Kısa film·Dragon @j4kcdq](https://x.com/j4kcdq/status/2131661044225614059) (yazan [@j4kcdq](https://x.com/j4kcdq))
 
-[Galeriye dön](../../README_tr.md#case-1033) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1033) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

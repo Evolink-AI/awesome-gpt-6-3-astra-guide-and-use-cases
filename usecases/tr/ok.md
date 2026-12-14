@@ -1,7 +1,7 @@
 <a id="case-884"></a>
 ### Örnek 884: [Oyun demosu·Dungeon](https://x.com/Qusai_Allaham/status/2131713794342621625) (yazan [@Qusai_Allaham](https://x.com/Qusai_Allaham))
 
-[Galeriye dön](../../README_tr.md#case-884) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-884) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### Caso 844: [Curta·Music theory](https://x.com/rvm0n_/status/2131728130058645597) (por [@rvm0n_](https://x.com/rvm0n_))
 
-[Voltar à galeria](../../README_pt.md#case-844) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

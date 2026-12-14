@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### Örnek 817: [Arayüz tasarımı·Website](https://x.com/SiftByte/status/2131734375377289498) (yazan [@SiftByte](https://x.com/SiftByte))
 
-[Galeriye dön](../../README_tr.md#case-817) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

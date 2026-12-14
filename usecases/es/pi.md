@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### Caso 918: [Partitura·Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (por [@tirthaexe](https://x.com/tirthaexe))
 
-[Volver a la galería](../../README_es.md#case-918) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **Sigue una frase musical y marca los cambios de ritmo o acento.**
 

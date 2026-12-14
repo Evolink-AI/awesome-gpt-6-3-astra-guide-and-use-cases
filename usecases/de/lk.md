@@ -1,7 +1,7 @@
 <a id="case-776"></a>
 ### Fall 776: [Musikvideo·Suno @rei080717689](https://x.com/rei080717689/status/2131744970285695168) (von [@rei080717689](https://x.com/rei080717689))
 
-[Zur Galerie](../../README_de.md#case-776) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-776) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

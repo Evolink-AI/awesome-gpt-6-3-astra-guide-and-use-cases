@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### 사례 770: [분석·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (제작자 [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[갤러리로 돌아가기](../../README_ko.md#case-770) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 

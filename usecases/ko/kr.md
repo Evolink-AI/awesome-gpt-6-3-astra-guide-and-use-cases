@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### 사례 747: [모델·Depth](https://x.com/AmirMushich/status/2131752179845546132) (제작자 [@AmirMushich](https://x.com/AmirMushich))
 
-[갤러리로 돌아가기](../../README_ko.md#case-747) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

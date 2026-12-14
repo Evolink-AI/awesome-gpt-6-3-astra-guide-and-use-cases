@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### Fall 998: [Bildstudie·Anime](https://x.com/yygqdkqk/status/2131672577596924182) (von [@yygqdkqk](https://x.com/yygqdkqk))
 
-[Zur Galerie](../../README_de.md#case-998) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

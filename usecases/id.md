@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### Case 661: [3D environment · 大稻埕](https://x.com/pirrer/status/2131788345491784027) (by [@pirrer](https://x.com/pirrer))
 
-[Back to gallery](../README.md#case-661) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

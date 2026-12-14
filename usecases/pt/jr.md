@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### Caso 711: [Edição·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (por [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[Voltar à galeria](../../README_pt.md#case-711) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

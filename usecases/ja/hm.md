@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### 事例 634: [短編·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (作者 [@reach_vb](https://x.com/reach_vb))
 
-[一覧に戻る](../../README_ja.md#case-634) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-887"></a>
 ### Пример 887: [Кино Sound design](https://x.com/birdabo/status/2131713577698672935) (автор [@birdabo](https://x.com/birdabo))
 
-[К галерее](../../README_ru.md#case-887) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-887) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

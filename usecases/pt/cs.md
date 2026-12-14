@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### Caso 460: [Videoclipe·ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (por [@piyoroppi](https://x.com/piyoroppi))
 
-[Voltar à galeria](../../README_pt.md#case-460) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

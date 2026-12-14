@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### 案例 1133: [游戏·VFX](https://x.com/morizou12011/status/2131604032494108868) (作者 [@morizou12011](https://x.com/morizou12011))
 
-[返回画廊](../../README_zh-CN.md#case-1133) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

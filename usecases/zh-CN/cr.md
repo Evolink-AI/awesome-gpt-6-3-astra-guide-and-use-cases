@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### 案例 459: [复盘·Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (作者 [@TypeNora](https://x.com/TypeNora))
 
-[返回画廊](../../README_zh-CN.md#case-459) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 

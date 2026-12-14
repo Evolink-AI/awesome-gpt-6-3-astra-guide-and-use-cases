@@ -1,7 +1,7 @@
 <a id="case-1072"></a>
 ### 事例 1072: [模擬·中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (作者 [@kaityou0514](https://x.com/kaityou0514))
 
-[一覧に戻る](../../README_ja.md#case-1072) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1072) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

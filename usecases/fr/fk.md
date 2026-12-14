@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### Cas 560: [Film·Attention](https://x.com/omarsar0/status/2131836634903801925) (par [@omarsar0](https://x.com/omarsar0))
 
-[Retour à la galerie](../../README_fr.md#case-560) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-749"></a>
 ### Пример 749: [Кино Space](https://x.com/blueemi99/status/2131751164576149643) (автор [@blueemi99](https://x.com/blueemi99))
 
-[К галерее](../../README_ru.md#case-749) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-749) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

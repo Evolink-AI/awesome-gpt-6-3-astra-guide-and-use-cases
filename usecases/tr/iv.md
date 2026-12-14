@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### Örnek 679: [Kısa film·Cookie knights](https://x.com/0X_Vetra/status/2131783510503346576) (yazan [@0X_Vetra](https://x.com/0X_Vetra))
 
-[Galeriye dön](../../README_tr.md#case-679) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

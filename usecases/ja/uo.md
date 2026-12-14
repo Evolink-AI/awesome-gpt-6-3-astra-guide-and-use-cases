@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### 事例 1104: [広告·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (作者 [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[一覧に戻る](../../README_ja.md#case-1104) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

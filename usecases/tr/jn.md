@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### Örnek 707: [3B ortam·Christmas](https://x.com/princess414141/status/2131771811931238722) (yazan [@princess414141](https://x.com/princess414141))
 
-[Galeriye dön](../../README_tr.md#case-707) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

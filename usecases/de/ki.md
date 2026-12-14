@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### Fall 738: [Werbefilm·Essays](https://x.com/packyM/status/2131756994801414183) (von [@packyM](https://x.com/packyM))
 
-[Zur Galerie](../../README_de.md#case-738) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

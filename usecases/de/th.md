@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### Fall 1061: [Kurzfilm·Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (von [@piyoroppi](https://x.com/piyoroppi))
 
-[Zur Galerie](../../README_de.md#case-1061) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

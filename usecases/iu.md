@@ -1,7 +1,7 @@
 <a id="case-678"></a>
 ### Case 678: [Game demo · Fable](https://x.com/GameDevMicah/status/2131783926809272595) (by [@GameDevMicah](https://x.com/GameDevMicah))
 
-[Back to gallery](../README.md#case-678) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-678) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

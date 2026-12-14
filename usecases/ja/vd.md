@@ -1,7 +1,7 @@
 <a id="case-1129"></a>
 ### 事例 1129: [背景·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
-[一覧に戻る](../../README_ja.md#case-1129) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1129) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

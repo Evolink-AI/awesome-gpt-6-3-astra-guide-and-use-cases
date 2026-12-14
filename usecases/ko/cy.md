@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### 사례 466: [악보·Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (제작자 [@aug5thmusic](https://x.com/aug5thmusic))
 
-[갤러리로 돌아가기](../../README_ko.md#case-466) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

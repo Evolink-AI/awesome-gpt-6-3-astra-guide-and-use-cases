@@ -1,7 +1,7 @@
 <a id="case-681"></a>
 ### Caso 681: [Simulación·RL](https://x.com/Angaisb_/status/2131782398870217077) (por [@Angaisb_](https://x.com/Angaisb_))
 
-[Volver a la galería](../../README_es.md#case-681) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-681) · GPT-6.3 Astra
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 

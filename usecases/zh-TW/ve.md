@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### 案例 1130: [剪輯·Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (作者 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[返回畫廊](../../README_zh-TW.md#case-1130) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

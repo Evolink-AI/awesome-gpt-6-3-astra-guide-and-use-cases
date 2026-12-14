@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### Örnek 1068: [Video düzenleme·Singularity](https://x.com/1337isnot1337/status/2131622011835154889) (yazan [@1337isnot1337](https://x.com/1337isnot1337))
 
-[Galeriye dön](../../README_tr.md#case-1068) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

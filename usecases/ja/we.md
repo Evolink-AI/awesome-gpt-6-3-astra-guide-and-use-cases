@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### 事例 1166: [編集·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (作者 [@pigeon__s](https://x.com/pigeon__s))
 
-[一覧に戻る](../../README_ja.md#case-1166) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

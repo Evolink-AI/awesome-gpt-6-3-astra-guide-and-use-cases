@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### Fall 419: [Bildstudie·Coffee](https://x.com/guilippert_v4/status/2131925733282927105) (von [@guilippert_v4](https://x.com/guilippert_v4))
 
-[Zur Galerie](../../README_de.md#case-419) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

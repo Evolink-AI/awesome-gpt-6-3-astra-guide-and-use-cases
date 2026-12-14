@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### Case 629: [3D environment · Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (by [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[Back to gallery](../README.md#case-629) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

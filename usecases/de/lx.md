@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### Fall 789: [Videoschnitt·Interview](https://x.com/ronkavv/status/2131741740172251508) (von [@ronkavv](https://x.com/ronkavv))
 
-[Zur Galerie](../../README_de.md#case-789) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

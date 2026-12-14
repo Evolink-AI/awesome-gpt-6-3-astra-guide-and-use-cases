@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### Cas 1102: [Film·Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (par [@liyue_ai](https://x.com/liyue_ai))
 
-[Retour à la galerie](../../README_fr.md#case-1102) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

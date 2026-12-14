@@ -1,7 +1,7 @@
 <a id="case-890"></a>
 ### Caso 890: [Simulación·Ocean](https://x.com/painn_x/status/2131712900297289810) (por [@painn_x](https://x.com/painn_x))
 
-[Volver a la galería](../../README_es.md#case-890) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-890) · GPT-6.3 Astra
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 

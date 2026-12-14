@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### Case 608: [3D environment · Industrial hall](https://x.com/dken_w/status/2131810298994819306) (by [@dken_w](https://x.com/dken_w))
 
-[Back to gallery](../README.md#case-608) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

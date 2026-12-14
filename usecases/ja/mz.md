@@ -1,7 +1,7 @@
 <a id="case-827"></a>
 ### 事例 827: [ゲーム·烬月](https://x.com/leo114119/status/2131731543391437207) (作者 [@leo114119](https://x.com/leo114119))
 
-[一覧に戻る](../../README_ja.md#case-827) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-827) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1023"></a>
 ### Fall 1023: [Spieldemo·Minecraft @Mr_Salio](https://x.com/Mr_Salio/status/2131666174672814251) (von [@Mr_Salio](https://x.com/Mr_Salio))
 
-[Zur Galerie](../../README_de.md#case-1023) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1023) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

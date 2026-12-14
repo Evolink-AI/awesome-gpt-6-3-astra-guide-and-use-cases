@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### 案例 551: [短片·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (作者 [@gokayfem](https://x.com/gokayfem))
 
-[返回畫廊](../../README_zh-TW.md#case-551) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

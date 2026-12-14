@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### 事例 747: [造形·Depth](https://x.com/AmirMushich/status/2131752179845546132) (作者 [@AmirMushich](https://x.com/AmirMushich))
 
-[一覧に戻る](../../README_ja.md#case-747) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

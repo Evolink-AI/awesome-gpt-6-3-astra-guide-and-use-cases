@@ -1,7 +1,7 @@
 <a id="case-959"></a>
 ### Fall 959: [Musikvideo·Guitar](https://x.com/brandyrs0802/status/2131687197820723502) (von [@brandyrs0802](https://x.com/brandyrs0802))
 
-[Zur Galerie](../../README_de.md#case-959) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

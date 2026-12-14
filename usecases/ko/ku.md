@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### 사례 750: [모델·Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (제작자 [@erik_kokalj](https://x.com/erik_kokalj))
 
-[갤러리로 돌아가기](../../README_ko.md#case-750) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

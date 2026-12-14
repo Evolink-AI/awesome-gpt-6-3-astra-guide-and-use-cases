@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### 사례 1021: [단편·Creativity](https://x.com/alightinastorm/status/2131667152197583020) (제작자 [@alightinastorm](https://x.com/alightinastorm))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1021) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

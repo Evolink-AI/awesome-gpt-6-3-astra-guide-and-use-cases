@@ -1,7 +1,7 @@
 <a id="case-669"></a>
 ### 사례 669: [단편·Tree](https://x.com/icreatelife/status/2131786153502138770) (제작자 [@icreatelife](https://x.com/icreatelife))
 
-[갤러리로 돌아가기](../../README_ko.md#case-669) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-669) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### 사례 787: [화면·Agents](https://x.com/wescld/status/2131742070947856746) (제작자 [@wescld](https://x.com/wescld))
 
-[갤러리로 돌아가기](../../README_ko.md#case-787) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

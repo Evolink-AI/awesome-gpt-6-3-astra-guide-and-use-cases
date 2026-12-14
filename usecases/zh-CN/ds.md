@@ -1,7 +1,7 @@
 <a id="case-496"></a>
 ### 案例 496: [模拟·水面](https://x.com/BlendiByl/status/2131872051397062794) (作者 [@BlendiByl](https://x.com/BlendiByl))
 
-[返回画廊](../../README_zh-CN.md#case-496) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-496) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

@@ -1,7 +1,7 @@
 <a id="case-754"></a>
 ### 案例 754: [建模·Blender @SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) (作者 [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
 
-[返回畫廊](../../README_zh-TW.md#case-754) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-754) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

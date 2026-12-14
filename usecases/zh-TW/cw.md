@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### 案例 464: [建模·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
 
-[返回畫廊](../../README_zh-TW.md#case-464) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

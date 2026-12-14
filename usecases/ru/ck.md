@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### Пример 452: [Игра San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (автор [@dimapyanov](https://x.com/dimapyanov))
 
-[К галерее](../../README_ru.md#case-452) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

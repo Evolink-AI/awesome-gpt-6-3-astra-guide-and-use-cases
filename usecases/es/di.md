@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### Caso 486: [Corto·AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (por [@justalexoki](https://x.com/justalexoki))
 
-[Volver a la galería](../../README_es.md#case-486) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

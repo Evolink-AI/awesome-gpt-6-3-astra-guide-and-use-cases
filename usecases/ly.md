@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### Case 790: [Motion recreation · Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (by [@GOROman](https://x.com/GOROman))
 
-[Back to gallery](../README.md#case-790) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

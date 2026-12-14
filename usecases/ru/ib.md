@@ -1,7 +1,7 @@
 <a id="case-659"></a>
 ### Пример 659: [Игра Browser @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (автор [@ryma_jp](https://x.com/ryma_jp))
 
-[К галерее](../../README_ru.md#case-659) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-659) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

@@ -1,7 +1,7 @@
 <a id="case-519"></a>
 ### Fall 519: [Spieldemo·Strategy](https://x.com/GergelyOrosz/status/2131858958533181566) (von [@GergelyOrosz](https://x.com/GergelyOrosz))
 
-[Zur Galerie](../../README_de.md#case-519) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-519) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

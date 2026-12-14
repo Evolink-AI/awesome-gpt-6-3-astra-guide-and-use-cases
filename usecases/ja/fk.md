@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### 事例 560: [短編·Attention](https://x.com/omarsar0/status/2131836634903801925) (作者 [@omarsar0](https://x.com/omarsar0))
 
-[一覧に戻る](../../README_ja.md#case-560) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

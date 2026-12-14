@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### Fall 1151: [3D-Umgebung·Somme](https://x.com/john__allard/status/2131896385876439300) (von [@john__allard](https://x.com/john__allard))
 
-[Zur Galerie](../../README_de.md#case-1151) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

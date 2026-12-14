@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### 事例 419: [作画·Coffee](https://x.com/guilippert_v4/status/2131925733282927105) (作者 [@guilippert_v4](https://x.com/guilippert_v4))
 
-[一覧に戻る](../../README_ja.md#case-419) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

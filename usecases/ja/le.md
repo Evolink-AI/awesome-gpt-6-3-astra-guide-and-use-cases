@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### 事例 770: [解説·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (作者 [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[一覧に戻る](../../README_ja.md#case-770) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

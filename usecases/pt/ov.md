@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### Caso 895: [Curta·Cyberpunk @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (por [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[Voltar à galeria](../../README_pt.md#case-895) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

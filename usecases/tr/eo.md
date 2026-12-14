@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### Örnek 528: [Kısa film·Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (yazan [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[Galeriye dön](../../README_tr.md#case-528) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### 사례 774: [단편·烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (제작자 [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[갤러리로 돌아가기](../../README_ko.md#case-774) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

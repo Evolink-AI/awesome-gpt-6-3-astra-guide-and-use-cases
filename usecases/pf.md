@@ -1,7 +1,7 @@
 <a id="case-915"></a>
 ### Case 915: [Music video · ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (by [@liliacyber](https://x.com/liliacyber))
 
-[Back to gallery](../README.md#case-915) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-915) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

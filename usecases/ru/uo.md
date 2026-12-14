@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### Пример 1104: [Ролик レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (автор [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[К галерее](../../README_ru.md#case-1104) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

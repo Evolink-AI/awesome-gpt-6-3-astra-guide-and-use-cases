@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### 事例 862: [動作·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (作者 [@Canario19XX](https://x.com/Canario19XX))
 
-[一覧に戻る](../../README_ja.md#case-862) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

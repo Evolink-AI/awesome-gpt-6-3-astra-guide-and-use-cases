@@ -1,7 +1,7 @@
 <a id="case-1113"></a>
 ### Örnek 1113: [Müzik klibi·Idol](https://x.com/nayuengin/status/2131609650802176153) (yazan [@nayuengin](https://x.com/nayuengin))
 
-[Galeriye dön](../../README_tr.md#case-1113) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

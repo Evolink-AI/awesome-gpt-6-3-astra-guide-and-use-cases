@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### Case 877: [Short film · Chips](https://x.com/mikepat711/status/2131715575730561401) (by [@mikepat711](https://x.com/mikepat711))
 
-[Back to gallery](../README.md#case-877) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

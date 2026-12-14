@@ -1,7 +1,7 @@
 <a id="case-393"></a>
 ### 事例 393: [動作·Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (作者 [@misakagogogo](https://x.com/misakagogogo))
 
-[一覧に戻る](../../README_ja.md#case-393) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-393) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

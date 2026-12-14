@@ -1,7 +1,7 @@
 <a id="case-703"></a>
 ### 案例 703: [游戲·Paper Snow](https://x.com/k2sbhai/status/2131773419624796487) (作者 [@k2sbhai](https://x.com/k2sbhai))
 
-[返回畫廊](../../README_zh-TW.md#case-703) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-703) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

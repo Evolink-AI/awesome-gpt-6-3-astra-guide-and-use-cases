@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### Fall 809: [Oberflächendesign·Chat](https://x.com/kanon_chikin/status/2131736933298848128) (von [@kanon_chikin](https://x.com/kanon_chikin))
 
-[Zur Galerie](../../README_de.md#case-809) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

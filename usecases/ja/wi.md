@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### 事例 1170: [背景·Unity](https://x.com/AmirMushich/status/2131664180268728370) (作者 [@AmirMushich](https://x.com/AmirMushich))
 
-[一覧に戻る](../../README_ja.md#case-1170) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

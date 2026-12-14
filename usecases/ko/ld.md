@@ -1,7 +1,7 @@
 <a id="case-769"></a>
 ### 사례 769: [뮤직비디오·洛天依](https://x.com/lionman888888/status/2131745889836552693) (제작자 [@lionman888888](https://x.com/lionman888888))
 
-[갤러리로 돌아가기](../../README_ko.md#case-769) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

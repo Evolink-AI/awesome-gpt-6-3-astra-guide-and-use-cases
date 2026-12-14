@@ -1,7 +1,7 @@
 <a id="case-1029"></a>
 ### 사례 1029: [분석·Tennis × 3](https://x.com/coolish/status/2131664006205341734) (제작자 [@coolish](https://x.com/coolish))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1029) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 

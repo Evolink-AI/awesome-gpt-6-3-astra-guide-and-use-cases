@@ -1,7 +1,7 @@
 <a id="case-592"></a>
 ### Fall 592: [3D-Modell·Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (von [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Zur Galerie](../../README_de.md#case-592) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-592) · GPT-6.3 Astra
 
 **Vergleiche dasselbe Detail beider Versionen im gleichen Maßstab.**
 

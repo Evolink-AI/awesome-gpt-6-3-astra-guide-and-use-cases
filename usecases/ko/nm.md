@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### 사례 850: [동작·Mixar](https://x.com/mixie3D/status/2131725636045779023) (제작자 [@mixie3D](https://x.com/mixie3D))
 
-[갤러리로 돌아가기](../../README_ko.md#case-850) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

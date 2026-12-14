@@ -1,7 +1,7 @@
 <a id="case-849"></a>
 ### Fall 849: [Kurzfilm·Anime @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (von [@nnanchi_uma](https://x.com/nnanchi_uma))
 
-[Zur Galerie](../../README_de.md#case-849) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-849) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

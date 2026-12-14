@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### Örnek 388: [Oyun demosu·Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (yazan [@chunxiangai](https://x.com/chunxiangai))
 
-[Galeriye dön](../../README_tr.md#case-388) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

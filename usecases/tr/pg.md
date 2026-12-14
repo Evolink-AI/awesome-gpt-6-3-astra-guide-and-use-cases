@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### Örnek 916: [3B ortam·Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (yazan [@TypingMindApp](https://x.com/TypingMindApp))
 
-[Galeriye dön](../../README_tr.md#case-916) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

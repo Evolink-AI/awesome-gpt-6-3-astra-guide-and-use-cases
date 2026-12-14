@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### 事例 1164: [検証·Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (作者 [@gokayfem](https://x.com/gokayfem))
 
-[一覧に戻る](../../README_ja.md#case-1164) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

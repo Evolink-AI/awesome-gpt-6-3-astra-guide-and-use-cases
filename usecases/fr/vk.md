@@ -1,7 +1,7 @@
 <a id="case-1136"></a>
 ### Cas 1136: [Film·Milky Way](https://x.com/softpoo/status/2131603154680848591) (par [@softpoo](https://x.com/softpoo))
 
-[Retour à la galerie](../../README_fr.md#case-1136) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1136) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

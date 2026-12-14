@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### Fall 819: [3D-Modell·Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (von [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[Zur Galerie](../../README_de.md#case-819) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

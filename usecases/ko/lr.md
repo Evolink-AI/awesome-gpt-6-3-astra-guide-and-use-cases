@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### 사례 783: [단편·Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (제작자 [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[갤러리로 돌아가기](../../README_ko.md#case-783) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

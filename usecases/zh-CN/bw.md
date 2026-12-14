@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### 案例 428: [宣传片·StackChan](https://x.com/cgnot996/status/2131920692832796901) (作者 [@cgnot996](https://x.com/cgnot996))
 
-[返回画廊](../../README_zh-CN.md#case-428) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

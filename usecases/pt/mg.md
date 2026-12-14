@@ -1,7 +1,7 @@
 <a id="case-808"></a>
 ### Caso 808: [Jogo·Horror](https://x.com/kimmonismus/status/2131737136378659038) (por [@kimmonismus](https://x.com/kimmonismus))
 
-[Voltar à galeria](../../README_pt.md#case-808) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-808) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

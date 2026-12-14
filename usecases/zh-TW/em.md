@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### 案例 526: [剪輯·自由選材](https://x.com/vimjoyer/status/2131852880592179476) (作者 [@vimjoyer](https://x.com/vimjoyer))
 
-[返回畫廊](../../README_zh-TW.md#case-526) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

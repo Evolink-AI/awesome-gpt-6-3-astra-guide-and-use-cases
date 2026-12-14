@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### Caso 526: [Edição·Open brief](https://x.com/vimjoyer/status/2131852880592179476) (por [@vimjoyer](https://x.com/vimjoyer))
 
-[Voltar à galeria](../../README_pt.md#case-526) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

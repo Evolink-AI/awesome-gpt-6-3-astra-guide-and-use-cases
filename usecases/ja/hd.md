@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### 事例 625: [ゲーム·Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (作者 [@cahwar413](https://x.com/cahwar413))
 
-[一覧に戻る](../../README_ja.md#case-625) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-772"></a>
 ### Caso 772: [Curta·Dial-up](https://x.com/amirhossein693/status/2131745367762842043) (por [@amirhossein693](https://x.com/amirhossein693))
 
-[Voltar à galeria](../../README_pt.md#case-772) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-772) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

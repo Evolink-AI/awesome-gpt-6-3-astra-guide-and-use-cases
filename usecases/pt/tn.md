@@ -1,7 +1,7 @@
 <a id="case-1067"></a>
 ### Caso 1067: [Simulação·Gravity](https://x.com/xiangning0/status/2131622323467718861) (por [@xiangning0](https://x.com/xiangning0))
 
-[Voltar à galeria](../../README_pt.md#case-1067) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-1067) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

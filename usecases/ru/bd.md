@@ -1,7 +1,7 @@
 <a id="case-409"></a>
 ### Пример 409: [Кино Fantasy](https://x.com/siantgirl/status/2131947179938107848) (автор [@siantgirl](https://x.com/siantgirl))
 
-[К галерее](../../README_ru.md#case-409) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-409) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

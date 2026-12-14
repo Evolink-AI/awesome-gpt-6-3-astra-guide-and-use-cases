@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### Fall 734: [Bewegungsstudie·Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (von [@Yobert88ace](https://x.com/Yobert88ace))
 
-[Zur Galerie](../../README_de.md#case-734) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

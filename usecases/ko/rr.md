@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### 사례 999: [단편·Fireball](https://x.com/masato_51/status/2131671571995750495) (제작자 [@masato_51](https://x.com/masato_51))
 
-[갤러리로 돌아가기](../../README_ko.md#case-999) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

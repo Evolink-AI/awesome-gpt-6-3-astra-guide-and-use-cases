@@ -1,7 +1,7 @@
 <a id="case-926"></a>
 ### 案例 926: [場景·Red Fort](https://x.com/KrishnaBuildsAI/status/2131698233122636147) (作者 [@KrishnaBuildsAI](https://x.com/KrishnaBuildsAI))
 
-[返回畫廊](../../README_zh-TW.md#case-926) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-926) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

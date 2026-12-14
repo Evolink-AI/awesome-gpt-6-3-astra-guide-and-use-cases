@@ -1,7 +1,7 @@
 <a id="case-555"></a>
 ### 案例 555: [游戲·VRChat](https://x.com/pichikyo/status/2131838967578521843) (作者 [@pichikyo](https://x.com/pichikyo))
 
-[返回畫廊](../../README_zh-TW.md#case-555) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-555) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

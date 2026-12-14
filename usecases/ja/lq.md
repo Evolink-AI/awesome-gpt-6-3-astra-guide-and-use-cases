@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### 事例 782: [模擬·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[一覧に戻る](../../README_ja.md#case-782) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

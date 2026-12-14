@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### Fall 891: [Spielanalyse·Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (von [@jgsestier](https://x.com/jgsestier))
 
-[Zur Galerie](../../README_de.md#case-891) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **Halte bei der Schlüsselszene an und prüfe den Kommentar am Bild.**
 

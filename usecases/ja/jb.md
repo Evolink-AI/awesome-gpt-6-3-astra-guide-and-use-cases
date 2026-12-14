@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### 事例 695: [楽譜·MIDI](https://x.com/danniepicks/status/2131777772129251669) (作者 [@danniepicks](https://x.com/danniepicks))
 
-[一覧に戻る](../../README_ja.md#case-695) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

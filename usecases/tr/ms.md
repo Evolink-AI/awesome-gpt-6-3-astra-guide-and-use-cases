@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### Örnek 820: [Oyun demosu·Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (yazan [@vinaph0t0](https://x.com/vinaph0t0))
 
-[Galeriye dön](../../README_tr.md#case-820) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

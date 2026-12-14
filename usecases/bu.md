@@ -1,7 +1,7 @@
 <a id="case-426"></a>
 ### Case 426: [3D model · Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (by [@DirtyTesLa](https://x.com/DirtyTesLa))
 
-[Back to gallery](../README.md#case-426) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-426) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

@@ -1,7 +1,7 @@
 <a id="case-1108"></a>
 ### 事例 1108: [ゲーム·Elden Ring](https://x.com/intheworldofai/status/2131610999903920218) (作者 [@intheworldofai](https://x.com/intheworldofai))
 
-[一覧に戻る](../../README_ja.md#case-1108) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1108) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### Caso 1058: [Música·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (por [@nakasyou0](https://x.com/nakasyou0))
 
-[Voltar à galeria](../../README_pt.md#case-1058) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 

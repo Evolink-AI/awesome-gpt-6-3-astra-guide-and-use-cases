@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### 案例 893: [場景·體素珊瑚礁](https://x.com/ivanfioravanti/status/2131711914095100017) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[返回畫廊](../../README_zh-TW.md#case-893) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

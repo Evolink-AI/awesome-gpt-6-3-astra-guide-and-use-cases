@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### Cas 599: [Décor·Home @doomdave](https://x.com/doomdave/status/2131814818164424718) (par [@doomdave](https://x.com/doomdave))
 
-[Retour à la galerie](../../README_fr.md#case-599) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### Caso 960: [Curta·Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (por [@YxzRainy](https://x.com/YxzRainy))
 
-[Voltar à galeria](../../README_pt.md#case-960) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

@@ -1,7 +1,7 @@
 <a id="case-1126"></a>
 ### Case 1126: [Short film · Three.js @midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) (by [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[Back to gallery](../README.md#case-1126) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1126) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

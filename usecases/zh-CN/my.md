@@ -1,7 +1,7 @@
 <a id="case-826"></a>
 ### 案例 826: [短片·武蔵小山](https://x.com/musashi_koyama/status/2131731625939816725) (作者 [@musashi_koyama](https://x.com/musashi_koyama))
 
-[返回画廊](../../README_zh-CN.md#case-826) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-826) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

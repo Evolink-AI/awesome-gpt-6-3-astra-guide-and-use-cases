@@ -1,7 +1,7 @@
 <a id="case-426"></a>
 ### 案例 426: [建模·Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (作者 [@DirtyTesLa](https://x.com/DirtyTesLa))
 
-[返回畫廊](../../README_zh-TW.md#case-426) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-426) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

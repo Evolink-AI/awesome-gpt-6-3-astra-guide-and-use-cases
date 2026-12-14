@@ -1,7 +1,7 @@
 <a id="case-840"></a>
 ### 事例 840: [ゲーム·GTA @j4kcdq](https://x.com/j4kcdq/status/2131729804835885274) (作者 [@j4kcdq](https://x.com/j4kcdq))
 
-[一覧に戻る](../../README_ja.md#case-840) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-840) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

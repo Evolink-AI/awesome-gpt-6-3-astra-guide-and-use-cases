@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### Örnek 1139: [Kısa film·黑独山](https://x.com/zdz4vr/status/2131601771957301715) (yazan [@zdz4vr](https://x.com/zdz4vr))
 
-[Galeriye dön](../../README_tr.md#case-1139) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

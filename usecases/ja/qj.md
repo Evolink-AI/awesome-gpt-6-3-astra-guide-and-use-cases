@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### 事例 955: [編集·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
 
-[一覧に戻る](../../README_ja.md#case-955) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

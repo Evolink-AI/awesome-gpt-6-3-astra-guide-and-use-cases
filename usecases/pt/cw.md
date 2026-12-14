@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### Caso 464: [Modelo·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (por [@ForwardEditor](https://x.com/ForwardEditor))
 
-[Voltar à galeria](../../README_pt.md#case-464) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

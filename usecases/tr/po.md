@@ -1,7 +1,7 @@
 <a id="case-924"></a>
 ### Örnek 924: [Müzik klibi·Illustration](https://x.com/oigami_777/status/2131700294593773721) (yazan [@oigami_777](https://x.com/oigami_777))
 
-[Galeriye dön](../../README_tr.md#case-924) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-924) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

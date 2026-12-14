@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### Fall 711: [Videoschnitt·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (von [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[Zur Galerie](../../README_de.md#case-711) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

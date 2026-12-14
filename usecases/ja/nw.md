@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### 事例 860: [編集·After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (作者 [@qinghuanchi](https://x.com/qinghuanchi))
 
-[一覧に戻る](../../README_ja.md#case-860) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

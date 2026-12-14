@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### Cas 421: [Essai·PoE](https://x.com/bherbruckx/status/2131925035610931322) (par [@bherbruckx](https://x.com/bherbruckx))
 
-[Retour à la galerie](../../README_fr.md#case-421) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

@@ -1,7 +1,7 @@
 <a id="case-465"></a>
 ### 事例 465: [短編·AI @Nik7517](https://x.com/Nik7517/status/2131891849992552930) (作者 [@Nik7517](https://x.com/Nik7517))
 
-[一覧に戻る](../../README_ja.md#case-465) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-465) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

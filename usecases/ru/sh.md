@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### Пример 1025: [Кино Ray tracing](https://x.com/karyabangjumawa/status/2131666078208274535) (автор [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[К галерее](../../README_ru.md#case-1025) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

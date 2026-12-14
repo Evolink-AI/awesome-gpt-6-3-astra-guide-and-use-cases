@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### Örnek 500: [Hareket canlandırma·Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (yazan [@Nekoronda222](https://x.com/Nekoronda222))
 
-[Galeriye dön](../../README_tr.md#case-500) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

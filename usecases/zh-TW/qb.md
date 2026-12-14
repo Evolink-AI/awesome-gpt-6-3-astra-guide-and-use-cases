@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### 案例 947: [場景·Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (作者 [@arsh_goyal](https://x.com/arsh_goyal))
 
-[返回畫廊](../../README_zh-TW.md#case-947) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

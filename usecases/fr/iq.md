@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### Cas 674: [Partition·Chords](https://x.com/marekl/status/2131784734069932418) (par [@marekl](https://x.com/marekl))
 
-[Retour à la galerie](../../README_fr.md#case-674) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **Examinez deux échelles pour distinguer composition et texture.**
 

@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### Fall 1104: [Werbefilm·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (von [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[Zur Galerie](../../README_de.md#case-1104) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

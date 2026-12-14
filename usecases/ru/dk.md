@@ -1,7 +1,7 @@
 <a id="case-488"></a>
 ### Пример 488: [Игра Racing @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (автор [@DeryaTR_](https://x.com/DeryaTR_))
 
-[К галерее](../../README_ru.md#case-488) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-488) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

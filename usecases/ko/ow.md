@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### 사례 896: [단편·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (제작자 [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[갤러리로 돌아가기](../../README_ko.md#case-896) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

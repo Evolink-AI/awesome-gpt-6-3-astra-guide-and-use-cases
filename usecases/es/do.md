@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### Caso 492: [Escena·Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (por [@ghosttyped](https://x.com/ghosttyped))
 
-[Volver a la galería](../../README_es.md#case-492) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

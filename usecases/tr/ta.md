@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### Örnek 1054: [Tanıtım filmi·MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (yazan [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[Galeriye dön](../../README_tr.md#case-1054) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

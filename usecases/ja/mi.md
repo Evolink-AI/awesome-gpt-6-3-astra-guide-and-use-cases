@@ -1,7 +1,7 @@
 <a id="case-810"></a>
 ### 事例 810: [音楽映像·Sora Sora Dance](https://x.com/0ike/status/2131736886599393749) (作者 [@0ike](https://x.com/0ike))
 
-[一覧に戻る](../../README_ja.md#case-810) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-810) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

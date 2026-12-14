@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### Örnek 845: [3B ortam·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (yazan [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[Galeriye dön](../../README_tr.md#case-845) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

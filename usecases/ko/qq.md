@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### 사례 962: [시청각·Coaching](https://x.com/M777G777/status/2131685875834872216) (제작자 [@M777G777](https://x.com/M777G777))
 
-[갤러리로 돌아가기](../../README_ko.md#case-962) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

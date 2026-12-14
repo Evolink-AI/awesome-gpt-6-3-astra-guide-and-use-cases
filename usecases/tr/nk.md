@@ -1,7 +1,7 @@
 <a id="case-848"></a>
 ### Örnek 848: [Kısa film·RhB](https://x.com/kunal_twts/status/2131726114188079181) (yazan [@kunal_twts](https://x.com/kunal_twts))
 
-[Galeriye dön](../../README_tr.md#case-848) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-848) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

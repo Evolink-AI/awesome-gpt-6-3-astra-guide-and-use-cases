@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### 事例 1001: [広告·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (作者 [@peculiarvivek](https://x.com/peculiarvivek))
 
-[一覧に戻る](../../README_ja.md#case-1001) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

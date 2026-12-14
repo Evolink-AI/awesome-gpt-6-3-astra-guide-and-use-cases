@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### Fall 951: [Oberflächendesign·Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (von [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[Zur Galerie](../../README_de.md#case-951) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

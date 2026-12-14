@@ -1,7 +1,7 @@
 <a id="case-1136"></a>
 ### 案例 1136: [短片·銀河](https://x.com/softpoo/status/2131603154680848591) (作者 [@softpoo](https://x.com/softpoo))
 
-[返回畫廊](../../README_zh-TW.md#case-1136) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1136) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### Örnek 1110: [Kısa film·Interstellar](https://x.com/j4kcdq/status/2131609992218202535) (yazan [@j4kcdq](https://x.com/j4kcdq))
 
-[Galeriye dön](../../README_tr.md#case-1110) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

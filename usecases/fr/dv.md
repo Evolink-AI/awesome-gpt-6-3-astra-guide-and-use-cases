@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### Cas 499: [Modèle·Serenity](https://x.com/martin_casado/status/2131870214698778818) (par [@martin_casado](https://x.com/martin_casado))
 
-[Retour à la galerie](../../README_fr.md#case-499) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

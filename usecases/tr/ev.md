@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### Örnek 535: [Oyun demosu·Indie](https://x.com/angelbrodin/status/2131849794754908369) (yazan [@angelbrodin](https://x.com/angelbrodin))
 
-[Galeriye dön](../../README_tr.md#case-535) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

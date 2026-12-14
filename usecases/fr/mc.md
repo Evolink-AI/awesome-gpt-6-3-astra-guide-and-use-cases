@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### Cas 804: [Clip·Dance](https://x.com/Leviwoyun/status/2131737716085911845) (par [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Retour à la galerie](../../README_fr.md#case-804) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

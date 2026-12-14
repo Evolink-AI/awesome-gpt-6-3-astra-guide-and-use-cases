@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### Case 1110: [Short film · Interstellar](https://x.com/j4kcdq/status/2131609992218202535) (by [@j4kcdq](https://x.com/j4kcdq))
 
-[Back to gallery](../README.md#case-1110) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

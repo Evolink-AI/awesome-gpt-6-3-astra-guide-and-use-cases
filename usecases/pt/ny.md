@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### Caso 862: [Movimento·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (por [@Canario19XX](https://x.com/Canario19XX))
 
-[Voltar à galeria](../../README_pt.md#case-862) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

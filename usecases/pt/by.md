@@ -1,7 +1,7 @@
 <a id="case-430"></a>
 ### Caso 430: [Simulação·Fabric](https://x.com/Da7_Tech/status/2131919942597349687) (por [@Da7_Tech](https://x.com/Da7_Tech))
 
-[Voltar à galeria](../../README_pt.md#case-430) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-430) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

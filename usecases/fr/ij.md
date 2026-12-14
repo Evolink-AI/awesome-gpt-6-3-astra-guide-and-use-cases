@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### Cas 667: [Film·玄霆](https://x.com/Dav338876/status/2131786777992257956) (par [@Dav338876](https://x.com/Dav338876))
 
-[Retour à la galerie](../../README_fr.md#case-667) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

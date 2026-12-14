@@ -1,7 +1,7 @@
 <a id="case-732"></a>
 ### 案例 732: [游戏·GU Unchained](https://x.com/tMAIS0N/status/2131760428476928465) (作者 [@tMAIS0N](https://x.com/tMAIS0N))
 
-[返回画廊](../../README_zh-CN.md#case-732) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-732) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### Fall 518: [Bildstudie·System design](https://x.com/rohandevs/status/2131859743794991114) (von [@rohandevs](https://x.com/rohandevs))
 
-[Zur Galerie](../../README_de.md#case-518) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

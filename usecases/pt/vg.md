@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### Caso 1132: [Curta·武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (por [@nicekate8888](https://x.com/nicekate8888))
 
-[Voltar à galeria](../../README_pt.md#case-1132) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

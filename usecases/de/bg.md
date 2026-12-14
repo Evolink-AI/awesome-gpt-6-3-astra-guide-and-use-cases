@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### Fall 412: [3D-Umgebung·West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (von [@Nutllwhy](https://x.com/Nutllwhy))
 
-[Zur Galerie](../../README_de.md#case-412) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

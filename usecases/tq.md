@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### Case 1070: [3D environment · Python](https://x.com/Leviwoyun/status/2131620077044994372) (by [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Back to gallery](../README.md#case-1070) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

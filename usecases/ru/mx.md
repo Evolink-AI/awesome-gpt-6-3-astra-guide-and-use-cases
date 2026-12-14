@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### Пример 825: [Тест MSL](https://x.com/paseriINU/status/2131732107584295081) (автор [@paseriINU](https://x.com/paseriINU))
 
-[К галерее](../../README_ru.md#case-825) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### Örnek 853: [Oyun demosu·EV racing](https://x.com/DistinctLee/status/2131724303699730654) (yazan [@DistinctLee](https://x.com/DistinctLee))
 
-[Galeriye dön](../../README_tr.md#case-853) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

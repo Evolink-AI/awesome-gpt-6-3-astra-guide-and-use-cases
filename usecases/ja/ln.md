@@ -1,7 +1,7 @@
 <a id="case-779"></a>
 ### 事例 779: [解説·PUBG](https://x.com/abaranche/status/2131743890059477141) (作者 [@abaranche](https://x.com/abaranche))
 
-[一覧に戻る](../../README_ja.md#case-779) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

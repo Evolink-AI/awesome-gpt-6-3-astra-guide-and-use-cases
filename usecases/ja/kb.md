@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### 事例 731: [動作·VRM](https://x.com/hajimetwi3/status/2131760961291981154) (作者 [@hajimetwi3](https://x.com/hajimetwi3))
 
-[一覧に戻る](../../README_ja.md#case-731) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

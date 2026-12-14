@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### Caso 599: [Escena·Home @doomdave](https://x.com/doomdave/status/2131814818164424718) (por [@doomdave](https://x.com/doomdave))
 
-[Volver a la galería](../../README_es.md#case-599) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

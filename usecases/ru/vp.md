@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### Пример 1141: [Жест 菲比](https://x.com/forgivingbaby/status/2131600749062963609) (автор [@forgivingbaby](https://x.com/forgivingbaby))
 
-[К галерее](../../README_ru.md#case-1141) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

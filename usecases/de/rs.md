@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### Fall 1000: [Kurzfilm·BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (von [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Zur Galerie](../../README_de.md#case-1000) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

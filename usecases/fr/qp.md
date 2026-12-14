@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Cas 961: [Montage·China](https://x.com/Elleelledu/status/2131686799483548040) (par [@Elleelledu](https://x.com/Elleelledu))
 
-[Retour à la galerie](../../README_fr.md#case-961) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

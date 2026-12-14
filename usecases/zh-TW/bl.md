@@ -1,7 +1,7 @@
 <a id="case-417"></a>
 ### 案例 417: [游戲·Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (作者 [@KingBootoshi](https://x.com/KingBootoshi))
 
-[返回畫廊](../../README_zh-TW.md#case-417) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-417) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

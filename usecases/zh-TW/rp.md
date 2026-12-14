@@ -1,7 +1,7 @@
 <a id="case-997"></a>
 ### 案例 997: [短片·動漫 @gadi_neelesh](https://x.com/gadi_neelesh/status/2131672916047917237) (作者 [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[返回畫廊](../../README_zh-TW.md#case-997) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-997) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

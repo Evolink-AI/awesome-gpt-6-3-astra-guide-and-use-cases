@@ -1,7 +1,7 @@
 <a id="case-965"></a>
 ### Örnek 965: [3B model·Python](https://x.com/Leviwoyun/status/2131683780322836545) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Galeriye dön](../../README_tr.md#case-965) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-965) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

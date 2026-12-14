@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### Case 709: [Motion recreation · Monocular](https://x.com/DerekNee/status/2131771166012661948) (by [@DerekNee](https://x.com/DerekNee))
 
-[Back to gallery](../README.md#case-709) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

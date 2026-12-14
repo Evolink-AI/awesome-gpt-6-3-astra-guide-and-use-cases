@@ -1,7 +1,7 @@
 <a id="case-741"></a>
 ### 案例 741: [场景·斯坦福](https://x.com/tunguz/status/2131755338353279484) (作者 [@tunguz](https://x.com/tunguz))
 
-[返回画廊](../../README_zh-CN.md#case-741) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-741) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

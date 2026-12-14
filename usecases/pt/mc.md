@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### Caso 804: [Videoclipe·Dance](https://x.com/Leviwoyun/status/2131737716085911845) (por [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Voltar à galeria](../../README_pt.md#case-804) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1032"></a>
 ### Caso 1032: [Modelo·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (por [@oran_ge](https://x.com/oran_ge))
 
-[Voltar à galeria](../../README_pt.md#case-1032) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### 사례 891: [분석·Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (제작자 [@jgsestier](https://x.com/jgsestier))
 
-[갤러리로 돌아가기](../../README_ko.md#case-891) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 

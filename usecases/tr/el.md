@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### Örnek 525: [Teknik deney·PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (yazan [@rameadows](https://x.com/rameadows))
 
-[Galeriye dön](../../README_tr.md#case-525) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

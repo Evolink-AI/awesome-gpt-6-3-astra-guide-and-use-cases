@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### 사례 766: [모의·Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (제작자 [@Jaenam97](https://x.com/Jaenam97))
 
-[갤러리로 돌아가기](../../README_ko.md#case-766) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

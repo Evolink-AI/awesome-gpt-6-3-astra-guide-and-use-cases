@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### 事例 683: [短編·Chair](https://x.com/Zyphorrl/status/2131781987471921551) (作者 [@Zyphorrl](https://x.com/Zyphorrl))
 
-[一覧に戻る](../../README_ja.md#case-683) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

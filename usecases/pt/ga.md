@@ -1,7 +1,7 @@
 <a id="case-586"></a>
 ### Caso 586: [Jogo·Twisted Together 2](https://x.com/GameDevMicah/status/2131821298028552269) (por [@GameDevMicah](https://x.com/GameDevMicah))
 
-[Voltar à galeria](../../README_pt.md#case-586) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-586) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-926"></a>
 ### Case 926: [3D environment · Red Fort](https://x.com/KrishnaBuildsAI/status/2131698233122636147) (by [@KrishnaBuildsAI](https://x.com/KrishnaBuildsAI))
 
-[Back to gallery](../README.md#case-926) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-926) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

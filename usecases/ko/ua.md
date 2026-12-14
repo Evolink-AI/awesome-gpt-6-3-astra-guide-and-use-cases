@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### 사례 1090: [모의·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (제작자 [@SamGCoder](https://x.com/SamGCoder))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1090) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

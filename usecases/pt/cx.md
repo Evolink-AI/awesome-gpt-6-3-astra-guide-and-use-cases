@@ -1,7 +1,7 @@
 <a id="case-465"></a>
 ### Caso 465: [Curta·AI @Nik7517](https://x.com/Nik7517/status/2131891849992552930) (por [@Nik7517](https://x.com/Nik7517))
 
-[Voltar à galeria](../../README_pt.md#case-465) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-465) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

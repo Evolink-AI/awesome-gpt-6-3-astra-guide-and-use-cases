@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### Fall 599: [3D-Umgebung·Home @doomdave](https://x.com/doomdave/status/2131814818164424718) (von [@doomdave](https://x.com/doomdave))
 
-[Zur Galerie](../../README_de.md#case-599) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

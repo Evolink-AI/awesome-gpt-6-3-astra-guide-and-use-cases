@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### Fall 598: [Bild- und Tonanalyse·Three.js](https://x.com/YildizDikme/status/2131815048704057476) (von [@YildizDikme](https://x.com/YildizDikme))
 
-[Zur Galerie](../../README_de.md#case-598) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

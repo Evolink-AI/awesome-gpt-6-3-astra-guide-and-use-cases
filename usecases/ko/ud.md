@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### 사례 1093: [모델·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (제작자 [@Justin1219666](https://x.com/Justin1219666))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1093) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

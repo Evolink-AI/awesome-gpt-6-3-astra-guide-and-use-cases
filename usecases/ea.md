@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### Case 514: [Sound and music · DJ](https://x.com/GuliMoreno/status/2131861655885652026) (by [@GuliMoreno](https://x.com/GuliMoreno))
 
-[Back to gallery](../README.md#case-514) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

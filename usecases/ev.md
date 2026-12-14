@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### Case 535: [Game demo · Indie](https://x.com/angelbrodin/status/2131849794754908369) (by [@angelbrodin](https://x.com/angelbrodin))
 
-[Back to gallery](../README.md#case-535) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

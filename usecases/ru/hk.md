@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### Пример 632: [Мир Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (автор [@haydenbleasel](https://x.com/haydenbleasel))
 
-[К галерее](../../README_ru.md#case-632) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

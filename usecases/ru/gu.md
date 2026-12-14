@@ -1,7 +1,7 @@
 <a id="case-606"></a>
 ### Пример 606: [Кино Blender @fuckscales](https://x.com/fuckscales/status/2131810880660840745) (автор [@fuckscales](https://x.com/fuckscales))
 
-[К галерее](../../README_ru.md#case-606) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-606) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

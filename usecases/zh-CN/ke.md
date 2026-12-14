@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### 案例 734: [动作·多镜头](https://x.com/Yobert88ace/status/2131759729537868068) (作者 [@Yobert88ace](https://x.com/Yobert88ace))
 
-[返回画廊](../../README_zh-CN.md#case-734) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

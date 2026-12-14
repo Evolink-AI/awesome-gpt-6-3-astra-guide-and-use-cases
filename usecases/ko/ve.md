@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### 사례 1130: [편집·Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (제작자 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1130) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

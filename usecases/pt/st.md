@@ -1,7 +1,7 @@
 <a id="case-1037"></a>
 ### Caso 1037: [Cena·Blender @MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) (por [@MarcileneO61550](https://x.com/MarcileneO61550))
 
-[Voltar à galeria](../../README_pt.md#case-1037) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1037) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### Case 1112: [3D environment · Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (by [@dummerspast39](https://x.com/dummerspast39))
 
-[Back to gallery](../README.md#case-1112) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

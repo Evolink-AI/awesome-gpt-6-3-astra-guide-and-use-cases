@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### 案例 731: [動作·VRM](https://x.com/hajimetwi3/status/2131760961291981154) (作者 [@hajimetwi3](https://x.com/hajimetwi3))
 
-[返回畫廊](../../README_zh-TW.md#case-731) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

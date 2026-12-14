@@ -1,7 +1,7 @@
 <a id="case-537"></a>
 ### Пример 537: [Обзор Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (автор [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
-[К галерее](../../README_ru.md#case-537) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-537) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

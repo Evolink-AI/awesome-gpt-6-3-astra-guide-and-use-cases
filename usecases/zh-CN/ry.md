@@ -1,7 +1,7 @@
 <a id="case-1006"></a>
 ### 案例 1006: [游戏·赛车 @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (作者 [@mylifcc](https://x.com/mylifcc))
 
-[返回画廊](../../README_zh-CN.md#case-1006) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-1006) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

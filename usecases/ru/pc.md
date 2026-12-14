@@ -1,7 +1,7 @@
 <a id="case-912"></a>
 ### Пример 912: [Игра Fight Club](https://x.com/DonPudgy/status/2131706585340580264) (автор [@DonPudgy](https://x.com/DonPudgy))
 
-[К галерее](../../README_ru.md#case-912) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-912) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

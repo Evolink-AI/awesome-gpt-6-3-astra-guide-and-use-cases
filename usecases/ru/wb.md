@@ -1,7 +1,7 @@
 <a id="case-1163"></a>
 ### Пример 1163: [Игра Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (автор [@misebo2001](https://x.com/misebo2001))
 
-[К галерее](../../README_ru.md#case-1163) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1163) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

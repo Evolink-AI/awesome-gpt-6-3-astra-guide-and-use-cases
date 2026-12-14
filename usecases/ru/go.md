@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### Пример 600: [Мир Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (автор [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[К галерее](../../README_ru.md#case-600) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

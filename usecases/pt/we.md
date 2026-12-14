@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### Caso 1166: [Edição·BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (por [@pigeon__s](https://x.com/pigeon__s))
 
-[Voltar à galeria](../../README_pt.md#case-1166) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

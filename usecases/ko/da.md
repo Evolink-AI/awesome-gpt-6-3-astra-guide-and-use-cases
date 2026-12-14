@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### 사례 478: [동작·Sprint](https://x.com/papertoplay/status/2131886823366598800) (제작자 [@papertoplay](https://x.com/papertoplay))
 
-[갤러리로 돌아가기](../../README_ko.md#case-478) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

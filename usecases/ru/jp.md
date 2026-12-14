@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### Пример 709: [Жест Monocular](https://x.com/DerekNee/status/2131771166012661948) (автор [@DerekNee](https://x.com/DerekNee))
 
-[К галерее](../../README_ru.md#case-709) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

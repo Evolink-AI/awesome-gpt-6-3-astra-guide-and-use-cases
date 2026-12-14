@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### 事例 1146: [広告·Gameplay](https://x.com/clanhj611/status/2131619134916198851) (作者 [@clanhj611](https://x.com/clanhj611))
 
-[一覧に戻る](../../README_ja.md#case-1146) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

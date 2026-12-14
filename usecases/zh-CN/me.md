@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### 案例 806: [游戏·鹈鹕](https://x.com/MacArray/status/2131737379740496167) (作者 [@MacArray](https://x.com/MacArray))
 
-[返回画廊](../../README_zh-CN.md#case-806) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

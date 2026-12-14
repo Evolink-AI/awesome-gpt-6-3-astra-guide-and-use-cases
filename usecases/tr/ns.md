@@ -1,7 +1,7 @@
 <a id="case-856"></a>
 ### Örnek 856: [Oyun demosu·Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (yazan [@BerithPress](https://x.com/BerithPress))
 
-[Galeriye dön](../../README_tr.md#case-856) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-856) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

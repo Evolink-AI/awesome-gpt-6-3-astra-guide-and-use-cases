@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### Caso 449: [Cena·Monet](https://x.com/afrop_afr/status/2131907185756229668) (por [@afrop_afr](https://x.com/afrop_afr))
 
-[Voltar à galeria](../../README_pt.md#case-449) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

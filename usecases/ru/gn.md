@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### Пример 599: [Мир Home @doomdave](https://x.com/doomdave/status/2131814818164424718) (автор [@doomdave](https://x.com/doomdave))
 
-[К галерее](../../README_ru.md#case-599) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

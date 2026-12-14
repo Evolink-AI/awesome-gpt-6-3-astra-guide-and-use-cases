@@ -1,7 +1,7 @@
 <a id="case-987"></a>
 ### Case 987: [Interface design · OpenUsage](https://x.com/robinebers/status/2131677313012220390) (by [@robinebers](https://x.com/robinebers))
 
-[Back to gallery](../README.md#case-987) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

@@ -1,7 +1,7 @@
 <a id="case-883"></a>
 ### 案例 883: [場景·動物園](https://x.com/Avenoxai/status/2131714153525985494) (作者 [@Avenoxai](https://x.com/Avenoxai))
 
-[返回畫廊](../../README_zh-TW.md#case-883) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-883) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

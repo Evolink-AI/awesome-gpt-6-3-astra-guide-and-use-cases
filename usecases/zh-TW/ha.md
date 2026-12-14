@@ -1,7 +1,7 @@
 <a id="case-622"></a>
 ### 案例 622: [樂譜·Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (作者 [@nihui](https://x.com/nihui))
 
-[返回畫廊](../../README_zh-TW.md#case-622) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

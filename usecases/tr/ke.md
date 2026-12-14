@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### Örnek 734: [Hareket canlandırma·Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (yazan [@Yobert88ace](https://x.com/Yobert88ace))
 
-[Galeriye dön](../../README_tr.md#case-734) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

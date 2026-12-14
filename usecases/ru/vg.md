@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### Пример 1132: [Кино 武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (автор [@nicekate8888](https://x.com/nicekate8888))
 
-[К галерее](../../README_ru.md#case-1132) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

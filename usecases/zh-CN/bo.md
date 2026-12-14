@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### 案例 420: [短片·Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (作者 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[返回画廊](../../README_zh-CN.md#case-420) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

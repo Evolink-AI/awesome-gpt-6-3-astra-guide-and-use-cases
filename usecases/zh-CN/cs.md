@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### 案例 460: [MV剪辑·ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (作者 [@piyoroppi](https://x.com/piyoroppi))
 
-[返回画廊](../../README_zh-CN.md#case-460) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

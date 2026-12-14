@@ -1,7 +1,7 @@
 <a id="case-1006"></a>
 ### 事例 1006: [ゲーム·Racing @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (作者 [@mylifcc](https://x.com/mylifcc))
 
-[一覧に戻る](../../README_ja.md#case-1006) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-1006) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

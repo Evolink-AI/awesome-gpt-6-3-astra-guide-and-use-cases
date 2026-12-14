@@ -1,7 +1,7 @@
 <a id="case-953"></a>
 ### Case 953: [Music video · Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (by [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[Back to gallery](../README.md#case-953) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

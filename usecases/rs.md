@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### Case 1000: [Short film · BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (by [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Back to gallery](../README.md#case-1000) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

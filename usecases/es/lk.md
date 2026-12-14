@@ -1,7 +1,7 @@
 <a id="case-776"></a>
 ### Caso 776: [Videoclip·Suno @rei080717689](https://x.com/rei080717689/status/2131744970285695168) (por [@rei080717689](https://x.com/rei080717689))
 
-[Volver a la galería](../../README_es.md#case-776) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-776) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

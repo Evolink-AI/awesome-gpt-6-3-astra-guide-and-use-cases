@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### Caso 388: [Jogo·Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (por [@chunxiangai](https://x.com/chunxiangai))
 
-[Voltar à galeria](../../README_pt.md#case-388) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

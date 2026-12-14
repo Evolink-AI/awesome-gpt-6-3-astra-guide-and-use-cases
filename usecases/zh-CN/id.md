@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### 案例 661: [场景·大稻埕](https://x.com/pirrer/status/2131788345491784027) (作者 [@pirrer](https://x.com/pirrer))
 
-[返回画廊](../../README_zh-CN.md#case-661) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

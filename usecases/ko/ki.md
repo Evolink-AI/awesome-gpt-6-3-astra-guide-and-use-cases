@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### 사례 738: [광고·Essays](https://x.com/packyM/status/2131756994801414183) (제작자 [@packyM](https://x.com/packyM))
 
-[갤러리로 돌아가기](../../README_ko.md#case-738) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-642"></a>
 ### Case 642: [Game demo · SkyRift](https://x.com/PlayAstrocade/status/2131795096723206491) (by [@PlayAstrocade](https://x.com/PlayAstrocade))
 
-[Back to gallery](../README.md#case-642) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-642) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

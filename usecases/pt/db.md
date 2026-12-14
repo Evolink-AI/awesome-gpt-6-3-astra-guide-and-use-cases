@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### Caso 479: [Modelo·Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (por [@sibucho_labo](https://x.com/sibucho_labo))
 
-[Voltar à galeria](../../README_pt.md#case-479) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

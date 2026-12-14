@@ -1,7 +1,7 @@
 <a id="case-735"></a>
 ### Caso 735: [Ilustración·Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (por [@developedbyed](https://x.com/developedbyed))
 
-[Volver a la galería](../../README_es.md#case-735) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-art.md#case-735) · GPT-6.3 Astra
 
 **Compara el mismo detalle de las dos versiones a la misma escala.**
 

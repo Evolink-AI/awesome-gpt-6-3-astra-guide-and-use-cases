@@ -1,7 +1,7 @@
 <a id="case-494"></a>
 ### 사례 494: [단편·Bitcoin](https://x.com/lylepratt/status/2131874343705538688) (제작자 [@lylepratt](https://x.com/lylepratt))
 
-[갤러리로 돌아가기](../../README_ko.md#case-494) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-494) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

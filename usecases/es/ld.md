@@ -1,7 +1,7 @@
 <a id="case-769"></a>
 ### Caso 769: [Videoclip·洛天依](https://x.com/lionman888888/status/2131745889836552693) (por [@lionman888888](https://x.com/lionman888888))
 
-[Volver a la galería](../../README_es.md#case-769) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

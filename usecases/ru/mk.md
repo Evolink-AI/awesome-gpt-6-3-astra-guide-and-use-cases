@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### Пример 812: [Мир Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (автор [@diegocabezas01](https://x.com/diegocabezas01))
 
-[К галерее](../../README_ru.md#case-812) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

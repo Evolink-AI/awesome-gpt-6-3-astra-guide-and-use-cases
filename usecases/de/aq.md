@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### Fall 386: [Bewegungsstudie·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (von [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Zur Galerie](../../README_de.md#case-386) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

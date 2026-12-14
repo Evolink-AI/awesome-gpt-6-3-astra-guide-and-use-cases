@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### 案例 875: [建模·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (作者 [@hectorVFX](https://x.com/hectorVFX))
 
-[返回画廊](../../README_zh-CN.md#case-875) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

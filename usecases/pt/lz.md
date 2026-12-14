@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### Caso 791: [Jogo·Tycoon](https://x.com/nateliason/status/2131740942574973122) (por [@nateliason](https://x.com/nateliason))
 
-[Voltar à galeria](../../README_pt.md#case-791) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

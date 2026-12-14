@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### Case 568: [Short film · Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (by [@baran__robin](https://x.com/baran__robin))
 
-[Back to gallery](../README.md#case-568) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

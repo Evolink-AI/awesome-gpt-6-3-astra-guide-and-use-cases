@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### Пример 921: [Мир Bosch](https://x.com/odin_free/status/2131701352963137971) (автор [@odin_free](https://x.com/odin_free))
 
-[К галерее](../../README_ru.md#case-921) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

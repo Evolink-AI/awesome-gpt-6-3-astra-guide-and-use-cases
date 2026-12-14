@@ -1,7 +1,7 @@
 <a id="case-773"></a>
 ### Caso 773: [Juego·Three.js @prasenx](https://x.com/prasenx/status/2131745326801498354) (por [@prasenx](https://x.com/prasenx))
 
-[Volver a la galería](../../README_es.md#case-773) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-773) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

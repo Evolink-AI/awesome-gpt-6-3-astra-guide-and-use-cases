@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### Пример 742: [Звук 1990–2020](https://x.com/krassenstein/status/2131755260008087793) (автор [@krassenstein](https://x.com/krassenstein))
 
-[К галерее](../../README_ru.md#case-742) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### Caso 845: [Escena·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (por [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[Volver a la galería](../../README_es.md#case-845) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

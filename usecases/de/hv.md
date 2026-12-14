@@ -1,7 +1,7 @@
 <a id="case-643"></a>
 ### Fall 643: [Musikvideo·Suno @tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) (von [@tsuchinao83](https://x.com/tsuchinao83))
 
-[Zur Galerie](../../README_de.md#case-643) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-643) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

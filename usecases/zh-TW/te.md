@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### 案例 1058: [音樂·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (作者 [@nakasyou0](https://x.com/nakasyou0))
 
-[返回畫廊](../../README_zh-TW.md#case-1058) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

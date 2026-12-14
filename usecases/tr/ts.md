@@ -1,7 +1,7 @@
 <a id="case-1072"></a>
 ### Örnek 1072: [Simülasyon·中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (yazan [@kaityou0514](https://x.com/kaityou0514))
 
-[Galeriye dön](../../README_tr.md#case-1072) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1072) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

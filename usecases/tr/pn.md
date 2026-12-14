@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### Örnek 923: [Görsel çalışma·Layers](https://x.com/korodesign/status/2131700335127515530) (yazan [@korodesign](https://x.com/korodesign))
 
-[Galeriye dön](../../README_tr.md#case-923) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

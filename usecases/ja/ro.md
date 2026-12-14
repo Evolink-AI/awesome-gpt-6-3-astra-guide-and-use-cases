@@ -1,7 +1,7 @@
 <a id="case-996"></a>
 ### 事例 996: [構想·仙侠](https://x.com/jl19831113/status/2131672927460540677) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[一覧に戻る](../../README_ja.md#case-996) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-996) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

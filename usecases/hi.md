@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### Case 630: [Music notation · Karuizawa](https://x.com/nekr28/status/2131798639400104144) (by [@nekr28](https://x.com/nekr28))
 
-[Back to gallery](../README.md#case-630) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

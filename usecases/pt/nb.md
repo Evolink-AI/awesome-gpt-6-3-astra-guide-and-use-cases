@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### Caso 839: [Curta·Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (por [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Voltar à galeria](../../README_pt.md#case-839) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

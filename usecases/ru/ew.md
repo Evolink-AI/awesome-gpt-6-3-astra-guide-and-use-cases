@@ -1,7 +1,7 @@
 <a id="case-536"></a>
 ### Пример 536: [Игра Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (автор [@petergostev](https://x.com/petergostev))
 
-[К галерее](../../README_ru.md#case-536) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-536) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

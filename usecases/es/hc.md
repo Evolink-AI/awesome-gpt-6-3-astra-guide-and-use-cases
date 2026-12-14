@@ -1,7 +1,7 @@
 <a id="case-624"></a>
 ### Caso 624: [Corto·Backrooms](https://x.com/goodside/status/2131802429859750027) (por [@goodside](https://x.com/goodside))
 
-[Volver a la galería](../../README_es.md#case-624) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-624) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

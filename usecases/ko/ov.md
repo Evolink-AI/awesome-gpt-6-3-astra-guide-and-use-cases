@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### 사례 895: [단편·Cyberpunk @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (제작자 [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[갤러리로 돌아가기](../../README_ko.md#case-895) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

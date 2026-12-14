@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### 사례 528: [단편·Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (제작자 [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[갤러리로 돌아가기](../../README_ko.md#case-528) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

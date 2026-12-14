@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### Fall 1147: [Spieldemo·Zelda](https://x.com/intheworldofai/status/2131619101118193714) (von [@intheworldofai](https://x.com/intheworldofai))
 
-[Zur Galerie](../../README_de.md#case-1147) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

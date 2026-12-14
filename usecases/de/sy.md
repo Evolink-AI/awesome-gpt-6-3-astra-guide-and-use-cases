@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### Fall 1042: [Musikvideo·ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (von [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[Zur Galerie](../../README_de.md#case-1042) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

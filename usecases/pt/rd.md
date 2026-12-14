@@ -1,7 +1,7 @@
 <a id="case-985"></a>
 ### Caso 985: [Movimento·きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (por [@spiral_666_life](https://x.com/spiral_666_life))
 
-[Voltar à galeria](../../README_pt.md#case-985) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-985) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

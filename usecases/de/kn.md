@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### Fall 743: [3D-Modell·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (von [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[Zur Galerie](../../README_de.md#case-743) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

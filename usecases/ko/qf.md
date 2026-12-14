@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### 사례 951: [화면·Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (제작자 [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[갤러리로 돌아가기](../../README_ko.md#case-951) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

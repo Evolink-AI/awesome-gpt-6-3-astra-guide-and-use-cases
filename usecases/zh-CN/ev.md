@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### 案例 535: [游戏·Indie](https://x.com/angelbrodin/status/2131849794754908369) (作者 [@angelbrodin](https://x.com/angelbrodin))
 
-[返回画廊](../../README_zh-CN.md#case-535) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

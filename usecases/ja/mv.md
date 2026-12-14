@@ -1,7 +1,7 @@
 <a id="case-823"></a>
 ### 事例 823: [背景·Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (作者 [@chandraiyengar9](https://x.com/chandraiyengar9))
 
-[一覧に戻る](../../README_ja.md#case-823) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-823) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

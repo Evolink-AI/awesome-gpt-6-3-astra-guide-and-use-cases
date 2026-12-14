@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### Caso 590: [Montaje·Python](https://x.com/reach_vb/status/2131819093120471546) (por [@reach_vb](https://x.com/reach_vb))
 
-[Volver a la galería](../../README_es.md#case-590) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

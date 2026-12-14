@@ -1,7 +1,7 @@
 <a id="case-699"></a>
 ### Örnek 699: [Oyun demosu·Battlestone](https://x.com/morganlinton/status/2131776439552983229) (yazan [@morganlinton](https://x.com/morganlinton))
 
-[Galeriye dön](../../README_tr.md#case-699) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-699) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

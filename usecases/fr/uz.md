@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### Cas 1115: [Mouvement·Catchlight](https://x.com/rickye55/status/2131609515237744753) (par [@rickye55](https://x.com/rickye55))
 
-[Retour à la galerie](../../README_fr.md#case-1115) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 

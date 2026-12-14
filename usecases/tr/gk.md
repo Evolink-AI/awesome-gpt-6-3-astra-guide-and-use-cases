@@ -1,7 +1,7 @@
 <a id="case-596"></a>
 ### Örnek 596: [Tanıtım filmi·Opendesk](https://x.com/meszmatew/status/2131816429435641972) (yazan [@meszmatew](https://x.com/meszmatew))
 
-[Galeriye dön](../../README_tr.md#case-596) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-596) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

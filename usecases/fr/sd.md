@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### Cas 1021: [Film·Creativity](https://x.com/alightinastorm/status/2131667152197583020) (par [@alightinastorm](https://x.com/alightinastorm))
 
-[Retour à la galerie](../../README_fr.md#case-1021) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

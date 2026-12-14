@@ -1,7 +1,7 @@
 <a id="case-778"></a>
 ### Case 778: [3D environment · Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (by [@teddyaisi](https://x.com/teddyaisi))
 
-[Back to gallery](../README.md#case-778) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-778) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

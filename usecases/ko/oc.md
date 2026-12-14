@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### 사례 876: [게임·Six chapters](https://x.com/chongdashu/status/2131715650477584773) (제작자 [@chongdashu](https://x.com/chongdashu))
 
-[갤러리로 돌아가기](../../README_ko.md#case-876) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

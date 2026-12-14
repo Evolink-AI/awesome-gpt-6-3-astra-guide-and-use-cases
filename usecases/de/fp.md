@@ -1,7 +1,7 @@
 <a id="case-565"></a>
 ### Fall 565: [Spieldemo·Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (von [@Smallzero](https://x.com/Smallzero))
 
-[Zur Galerie](../../README_de.md#case-565) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-565) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

@@ -1,7 +1,7 @@
 <a id="case-767"></a>
 ### Case 767: [Interface design · Ski](https://x.com/ianneo_ai/status/2131746500971827541) (by [@ianneo_ai](https://x.com/ianneo_ai))
 
-[Back to gallery](../README.md#case-767) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

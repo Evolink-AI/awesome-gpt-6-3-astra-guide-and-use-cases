@@ -1,7 +1,7 @@
 <a id="case-671"></a>
 ### Caso 671: [Corto·Mirror symmetry](https://x.com/morinomichi_311/status/2131785484749938703) (por [@morinomichi_311](https://x.com/morinomichi_311))
 
-[Volver a la galería](../../README_es.md#case-671) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-671) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

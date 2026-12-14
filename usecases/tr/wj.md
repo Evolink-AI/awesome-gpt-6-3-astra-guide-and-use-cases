@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### Örnek 1171: [3B model·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (yazan [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[Galeriye dön](../../README_tr.md#case-1171) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

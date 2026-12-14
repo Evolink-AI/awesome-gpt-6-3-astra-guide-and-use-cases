@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### Caso 714: [Jogo·Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (por [@Lummox_eth](https://x.com/Lummox_eth))
 
-[Voltar à galeria](../../README_pt.md#case-714) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

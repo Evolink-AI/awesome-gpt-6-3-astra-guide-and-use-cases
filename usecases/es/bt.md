@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### Caso 425: [Videoclip·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (por [@notoro_ai](https://x.com/notoro_ai))
 
-[Volver a la galería](../../README_es.md#case-425) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

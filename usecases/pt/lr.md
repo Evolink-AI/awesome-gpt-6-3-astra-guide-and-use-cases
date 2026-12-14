@@ -1,7 +1,7 @@
 <a id="case-783"></a>
 ### Caso 783: [Curta·Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (por [@SyntheticBeef](https://x.com/SyntheticBeef))
 
-[Voltar à galeria](../../README_pt.md#case-783) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-783) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

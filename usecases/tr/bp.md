@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### Örnek 421: [Teknik deney·PoE](https://x.com/bherbruckx/status/2131925035610931322) (yazan [@bherbruckx](https://x.com/bherbruckx))
 
-[Galeriye dön](../../README_tr.md#case-421) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

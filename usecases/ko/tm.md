@@ -1,7 +1,7 @@
 <a id="case-1066"></a>
 ### 사례 1066: [단편·隔壁有海](https://x.com/gengdaJ/status/2131622534596718738) (제작자 [@gengdaJ](https://x.com/gengdaJ))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1066) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1066) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

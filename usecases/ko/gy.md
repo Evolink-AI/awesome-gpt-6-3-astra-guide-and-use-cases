@@ -1,7 +1,7 @@
 <a id="case-610"></a>
 ### 사례 610: [뮤직비디오·Reference material](https://x.com/rai_kotonoha/status/2131809451514683473) (제작자 [@rai_kotonoha](https://x.com/rai_kotonoha))
 
-[갤러리로 돌아가기](../../README_ko.md#case-610) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-610) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

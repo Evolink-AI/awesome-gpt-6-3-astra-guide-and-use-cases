@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### Пример 412: [Мир West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (автор [@Nutllwhy](https://x.com/Nutllwhy))
 
-[К галерее](../../README_ru.md#case-412) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

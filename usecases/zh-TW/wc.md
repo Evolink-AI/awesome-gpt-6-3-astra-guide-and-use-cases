@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### 案例 1164: [實驗·Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (作者 [@gokayfem](https://x.com/gokayfem))
 
-[返回畫廊](../../README_zh-TW.md#case-1164) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

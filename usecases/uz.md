@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### Case 1115: [Motion recreation · Catchlight](https://x.com/rickye55/status/2131609515237744753) (by [@rickye55](https://x.com/rickye55))
 
-[Back to gallery](../README.md#case-1115) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

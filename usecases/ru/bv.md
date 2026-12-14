@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### Пример 427: [Макет PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (автор [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[К галерее](../../README_ru.md#case-427) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

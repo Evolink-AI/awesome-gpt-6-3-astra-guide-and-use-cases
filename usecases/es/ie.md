@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### Caso 662: [Escena·Dining room](https://x.com/notjazii/status/2131788331474399324) (por [@notjazii](https://x.com/notjazii))
 
-[Volver a la galería](../../README_es.md#case-662) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### 사례 709: [동작·Monocular](https://x.com/DerekNee/status/2131771166012661948) (제작자 [@DerekNee](https://x.com/DerekNee))
 
-[갤러리로 돌아가기](../../README_ko.md#case-709) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

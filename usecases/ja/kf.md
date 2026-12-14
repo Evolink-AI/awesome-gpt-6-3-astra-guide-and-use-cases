@@ -1,7 +1,7 @@
 <a id="case-735"></a>
 ### 事例 735: [作画·Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (作者 [@developedbyed](https://x.com/developedbyed))
 
-[一覧に戻る](../../README_ja.md#case-735) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-735) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

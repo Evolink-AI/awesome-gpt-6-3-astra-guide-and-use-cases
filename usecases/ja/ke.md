@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### 事例 734: [動作·Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (作者 [@Yobert88ace](https://x.com/Yobert88ace))
 
-[一覧に戻る](../../README_ja.md#case-734) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

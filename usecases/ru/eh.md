@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### Пример 521: [Звук Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (автор [@bomberfish77](https://x.com/bomberfish77))
 
-[К галерее](../../README_ru.md#case-521) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

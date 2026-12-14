@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### Пример 923: [Этюд Layers](https://x.com/korodesign/status/2131700335127515530) (автор [@korodesign](https://x.com/korodesign))
 
-[К галерее](../../README_ru.md#case-923) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

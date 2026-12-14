@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### Caso 817: [Interfaz·Website](https://x.com/SiftByte/status/2131734375377289498) (por [@SiftByte](https://x.com/SiftByte))
 
-[Volver a la galería](../../README_es.md#case-817) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 

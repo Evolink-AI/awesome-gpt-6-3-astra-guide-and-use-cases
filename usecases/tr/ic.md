@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### Örnek 660: [3B model·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (yazan [@GrantSlatton](https://x.com/GrantSlatton))
 
-[Galeriye dön](../../README_tr.md#case-660) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

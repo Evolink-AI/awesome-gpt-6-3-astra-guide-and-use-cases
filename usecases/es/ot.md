@@ -1,7 +1,7 @@
 <a id="case-893"></a>
 ### Caso 893: [Escena·Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (por [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Volver a la galería](../../README_es.md#case-893) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-893) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

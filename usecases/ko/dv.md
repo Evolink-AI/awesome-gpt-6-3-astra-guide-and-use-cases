@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### 사례 499: [모델·Serenity](https://x.com/martin_casado/status/2131870214698778818) (제작자 [@martin_casado](https://x.com/martin_casado))
 
-[갤러리로 돌아가기](../../README_ko.md#case-499) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

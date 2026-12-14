@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### Case 861: [Music notation · Music](https://x.com/farnam_violin/status/2131722419270197731) (by [@farnam_violin](https://x.com/farnam_violin))
 
-[Back to gallery](../README.md#case-861) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

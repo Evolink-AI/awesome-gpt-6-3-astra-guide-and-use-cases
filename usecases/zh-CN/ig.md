@@ -1,7 +1,7 @@
 <a id="case-664"></a>
 ### 案例 664: [乐谱·钢琴 @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (作者 [@WestRootGSO](https://x.com/WestRootGSO))
 
-[返回画廊](../../README_zh-CN.md#case-664) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-664) · GPT-6.3 Astra
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 

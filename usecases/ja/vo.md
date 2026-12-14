@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### 事例 1140: [短編·Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (作者 [@gigabit_million](https://x.com/gigabit_million))
 
-[一覧に戻る](../../README_ja.md#case-1140) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

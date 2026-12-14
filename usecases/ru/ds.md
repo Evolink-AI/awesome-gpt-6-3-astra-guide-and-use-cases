@@ -1,7 +1,7 @@
 <a id="case-496"></a>
 ### Пример 496: [Опыт Water](https://x.com/BlendiByl/status/2131872051397062794) (автор [@BlendiByl](https://x.com/BlendiByl))
 
-[К галерее](../../README_ru.md#case-496) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-496) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

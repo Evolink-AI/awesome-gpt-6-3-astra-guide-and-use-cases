@@ -1,7 +1,7 @@
 <a id="case-550"></a>
 ### 事例 550: [ゲーム·Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (作者 [@alexcooldev](https://x.com/alexcooldev))
 
-[一覧に戻る](../../README_ja.md#case-550) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-550) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

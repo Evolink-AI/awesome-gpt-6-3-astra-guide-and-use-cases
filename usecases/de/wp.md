@@ -1,7 +1,7 @@
 <a id="case-1177"></a>
 ### Fall 1177: [Spieldemo·Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (von [@CHAPTER0423](https://x.com/CHAPTER0423))
 
-[Zur Galerie](../../README_de.md#case-1177) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

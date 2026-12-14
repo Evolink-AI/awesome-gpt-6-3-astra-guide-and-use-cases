@@ -1,7 +1,7 @@
 <a id="case-948"></a>
 ### 案例 948: [MV剪輯·Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (作者 [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
-[返回畫廊](../../README_zh-TW.md#case-948) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

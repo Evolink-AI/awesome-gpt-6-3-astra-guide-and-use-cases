@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### 案例 665: [剪輯·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (作者 [@AIWarper](https://x.com/AIWarper))
 
-[返回畫廊](../../README_zh-TW.md#case-665) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### Case 644: [Motion recreation · Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (by [@Lumitri_x](https://x.com/Lumitri_x))
 
-[Back to gallery](../README.md#case-644) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

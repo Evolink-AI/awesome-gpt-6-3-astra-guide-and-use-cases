@@ -1,7 +1,7 @@
 <a id="case-699"></a>
 ### 事例 699: [ゲーム·Battlestone](https://x.com/morganlinton/status/2131776439552983229) (作者 [@morganlinton](https://x.com/morganlinton))
 
-[一覧に戻る](../../README_ja.md#case-699) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-699) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

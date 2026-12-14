@@ -1,7 +1,7 @@
 <a id="case-537"></a>
 ### Case 537: [Replay analysis · Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (by [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
-[Back to gallery](../README.md#case-537) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-537) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

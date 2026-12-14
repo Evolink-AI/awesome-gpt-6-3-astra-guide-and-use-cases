@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### Case 560: [Short film · Attention](https://x.com/omarsar0/status/2131836634903801925) (by [@omarsar0](https://x.com/omarsar0))
 
-[Back to gallery](../README.md#case-560) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

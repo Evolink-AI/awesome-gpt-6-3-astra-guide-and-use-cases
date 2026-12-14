@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### Caso 913: [Escena·C++](https://x.com/wdko/status/2131705534848082161) (por [@wdko](https://x.com/wdko))
 
-[Volver a la galería](../../README_es.md#case-913) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### 事例 1131: [短編·Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (作者 [@T1_Faker520](https://x.com/T1_Faker520))
 
-[一覧に戻る](../../README_ja.md#case-1131) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

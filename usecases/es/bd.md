@@ -1,7 +1,7 @@
 <a id="case-409"></a>
 ### Caso 409: [Corto·Fantasy](https://x.com/siantgirl/status/2131947179938107848) (por [@siantgirl](https://x.com/siantgirl))
 
-[Volver a la galería](../../README_es.md#case-409) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-409) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

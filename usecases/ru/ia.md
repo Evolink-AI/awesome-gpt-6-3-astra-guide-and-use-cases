@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### Пример 658: [Этюд Rain](https://x.com/argofowl/status/2131788938046246978) (автор [@argofowl](https://x.com/argofowl))
 
-[К галерее](../../README_ru.md#case-658) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

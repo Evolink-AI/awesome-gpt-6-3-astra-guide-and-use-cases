@@ -1,7 +1,7 @@
 <a id="case-989"></a>
 ### Пример 989: [Обзор Zenless](https://x.com/norishibaken/status/2131676493558554897) (автор [@norishibaken](https://x.com/norishibaken))
 
-[К галерее](../../README_ru.md#case-989) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-989) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

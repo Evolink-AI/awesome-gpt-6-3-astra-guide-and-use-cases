@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### 案例 1068: [剪輯·奇點](https://x.com/1337isnot1337/status/2131622011835154889) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
 
-[返回畫廊](../../README_zh-TW.md#case-1068) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

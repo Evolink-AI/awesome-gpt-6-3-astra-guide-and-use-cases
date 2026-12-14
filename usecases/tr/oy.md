@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### Örnek 898: [Kısa film·Cat](https://x.com/apple_ai_club1/status/2131710393009803682) (yazan [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[Galeriye dön](../../README_tr.md#case-898) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

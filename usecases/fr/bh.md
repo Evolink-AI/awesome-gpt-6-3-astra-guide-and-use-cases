@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### Cas 413: [Décor·Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (par [@realEstateTrent](https://x.com/realEstateTrent))
 
-[Retour à la galerie](../../README_fr.md#case-413) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### 案例 789: [剪輯·訪談](https://x.com/ronkavv/status/2131741740172251508) (作者 [@ronkavv](https://x.com/ronkavv))
 
-[返回畫廊](../../README_zh-TW.md#case-789) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

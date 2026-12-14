@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### 事例 786: [ゲーム·2v2](https://x.com/Capetlevrai/status/2131742247939133882) (作者 [@Capetlevrai](https://x.com/Capetlevrai))
 
-[一覧に戻る](../../README_ja.md#case-786) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

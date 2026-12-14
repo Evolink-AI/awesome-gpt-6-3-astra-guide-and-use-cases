@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### 사례 571: [실험·1654](https://x.com/DannyIO/status/2131831380246134890) (제작자 [@DannyIO](https://x.com/DannyIO))
 
-[갤러리로 돌아가기](../../README_ko.md#case-571) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

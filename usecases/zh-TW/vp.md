@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### 案例 1141: [動作·菲比](https://x.com/forgivingbaby/status/2131600749062963609) (作者 [@forgivingbaby](https://x.com/forgivingbaby))
 
-[返回畫廊](../../README_zh-TW.md#case-1141) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

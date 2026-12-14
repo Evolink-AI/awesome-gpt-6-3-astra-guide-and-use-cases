@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### 사례 695: [악보·MIDI](https://x.com/danniepicks/status/2131777772129251669) (제작자 [@danniepicks](https://x.com/danniepicks))
 
-[갤러리로 돌아가기](../../README_ko.md#case-695) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

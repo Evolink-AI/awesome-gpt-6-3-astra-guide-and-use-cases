@@ -1,7 +1,7 @@
 <a id="case-928"></a>
 ### Пример 928: [Мир Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (автор [@ann_nnng](https://x.com/ann_nnng))
 
-[К галерее](../../README_ru.md#case-928) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-928) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

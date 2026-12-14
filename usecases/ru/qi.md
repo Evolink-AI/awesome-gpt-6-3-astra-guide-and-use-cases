@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### Пример 954: [Мир 方壶胜境](https://x.com/trentct/status/2131689800948420682) (автор [@trentct](https://x.com/trentct))
 
-[К галерее](../../README_ru.md#case-954) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

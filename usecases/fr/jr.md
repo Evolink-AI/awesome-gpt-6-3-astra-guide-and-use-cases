@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### Cas 711: [Montage·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (par [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[Retour à la galerie](../../README_fr.md#case-711) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

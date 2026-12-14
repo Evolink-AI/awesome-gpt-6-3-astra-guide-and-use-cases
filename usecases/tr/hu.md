@@ -1,7 +1,7 @@
 <a id="case-642"></a>
 ### Örnek 642: [Oyun demosu·SkyRift](https://x.com/PlayAstrocade/status/2131795096723206491) (yazan [@PlayAstrocade](https://x.com/PlayAstrocade))
 
-[Galeriye dön](../../README_tr.md#case-642) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-642) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

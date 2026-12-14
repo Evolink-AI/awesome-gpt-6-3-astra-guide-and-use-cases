@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### Case 429: [Interface design · Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (by [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[Back to gallery](../README.md#case-429) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

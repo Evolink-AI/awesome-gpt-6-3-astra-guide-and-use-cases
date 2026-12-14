@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### Cas 1170: [Décor·Unity](https://x.com/AmirMushich/status/2131664180268728370) (par [@AmirMushich](https://x.com/AmirMushich))
 
-[Retour à la galerie](../../README_fr.md#case-1170) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### Caso 451: [Curta·Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (por [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[Voltar à galeria](../../README_pt.md#case-451) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

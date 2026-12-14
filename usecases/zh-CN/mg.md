@@ -1,7 +1,7 @@
 <a id="case-808"></a>
 ### 案例 808: [游戏·恐怖](https://x.com/kimmonismus/status/2131737136378659038) (作者 [@kimmonismus](https://x.com/kimmonismus))
 
-[返回画廊](../../README_zh-CN.md#case-808) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-808) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### Caso 1105: [Edição·Monid](https://x.com/gengdaJ/status/2131611509314752754) (por [@gengdaJ](https://x.com/gengdaJ))
 
-[Voltar à galeria](../../README_pt.md#case-1105) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

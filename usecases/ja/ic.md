@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### 事例 660: [造形·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (作者 [@GrantSlatton](https://x.com/GrantSlatton))
 
-[一覧に戻る](../../README_ja.md#case-660) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

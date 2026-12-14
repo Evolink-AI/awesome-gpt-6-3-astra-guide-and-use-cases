@@ -1,7 +1,7 @@
 <a id="case-450"></a>
 ### Case 450: [Sound and music · Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (by [@velzied](https://x.com/velzied))
 
-[Back to gallery](../README.md#case-450) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-450) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

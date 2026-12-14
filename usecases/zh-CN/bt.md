@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### 案例 425: [MV剪辑·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (作者 [@notoro_ai](https://x.com/notoro_ai))
 
-[返回画廊](../../README_zh-CN.md#case-425) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

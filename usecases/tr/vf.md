@@ -1,7 +1,7 @@
 <a id="case-1131"></a>
 ### Örnek 1131: [Kısa film·Zenless](https://x.com/T1_Faker520/status/2131605381323571200) (yazan [@T1_Faker520](https://x.com/T1_Faker520))
 
-[Galeriye dön](../../README_tr.md#case-1131) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1131) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

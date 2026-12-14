@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### Пример 645: [Мир Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (автор [@VeniceAI](https://x.com/VeniceAI))
 
-[К галерее](../../README_ru.md#case-645) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

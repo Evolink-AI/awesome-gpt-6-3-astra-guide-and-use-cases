@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### Caso 428: [Anuncio·StackChan](https://x.com/cgnot996/status/2131920692832796901) (por [@cgnot996](https://x.com/cgnot996))
 
-[Volver a la galería](../../README_es.md#case-428) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### Fall 1170: [3D-Umgebung·Unity](https://x.com/AmirMushich/status/2131664180268728370) (von [@AmirMushich](https://x.com/AmirMushich))
 
-[Zur Galerie](../../README_de.md#case-1170) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

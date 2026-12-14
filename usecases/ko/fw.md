@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### 사례 572: [실험·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (제작자 [@Michaelskywal](https://x.com/Michaelskywal))
 
-[갤러리로 돌아가기](../../README_ko.md#case-572) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

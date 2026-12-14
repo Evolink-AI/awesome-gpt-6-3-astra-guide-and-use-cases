@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### Case 858: [Video editing · VALORANT](https://x.com/Aonox3/status/2131723243753034021) (by [@Aonox3](https://x.com/Aonox3))
 
-[Back to gallery](../README.md#case-858) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

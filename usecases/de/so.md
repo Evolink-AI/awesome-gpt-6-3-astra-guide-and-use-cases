@@ -1,7 +1,7 @@
 <a id="case-1032"></a>
 ### Fall 1032: [3D-Modell·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (von [@oran_ge](https://x.com/oran_ge))
 
-[Zur Galerie](../../README_de.md#case-1032) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

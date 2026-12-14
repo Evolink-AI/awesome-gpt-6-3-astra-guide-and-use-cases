@@ -1,7 +1,7 @@
 <a id="case-524"></a>
 ### Пример 524: [Кино LEGO](https://x.com/cshapiro/status/2131853995526504647) (автор [@cshapiro](https://x.com/cshapiro))
 
-[К галерее](../../README_ru.md#case-524) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-524) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

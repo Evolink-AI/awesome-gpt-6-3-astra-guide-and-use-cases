@@ -1,7 +1,7 @@
 <a id="case-1076"></a>
 ### 案例 1076: [場景·住宅 @Dimillian](https://x.com/Dimillian/status/2131619082755555557) (作者 [@Dimillian](https://x.com/Dimillian))
 
-[返回畫廊](../../README_zh-TW.md#case-1076) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1076) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

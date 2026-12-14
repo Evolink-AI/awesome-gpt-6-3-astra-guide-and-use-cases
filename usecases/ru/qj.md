@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### Пример 955: [Монтаж Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (автор [@imjustnewatai](https://x.com/imjustnewatai))
 
-[К галерее](../../README_ru.md#case-955) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

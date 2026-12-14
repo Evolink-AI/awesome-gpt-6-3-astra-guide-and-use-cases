@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### Fall 388: [Spieldemo·Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (von [@chunxiangai](https://x.com/chunxiangai))
 
-[Zur Galerie](../../README_de.md#case-388) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

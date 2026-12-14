@@ -1,7 +1,7 @@
 <a id="case-598"></a>
 ### Пример 598: [Анализ Three.js](https://x.com/YildizDikme/status/2131815048704057476) (автор [@YildizDikme](https://x.com/YildizDikme))
 
-[К галерее](../../README_ru.md#case-598) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-598) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

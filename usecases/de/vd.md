@@ -1,7 +1,7 @@
 <a id="case-1129"></a>
 ### Fall 1129: [3D-Umgebung·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (von [@nicekate8888](https://x.com/nicekate8888))
 
-[Zur Galerie](../../README_de.md#case-1129) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1129) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

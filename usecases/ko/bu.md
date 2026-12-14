@@ -1,7 +1,7 @@
 <a id="case-426"></a>
 ### 사례 426: [모델·Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (제작자 [@DirtyTesLa](https://x.com/DirtyTesLa))
 
-[갤러리로 돌아가기](../../README_ko.md#case-426) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-426) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

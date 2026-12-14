@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### 事例 673: [短編·Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (作者 [@dreamwieber](https://x.com/dreamwieber))
 
-[一覧に戻る](../../README_ja.md#case-673) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

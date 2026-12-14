@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### Пример 562: [Звук Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (автор [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[К галерее](../../README_ru.md#case-562) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

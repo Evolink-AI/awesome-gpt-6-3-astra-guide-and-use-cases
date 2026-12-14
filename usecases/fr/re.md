@@ -1,7 +1,7 @@
 <a id="case-986"></a>
 ### Cas 986: [Décor·Three.js @_3912657840](https://x.com/_3912657840/status/2131677338085753129) (par [@_3912657840](https://x.com/_3912657840))
 
-[Retour à la galerie](../../README_fr.md#case-986) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-986) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

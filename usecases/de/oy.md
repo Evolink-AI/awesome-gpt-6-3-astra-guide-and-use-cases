@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### Fall 898: [Kurzfilm·Cat](https://x.com/apple_ai_club1/status/2131710393009803682) (von [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[Zur Galerie](../../README_de.md#case-898) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

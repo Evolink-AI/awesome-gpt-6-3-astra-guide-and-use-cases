@@ -1,7 +1,7 @@
 <a id="case-768"></a>
 ### Caso 768: [Curta·Humanity](https://x.com/ivanainai/status/2131746050108998072) (por [@ivanainai](https://x.com/ivanainai))
 
-[Voltar à galeria](../../README_pt.md#case-768) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-768) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

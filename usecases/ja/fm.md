@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### 事例 562: [音楽·Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (作者 [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[一覧に戻る](../../README_ja.md#case-562) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

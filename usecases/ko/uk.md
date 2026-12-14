@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### 사례 1100: [음악·Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (제작자 [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1100) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

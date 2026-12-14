@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### Cas 935: [Film·Dragon @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (par [@RJasonHA](https://x.com/RJasonHA))
 
-[Retour à la galerie](../../README_fr.md#case-935) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

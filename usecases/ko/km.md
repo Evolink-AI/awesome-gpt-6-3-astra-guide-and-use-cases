@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### 사례 742: [음악·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (제작자 [@krassenstein](https://x.com/krassenstein))
 
-[갤러리로 돌아가기](../../README_ko.md#case-742) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### 사례 662: [공간·Dining room](https://x.com/notjazii/status/2131788331474399324) (제작자 [@notjazii](https://x.com/notjazii))
 
-[갤러리로 돌아가기](../../README_ko.md#case-662) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

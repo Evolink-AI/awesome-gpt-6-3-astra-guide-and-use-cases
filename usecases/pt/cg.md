@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### Caso 448: [Jogo·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (por [@dynamicwangs](https://x.com/dynamicwangs))
 
-[Voltar à galeria](../../README_pt.md#case-448) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

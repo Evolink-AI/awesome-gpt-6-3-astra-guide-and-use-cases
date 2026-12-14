@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### Örnek 416: [Oyun demosu·Racing @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (yazan [@vib3coded](https://x.com/vib3coded))
 
-[Galeriye dön](../../README_tr.md#case-416) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

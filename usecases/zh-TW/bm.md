@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### 案例 418: [界面·Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (作者 [@takekapp](https://x.com/takekapp))
 
-[返回畫廊](../../README_zh-TW.md#case-418) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 

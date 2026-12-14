@@ -1,7 +1,7 @@
 <a id="case-393"></a>
 ### Fall 393: [Bewegungsstudie·Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (von [@misakagogogo](https://x.com/misakagogogo))
 
-[Zur Galerie](../../README_de.md#case-393) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-393) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

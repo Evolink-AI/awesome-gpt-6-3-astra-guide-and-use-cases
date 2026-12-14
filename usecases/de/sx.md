@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### Fall 1041: [Werbefilm·5000 years](https://x.com/miomm0766/status/2131656787577475471) (von [@miomm0766](https://x.com/miomm0766))
 
-[Zur Galerie](../../README_de.md#case-1041) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

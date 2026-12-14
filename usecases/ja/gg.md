@@ -1,7 +1,7 @@
 <a id="case-592"></a>
 ### 事例 592: [造形·Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (作者 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[一覧に戻る](../../README_ja.md#case-592) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-592) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

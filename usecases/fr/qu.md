@@ -1,7 +1,7 @@
 <a id="case-966"></a>
 ### Cas 966: [Film·Anime @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (par [@athrix_codes](https://x.com/athrix_codes))
 
-[Retour à la galerie](../../README_fr.md#case-966) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-966) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

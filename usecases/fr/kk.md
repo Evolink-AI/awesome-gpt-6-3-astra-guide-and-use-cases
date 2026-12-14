@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### Cas 740: [Décor·Belur](https://x.com/umesh_ai/status/2131756326116114736) (par [@umesh_ai](https://x.com/umesh_ai))
 
-[Retour à la galerie](../../README_fr.md#case-740) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

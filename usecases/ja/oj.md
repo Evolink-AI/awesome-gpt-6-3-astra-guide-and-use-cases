@@ -1,7 +1,7 @@
 <a id="case-883"></a>
 ### 事例 883: [背景·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (作者 [@Avenoxai](https://x.com/Avenoxai))
 
-[一覧に戻る](../../README_ja.md#case-883) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-883) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

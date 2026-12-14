@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### 案例 1115: [动作·Catchlight](https://x.com/rickye55/status/2131609515237744753) (作者 [@rickye55](https://x.com/rickye55))
 
-[返回画廊](../../README_zh-CN.md#case-1115) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### Пример 787: [Макет Agents](https://x.com/wescld/status/2131742070947856746) (автор [@wescld](https://x.com/wescld))
 
-[К галерее](../../README_ru.md#case-787) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

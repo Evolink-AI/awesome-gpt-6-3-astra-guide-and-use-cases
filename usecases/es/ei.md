@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### Caso 522: [Modelo·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (por [@alexgilev](https://x.com/alexgilev))
 
-[Volver a la galería](../../README_es.md#case-522) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

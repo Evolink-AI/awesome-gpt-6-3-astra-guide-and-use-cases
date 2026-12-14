@@ -1,7 +1,7 @@
 <a id="case-456"></a>
 ### Case 456: [Game demo · Monster Smash](https://x.com/MinistryOvTrvth/status/2131900230790775258) (by [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
-[Back to gallery](../README.md#case-456) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-456) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

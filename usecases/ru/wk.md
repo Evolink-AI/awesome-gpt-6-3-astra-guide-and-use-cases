@@ -1,7 +1,7 @@
 <a id="case-1172"></a>
 ### Пример 1172: [Кино Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (автор [@xiaoyuboi](https://x.com/xiaoyuboi))
 
-[К галерее](../../README_ru.md#case-1172) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

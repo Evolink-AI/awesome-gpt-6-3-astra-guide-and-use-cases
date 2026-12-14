@@ -1,7 +1,7 @@
 <a id="case-1004"></a>
 ### Case 1004: [Short film · Presentation](https://x.com/dougbotapp/status/2131670229734633810) (by [@dougbotapp](https://x.com/dougbotapp))
 
-[Back to gallery](../README.md#case-1004) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1004) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

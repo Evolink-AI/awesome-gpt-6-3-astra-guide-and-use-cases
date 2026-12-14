@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### Caso 660: [Modelo·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (por [@GrantSlatton](https://x.com/GrantSlatton))
 
-[Volver a la galería](../../README_es.md#case-660) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

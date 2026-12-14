@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### 사례 1132: [단편·武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (제작자 [@nicekate8888](https://x.com/nicekate8888))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1132) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

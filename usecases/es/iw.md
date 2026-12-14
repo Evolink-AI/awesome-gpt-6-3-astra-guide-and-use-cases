@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### Caso 680: [Ilustración·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (por [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[Volver a la galería](../../README_es.md#case-680) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **Usa dos escalas para distinguir composición y textura.**
 

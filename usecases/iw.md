@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### Case 680: [Visual study · Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (by [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[Back to gallery](../README.md#case-680) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

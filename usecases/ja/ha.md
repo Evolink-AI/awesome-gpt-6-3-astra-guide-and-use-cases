@@ -1,7 +1,7 @@
 <a id="case-622"></a>
 ### 事例 622: [楽譜·Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (作者 [@nihui](https://x.com/nihui))
 
-[一覧に戻る](../../README_ja.md#case-622) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

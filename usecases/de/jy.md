@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### Fall 718: [3D-Umgebung·Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (von [@HimUpreti](https://x.com/HimUpreti))
 
-[Zur Galerie](../../README_de.md#case-718) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### Örnek 1103: [Kısa film·Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (yazan [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[Galeriye dön](../../README_tr.md#case-1103) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

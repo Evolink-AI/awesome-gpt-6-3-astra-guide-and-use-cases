@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### Cas 1025: [Film·Ray tracing](https://x.com/karyabangjumawa/status/2131666078208274535) (par [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[Retour à la galerie](../../README_fr.md#case-1025) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

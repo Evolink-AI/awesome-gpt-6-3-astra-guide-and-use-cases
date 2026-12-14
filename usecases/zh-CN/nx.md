@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### 案例 861: [乐谱·音乐](https://x.com/farnam_violin/status/2131722419270197731) (作者 [@farnam_violin](https://x.com/farnam_violin))
 
-[返回画廊](../../README_zh-CN.md#case-861) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 

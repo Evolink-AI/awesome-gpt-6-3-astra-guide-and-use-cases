@@ -1,7 +1,7 @@
 <a id="case-622"></a>
 ### 사례 622: [악보·Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (제작자 [@nihui](https://x.com/nihui))
 
-[갤러리로 돌아가기](../../README_ko.md#case-622) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

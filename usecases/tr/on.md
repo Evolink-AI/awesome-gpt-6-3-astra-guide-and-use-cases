@@ -1,7 +1,7 @@
 <a id="case-887"></a>
 ### Örnek 887: [Kısa film·Sound design](https://x.com/birdabo/status/2131713577698672935) (yazan [@birdabo](https://x.com/birdabo))
 
-[Galeriye dön](../../README_tr.md#case-887) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-887) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### Caso 1130: [Edição·Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (por [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Voltar à galeria](../../README_pt.md#case-1130) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-609"></a>
 ### 案例 609: [場景·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (作者 [@Dimillian](https://x.com/Dimillian))
 
-[返回畫廊](../../README_zh-TW.md#case-609) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-609) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

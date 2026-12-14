@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### 事例 518: [作画·System design](https://x.com/rohandevs/status/2131859743794991114) (作者 [@rohandevs](https://x.com/rohandevs))
 
-[一覧に戻る](../../README_ja.md#case-518) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

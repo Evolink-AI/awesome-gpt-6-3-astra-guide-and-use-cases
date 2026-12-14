@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### Fall 709: [Bewegungsstudie·Monocular](https://x.com/DerekNee/status/2131771166012661948) (von [@DerekNee](https://x.com/DerekNee))
 
-[Zur Galerie](../../README_de.md#case-709) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

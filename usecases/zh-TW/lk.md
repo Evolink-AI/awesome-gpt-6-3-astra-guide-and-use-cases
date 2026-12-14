@@ -1,7 +1,7 @@
 <a id="case-776"></a>
 ### 案例 776: [MV剪輯·Suno @rei080717689](https://x.com/rei080717689/status/2131744970285695168) (作者 [@rei080717689](https://x.com/rei080717689))
 
-[返回畫廊](../../README_zh-TW.md#case-776) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-776) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

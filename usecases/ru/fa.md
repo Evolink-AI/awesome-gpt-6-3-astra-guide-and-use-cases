@@ -1,7 +1,7 @@
 <a id="case-550"></a>
 ### Пример 550: [Игра Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (автор [@alexcooldev](https://x.com/alexcooldev))
 
-[К галерее](../../README_ru.md#case-550) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-550) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

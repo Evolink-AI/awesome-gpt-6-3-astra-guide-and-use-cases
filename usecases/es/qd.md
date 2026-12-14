@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### Caso 949: [Videoclip·Original](https://x.com/COU194982032450/status/2131690775645741126) (por [@COU194982032450](https://x.com/COU194982032450))
 
-[Volver a la galería](../../README_es.md#case-949) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

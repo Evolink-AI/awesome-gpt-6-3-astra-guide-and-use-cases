@@ -1,7 +1,7 @@
 <a id="case-623"></a>
 ### 사례 623: [게임·Pocket QB](https://x.com/alexbbritton22/status/2131802898938102259) (제작자 [@alexbbritton22](https://x.com/alexbbritton22))
 
-[갤러리로 돌아가기](../../README_ko.md#case-623) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-623) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

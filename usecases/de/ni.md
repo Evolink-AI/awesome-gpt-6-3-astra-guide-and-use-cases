@@ -1,7 +1,7 @@
 <a id="case-846"></a>
 ### Fall 846: [Spieldemo·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (von [@shub0414](https://x.com/shub0414))
 
-[Zur Galerie](../../README_de.md#case-846) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-846) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

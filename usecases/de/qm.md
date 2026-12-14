@@ -1,7 +1,7 @@
 <a id="case-958"></a>
 ### Fall 958: [Kurzfilm·Sky](https://x.com/m_ferreira28/status/2131687256788545581) (von [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Zur Galerie](../../README_de.md#case-958) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-958) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-664"></a>
 ### Fall 664: [Musiknotation·Piano @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (von [@WestRootGSO](https://x.com/WestRootGSO))
 
-[Zur Galerie](../../README_de.md#case-664) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-664) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

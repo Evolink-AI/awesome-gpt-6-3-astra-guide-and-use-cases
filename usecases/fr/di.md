@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### Cas 486: [Film·AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (par [@justalexoki](https://x.com/justalexoki))
 
-[Retour à la galerie](../../README_fr.md#case-486) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

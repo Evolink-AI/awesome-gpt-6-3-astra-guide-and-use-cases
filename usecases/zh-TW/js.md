@@ -1,7 +1,7 @@
 <a id="case-712"></a>
 ### 案例 712: [游戲·Three.js @majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) (作者 [@majidmanzarpour](https://x.com/majidmanzarpour))
 
-[返回畫廊](../../README_zh-TW.md#case-712) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-712) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

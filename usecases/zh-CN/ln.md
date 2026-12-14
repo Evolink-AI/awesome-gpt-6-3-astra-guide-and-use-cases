@@ -1,7 +1,7 @@
 <a id="case-779"></a>
 ### 案例 779: [复盘·PUBG](https://x.com/abaranche/status/2131743890059477141) (作者 [@abaranche](https://x.com/abaranche))
 
-[返回画廊](../../README_zh-CN.md#case-779) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
 **找出两个版本中的同一处细节，用相同尺度比较。**
 

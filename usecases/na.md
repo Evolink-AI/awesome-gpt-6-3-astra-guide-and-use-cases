@@ -1,7 +1,7 @@
 <a id="case-838"></a>
 ### Case 838: [Short film · KİRALIK](https://x.com/oguzhankocakli/status/2131730391631380871) (by [@oguzhankocakli](https://x.com/oguzhankocakli))
 
-[Back to gallery](../README.md#case-838) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-838) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

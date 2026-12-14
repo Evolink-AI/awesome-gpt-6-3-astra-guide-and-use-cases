@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### Fall 628: [3D-Umgebung·Expo](https://x.com/AI_News_KACKY/status/2131799858927620380) (von [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[Zur Galerie](../../README_de.md#case-628) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

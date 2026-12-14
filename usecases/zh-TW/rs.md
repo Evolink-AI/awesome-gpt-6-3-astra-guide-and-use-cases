@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### 案例 1000: [短片·BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[返回畫廊](../../README_zh-TW.md#case-1000) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

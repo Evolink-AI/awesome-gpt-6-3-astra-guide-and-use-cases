@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### Caso 466: [Partitura·Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (por [@aug5thmusic](https://x.com/aug5thmusic))
 
-[Volver a la galería](../../README_es.md#case-466) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **Usa dos escalas para distinguir composición y textura.**
 

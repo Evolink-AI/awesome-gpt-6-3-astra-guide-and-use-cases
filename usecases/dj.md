@@ -1,7 +1,7 @@
 <a id="case-487"></a>
 ### Case 487: [Game demo · Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (by [@Rubzem](https://x.com/Rubzem))
 
-[Back to gallery](../README.md#case-487) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-487) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

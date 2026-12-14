@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### Пример 421: [Тест PoE](https://x.com/bherbruckx/status/2131925035610931322) (автор [@bherbruckx](https://x.com/bherbruckx))
 
-[К галерее](../../README_ru.md#case-421) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

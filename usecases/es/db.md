@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### Caso 479: [Modelo·Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (por [@sibucho_labo](https://x.com/sibucho_labo))
 
-[Volver a la galería](../../README_es.md#case-479) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

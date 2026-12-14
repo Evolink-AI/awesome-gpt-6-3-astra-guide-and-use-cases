@@ -1,7 +1,7 @@
 <a id="case-596"></a>
 ### Пример 596: [Ролик Opendesk](https://x.com/meszmatew/status/2131816429435641972) (автор [@meszmatew](https://x.com/meszmatew))
 
-[К галерее](../../README_ru.md#case-596) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-596) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

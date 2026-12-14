@@ -1,7 +1,7 @@
 <a id="case-744"></a>
 ### 案例 744: [游戲·TPS](https://x.com/medal_kuro/status/2131753965520027709) (作者 [@medal_kuro](https://x.com/medal_kuro))
 
-[返回畫廊](../../README_zh-TW.md#case-744) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-744) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### 사례 1020: [단편·Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (제작자 [@EianLu](https://x.com/EianLu))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1020) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

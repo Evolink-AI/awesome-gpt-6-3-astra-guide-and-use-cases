@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### 사례 886: [공간·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (제작자 [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[갤러리로 돌아가기](../../README_ko.md#case-886) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

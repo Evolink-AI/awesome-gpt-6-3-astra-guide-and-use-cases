@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### Case 420: [Short film · Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (by [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[Back to gallery](../README.md#case-420) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

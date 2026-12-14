@@ -1,7 +1,7 @@
 <a id="case-569"></a>
 ### Caso 569: [Corto·Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (por [@yasuya_x2](https://x.com/yasuya_x2))
 
-[Volver a la galería](../../README_es.md#case-569) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-569) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

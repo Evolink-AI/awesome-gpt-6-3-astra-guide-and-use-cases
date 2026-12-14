@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### Örnek 658: [Görsel çalışma·Rain](https://x.com/argofowl/status/2131788938046246978) (yazan [@argofowl](https://x.com/argofowl))
 
-[Galeriye dön](../../README_tr.md#case-658) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

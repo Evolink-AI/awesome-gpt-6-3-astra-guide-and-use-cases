@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### 事例 804: [音楽映像·Dance](https://x.com/Leviwoyun/status/2131737716085911845) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
 
-[一覧に戻る](../../README_ja.md#case-804) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

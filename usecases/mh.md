@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### Case 809: [Interface design · Chat](https://x.com/kanon_chikin/status/2131736933298848128) (by [@kanon_chikin](https://x.com/kanon_chikin))
 
-[Back to gallery](../README.md#case-809) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

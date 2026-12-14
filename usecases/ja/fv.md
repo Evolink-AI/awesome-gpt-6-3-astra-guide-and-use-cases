@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### 事例 571: [検証·1654](https://x.com/DannyIO/status/2131831380246134890) (作者 [@DannyIO](https://x.com/DannyIO))
 
-[一覧に戻る](../../README_ja.md#case-571) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

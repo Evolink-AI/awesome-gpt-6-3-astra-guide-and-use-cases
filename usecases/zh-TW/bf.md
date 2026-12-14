@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### 案例 411: [短片·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (作者 [@DXtR_OW](https://x.com/DXtR_OW))
 
-[返回畫廊](../../README_zh-TW.md#case-411) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### Fall 428: [Werbefilm·StackChan](https://x.com/cgnot996/status/2131920692832796901) (von [@cgnot996](https://x.com/cgnot996))
 
-[Zur Galerie](../../README_de.md#case-428) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

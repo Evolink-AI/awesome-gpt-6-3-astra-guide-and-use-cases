@@ -1,7 +1,7 @@
 <a id="case-669"></a>
 ### 案例 669: [短片·樹木](https://x.com/icreatelife/status/2131786153502138770) (作者 [@icreatelife](https://x.com/icreatelife))
 
-[返回畫廊](../../README_zh-TW.md#case-669) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-669) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

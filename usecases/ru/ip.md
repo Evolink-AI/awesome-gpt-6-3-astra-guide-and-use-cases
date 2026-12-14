@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### Пример 673: [Кино Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (автор [@dreamwieber](https://x.com/dreamwieber))
 
-[К галерее](../../README_ru.md#case-673) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

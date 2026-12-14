@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### Caso 708: [Modelo·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (por [@MengTo](https://x.com/MengTo))
 
-[Volver a la galería](../../README_es.md#case-708) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

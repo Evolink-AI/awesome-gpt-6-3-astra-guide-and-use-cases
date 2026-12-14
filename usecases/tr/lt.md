@@ -1,7 +1,7 @@
 <a id="case-785"></a>
 ### Örnek 785: [Oyun konsepti·Mecha](https://x.com/jl19831113/status/2131742684008108153) (yazan [@jl19831113](https://x.com/jl19831113))
 
-[Galeriye dön](../../README_tr.md#case-785) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-785) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

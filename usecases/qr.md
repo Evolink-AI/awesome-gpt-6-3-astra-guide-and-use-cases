@@ -1,7 +1,7 @@
 <a id="case-963"></a>
 ### Case 963: [Music video · Character @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (by [@neiro_suno05](https://x.com/neiro_suno05))
 
-[Back to gallery](../README.md#case-963) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

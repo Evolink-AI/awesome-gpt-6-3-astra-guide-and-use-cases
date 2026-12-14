@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### 案例 992: [場景·紐約 @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-992) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

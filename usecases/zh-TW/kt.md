@@ -1,7 +1,7 @@
 <a id="case-749"></a>
 ### 案例 749: [短片·太空](https://x.com/blueemi99/status/2131751164576149643) (作者 [@blueemi99](https://x.com/blueemi99))
 
-[返回畫廊](../../README_zh-TW.md#case-749) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-749) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

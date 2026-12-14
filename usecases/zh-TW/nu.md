@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### 案例 858: [剪輯·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (作者 [@Aonox3](https://x.com/Aonox3))
 
-[返回畫廊](../../README_zh-TW.md#case-858) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

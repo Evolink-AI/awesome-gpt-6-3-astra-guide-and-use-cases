@@ -1,7 +1,7 @@
 <a id="case-1006"></a>
 ### Caso 1006: [Juego·Racing @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (por [@mylifcc](https://x.com/mylifcc))
 
-[Volver a la galería](../../README_es.md#case-1006) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-1006) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-494"></a>
 ### Пример 494: [Кино Bitcoin](https://x.com/lylepratt/status/2131874343705538688) (автор [@lylepratt](https://x.com/lylepratt))
 
-[К галерее](../../README_ru.md#case-494) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-494) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

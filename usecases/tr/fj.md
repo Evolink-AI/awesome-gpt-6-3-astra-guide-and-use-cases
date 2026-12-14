@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### Örnek 559: [Oyun demosu·Shooter](https://x.com/HagovWarhammer/status/2131836690650272155) (yazan [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[Galeriye dön](../../README_tr.md#case-559) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

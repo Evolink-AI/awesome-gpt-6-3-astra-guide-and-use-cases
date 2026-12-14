@@ -1,7 +1,7 @@
 <a id="case-670"></a>
 ### Caso 670: [Cena·Three.js @thtbee_](https://x.com/thtbee_/status/2131785765676016084) (por [@thtbee_](https://x.com/thtbee_))
 
-[Voltar à galeria](../../README_pt.md#case-670) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-670) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

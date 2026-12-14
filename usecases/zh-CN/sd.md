@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### 案例 1021: [短片·创造力](https://x.com/alightinastorm/status/2131667152197583020) (作者 [@alightinastorm](https://x.com/alightinastorm))
 
-[返回画廊](../../README_zh-CN.md#case-1021) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

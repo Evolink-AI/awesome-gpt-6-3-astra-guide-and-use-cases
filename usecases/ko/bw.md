@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### 사례 428: [광고·StackChan](https://x.com/cgnot996/status/2131920692832796901) (제작자 [@cgnot996](https://x.com/cgnot996))
 
-[갤러리로 돌아가기](../../README_ko.md#case-428) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

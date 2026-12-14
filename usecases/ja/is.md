@@ -1,7 +1,7 @@
 <a id="case-676"></a>
 ### 事例 676: [ゲーム·YoruguaSoccer](https://x.com/dacelmomac/status/2131784017552756944) (作者 [@dacelmomac](https://x.com/dacelmomac))
 
-[一覧に戻る](../../README_ja.md#case-676) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-676) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

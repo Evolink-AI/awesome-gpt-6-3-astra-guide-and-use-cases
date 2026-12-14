@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### Пример 750: [Модель Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (автор [@erik_kokalj](https://x.com/erik_kokalj))
 
-[К галерее](../../README_ru.md#case-750) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

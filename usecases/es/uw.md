@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### Caso 1112: [Escena·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (por [@dummerspast39](https://x.com/dummerspast39))
 
-[Volver a la galería](../../README_es.md#case-1112) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-847"></a>
 ### Örnek 847: [Oyun demosu·Racing @fekdaoui](https://x.com/fekdaoui/status/2131727164479361045) (yazan [@fekdaoui](https://x.com/fekdaoui))
 
-[Galeriye dön](../../README_tr.md#case-847) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-847) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

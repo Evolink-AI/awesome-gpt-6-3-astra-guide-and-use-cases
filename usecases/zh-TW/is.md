@@ -1,7 +1,7 @@
 <a id="case-676"></a>
 ### 案例 676: [游戲·YoruguaSoccer](https://x.com/dacelmomac/status/2131784017552756944) (作者 [@dacelmomac](https://x.com/dacelmomac))
 
-[返回畫廊](../../README_zh-TW.md#case-676) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-676) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

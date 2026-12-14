@@ -1,7 +1,7 @@
 <a id="case-746"></a>
 ### Caso 746: [Anúncio·Astra](https://x.com/bobolv235824/status/2131752288377061712) (por [@bobolv235824](https://x.com/bobolv235824))
 
-[Voltar à galeria](../../README_pt.md#case-746) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-746) · GPT-6.3 Astra
 
 **Assista sem som e marque quando o tema fica claro.**
 

@@ -1,7 +1,7 @@
 <a id="case-442"></a>
 ### Örnek 442: [Hareket canlandırma·Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (yazan [@grmchn4ai](https://x.com/grmchn4ai))
 
-[Galeriye dön](../../README_tr.md#case-442) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-442) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

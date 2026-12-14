@@ -1,7 +1,7 @@
 <a id="case-915"></a>
 ### Пример 915: [Клип ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (автор [@liliacyber](https://x.com/liliacyber))
 
-[К галерее](../../README_ru.md#case-915) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-915) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

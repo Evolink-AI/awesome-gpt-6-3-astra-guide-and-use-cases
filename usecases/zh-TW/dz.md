@@ -1,7 +1,7 @@
 <a id="case-503"></a>
 ### 案例 503: [MV剪輯·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (作者 [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
-[返回畫廊](../../README_zh-TW.md#case-503) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

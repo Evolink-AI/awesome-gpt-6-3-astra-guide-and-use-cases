@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### Fall 1073: [3D-Umgebung·Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (von [@pragyamisra](https://x.com/pragyamisra))
 
-[Zur Galerie](../../README_de.md#case-1073) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

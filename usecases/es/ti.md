@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### Caso 1062: [Corto·2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (por [@noahsolomon](https://x.com/noahsolomon))
 
-[Volver a la galería](../../README_es.md#case-1062) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

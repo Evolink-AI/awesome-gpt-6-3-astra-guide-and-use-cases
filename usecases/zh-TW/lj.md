@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### 案例 775: [動作·台階](https://x.com/_MaxBlade/status/2131744997863031157) (作者 [@_MaxBlade](https://x.com/_MaxBlade))
 
-[返回畫廊](../../README_zh-TW.md#case-775) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

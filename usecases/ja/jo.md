@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### 事例 708: [造形·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (作者 [@MengTo](https://x.com/MengTo))
 
-[一覧に戻る](../../README_ja.md#case-708) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

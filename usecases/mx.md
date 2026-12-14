@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### Case 825: [Technical experiment · MSL](https://x.com/paseriINU/status/2131732107584295081) (by [@paseriINU](https://x.com/paseriINU))
 
-[Back to gallery](../README.md#case-825) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

@@ -1,7 +1,7 @@
 <a id="case-814"></a>
 ### Fall 814: [Oberflächendesign·Bento](https://x.com/emanueledpt/status/2131736092382826542) (von [@emanueledpt](https://x.com/emanueledpt))
 
-[Zur Galerie](../../README_de.md#case-814) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-814) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

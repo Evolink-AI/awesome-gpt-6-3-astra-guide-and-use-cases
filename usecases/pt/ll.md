@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### Caso 777: [Edição·Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (por [@miyayu_jp](https://x.com/miyayu_jp))
 
-[Voltar à galeria](../../README_pt.md#case-777) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

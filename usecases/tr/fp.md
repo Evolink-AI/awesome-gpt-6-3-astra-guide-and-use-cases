@@ -1,7 +1,7 @@
 <a id="case-565"></a>
 ### Örnek 565: [Oyun demosu·Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (yazan [@Smallzero](https://x.com/Smallzero))
 
-[Galeriye dön](../../README_tr.md#case-565) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-565) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

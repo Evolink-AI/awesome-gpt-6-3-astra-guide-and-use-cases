@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### Caso 467: [Jogo·RTS](https://x.com/condzxyz/status/2131890806285836466) (por [@condzxyz](https://x.com/condzxyz))
 
-[Voltar à galeria](../../README_pt.md#case-467) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

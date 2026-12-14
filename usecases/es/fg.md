@@ -1,7 +1,7 @@
 <a id="case-556"></a>
 ### Caso 556: [Partitura·Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (por [@aug5thmusic](https://x.com/aug5thmusic))
 
-[Volver a la galería](../../README_es.md#case-556) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
 **Sigue una frase musical y marca los cambios de ritmo o acento.**
 

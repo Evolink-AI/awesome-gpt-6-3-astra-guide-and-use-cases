@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### 案例 862: [动作·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (作者 [@Canario19XX](https://x.com/Canario19XX))
 
-[返回画廊](../../README_zh-CN.md#case-862) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

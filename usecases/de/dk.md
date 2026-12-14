@@ -1,7 +1,7 @@
 <a id="case-488"></a>
 ### Fall 488: [Spieldemo·Racing @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (von [@DeryaTR_](https://x.com/DeryaTR_))
 
-[Zur Galerie](../../README_de.md#case-488) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-488) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

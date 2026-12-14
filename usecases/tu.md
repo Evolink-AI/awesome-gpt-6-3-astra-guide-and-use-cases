@@ -1,7 +1,7 @@
 <a id="case-1074"></a>
 ### Case 1074: [Music video · Suno @DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) (by [@DokeiHi](https://x.com/DokeiHi))
 
-[Back to gallery](../README.md#case-1074) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1074) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

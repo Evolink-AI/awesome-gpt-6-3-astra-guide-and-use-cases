@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### Case 822: [Motion recreation · 60 fps](https://x.com/lkzxst/status/2131732711031402751) (by [@lkzxst](https://x.com/lkzxst))
 
-[Back to gallery](../README.md#case-822) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

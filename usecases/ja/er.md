@@ -1,7 +1,7 @@
 <a id="case-531"></a>
 ### 事例 531: [ゲーム·Co-op](https://x.com/RezAIT00/status/2131851593683468638) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
-[一覧に戻る](../../README_ja.md#case-531) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-531) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

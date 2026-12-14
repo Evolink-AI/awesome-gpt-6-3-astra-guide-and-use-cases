@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### Örnek 415: [Tanıtım filmi·Raptor 3](https://x.com/superalesha/status/2131936067129573447) (yazan [@superalesha](https://x.com/superalesha))
 
-[Galeriye dön](../../README_tr.md#case-415) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

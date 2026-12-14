@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### Cas 927: [Film·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (par [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[Retour à la galerie](../../README_fr.md#case-927) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### Caso 523: [Anuncio·Launch video](https://x.com/backnotprop/status/2131854235465912698) (por [@backnotprop](https://x.com/backnotprop))
 
-[Volver a la galería](../../README_es.md#case-523) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

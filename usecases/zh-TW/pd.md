@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### 案例 913: [場景·C++](https://x.com/wdko/status/2131705534848082161) (作者 [@wdko](https://x.com/wdko))
 
-[返回畫廊](../../README_zh-TW.md#case-913) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

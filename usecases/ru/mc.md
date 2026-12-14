@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### Пример 804: [Клип Dance](https://x.com/Leviwoyun/status/2131737716085911845) (автор [@Leviwoyun](https://x.com/Leviwoyun))
 
-[К галерее](../../README_ru.md#case-804) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

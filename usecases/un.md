@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### Case 1103: [Short film · Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (by [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[Back to gallery](../README.md#case-1103) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

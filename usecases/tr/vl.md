@@ -1,7 +1,7 @@
 <a id="case-1137"></a>
 ### Örnek 1137: [Nota yazımı·Opera](https://x.com/_redpriest/status/2131603061902897422) (yazan [@_redpriest](https://x.com/_redpriest))
 
-[Galeriye dön](../../README_tr.md#case-1137) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

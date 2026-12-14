@@ -1,7 +1,7 @@
 <a id="case-567"></a>
 ### Örnek 567: [Oyun demosu·Minecraft @Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) (yazan [@Angaisb_](https://x.com/Angaisb_))
 
-[Galeriye dön](../../README_tr.md#case-567) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-567) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

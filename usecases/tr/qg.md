@@ -1,7 +1,7 @@
 <a id="case-952"></a>
 ### Örnek 952: [Kısa film·Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (yazan [@manxlab](https://x.com/manxlab))
 
-[Galeriye dön](../../README_tr.md#case-952) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-952) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

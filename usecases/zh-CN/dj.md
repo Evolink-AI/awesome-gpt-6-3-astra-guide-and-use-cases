@@ -1,7 +1,7 @@
 <a id="case-487"></a>
 ### 案例 487: [游戏·开放世界赛车](https://x.com/Rubzem/status/2131878649125343465) (作者 [@Rubzem](https://x.com/Rubzem))
 
-[返回画廊](../../README_zh-CN.md#case-487) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-487) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

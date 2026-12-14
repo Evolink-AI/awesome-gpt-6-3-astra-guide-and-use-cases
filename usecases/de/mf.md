@@ -1,7 +1,7 @@
 <a id="case-807"></a>
 ### Fall 807: [Spielkonzept·City driving](https://x.com/jl19831113/status/2131737329802834275) (von [@jl19831113](https://x.com/jl19831113))
 
-[Zur Galerie](../../README_de.md#case-807) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-807) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

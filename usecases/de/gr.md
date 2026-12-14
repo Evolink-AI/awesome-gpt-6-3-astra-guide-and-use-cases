@@ -1,7 +1,7 @@
 <a id="case-603"></a>
 ### Fall 603: [3D-Modell·Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (von [@The_Alex](https://x.com/The_Alex))
 
-[Zur Galerie](../../README_de.md#case-603) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-603) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

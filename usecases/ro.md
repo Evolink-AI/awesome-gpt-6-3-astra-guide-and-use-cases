@@ -1,7 +1,7 @@
 <a id="case-996"></a>
 ### Case 996: [Gameplay concept · 仙侠](https://x.com/jl19831113/status/2131672927460540677) (by [@jl19831113](https://x.com/jl19831113))
 
-[Back to gallery](../README.md#case-996) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-996) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

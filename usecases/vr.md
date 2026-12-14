@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### Case 1143: [3D model · Lamp](https://x.com/csodafactory/status/2131600344660717881) (by [@csodafactory](https://x.com/csodafactory))
 
-[Back to gallery](../README.md#case-1143) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

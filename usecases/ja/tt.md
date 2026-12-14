@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### 事例 1073: [背景·Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (作者 [@pragyamisra](https://x.com/pragyamisra))
 
-[一覧に戻る](../../README_ja.md#case-1073) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

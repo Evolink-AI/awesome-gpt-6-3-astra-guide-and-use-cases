@@ -1,7 +1,7 @@
 <a id="case-769"></a>
 ### 案例 769: [MV剪輯·洛天依](https://x.com/lionman888888/status/2131745889836552693) (作者 [@lionman888888](https://x.com/lionman888888))
 
-[返回畫廊](../../README_zh-TW.md#case-769) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

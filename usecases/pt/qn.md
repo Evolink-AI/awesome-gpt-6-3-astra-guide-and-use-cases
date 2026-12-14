@@ -1,7 +1,7 @@
 <a id="case-959"></a>
 ### Caso 959: [Videoclipe·Guitar](https://x.com/brandyrs0802/status/2131687197820723502) (por [@brandyrs0802](https://x.com/brandyrs0802))
 
-[Voltar à galeria](../../README_pt.md#case-959) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

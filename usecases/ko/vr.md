@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### 사례 1143: [모델·Lamp](https://x.com/csodafactory/status/2131600344660717881) (제작자 [@csodafactory](https://x.com/csodafactory))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1143) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

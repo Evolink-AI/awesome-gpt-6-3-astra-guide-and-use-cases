@@ -1,7 +1,7 @@
 <a id="case-497"></a>
 ### Cas 497: [Film·ECG](https://x.com/pridgenmd/status/2131870826349961606) (par [@pridgenmd](https://x.com/pridgenmd))
 
-[Retour à la galerie](../../README_fr.md#case-497) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-497) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

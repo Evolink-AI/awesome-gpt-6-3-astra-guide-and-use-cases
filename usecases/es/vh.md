@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### Caso 1133: [Juego·VFX](https://x.com/morizou12011/status/2131604032494108868) (por [@morizou12011](https://x.com/morizou12011))
 
-[Volver a la galería](../../README_es.md#case-1133) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

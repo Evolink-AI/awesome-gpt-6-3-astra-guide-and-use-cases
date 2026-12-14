@@ -1,7 +1,7 @@
 <a id="case-920"></a>
 ### Case 920: [3D environment · 浅草](https://x.com/KanaWorks_AI/status/2131701872264360052) (by [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Back to gallery](../README.md#case-920) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-920) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

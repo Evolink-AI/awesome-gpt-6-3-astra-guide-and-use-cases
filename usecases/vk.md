@@ -1,7 +1,7 @@
 <a id="case-1136"></a>
 ### Case 1136: [Short film · Milky Way](https://x.com/softpoo/status/2131603154680848591) (by [@softpoo](https://x.com/softpoo))
 
-[Back to gallery](../README.md#case-1136) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1136) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

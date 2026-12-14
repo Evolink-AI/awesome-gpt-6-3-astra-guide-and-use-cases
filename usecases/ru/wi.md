@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### Пример 1170: [Мир Unity](https://x.com/AmirMushich/status/2131664180268728370) (автор [@AmirMushich](https://x.com/AmirMushich))
 
-[К галерее](../../README_ru.md#case-1170) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

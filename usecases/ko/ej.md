@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### 사례 523: [광고·Launch video](https://x.com/backnotprop/status/2131854235465912698) (제작자 [@backnotprop](https://x.com/backnotprop))
 
-[갤러리로 돌아가기](../../README_ko.md#case-523) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

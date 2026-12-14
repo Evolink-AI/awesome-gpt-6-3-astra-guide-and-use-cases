@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### 案例 1103: [短片·文学](https://x.com/CommunismHaruh1/status/2131612027617698261) (作者 [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[返回画廊](../../README_zh-CN.md#case-1103) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

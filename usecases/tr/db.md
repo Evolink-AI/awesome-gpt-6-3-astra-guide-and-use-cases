@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### Örnek 479: [3B model·Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (yazan [@sibucho_labo](https://x.com/sibucho_labo))
 
-[Galeriye dön](../../README_tr.md#case-479) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### 事例 457: [背景·Café](https://x.com/turingou/status/2131898800461816154) (作者 [@turingou](https://x.com/turingou))
 
-[一覧に戻る](../../README_ja.md#case-457) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

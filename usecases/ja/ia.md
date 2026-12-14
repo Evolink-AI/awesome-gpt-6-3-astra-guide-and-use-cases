@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### 事例 658: [作画·Rain](https://x.com/argofowl/status/2131788938046246978) (作者 [@argofowl](https://x.com/argofowl))
 
-[一覧に戻る](../../README_ja.md#case-658) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

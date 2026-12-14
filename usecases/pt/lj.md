@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### Caso 775: [Movimento·Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (por [@_MaxBlade](https://x.com/_MaxBlade))
 
-[Voltar à galeria](../../README_pt.md#case-775) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

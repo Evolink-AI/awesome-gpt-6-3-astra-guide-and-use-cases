@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### Örnek 634: [Kısa film·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (yazan [@reach_vb](https://x.com/reach_vb))
 
-[Galeriye dön](../../README_tr.md#case-634) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

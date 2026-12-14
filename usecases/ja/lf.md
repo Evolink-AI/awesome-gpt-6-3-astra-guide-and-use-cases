@@ -1,7 +1,7 @@
 <a id="case-771"></a>
 ### 事例 771: [短編·Ultra](https://x.com/Vtuber7144/status/2131745372427169933) (作者 [@Vtuber7144](https://x.com/Vtuber7144))
 
-[一覧に戻る](../../README_ja.md#case-771) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-771) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

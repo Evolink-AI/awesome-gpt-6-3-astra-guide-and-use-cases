@@ -1,7 +1,7 @@
 <a id="case-537"></a>
 ### Örnek 537: [Tekrar analizi·Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (yazan [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
-[Galeriye dön](../../README_tr.md#case-537) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-537) · GPT-6.3 Astra
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 

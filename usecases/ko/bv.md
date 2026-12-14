@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### 사례 427: [화면·PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (제작자 [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[갤러리로 돌아가기](../../README_ko.md#case-427) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

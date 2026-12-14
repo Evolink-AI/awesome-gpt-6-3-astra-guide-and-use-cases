@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### Пример 925: [Ролик Capy](https://x.com/lnkiai/status/2131699738562920888) (автор [@lnkiai](https://x.com/lnkiai))
 
-[К галерее](../../README_ru.md#case-925) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

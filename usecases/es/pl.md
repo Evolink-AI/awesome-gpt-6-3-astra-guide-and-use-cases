@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### Caso 921: [Escena·Bosch](https://x.com/odin_free/status/2131701352963137971) (por [@odin_free](https://x.com/odin_free))
 
-[Volver a la galería](../../README_es.md#case-921) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

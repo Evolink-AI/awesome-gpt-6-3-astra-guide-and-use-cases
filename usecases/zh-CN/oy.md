@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### 案例 898: [短片·猫](https://x.com/apple_ai_club1/status/2131710393009803682) (作者 [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[返回画廊](../../README_zh-CN.md#case-898) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

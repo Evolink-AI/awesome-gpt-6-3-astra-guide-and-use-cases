@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### Пример 1042: [Клип ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (автор [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[К галерее](../../README_ru.md#case-1042) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

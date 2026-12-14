@@ -1,7 +1,7 @@
 <a id="case-431"></a>
 ### 事例 431: [ゲーム·Fighting](https://x.com/ZryMiller/status/2131918853018144772) (作者 [@ZryMiller](https://x.com/ZryMiller))
 
-[一覧に戻る](../../README_ja.md#case-431) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-431) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

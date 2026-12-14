@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### Пример 499: [Модель Serenity](https://x.com/martin_casado/status/2131870214698778818) (автор [@martin_casado](https://x.com/martin_casado))
 
-[К галерее](../../README_ru.md#case-499) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### 사례 755: [공간·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (제작자 [@sepianote](https://x.com/sepianote))
 
-[갤러리로 돌아가기](../../README_ko.md#case-755) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

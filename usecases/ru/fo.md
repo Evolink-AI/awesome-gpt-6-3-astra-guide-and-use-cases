@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### Пример 564: [Макет Apps](https://x.com/soareso/status/2131835196043595877) (автор [@soareso](https://x.com/soareso))
 
-[К галерее](../../README_ru.md#case-564) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

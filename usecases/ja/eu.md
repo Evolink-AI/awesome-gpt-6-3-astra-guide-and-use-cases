@@ -1,7 +1,7 @@
 <a id="case-534"></a>
 ### 事例 534: [ゲーム·Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (作者 [@SamGCoder](https://x.com/SamGCoder))
 
-[一覧に戻る](../../README_ja.md#case-534) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-534) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

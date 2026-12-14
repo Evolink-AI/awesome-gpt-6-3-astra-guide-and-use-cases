@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### Пример 460: [Клип ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (автор [@piyoroppi](https://x.com/piyoroppi))
 
-[К галерее](../../README_ru.md#case-460) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

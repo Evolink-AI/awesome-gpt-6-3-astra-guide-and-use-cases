@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### Fall 825: [Technikversuch·MSL](https://x.com/paseriINU/status/2131732107584295081) (von [@paseriINU](https://x.com/paseriINU))
 
-[Zur Galerie](../../README_de.md#case-825) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

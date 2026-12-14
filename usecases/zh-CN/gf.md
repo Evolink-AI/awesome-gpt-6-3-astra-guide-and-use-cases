@@ -1,7 +1,7 @@
 <a id="case-591"></a>
 ### 案例 591: [建模·照片匹配](https://x.com/conpachi1/status/2131818493117125062) (作者 [@conpachi1](https://x.com/conpachi1))
 
-[返回画廊](../../README_zh-CN.md#case-591) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-591) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

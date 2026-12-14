@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### 案例 916: [場景·竹林](https://x.com/TypingMindApp/status/2131704488675434542) (作者 [@TypingMindApp](https://x.com/TypingMindApp))
 
-[返回畫廊](../../README_zh-TW.md#case-916) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

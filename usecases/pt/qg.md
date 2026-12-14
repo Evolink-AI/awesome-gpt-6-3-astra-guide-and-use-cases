@@ -1,7 +1,7 @@
 <a id="case-952"></a>
 ### Caso 952: [Curta·Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (por [@manxlab](https://x.com/manxlab))
 
-[Voltar à galeria](../../README_pt.md#case-952) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-952) · GPT-6.3 Astra
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 

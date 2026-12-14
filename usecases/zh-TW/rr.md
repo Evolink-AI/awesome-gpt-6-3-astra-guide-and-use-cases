@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### 案例 999: [短片·火球](https://x.com/masato_51/status/2131671571995750495) (作者 [@masato_51](https://x.com/masato_51))
 
-[返回畫廊](../../README_zh-TW.md#case-999) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

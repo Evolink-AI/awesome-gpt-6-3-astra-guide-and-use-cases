@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### 案例 809: [界面·聊天](https://x.com/kanon_chikin/status/2131736933298848128) (作者 [@kanon_chikin](https://x.com/kanon_chikin))
 
-[返回画廊](../../README_zh-CN.md#case-809) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 

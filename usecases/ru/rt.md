@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### Пример 1001: [Ролик Harness](https://x.com/peculiarvivek/status/2131670818539401334) (автор [@peculiarvivek](https://x.com/peculiarvivek))
 
-[К галерее](../../README_ru.md#case-1001) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

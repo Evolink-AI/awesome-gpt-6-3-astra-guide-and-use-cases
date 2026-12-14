@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### Пример 482: [Модель MagSafe](https://x.com/samrags_/status/2131880777180692490) (автор [@samrags_](https://x.com/samrags_))
 
-[К галерее](../../README_ru.md#case-482) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

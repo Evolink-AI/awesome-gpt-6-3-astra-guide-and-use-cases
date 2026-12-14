@@ -1,7 +1,7 @@
 <a id="case-1030"></a>
 ### Caso 1030: [Escena·Portfolio](https://x.com/MengTo/status/2131663119051350087) (por [@MengTo](https://x.com/MengTo))
 
-[Volver a la galería](../../README_es.md#case-1030) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1030) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

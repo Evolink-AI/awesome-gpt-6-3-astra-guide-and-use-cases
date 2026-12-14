@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### Case 562: [Sound and music · Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (by [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[Back to gallery](../README.md#case-562) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

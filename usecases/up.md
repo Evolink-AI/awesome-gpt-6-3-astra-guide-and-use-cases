@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### Case 1105: [Video editing · Monid](https://x.com/gengdaJ/status/2131611509314752754) (by [@gengdaJ](https://x.com/gengdaJ))
 
-[Back to gallery](../README.md#case-1105) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

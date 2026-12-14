@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### 案例 679: [短片·饼干骑士](https://x.com/0X_Vetra/status/2131783510503346576) (作者 [@0X_Vetra](https://x.com/0X_Vetra))
 
-[返回画廊](../../README_zh-CN.md#case-679) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

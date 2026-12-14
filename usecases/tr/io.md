@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### Örnek 672: [Tanıtım filmi·Minimalism](https://x.com/jaesmail/status/2131785325962035277) (yazan [@jaesmail](https://x.com/jaesmail))
 
-[Galeriye dön](../../README_tr.md#case-672) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### 사례 563: [미술·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (제작자 [@shaunralston](https://x.com/shaunralston))
 
-[갤러리로 돌아가기](../../README_ko.md#case-563) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 

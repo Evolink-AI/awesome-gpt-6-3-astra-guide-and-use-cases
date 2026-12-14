@@ -1,7 +1,7 @@
 <a id="case-458"></a>
 ### 案例 458: [宣传片·Jump](https://x.com/shima_manga/status/2131897992420724971) (作者 [@shima_manga](https://x.com/shima_manga))
 
-[返回画廊](../../README_zh-CN.md#case-458) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-458) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

@@ -1,7 +1,7 @@
 <a id="case-1066"></a>
 ### 事例 1066: [短編·隔壁有海](https://x.com/gengdaJ/status/2131622534596718738) (作者 [@gengdaJ](https://x.com/gengdaJ))
 
-[一覧に戻る](../../README_ja.md#case-1066) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1066) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

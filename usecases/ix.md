@@ -1,7 +1,7 @@
 <a id="case-681"></a>
 ### Case 681: [Simulation · RL](https://x.com/Angaisb_/status/2131782398870217077) (by [@Angaisb_](https://x.com/Angaisb_))
 
-[Back to gallery](../README.md#case-681) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-681) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

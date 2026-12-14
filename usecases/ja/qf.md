@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### 事例 951: [画面·Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (作者 [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[一覧に戻る](../../README_ja.md#case-951) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

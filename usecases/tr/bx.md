@@ -1,7 +1,7 @@
 <a id="case-429"></a>
 ### Örnek 429: [Arayüz tasarımı·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (yazan [@Yanagi_1112](https://x.com/Yanagi_1112))
 
-[Galeriye dön](../../README_tr.md#case-429) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### Пример 590: [Монтаж Python](https://x.com/reach_vb/status/2131819093120471546) (автор [@reach_vb](https://x.com/reach_vb))
 
-[К галерее](../../README_ru.md#case-590) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

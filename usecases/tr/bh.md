@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### Örnek 413: [3B ortam·Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (yazan [@realEstateTrent](https://x.com/realEstateTrent))
 
-[Galeriye dön](../../README_tr.md#case-413) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

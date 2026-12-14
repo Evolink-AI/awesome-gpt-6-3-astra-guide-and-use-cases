@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### Cas 551: [Film·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (par [@gokayfem](https://x.com/gokayfem))
 
-[Retour à la galerie](../../README_fr.md#case-551) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

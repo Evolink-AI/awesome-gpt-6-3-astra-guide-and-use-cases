@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### Caso 411: [Curta·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (por [@DXtR_OW](https://x.com/DXtR_OW))
 
-[Voltar à galeria](../../README_pt.md#case-411) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

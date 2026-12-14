@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### Пример 449: [Мир Monet](https://x.com/afrop_afr/status/2131907185756229668) (автор [@afrop_afr](https://x.com/afrop_afr))
 
-[К галерее](../../README_ru.md#case-449) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

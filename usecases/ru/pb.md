@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### Пример 911: [Мир Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (автор [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[К галерее](../../README_ru.md#case-911) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

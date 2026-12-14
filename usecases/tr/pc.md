@@ -1,7 +1,7 @@
 <a id="case-912"></a>
 ### Örnek 912: [Oyun demosu·Fight Club](https://x.com/DonPudgy/status/2131706585340580264) (yazan [@DonPudgy](https://x.com/DonPudgy))
 
-[Galeriye dön](../../README_tr.md#case-912) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-912) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

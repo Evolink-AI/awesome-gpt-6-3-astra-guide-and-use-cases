@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### 事例 386: [動作·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[一覧に戻る](../../README_ja.md#case-386) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

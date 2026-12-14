@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### Пример 1000: [Кино BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (автор [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[К галерее](../../README_ru.md#case-1000) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

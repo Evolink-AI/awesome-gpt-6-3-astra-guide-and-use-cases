@@ -1,7 +1,7 @@
 <a id="case-1022"></a>
 ### Fall 1022: [3D-Modell·Illustration](https://x.com/akakuma0219/status/2131667015366828162) (von [@akakuma0219](https://x.com/akakuma0219))
 
-[Zur Galerie](../../README_de.md#case-1022) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1022) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

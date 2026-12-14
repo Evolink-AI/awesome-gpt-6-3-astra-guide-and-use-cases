@@ -1,7 +1,7 @@
 <a id="case-950"></a>
 ### Пример 950: [Игра Neon @0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) (автор [@0xTanlang](https://x.com/0xTanlang))
 
-[К галерее](../../README_ru.md#case-950) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-950) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### Örnek 486: [Kısa film·AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (yazan [@justalexoki](https://x.com/justalexoki))
 
-[Galeriye dön](../../README_tr.md#case-486) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

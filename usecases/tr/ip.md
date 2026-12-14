@@ -1,7 +1,7 @@
 <a id="case-673"></a>
 ### Örnek 673: [Kısa film·Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (yazan [@dreamwieber](https://x.com/dreamwieber))
 
-[Galeriye dön](../../README_tr.md#case-673) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-673) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

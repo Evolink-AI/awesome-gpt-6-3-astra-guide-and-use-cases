@@ -1,7 +1,7 @@
 <a id="case-550"></a>
 ### Örnek 550: [Oyun demosu·Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (yazan [@alexcooldev](https://x.com/alexcooldev))
 
-[Galeriye dön](../../README_tr.md#case-550) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-550) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

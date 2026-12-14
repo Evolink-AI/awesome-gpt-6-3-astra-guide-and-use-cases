@@ -1,7 +1,7 @@
 <a id="case-948"></a>
 ### Пример 948: [Клип Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (автор [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
-[К галерее](../../README_ru.md#case-948) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

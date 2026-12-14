@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### Пример 1064: [Тест Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (автор [@AILogDev](https://x.com/AILogDev))
 
-[К галерее](../../README_ru.md#case-1064) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

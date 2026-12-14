@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### Пример 415: [Ролик Raptor 3](https://x.com/superalesha/status/2131936067129573447) (автор [@superalesha](https://x.com/superalesha))
 
-[К галерее](../../README_ru.md#case-415) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

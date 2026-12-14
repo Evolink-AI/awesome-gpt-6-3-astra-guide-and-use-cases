@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### Fall 661: [3D-Umgebung·大稻埕](https://x.com/pirrer/status/2131788345491784027) (von [@pirrer](https://x.com/pirrer))
 
-[Zur Galerie](../../README_de.md#case-661) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

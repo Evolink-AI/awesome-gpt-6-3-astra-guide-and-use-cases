@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### Пример 467: [Игра RTS](https://x.com/condzxyz/status/2131890806285836466) (автор [@condzxyz](https://x.com/condzxyz))
 
-[К галерее](../../README_ru.md#case-467) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

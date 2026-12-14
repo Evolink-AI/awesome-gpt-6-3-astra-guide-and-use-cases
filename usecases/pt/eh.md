@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### Caso 521: [Música·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (por [@bomberfish77](https://x.com/bomberfish77))
 
-[Voltar à galeria](../../README_pt.md#case-521) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 

@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### Caso 747: [Modelo·Depth](https://x.com/AmirMushich/status/2131752179845546132) (por [@AmirMushich](https://x.com/AmirMushich))
 
-[Voltar à galeria](../../README_pt.md#case-747) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

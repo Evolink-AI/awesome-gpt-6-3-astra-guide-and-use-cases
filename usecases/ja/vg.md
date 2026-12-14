@@ -1,7 +1,7 @@
 <a id="case-1132"></a>
 ### 事例 1132: [短編·武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
-[一覧に戻る](../../README_ja.md#case-1132) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1132) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

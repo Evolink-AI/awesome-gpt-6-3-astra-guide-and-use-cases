@@ -1,7 +1,7 @@
 <a id="case-889"></a>
 ### Caso 889: [Corto·Spring](https://x.com/leo114119/status/2131713172155277497) (por [@leo114119](https://x.com/leo114119))
 
-[Volver a la galería](../../README_es.md#case-889) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-889) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### Case 634: [Short film · Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (by [@reach_vb](https://x.com/reach_vb))
 
-[Back to gallery](../README.md#case-634) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

@@ -1,7 +1,7 @@
 <a id="case-494"></a>
 ### Case 494: [Short film · Bitcoin](https://x.com/lylepratt/status/2131874343705538688) (by [@lylepratt](https://x.com/lylepratt))
 
-[Back to gallery](../README.md#case-494) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-494) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

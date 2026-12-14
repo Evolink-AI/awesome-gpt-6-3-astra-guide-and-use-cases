@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### 案例 896: [短片·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (作者 [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[返回畫廊](../../README_zh-TW.md#case-896) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

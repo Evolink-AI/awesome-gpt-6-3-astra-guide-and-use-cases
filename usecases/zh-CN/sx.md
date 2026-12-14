@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### 案例 1041: [宣传片·5000 years](https://x.com/miomm0766/status/2131656787577475471) (作者 [@miomm0766](https://x.com/miomm0766))
 
-[返回画廊](../../README_zh-CN.md#case-1041) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

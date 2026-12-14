@@ -1,7 +1,7 @@
 <a id="case-465"></a>
 ### Case 465: [Short film · AI @Nik7517](https://x.com/Nik7517/status/2131891849992552930) (by [@Nik7517](https://x.com/Nik7517))
 
-[Back to gallery](../README.md#case-465) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-465) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

@@ -1,7 +1,7 @@
 <a id="case-1074"></a>
 ### Caso 1074: [Videoclipe·Suno @DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) (por [@DokeiHi](https://x.com/DokeiHi))
 
-[Voltar à galeria](../../README_pt.md#case-1074) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1074) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

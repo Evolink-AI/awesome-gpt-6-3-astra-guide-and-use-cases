@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### Fall 466: [Musiknotation·Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (von [@aug5thmusic](https://x.com/aug5thmusic))
 
-[Zur Galerie](../../README_de.md#case-466) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

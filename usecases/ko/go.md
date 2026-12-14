@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### 사례 600: [공간·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (제작자 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[갤러리로 돌아가기](../../README_ko.md#case-600) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 

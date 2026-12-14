@@ -1,7 +1,7 @@
 <a id="case-915"></a>
 ### 事例 915: [音楽映像·ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (作者 [@liliacyber](https://x.com/liliacyber))
 
-[一覧に戻る](../../README_ja.md#case-915) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-915) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

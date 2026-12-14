@@ -1,7 +1,7 @@
 <a id="case-988"></a>
 ### 案例 988: [游戲·Pixelcore](https://x.com/aiiii498/status/2131676905854353818) (作者 [@aiiii498](https://x.com/aiiii498))
 
-[返回畫廊](../../README_zh-TW.md#case-988) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-988) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

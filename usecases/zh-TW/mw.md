@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### 案例 824: [短片·動漫 @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (作者 [@gota_bara](https://x.com/gota_bara))
 
-[返回畫廊](../../README_zh-TW.md#case-824) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

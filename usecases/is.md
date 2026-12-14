@@ -1,7 +1,7 @@
 <a id="case-676"></a>
 ### Case 676: [Game demo · YoruguaSoccer](https://x.com/dacelmomac/status/2131784017552756944) (by [@dacelmomac](https://x.com/dacelmomac))
 
-[Back to gallery](../README.md#case-676) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-676) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

@@ -1,7 +1,7 @@
 <a id="case-1094"></a>
 ### Case 1094: [3D environment · Voxel](https://x.com/op7418/status/2131614998304841943) (by [@op7418](https://x.com/op7418))
 
-[Back to gallery](../README.md#case-1094) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1094) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

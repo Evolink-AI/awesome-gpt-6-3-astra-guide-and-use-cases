@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### 事例 991: [背景·Tokyo Tower](https://x.com/hak/status/2131675526834348206) (作者 [@hak](https://x.com/hak))
 
-[一覧に戻る](../../README_ja.md#case-991) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

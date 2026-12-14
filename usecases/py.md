@@ -1,7 +1,7 @@
 <a id="case-934"></a>
 ### Case 934: [Game demo · Warszawa 2047](https://x.com/Paul__Crow/status/2131694913859268853) (by [@Paul__Crow](https://x.com/Paul__Crow))
 
-[Back to gallery](../README.md#case-934) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-934) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

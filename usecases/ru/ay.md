@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### Пример 394: [Тест Miso](https://x.com/0interestrates/status/2131960796792099179) (автор [@0interestrates](https://x.com/0interestrates))
 
-[К галерее](../../README_ru.md#case-394) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

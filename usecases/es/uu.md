@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### Caso 1110: [Corto·Interstellar](https://x.com/j4kcdq/status/2131609992218202535) (por [@j4kcdq](https://x.com/j4kcdq))
 
-[Volver a la galería](../../README_es.md#case-1110) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### Örnek 412: [3B ortam·West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (yazan [@Nutllwhy](https://x.com/Nutllwhy))
 
-[Galeriye dön](../../README_tr.md#case-412) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

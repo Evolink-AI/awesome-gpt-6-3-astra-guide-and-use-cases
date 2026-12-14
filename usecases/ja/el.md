@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### 事例 525: [検証·PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (作者 [@rameadows](https://x.com/rameadows))
 
-[一覧に戻る](../../README_ja.md#case-525) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

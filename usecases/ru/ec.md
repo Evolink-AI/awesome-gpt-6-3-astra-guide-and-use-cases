@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### Пример 516: [Кино Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (автор [@flowersslop](https://x.com/flowersslop))
 
-[К галерее](../../README_ru.md#case-516) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### Fall 897: [3D-Umgebung·Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (von [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[Zur Galerie](../../README_de.md#case-897) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

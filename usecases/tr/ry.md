@@ -1,7 +1,7 @@
 <a id="case-1006"></a>
 ### Örnek 1006: [Oyun demosu·Racing @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (yazan [@mylifcc](https://x.com/mylifcc))
 
-[Galeriye dön](../../README_tr.md#case-1006) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1006) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

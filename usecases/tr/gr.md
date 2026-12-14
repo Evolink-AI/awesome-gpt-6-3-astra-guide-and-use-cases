@@ -1,7 +1,7 @@
 <a id="case-603"></a>
 ### Örnek 603: [3B model·Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (yazan [@The_Alex](https://x.com/The_Alex))
 
-[Galeriye dön](../../README_tr.md#case-603) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-603) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

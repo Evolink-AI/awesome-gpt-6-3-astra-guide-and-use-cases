@@ -1,7 +1,7 @@
 <a id="case-1129"></a>
 ### Пример 1129: [Мир 海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (автор [@nicekate8888](https://x.com/nicekate8888))
 
-[К галерее](../../README_ru.md#case-1129) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1129) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

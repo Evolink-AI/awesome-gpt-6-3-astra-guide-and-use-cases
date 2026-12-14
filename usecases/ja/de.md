@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### 事例 482: [造形·MagSafe](https://x.com/samrags_/status/2131880777180692490) (作者 [@samrags_](https://x.com/samrags_))
 
-[一覧に戻る](../../README_ja.md#case-482) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

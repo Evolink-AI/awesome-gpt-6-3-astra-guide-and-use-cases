@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### Örnek 927: [Kısa film·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (yazan [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[Galeriye dön](../../README_tr.md#case-927) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

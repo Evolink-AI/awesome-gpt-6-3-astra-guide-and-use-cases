@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### 案例 523: [宣傳片·發佈視頻](https://x.com/backnotprop/status/2131854235465912698) (作者 [@backnotprop](https://x.com/backnotprop))
 
-[返回畫廊](../../README_zh-TW.md#case-523) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **先靜音觀看，記錄第一次看清主題的時間。**
 

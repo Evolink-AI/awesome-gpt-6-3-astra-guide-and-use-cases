@@ -1,7 +1,7 @@
 <a id="case-565"></a>
 ### Пример 565: [Игра Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (автор [@Smallzero](https://x.com/Smallzero))
 
-[К галерее](../../README_ru.md#case-565) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-565) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### 案例 895: [短片·賽博朋克 @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (作者 [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[返回畫廊](../../README_zh-TW.md#case-895) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

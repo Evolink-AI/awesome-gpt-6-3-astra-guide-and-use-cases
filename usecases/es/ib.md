@@ -1,7 +1,7 @@
 <a id="case-659"></a>
 ### Caso 659: [Juego·Browser @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (por [@ryma_jp](https://x.com/ryma_jp))
 
-[Volver a la galería](../../README_es.md#case-659) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-659) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

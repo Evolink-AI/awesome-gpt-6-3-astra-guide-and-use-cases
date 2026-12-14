@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### 案例 806: [游戲·鵜鶘](https://x.com/MacArray/status/2131737379740496167) (作者 [@MacArray](https://x.com/MacArray))
 
-[返回畫廊](../../README_zh-TW.md#case-806) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

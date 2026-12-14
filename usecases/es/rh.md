@@ -1,7 +1,7 @@
 <a id="case-989"></a>
 ### Caso 989: [Análisis·Zenless](https://x.com/norishibaken/status/2131676493558554897) (por [@norishibaken](https://x.com/norishibaken))
 
-[Volver a la galería](../../README_es.md#case-989) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-989) · GPT-6.3 Astra
 
 **Pausa en la jugada clave y contrasta el comentario con la imagen.**
 

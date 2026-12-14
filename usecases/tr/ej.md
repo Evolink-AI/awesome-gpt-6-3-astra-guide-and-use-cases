@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### Örnek 523: [Tanıtım filmi·Launch video](https://x.com/backnotprop/status/2131854235465912698) (yazan [@backnotprop](https://x.com/backnotprop))
 
-[Galeriye dön](../../README_tr.md#case-523) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

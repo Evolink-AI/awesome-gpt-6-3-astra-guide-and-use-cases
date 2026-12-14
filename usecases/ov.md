@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### Case 895: [Short film · Cyberpunk @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (by [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[Back to gallery](../README.md#case-895) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

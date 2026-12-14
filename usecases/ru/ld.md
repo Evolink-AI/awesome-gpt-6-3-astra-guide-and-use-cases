@@ -1,7 +1,7 @@
 <a id="case-769"></a>
 ### Пример 769: [Клип 洛天依](https://x.com/lionman888888/status/2131745889836552693) (автор [@lionman888888](https://x.com/lionman888888))
 
-[К галерее](../../README_ru.md#case-769) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

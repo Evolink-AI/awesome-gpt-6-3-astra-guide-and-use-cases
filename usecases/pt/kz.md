@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### Caso 755: [Cena·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (por [@sepianote](https://x.com/sepianote))
 
-[Voltar à galeria](../../README_pt.md#case-755) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

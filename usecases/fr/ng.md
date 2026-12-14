@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### Cas 844: [Film·Music theory](https://x.com/rvm0n_/status/2131728130058645597) (par [@rvm0n_](https://x.com/rvm0n_))
 
-[Retour à la galerie](../../README_fr.md#case-844) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

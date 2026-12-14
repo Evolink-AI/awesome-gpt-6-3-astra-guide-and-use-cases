@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### Пример 1054: [Ролик MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (автор [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[К галерее](../../README_ru.md#case-1054) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

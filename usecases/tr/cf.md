@@ -1,7 +1,7 @@
 <a id="case-447"></a>
 ### Örnek 447: [Kısa film·Cyberpunk @hanghuang_](https://x.com/hanghuang_/status/2131908578323898529) (yazan [@hanghuang_](https://x.com/hanghuang_))
 
-[Galeriye dön](../../README_tr.md#case-447) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-447) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

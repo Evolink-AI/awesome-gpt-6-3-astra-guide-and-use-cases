@@ -1,7 +1,7 @@
 <a id="case-915"></a>
 ### 사례 915: [뮤직비디오·ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (제작자 [@liliacyber](https://x.com/liliacyber))
 
-[갤러리로 돌아가기](../../README_ko.md#case-915) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-915) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

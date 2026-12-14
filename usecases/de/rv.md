@@ -1,7 +1,7 @@
 <a id="case-1003"></a>
 ### Fall 1003: [Technikversuch·HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (von [@ShazXcode](https://x.com/ShazXcode))
 
-[Zur Galerie](../../README_de.md#case-1003) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-1003) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

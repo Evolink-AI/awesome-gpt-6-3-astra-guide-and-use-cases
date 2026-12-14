@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### Fall 451: [Kurzfilm·Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (von [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[Zur Galerie](../../README_de.md#case-451) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

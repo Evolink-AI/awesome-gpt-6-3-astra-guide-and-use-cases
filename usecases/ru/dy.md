@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### Пример 502: [Мир O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (автор [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[К галерее](../../README_ru.md#case-502) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### Case 925: [Promotional film · Capy](https://x.com/lnkiai/status/2131699738562920888) (by [@lnkiai](https://x.com/lnkiai))
 
-[Back to gallery](../README.md#case-925) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

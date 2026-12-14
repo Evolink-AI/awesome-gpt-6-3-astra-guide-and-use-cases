@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### Fall 418: [Oberflächendesign·Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (von [@takekapp](https://x.com/takekapp))
 
-[Zur Galerie](../../README_de.md#case-418) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

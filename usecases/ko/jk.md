@@ -1,7 +1,7 @@
 <a id="case-704"></a>
 ### 사례 704: [화면·Liquid Glass @double_asa](https://x.com/double_asa/status/2131772863501976055) (제작자 [@double_asa](https://x.com/double_asa))
 
-[갤러리로 돌아가기](../../README_ko.md#case-704) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-704) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

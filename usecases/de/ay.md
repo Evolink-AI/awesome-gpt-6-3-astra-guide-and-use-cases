@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### Fall 394: [Technikversuch·Miso](https://x.com/0interestrates/status/2131960796792099179) (von [@0interestrates](https://x.com/0interestrates))
 
-[Zur Galerie](../../README_de.md#case-394) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

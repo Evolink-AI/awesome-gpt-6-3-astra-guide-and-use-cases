@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### 案例 734: [動作·多鏡頭](https://x.com/Yobert88ace/status/2131759729537868068) (作者 [@Yobert88ace](https://x.com/Yobert88ace))
 
-[返回畫廊](../../README_zh-TW.md#case-734) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

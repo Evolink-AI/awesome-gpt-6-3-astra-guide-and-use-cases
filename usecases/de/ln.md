@@ -1,7 +1,7 @@
 <a id="case-779"></a>
 ### Fall 779: [Spielanalyse·PUBG](https://x.com/abaranche/status/2131743890059477141) (von [@abaranche](https://x.com/abaranche))
 
-[Zur Galerie](../../README_de.md#case-779) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
 **Vergleiche dasselbe Detail beider Versionen im gleichen Maßstab.**
 

@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### Cas 923: [Dessin·Layers](https://x.com/korodesign/status/2131700335127515530) (par [@korodesign](https://x.com/korodesign))
 
-[Retour à la galerie](../../README_fr.md#case-923) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **Examinez deux échelles pour distinguer composition et texture.**
 

@@ -1,7 +1,7 @@
 <a id="case-670"></a>
 ### Пример 670: [Мир Three.js @thtbee_](https://x.com/thtbee_/status/2131785765676016084) (автор [@thtbee_](https://x.com/thtbee_))
 
-[К галерее](../../README_ru.md#case-670) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-670) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

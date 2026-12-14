@@ -1,7 +1,7 @@
 <a id="case-962"></a>
 ### 案例 962: [視聽·視頻指導](https://x.com/M777G777/status/2131685875834872216) (作者 [@M777G777](https://x.com/M777G777))
 
-[返回畫廊](../../README_zh-TW.md#case-962) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

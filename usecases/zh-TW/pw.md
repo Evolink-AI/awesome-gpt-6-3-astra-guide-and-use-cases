@@ -1,7 +1,7 @@
 <a id="case-932"></a>
 ### 案例 932: [游戲·賽車 @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (作者 [@Xiemaimai610](https://x.com/Xiemaimai610))
 
-[返回畫廊](../../README_zh-TW.md#case-932) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-932) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

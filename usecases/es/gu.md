@@ -1,7 +1,7 @@
 <a id="case-606"></a>
 ### Caso 606: [Corto·Blender @fuckscales](https://x.com/fuckscales/status/2131810880660840745) (por [@fuckscales](https://x.com/fuckscales))
 
-[Volver a la galería](../../README_es.md#case-606) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-606) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

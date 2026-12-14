@@ -1,7 +1,7 @@
 <a id="case-609"></a>
 ### Caso 609: [Cena·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (por [@Dimillian](https://x.com/Dimillian))
 
-[Voltar à galeria](../../README_pt.md#case-609) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-609) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

@@ -1,7 +1,7 @@
 <a id="case-482"></a>
 ### 案例 482: [建模·MagSafe](https://x.com/samrags_/status/2131880777180692490) (作者 [@samrags_](https://x.com/samrags_))
 
-[返回画廊](../../README_zh-CN.md#case-482) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-482) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

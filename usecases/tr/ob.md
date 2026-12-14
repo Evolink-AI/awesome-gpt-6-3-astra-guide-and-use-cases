@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### Örnek 875: [3B model·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (yazan [@hectorVFX](https://x.com/hectorVFX))
 
-[Galeriye dön](../../README_tr.md#case-875) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

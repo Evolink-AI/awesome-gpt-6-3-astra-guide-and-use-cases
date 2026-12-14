@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### Case 516: [Short film · Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (by [@flowersslop](https://x.com/flowersslop))
 
-[Back to gallery](../README.md#case-516) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

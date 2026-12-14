@@ -1,7 +1,7 @@
 <a id="case-445"></a>
 ### 事例 445: [模擬·Office robots](https://x.com/localghost/status/2131909673792274477) (作者 [@localghost](https://x.com/localghost))
 
-[一覧に戻る](../../README_ja.md#case-445) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-445) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

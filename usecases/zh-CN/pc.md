@@ -1,7 +1,7 @@
 <a id="case-912"></a>
 ### 案例 912: [游戏·Fight Club](https://x.com/DonPudgy/status/2131706585340580264) (作者 [@DonPudgy](https://x.com/DonPudgy))
 
-[返回画廊](../../README_zh-CN.md#case-912) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-912) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

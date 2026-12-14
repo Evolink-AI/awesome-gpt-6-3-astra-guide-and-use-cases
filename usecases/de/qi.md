@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### Fall 954: [3D-Umgebung·方壶胜境](https://x.com/trentct/status/2131689800948420682) (von [@trentct](https://x.com/trentct))
 
-[Zur Galerie](../../README_de.md#case-954) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

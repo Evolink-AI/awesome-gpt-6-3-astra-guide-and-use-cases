@@ -1,7 +1,7 @@
 <a id="case-712"></a>
 ### Fall 712: [Spieldemo·Three.js @majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) (von [@majidmanzarpour](https://x.com/majidmanzarpour))
 
-[Zur Galerie](../../README_de.md#case-712) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-712) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

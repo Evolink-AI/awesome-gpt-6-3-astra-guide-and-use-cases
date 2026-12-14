@@ -1,7 +1,7 @@
 <a id="case-924"></a>
 ### 案例 924: [MV剪辑·插画](https://x.com/oigami_777/status/2131700294593773721) (作者 [@oigami_777](https://x.com/oigami_777))
 
-[返回画廊](../../README_zh-CN.md#case-924) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-924) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

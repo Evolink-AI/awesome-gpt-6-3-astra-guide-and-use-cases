@@ -1,7 +1,7 @@
 <a id="case-488"></a>
 ### 案例 488: [游戏·赛车 @DeryaTR_](https://x.com/DeryaTR_/status/2131878174145528269) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
-[返回画廊](../../README_zh-CN.md#case-488) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-488) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

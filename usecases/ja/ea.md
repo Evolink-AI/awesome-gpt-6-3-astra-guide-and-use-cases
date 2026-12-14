@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### 事例 514: [音楽·DJ](https://x.com/GuliMoreno/status/2131861655885652026) (作者 [@GuliMoreno](https://x.com/GuliMoreno))
 
-[一覧に戻る](../../README_ja.md#case-514) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

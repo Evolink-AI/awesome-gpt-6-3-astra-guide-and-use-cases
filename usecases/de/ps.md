@@ -1,7 +1,7 @@
 <a id="case-928"></a>
 ### Fall 928: [3D-Umgebung·Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (von [@ann_nnng](https://x.com/ann_nnng))
 
-[Zur Galerie](../../README_de.md#case-928) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-928) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

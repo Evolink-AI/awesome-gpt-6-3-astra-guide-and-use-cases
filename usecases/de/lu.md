@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### Fall 786: [Spieldemo·2v2](https://x.com/Capetlevrai/status/2131742247939133882) (von [@Capetlevrai](https://x.com/Capetlevrai))
 
-[Zur Galerie](../../README_de.md#case-786) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

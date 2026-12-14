@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### Fall 991: [3D-Umgebung·Tokyo Tower](https://x.com/hak/status/2131675526834348206) (von [@hak](https://x.com/hak))
 
-[Zur Galerie](../../README_de.md#case-991) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

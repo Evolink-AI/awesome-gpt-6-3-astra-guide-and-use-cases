@@ -1,7 +1,7 @@
 <a id="case-558"></a>
 ### 事例 558: [広告·Real estate](https://x.com/Eman_graphic/status/2131837626034360676) (作者 [@Eman_graphic](https://x.com/Eman_graphic))
 
-[一覧に戻る](../../README_ja.md#case-558) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-558) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

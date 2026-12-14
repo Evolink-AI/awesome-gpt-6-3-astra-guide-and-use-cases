@@ -1,7 +1,7 @@
 <a id="case-884"></a>
 ### Пример 884: [Игра Dungeon](https://x.com/Qusai_Allaham/status/2131713794342621625) (автор [@Qusai_Allaham](https://x.com/Qusai_Allaham))
 
-[К галерее](../../README_ru.md#case-884) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-884) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

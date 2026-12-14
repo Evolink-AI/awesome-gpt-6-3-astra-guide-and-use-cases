@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### Cas 992: [Décor·New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Retour à la galerie](../../README_fr.md#case-992) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

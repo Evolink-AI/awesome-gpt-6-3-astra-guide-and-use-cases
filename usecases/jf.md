@@ -1,7 +1,7 @@
 <a id="case-699"></a>
 ### Case 699: [Game demo · Battlestone](https://x.com/morganlinton/status/2131776439552983229) (by [@morganlinton](https://x.com/morganlinton))
 
-[Back to gallery](../README.md#case-699) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-699) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

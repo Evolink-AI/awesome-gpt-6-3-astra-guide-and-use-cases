@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### Case 428: [Promotional film · StackChan](https://x.com/cgnot996/status/2131920692832796901) (by [@cgnot996](https://x.com/cgnot996))
 
-[Back to gallery](../README.md#case-428) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

@@ -1,7 +1,7 @@
 <a id="case-919"></a>
 ### Case 919: [Simulation · Town](https://x.com/AnikaCodes/status/2131702614626812082) (by [@AnikaCodes](https://x.com/AnikaCodes))
 
-[Back to gallery](../README.md#case-919) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-919) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

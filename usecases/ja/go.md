@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### 事例 600: [背景·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[一覧に戻る](../../README_ja.md#case-600) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

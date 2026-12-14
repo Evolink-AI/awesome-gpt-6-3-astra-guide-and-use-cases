@@ -1,7 +1,7 @@
 <a id="case-1177"></a>
 ### Örnek 1177: [Oyun demosu·Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (yazan [@CHAPTER0423](https://x.com/CHAPTER0423))
 
-[Galeriye dön](../../README_tr.md#case-1177) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

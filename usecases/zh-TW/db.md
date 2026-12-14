@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### 案例 479: [建模·玩具車床](https://x.com/sibucho_labo/status/2131886821898678758) (作者 [@sibucho_labo](https://x.com/sibucho_labo))
 
-[返回畫廊](../../README_zh-TW.md#case-479) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

@@ -1,7 +1,7 @@
 <a id="case-843"></a>
 ### Case 843: [Short film · C++](https://x.com/LanzhiAI/status/2131728564194340971) (by [@LanzhiAI](https://x.com/LanzhiAI))
 
-[Back to gallery](../README.md#case-843) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-843) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

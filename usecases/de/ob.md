@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### Fall 875: [3D-Modell·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (von [@hectorVFX](https://x.com/hectorVFX))
 
-[Zur Galerie](../../README_de.md#case-875) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

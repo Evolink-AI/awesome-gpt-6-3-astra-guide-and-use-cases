@@ -1,7 +1,7 @@
 <a id="case-840"></a>
 ### Fall 840: [Spieldemo·GTA @j4kcdq](https://x.com/j4kcdq/status/2131729804835885274) (von [@j4kcdq](https://x.com/j4kcdq))
 
-[Zur Galerie](../../README_de.md#case-840) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-840) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

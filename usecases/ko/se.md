@@ -1,7 +1,7 @@
 <a id="case-1022"></a>
 ### 사례 1022: [모델·Illustration](https://x.com/akakuma0219/status/2131667015366828162) (제작자 [@akakuma0219](https://x.com/akakuma0219))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1022) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1022) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

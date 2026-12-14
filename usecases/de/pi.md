@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### Fall 918: [Musiknotation·Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (von [@tirthaexe](https://x.com/tirthaexe))
 
-[Zur Galerie](../../README_de.md#case-918) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

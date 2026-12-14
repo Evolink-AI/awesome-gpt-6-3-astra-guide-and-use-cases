@@ -1,7 +1,7 @@
 <a id="case-950"></a>
 ### Cas 950: [Jeu·Neon @0xTanlang](https://x.com/0xTanlang/status/2131690583085527332) (par [@0xTanlang](https://x.com/0xTanlang))
 
-[Retour à la galerie](../../README_fr.md#case-950) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-950) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

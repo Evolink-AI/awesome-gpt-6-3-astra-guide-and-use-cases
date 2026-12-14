@@ -1,7 +1,7 @@
 <a id="case-450"></a>
 ### Cas 450: [Musique·Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (par [@velzied](https://x.com/velzied))
 
-[Retour à la galerie](../../README_fr.md#case-450) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-450) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

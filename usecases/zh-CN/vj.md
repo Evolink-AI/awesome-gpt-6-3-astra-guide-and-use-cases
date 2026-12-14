@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### 案例 1135: [场景·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (作者 [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[返回画廊](../../README_zh-CN.md#case-1135) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

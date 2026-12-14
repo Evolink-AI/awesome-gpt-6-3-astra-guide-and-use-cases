@@ -1,7 +1,7 @@
 <a id="case-874"></a>
 ### 事例 874: [解説·Tennis × 7](https://x.com/coolish/status/2131717019678712177) (作者 [@coolish](https://x.com/coolish))
 
-[一覧に戻る](../../README_ja.md#case-874) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-874) · GPT-6.3 Astra
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 

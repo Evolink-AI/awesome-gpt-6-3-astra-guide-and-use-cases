@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### Örnek 1042: [Müzik klibi·ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (yazan [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[Galeriye dön](../../README_tr.md#case-1042) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### Fall 1146: [Werbefilm·Gameplay](https://x.com/clanhj611/status/2131619134916198851) (von [@clanhj611](https://x.com/clanhj611))
 
-[Zur Galerie](../../README_de.md#case-1146) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

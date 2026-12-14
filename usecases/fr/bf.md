@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### Cas 411: [Film·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (par [@DXtR_OW](https://x.com/DXtR_OW))
 
-[Retour à la galerie](../../README_fr.md#case-411) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### 事例 448: [ゲーム·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (作者 [@dynamicwangs](https://x.com/dynamicwangs))
 
-[一覧に戻る](../../README_ja.md#case-448) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

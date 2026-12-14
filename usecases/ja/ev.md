@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### 事例 535: [ゲーム·Indie](https://x.com/angelbrodin/status/2131849794754908369) (作者 [@angelbrodin](https://x.com/angelbrodin))
 
-[一覧に戻る](../../README_ja.md#case-535) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

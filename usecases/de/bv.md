@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### Fall 427: [Oberflächendesign·PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (von [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[Zur Galerie](../../README_de.md#case-427) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

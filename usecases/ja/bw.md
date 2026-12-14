@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### 事例 428: [広告·StackChan](https://x.com/cgnot996/status/2131920692832796901) (作者 [@cgnot996](https://x.com/cgnot996))
 
-[一覧に戻る](../../README_ja.md#case-428) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

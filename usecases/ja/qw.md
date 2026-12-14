@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### 事例 968: [短編·History](https://x.com/HarveenChadha/status/2131683015575400528) (作者 [@HarveenChadha](https://x.com/HarveenChadha))
 
-[一覧に戻る](../../README_ja.md#case-968) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

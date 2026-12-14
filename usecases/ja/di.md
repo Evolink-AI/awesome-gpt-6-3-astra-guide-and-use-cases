@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### 事例 486: [短編·AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (作者 [@justalexoki](https://x.com/justalexoki))
 
-[一覧に戻る](../../README_ja.md#case-486) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

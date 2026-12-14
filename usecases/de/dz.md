@@ -1,7 +1,7 @@
 <a id="case-503"></a>
 ### Fall 503: [Musikvideo·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (von [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
-[Zur Galerie](../../README_de.md#case-503) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

@@ -1,7 +1,7 @@
 <a id="case-623"></a>
 ### Case 623: [Game demo · Pocket QB](https://x.com/alexbbritton22/status/2131802898938102259) (by [@alexbbritton22](https://x.com/alexbbritton22))
 
-[Back to gallery](../README.md#case-623) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-623) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

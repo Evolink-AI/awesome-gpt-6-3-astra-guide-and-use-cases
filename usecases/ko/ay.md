@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### 사례 394: [실험·Miso](https://x.com/0interestrates/status/2131960796792099179) (제작자 [@0interestrates](https://x.com/0interestrates))
 
-[갤러리로 돌아가기](../../README_ko.md#case-394) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

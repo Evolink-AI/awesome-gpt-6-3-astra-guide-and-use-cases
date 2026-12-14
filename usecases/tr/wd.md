@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### Örnek 1165: [Kısa film·Rice fields](https://x.com/neetman3/status/2131690568376045983) (yazan [@neetman3](https://x.com/neetman3))
 
-[Galeriye dön](../../README_tr.md#case-1165) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

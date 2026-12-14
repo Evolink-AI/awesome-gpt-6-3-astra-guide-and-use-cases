@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### Cas 608: [Décor·Industrial hall](https://x.com/dken_w/status/2131810298994819306) (par [@dken_w](https://x.com/dken_w))
 
-[Retour à la galerie](../../README_fr.md#case-608) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

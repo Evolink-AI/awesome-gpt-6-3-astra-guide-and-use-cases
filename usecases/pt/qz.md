@@ -1,7 +1,7 @@
 <a id="case-971"></a>
 ### Caso 971: [Cena·EVE](https://x.com/iamai_omni/status/2131681563251560879) (por [@iamai_omni](https://x.com/iamai_omni))
 
-[Voltar à galeria](../../README_pt.md#case-971) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-971) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

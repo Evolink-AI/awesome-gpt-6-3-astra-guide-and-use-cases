@@ -1,7 +1,7 @@
 <a id="case-503"></a>
 ### Örnek 503: [Müzik klibi·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (yazan [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
-[Galeriye dön](../../README_tr.md#case-503) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

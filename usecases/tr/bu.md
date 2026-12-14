@@ -1,7 +1,7 @@
 <a id="case-426"></a>
 ### Örnek 426: [3B model·Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (yazan [@DirtyTesLa](https://x.com/DirtyTesLa))
 
-[Galeriye dön](../../README_tr.md#case-426) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-426) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

@@ -1,7 +1,7 @@
 <a id="case-1097"></a>
 ### Caso 1097: [Escena·Crystal Palace @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (por [@Dimillian](https://x.com/Dimillian))
 
-[Volver a la galería](../../README_es.md#case-1097) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1097) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

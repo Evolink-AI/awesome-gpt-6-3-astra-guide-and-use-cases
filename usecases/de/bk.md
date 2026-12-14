@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### Fall 416: [Spieldemo·Racing @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (von [@vib3coded](https://x.com/vib3coded))
 
-[Zur Galerie](../../README_de.md#case-416) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

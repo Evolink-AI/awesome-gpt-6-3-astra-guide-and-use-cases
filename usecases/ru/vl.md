@@ -1,7 +1,7 @@
 <a id="case-1137"></a>
 ### Пример 1137: [Ноты Opera](https://x.com/_redpriest/status/2131603061902897422) (автор [@_redpriest](https://x.com/_redpriest))
 
-[К галерее](../../README_ru.md#case-1137) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

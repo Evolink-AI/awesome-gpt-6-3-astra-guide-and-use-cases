@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### 案例 521: [音乐·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (作者 [@bomberfish77](https://x.com/bomberfish77))
 
-[返回画廊](../../README_zh-CN.md#case-521) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 

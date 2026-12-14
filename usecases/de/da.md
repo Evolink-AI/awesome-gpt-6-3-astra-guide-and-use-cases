@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### Fall 478: [Bewegungsstudie·Sprint](https://x.com/papertoplay/status/2131886823366598800) (von [@papertoplay](https://x.com/papertoplay))
 
-[Zur Galerie](../../README_de.md#case-478) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

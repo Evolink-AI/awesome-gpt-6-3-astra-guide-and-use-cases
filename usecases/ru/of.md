@@ -1,7 +1,7 @@
 <a id="case-879"></a>
 ### Пример 879: [Клип Workshop](https://x.com/koch0/status/2131715147886633115) (автор [@koch0](https://x.com/koch0))
 
-[К галерее](../../README_ru.md#case-879) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-879) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

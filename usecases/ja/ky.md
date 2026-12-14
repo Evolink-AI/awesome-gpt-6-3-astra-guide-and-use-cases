@@ -1,7 +1,7 @@
 <a id="case-754"></a>
 ### 事例 754: [造形·Blender @SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) (作者 [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
 
-[一覧に戻る](../../README_ja.md#case-754) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-754) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

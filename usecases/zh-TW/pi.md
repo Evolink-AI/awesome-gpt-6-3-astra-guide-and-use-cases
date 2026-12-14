@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### 案例 918: [樂譜·鋼琴 @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (作者 [@tirthaexe](https://x.com/tirthaexe))
 
-[返回畫廊](../../README_zh-TW.md#case-918) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

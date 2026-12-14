@@ -1,7 +1,7 @@
 <a id="case-772"></a>
 ### 사례 772: [단편·Dial-up](https://x.com/amirhossein693/status/2131745367762842043) (제작자 [@amirhossein693](https://x.com/amirhossein693))
 
-[갤러리로 돌아가기](../../README_ko.md#case-772) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-772) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

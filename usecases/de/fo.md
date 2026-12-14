@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### Fall 564: [Oberflächendesign·Apps](https://x.com/soareso/status/2131835196043595877) (von [@soareso](https://x.com/soareso))
 
-[Zur Galerie](../../README_de.md#case-564) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

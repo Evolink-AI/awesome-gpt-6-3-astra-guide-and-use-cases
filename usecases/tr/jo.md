@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### Örnek 708: [3B model·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (yazan [@MengTo](https://x.com/MengTo))
 
-[Galeriye dön](../../README_tr.md#case-708) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

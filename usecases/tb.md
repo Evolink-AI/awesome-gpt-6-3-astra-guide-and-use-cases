@@ -1,7 +1,7 @@
 <a id="case-1055"></a>
 ### Case 1055: [Video editing · Neon](https://x.com/369Serena/status/2131626759481180169) (by [@369Serena](https://x.com/369Serena))
 
-[Back to gallery](../README.md#case-1055) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

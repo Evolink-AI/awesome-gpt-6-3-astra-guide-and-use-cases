@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### 案例 1061: [短片·Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (作者 [@piyoroppi](https://x.com/piyoroppi))
 
-[返回畫廊](../../README_zh-TW.md#case-1061) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

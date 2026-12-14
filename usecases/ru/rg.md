@@ -1,7 +1,7 @@
 <a id="case-988"></a>
 ### Пример 988: [Игра Pixelcore](https://x.com/aiiii498/status/2131676905854353818) (автор [@aiiii498](https://x.com/aiiii498))
 
-[К галерее](../../README_ru.md#case-988) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-988) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

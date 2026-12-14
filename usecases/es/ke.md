@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### Caso 734: [Movimiento·Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (por [@Yobert88ace](https://x.com/Yobert88ace))
 
-[Volver a la galería](../../README_es.md#case-734) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

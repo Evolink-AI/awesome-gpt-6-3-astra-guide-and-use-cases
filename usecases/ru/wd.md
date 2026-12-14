@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### Пример 1165: [Кино Rice fields](https://x.com/neetman3/status/2131690568376045983) (автор [@neetman3](https://x.com/neetman3))
 
-[К галерее](../../README_ru.md#case-1165) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

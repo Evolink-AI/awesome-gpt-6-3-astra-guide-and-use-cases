@@ -1,7 +1,7 @@
 <a id="case-680"></a>
 ### Fall 680: [Bildstudie·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (von [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
-[Zur Galerie](../../README_de.md#case-680) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-680) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-931"></a>
 ### Пример 931: [Кино Three.js @lucian__03](https://x.com/lucian__03/status/2131695712278819034) (автор [@lucian__03](https://x.com/lucian__03))
 
-[К галерее](../../README_ru.md#case-931) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-931) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

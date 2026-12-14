@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### Fall 675: [Werbefilm·Podcast](https://x.com/stalman/status/2131784187539787913) (von [@stalman](https://x.com/stalman))
 
-[Zur Galerie](../../README_de.md#case-675) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

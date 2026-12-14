@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### 事例 538: [背景·Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (作者 [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[一覧に戻る](../../README_ja.md#case-538) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### 事例 806: [ゲーム·Pelican](https://x.com/MacArray/status/2131737379740496167) (作者 [@MacArray](https://x.com/MacArray))
 
-[一覧に戻る](../../README_ja.md#case-806) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

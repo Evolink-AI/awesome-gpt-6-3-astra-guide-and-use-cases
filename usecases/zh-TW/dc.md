@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### 案例 480: [動作·列車](https://x.com/ryanvogel/status/2131885052086874347) (作者 [@ryanvogel](https://x.com/ryanvogel))
 
-[返回畫廊](../../README_zh-TW.md#case-480) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

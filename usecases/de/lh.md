@@ -1,7 +1,7 @@
 <a id="case-773"></a>
 ### Fall 773: [Spieldemo·Three.js @prasenx](https://x.com/prasenx/status/2131745326801498354) (von [@prasenx](https://x.com/prasenx))
 
-[Zur Galerie](../../README_de.md#case-773) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-773) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

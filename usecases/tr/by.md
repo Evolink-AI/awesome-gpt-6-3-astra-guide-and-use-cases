@@ -1,7 +1,7 @@
 <a id="case-430"></a>
 ### Örnek 430: [Simülasyon·Fabric](https://x.com/Da7_Tech/status/2131919942597349687) (yazan [@Da7_Tech](https://x.com/Da7_Tech))
 
-[Galeriye dön](../../README_tr.md#case-430) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-430) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

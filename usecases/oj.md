@@ -1,7 +1,7 @@
 <a id="case-883"></a>
 ### Case 883: [3D environment · Zoo](https://x.com/Avenoxai/status/2131714153525985494) (by [@Avenoxai](https://x.com/Avenoxai))
 
-[Back to gallery](../README.md#case-883) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-883) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

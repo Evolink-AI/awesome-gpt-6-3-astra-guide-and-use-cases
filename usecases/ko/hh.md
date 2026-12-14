@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### 사례 629: [공간·Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (제작자 [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[갤러리로 돌아가기](../../README_ko.md#case-629) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### 事例 1112: [背景·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (作者 [@dummerspast39](https://x.com/dummerspast39))
 
-[一覧に戻る](../../README_ja.md#case-1112) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

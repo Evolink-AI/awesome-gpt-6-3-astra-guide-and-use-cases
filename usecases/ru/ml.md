@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### Пример 813: [Клип Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (автор [@sacher10610](https://x.com/sacher10610))
 
-[К галерее](../../README_ru.md#case-813) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

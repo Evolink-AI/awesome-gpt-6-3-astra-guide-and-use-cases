@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### Örnek 960: [Kısa film·Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (yazan [@YxzRainy](https://x.com/YxzRainy))
 
-[Galeriye dön](../../README_tr.md#case-960) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

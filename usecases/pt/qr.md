@@ -1,7 +1,7 @@
 <a id="case-963"></a>
 ### Caso 963: [Videoclipe·Character @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (por [@neiro_suno05](https://x.com/neiro_suno05))
 
-[Voltar à galeria](../../README_pt.md#case-963) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

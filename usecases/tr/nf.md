@@ -1,7 +1,7 @@
 <a id="case-843"></a>
 ### Örnek 843: [Kısa film·C++](https://x.com/LanzhiAI/status/2131728564194340971) (yazan [@LanzhiAI](https://x.com/LanzhiAI))
 
-[Galeriye dön](../../README_tr.md#case-843) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-843) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

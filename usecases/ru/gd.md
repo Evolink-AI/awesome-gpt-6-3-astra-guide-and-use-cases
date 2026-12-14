@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### Пример 589: [Этюд Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (автор [@aliceisplaying](https://x.com/aliceisplaying))
 
-[К галерее](../../README_ru.md#case-589) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

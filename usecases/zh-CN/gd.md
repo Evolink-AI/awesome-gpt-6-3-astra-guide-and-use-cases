@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### 案例 589: [插画·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (作者 [@aliceisplaying](https://x.com/aliceisplaying))
 
-[返回画廊](../../README_zh-CN.md#case-589) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

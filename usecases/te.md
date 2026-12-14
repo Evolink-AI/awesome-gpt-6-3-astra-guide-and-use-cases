@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### Case 1058: [Sound and music · NumPy](https://x.com/nakasyou0/status/2131626280206717416) (by [@nakasyou0](https://x.com/nakasyou0))
 
-[Back to gallery](../README.md#case-1058) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

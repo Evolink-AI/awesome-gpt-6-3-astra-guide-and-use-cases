@@ -1,7 +1,7 @@
 <a id="case-556"></a>
 ### Case 556: [Music notation · Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (by [@aug5thmusic](https://x.com/aug5thmusic))
 
-[Back to gallery](../README.md#case-556) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

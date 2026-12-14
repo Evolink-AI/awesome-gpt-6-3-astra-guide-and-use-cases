@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### Örnek 743: [3B model·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (yazan [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[Galeriye dön](../../README_tr.md#case-743) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

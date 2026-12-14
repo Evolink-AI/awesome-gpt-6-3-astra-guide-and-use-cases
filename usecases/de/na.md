@@ -1,7 +1,7 @@
 <a id="case-838"></a>
 ### Fall 838: [Kurzfilm·KİRALIK](https://x.com/oguzhankocakli/status/2131730391631380871) (von [@oguzhankocakli](https://x.com/oguzhankocakli))
 
-[Zur Galerie](../../README_de.md#case-838) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-838) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

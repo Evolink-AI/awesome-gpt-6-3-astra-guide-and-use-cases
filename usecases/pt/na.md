@@ -1,7 +1,7 @@
 <a id="case-838"></a>
 ### Caso 838: [Curta·KİRALIK](https://x.com/oguzhankocakli/status/2131730391631380871) (por [@oguzhankocakli](https://x.com/oguzhankocakli))
 
-[Voltar à galeria](../../README_pt.md#case-838) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-838) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

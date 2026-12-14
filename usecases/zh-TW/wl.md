@@ -1,7 +1,7 @@
 <a id="case-1173"></a>
 ### 案例 1173: [短片·酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (作者 [@elidlicom](https://x.com/elidlicom))
 
-[返回畫廊](../../README_zh-TW.md#case-1173) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1173) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

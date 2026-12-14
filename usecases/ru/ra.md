@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### Пример 982: [Мир 圆明园](https://x.com/Delroy715/status/2131678339857625329) (автор [@Delroy715](https://x.com/Delroy715))
 
-[К галерее](../../README_ru.md#case-982) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

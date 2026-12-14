@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### Case 770: [Replay analysis · 2015](https://x.com/YijiaHE1019/status/2131745854919004254) (by [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[Back to gallery](../README.md#case-770) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 

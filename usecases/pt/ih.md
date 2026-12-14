@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### Caso 665: [Edição·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (por [@AIWarper](https://x.com/AIWarper))
 
-[Voltar à galeria](../../README_pt.md#case-665) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

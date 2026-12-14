@@ -1,7 +1,7 @@
 <a id="case-463"></a>
 ### Caso 463: [Corto·Supercomputer](https://x.com/superalesha/status/2131893782291616211) (por [@superalesha](https://x.com/superalesha))
 
-[Volver a la galería](../../README_es.md#case-463) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-463) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

@@ -1,7 +1,7 @@
 <a id="case-987"></a>
 ### Caso 987: [Interface·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (por [@robinebers](https://x.com/robinebers))
 
-[Voltar à galeria](../../README_pt.md#case-987) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 

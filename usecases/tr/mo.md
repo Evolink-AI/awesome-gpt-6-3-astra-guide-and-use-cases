@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### Örnek 816: [3B ortam·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (yazan [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Galeriye dön](../../README_tr.md#case-816) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

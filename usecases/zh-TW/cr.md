@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### 案例 459: [復盤·Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (作者 [@TypeNora](https://x.com/TypeNora))
 
-[返回畫廊](../../README_zh-TW.md#case-459) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **在關鍵動作處暫停，核對解說與畫面是否吻合。**
 

@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### Case 394: [Technical experiment · Miso](https://x.com/0interestrates/status/2131960796792099179) (by [@0interestrates](https://x.com/0interestrates))
 
-[Back to gallery](../README.md#case-394) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

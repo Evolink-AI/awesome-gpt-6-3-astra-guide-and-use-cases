@@ -1,7 +1,7 @@
 <a id="case-777"></a>
 ### 案例 777: [剪輯·Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (作者 [@miyayu_jp](https://x.com/miyayu_jp))
 
-[返回畫廊](../../README_zh-TW.md#case-777) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-777) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

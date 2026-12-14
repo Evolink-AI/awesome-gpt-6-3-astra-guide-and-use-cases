@@ -1,7 +1,7 @@
 <a id="case-712"></a>
 ### Cas 712: [Jeu·Three.js @majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) (par [@majidmanzarpour](https://x.com/majidmanzarpour))
 
-[Retour à la galerie](../../README_fr.md#case-712) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-712) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

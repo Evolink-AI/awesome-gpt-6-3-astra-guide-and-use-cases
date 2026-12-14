@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### Caso 885: [Ilustração·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (por [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[Voltar à galeria](../../README_pt.md#case-885) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **Use duas escalas para distinguir composição e textura.**
 

@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### Caso 529: [Escena·NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (por [@zengtao197](https://x.com/zengtao197))
 
-[Volver a la galería](../../README_es.md#case-529) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

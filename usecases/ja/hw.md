@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### 事例 644: [動作·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (作者 [@Lumitri_x](https://x.com/Lumitri_x))
 
-[一覧に戻る](../../README_ja.md#case-644) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

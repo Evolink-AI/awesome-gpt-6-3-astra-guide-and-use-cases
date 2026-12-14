@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### Örnek 600: [3B ortam·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Galeriye dön](../../README_tr.md#case-600) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

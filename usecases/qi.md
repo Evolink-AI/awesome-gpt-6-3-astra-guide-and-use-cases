@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### Case 954: [3D environment · 方壶胜境](https://x.com/trentct/status/2131689800948420682) (by [@trentct](https://x.com/trentct))
 
-[Back to gallery](../README.md#case-954) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

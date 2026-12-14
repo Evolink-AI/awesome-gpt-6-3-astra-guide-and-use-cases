@@ -1,7 +1,7 @@
 <a id="case-1108"></a>
 ### Fall 1108: [Spieldemo·Elden Ring](https://x.com/intheworldofai/status/2131610999903920218) (von [@intheworldofai](https://x.com/intheworldofai))
 
-[Zur Galerie](../../README_de.md#case-1108) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1108) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

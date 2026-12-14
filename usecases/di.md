@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### Case 486: [Short film · AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (by [@justalexoki](https://x.com/justalexoki))
 
-[Back to gallery](../README.md#case-486) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

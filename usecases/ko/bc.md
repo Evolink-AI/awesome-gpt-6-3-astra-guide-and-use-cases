@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### 사례 408: [단편·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (제작자 [@studio_yebisu](https://x.com/studio_yebisu))
 
-[갤러리로 돌아가기](../../README_ko.md#case-408) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

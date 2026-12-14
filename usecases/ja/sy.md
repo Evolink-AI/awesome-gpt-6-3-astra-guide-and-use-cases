@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### 事例 1042: [音楽映像·ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (作者 [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[一覧に戻る](../../README_ja.md#case-1042) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

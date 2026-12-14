@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### 事例 1130: [編集·Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (作者 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[一覧に戻る](../../README_ja.md#case-1130) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### Fall 1164: [Technikversuch·Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (von [@gokayfem](https://x.com/gokayfem))
 
-[Zur Galerie](../../README_de.md#case-1164) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

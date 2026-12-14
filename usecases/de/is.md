@@ -1,7 +1,7 @@
 <a id="case-676"></a>
 ### Fall 676: [Spieldemo·YoruguaSoccer](https://x.com/dacelmomac/status/2131784017552756944) (von [@dacelmomac](https://x.com/dacelmomac))
 
-[Zur Galerie](../../README_de.md#case-676) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-676) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

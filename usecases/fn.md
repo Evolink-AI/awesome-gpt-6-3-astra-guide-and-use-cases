@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### Case 563: [Visual study · Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (by [@shaunralston](https://x.com/shaunralston))
 
-[Back to gallery](../README.md#case-563) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

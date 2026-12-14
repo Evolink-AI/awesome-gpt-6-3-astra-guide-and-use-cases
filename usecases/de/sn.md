@@ -1,7 +1,7 @@
 <a id="case-1031"></a>
 ### Fall 1031: [3D-Umgebung·Maze](https://x.com/Aprilzz423/status/2131662439364354217) (von [@Aprilzz423](https://x.com/Aprilzz423))
 
-[Zur Galerie](../../README_de.md#case-1031) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1031) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

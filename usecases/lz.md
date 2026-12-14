@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### Case 791: [Game demo · Tycoon](https://x.com/nateliason/status/2131740942574973122) (by [@nateliason](https://x.com/nateliason))
 
-[Back to gallery](../README.md#case-791) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

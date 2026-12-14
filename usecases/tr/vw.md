@@ -1,7 +1,7 @@
 <a id="case-1148"></a>
 ### Örnek 1148: [Oyun demosu·Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
-[Galeriye dön](../../README_tr.md#case-1148) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

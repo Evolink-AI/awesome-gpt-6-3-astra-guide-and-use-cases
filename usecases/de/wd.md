@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### Fall 1165: [Kurzfilm·Rice fields](https://x.com/neetman3/status/2131690568376045983) (von [@neetman3](https://x.com/neetman3))
 
-[Zur Galerie](../../README_de.md#case-1165) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

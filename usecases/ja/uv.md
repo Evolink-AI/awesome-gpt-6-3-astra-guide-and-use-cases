@@ -1,7 +1,7 @@
 <a id="case-1111"></a>
 ### 事例 1111: [音楽映像·リーチ](https://x.com/1oveWolfgirl/status/2131609989924184102) (作者 [@1oveWolfgirl](https://x.com/1oveWolfgirl))
 
-[一覧に戻る](../../README_ja.md#case-1111) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1111) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

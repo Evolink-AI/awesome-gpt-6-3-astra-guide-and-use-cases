@@ -1,7 +1,7 @@
 <a id="case-518"></a>
 ### Caso 518: [Ilustración·System design](https://x.com/rohandevs/status/2131859743794991114) (por [@rohandevs](https://x.com/rohandevs))
 
-[Volver a la galería](../../README_es.md#case-518) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-art.md#case-518) · GPT-6.3 Astra
 
 **Usa dos escalas para distinguir composición y textura.**
 

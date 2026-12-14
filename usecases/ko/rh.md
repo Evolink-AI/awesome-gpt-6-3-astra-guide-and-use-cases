@@ -1,7 +1,7 @@
 <a id="case-989"></a>
 ### 사례 989: [분석·Zenless](https://x.com/norishibaken/status/2131676493558554897) (제작자 [@norishibaken](https://x.com/norishibaken))
 
-[갤러리로 돌아가기](../../README_ko.md#case-989) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-989) · GPT-6.3 Astra
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 

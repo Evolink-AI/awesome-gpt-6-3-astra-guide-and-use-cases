@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### Пример 387: [Тест FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (автор [@0xfflock](https://x.com/0xfflock))
 
-[К галерее](../../README_ru.md#case-387) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

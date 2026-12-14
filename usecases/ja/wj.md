@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### 事例 1171: [造形·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (作者 [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[一覧に戻る](../../README_ja.md#case-1171) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

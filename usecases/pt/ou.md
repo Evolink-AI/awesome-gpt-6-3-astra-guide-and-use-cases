@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### Caso 894: [Modelo·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (por [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[Voltar à galeria](../../README_pt.md#case-894) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

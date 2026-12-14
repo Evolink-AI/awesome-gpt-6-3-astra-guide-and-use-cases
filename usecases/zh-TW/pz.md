@@ -1,7 +1,7 @@
 <a id="case-935"></a>
 ### 案例 935: [短片·龍 @RJasonHA](https://x.com/RJasonHA/status/2131694835124093132) (作者 [@RJasonHA](https://x.com/RJasonHA))
 
-[返回畫廊](../../README_zh-TW.md#case-935) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-935) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

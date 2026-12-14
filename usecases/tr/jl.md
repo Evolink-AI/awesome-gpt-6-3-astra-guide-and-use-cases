@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### Örnek 705: [3B ortam·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (yazan [@AndrewGinns](https://x.com/AndrewGinns))
 
-[Galeriye dön](../../README_tr.md#case-705) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

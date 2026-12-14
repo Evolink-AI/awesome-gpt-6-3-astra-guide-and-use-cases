@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### Пример 1026: [Мир Terracotta](https://x.com/wanxubo/status/2131665505706786894) (автор [@wanxubo](https://x.com/wanxubo))
 
-[К галерее](../../README_ru.md#case-1026) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

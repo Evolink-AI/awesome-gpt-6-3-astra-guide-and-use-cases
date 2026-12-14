@@ -1,7 +1,7 @@
 <a id="case-959"></a>
 ### 事例 959: [音楽映像·Guitar](https://x.com/brandyrs0802/status/2131687197820723502) (作者 [@brandyrs0802](https://x.com/brandyrs0802))
 
-[一覧に戻る](../../README_ja.md#case-959) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

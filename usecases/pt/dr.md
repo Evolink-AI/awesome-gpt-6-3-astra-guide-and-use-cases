@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### Caso 495: [Curta·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (por [@chrisfirst](https://x.com/chrisfirst))
 
-[Voltar à galeria](../../README_pt.md#case-495) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### Fall 1144: [Kurzfilm·权谋](https://x.com/xiangning0/status/2131600177840415118) (von [@xiangning0](https://x.com/xiangning0))
 
-[Zur Galerie](../../README_de.md#case-1144) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

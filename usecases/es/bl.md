@@ -1,7 +1,7 @@
 <a id="case-417"></a>
 ### Caso 417: [Juego·Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (por [@KingBootoshi](https://x.com/KingBootoshi))
 
-[Volver a la galería](../../README_es.md#case-417) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-417) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-916"></a>
 ### Пример 916: [Мир Bamboo](https://x.com/TypingMindApp/status/2131704488675434542) (автор [@TypingMindApp](https://x.com/TypingMindApp))
 
-[К галерее](../../README_ru.md#case-916) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-916) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

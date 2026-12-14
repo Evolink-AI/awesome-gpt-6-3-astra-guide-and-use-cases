@@ -1,7 +1,7 @@
 <a id="case-1076"></a>
 ### Fall 1076: [3D-Umgebung·Home @Dimillian](https://x.com/Dimillian/status/2131619082755555557) (von [@Dimillian](https://x.com/Dimillian))
 
-[Zur Galerie](../../README_de.md#case-1076) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1076) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-1151"></a>
 ### 案例 1151: [場景·Somme](https://x.com/john__allard/status/2131896385876439300) (作者 [@john__allard](https://x.com/john__allard))
 
-[返回畫廊](../../README_zh-TW.md#case-1151) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1151) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

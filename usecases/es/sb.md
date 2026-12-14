@@ -1,7 +1,7 @@
 <a id="case-1019"></a>
 ### Caso 1019: [Corto·SVG](https://x.com/op7418/status/2131667425284505865) (por [@op7418](https://x.com/op7418))
 
-[Volver a la galería](../../README_es.md#case-1019) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1019) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

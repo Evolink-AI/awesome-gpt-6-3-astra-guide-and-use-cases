@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### Cas 457: [Décor·Café](https://x.com/turingou/status/2131898800461816154) (par [@turingou](https://x.com/turingou))
 
-[Retour à la galerie](../../README_fr.md#case-457) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

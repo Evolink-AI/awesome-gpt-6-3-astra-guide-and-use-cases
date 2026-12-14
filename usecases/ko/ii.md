@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### 사례 666: [공간·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (제작자 [@HamidoAI1](https://x.com/HamidoAI1))
 
-[갤러리로 돌아가기](../../README_ko.md#case-666) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

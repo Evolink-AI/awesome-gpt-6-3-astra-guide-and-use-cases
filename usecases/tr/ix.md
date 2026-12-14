@@ -1,7 +1,7 @@
 <a id="case-681"></a>
 ### Örnek 681: [Simülasyon·RL](https://x.com/Angaisb_/status/2131782398870217077) (yazan [@Angaisb_](https://x.com/Angaisb_))
 
-[Galeriye dön](../../README_tr.md#case-681) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-681) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

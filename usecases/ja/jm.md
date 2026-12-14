@@ -1,7 +1,7 @@
 <a id="case-706"></a>
 ### 事例 706: [短編·Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[一覧に戻る](../../README_ja.md#case-706) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-706) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

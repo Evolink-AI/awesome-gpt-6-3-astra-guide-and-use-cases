@@ -1,7 +1,7 @@
 <a id="case-563"></a>
 ### Caso 563: [Ilustração·Game Boy Color](https://x.com/shaunralston/status/2131835225387012199) (por [@shaunralston](https://x.com/shaunralston))
 
-[Voltar à galeria](../../README_pt.md#case-563) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-art.md#case-563) · GPT-6.3 Astra
 
 **Use duas escalas para distinguir composição e textura.**
 

@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### 案例 1001: [宣传片·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (作者 [@peculiarvivek](https://x.com/peculiarvivek))
 
-[返回画廊](../../README_zh-CN.md#case-1001) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

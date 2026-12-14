@@ -1,7 +1,7 @@
 <a id="case-754"></a>
 ### Fall 754: [3D-Modell·Blender @SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) (von [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
 
-[Zur Galerie](../../README_de.md#case-754) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-754) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

@@ -1,7 +1,7 @@
 <a id="case-445"></a>
 ### Case 445: [Simulation · Office robots](https://x.com/localghost/status/2131909673792274477) (by [@localghost](https://x.com/localghost))
 
-[Back to gallery](../README.md#case-445) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-445) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

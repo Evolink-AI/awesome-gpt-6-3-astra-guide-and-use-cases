@@ -1,7 +1,7 @@
 <a id="case-965"></a>
 ### Fall 965: [3D-Modell·Python](https://x.com/Leviwoyun/status/2131683780322836545) (von [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Zur Galerie](../../README_de.md#case-965) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-965) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

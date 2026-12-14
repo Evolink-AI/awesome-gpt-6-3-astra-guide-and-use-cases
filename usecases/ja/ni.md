@@ -1,7 +1,7 @@
 <a id="case-846"></a>
 ### 事例 846: [ゲーム·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (作者 [@shub0414](https://x.com/shub0414))
 
-[一覧に戻る](../../README_ja.md#case-846) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-846) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

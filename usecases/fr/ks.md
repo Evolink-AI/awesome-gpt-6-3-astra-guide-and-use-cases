@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### Cas 748: [Modèle·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (par [@ukihiro41](https://x.com/ukihiro41))
 
-[Retour à la galerie](../../README_fr.md#case-748) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

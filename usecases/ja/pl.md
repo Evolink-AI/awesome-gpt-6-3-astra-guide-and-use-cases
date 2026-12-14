@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### 事例 921: [背景·Bosch](https://x.com/odin_free/status/2131701352963137971) (作者 [@odin_free](https://x.com/odin_free))
 
-[一覧に戻る](../../README_ja.md#case-921) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

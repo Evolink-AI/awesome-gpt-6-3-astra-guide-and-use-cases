@@ -1,7 +1,7 @@
 <a id="case-1126"></a>
 ### 案例 1126: [短片·Three.js @midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) (作者 [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[返回画廊](../../README_zh-CN.md#case-1126) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1126) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

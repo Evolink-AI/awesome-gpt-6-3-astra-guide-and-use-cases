@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### Cas 719: [Décor·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (par [@RezAIT00](https://x.com/RezAIT00))
 
-[Retour à la galerie](../../README_fr.md#case-719) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

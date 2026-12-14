@@ -1,7 +1,7 @@
 <a id="case-748"></a>
 ### Пример 748: [Модель iPhone](https://x.com/ukihiro41/status/2131752040527540347) (автор [@ukihiro41](https://x.com/ukihiro41))
 
-[К галерее](../../README_ru.md#case-748) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-748) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

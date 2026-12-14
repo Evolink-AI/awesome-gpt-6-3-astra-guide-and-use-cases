@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### Örnek 526: [Video düzenleme·Open brief](https://x.com/vimjoyer/status/2131852880592179476) (yazan [@vimjoyer](https://x.com/vimjoyer))
 
-[Galeriye dön](../../README_tr.md#case-526) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

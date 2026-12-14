@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### Case 523: [Promotional film · Launch video](https://x.com/backnotprop/status/2131854235465912698) (by [@backnotprop](https://x.com/backnotprop))
 
-[Back to gallery](../README.md#case-523) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

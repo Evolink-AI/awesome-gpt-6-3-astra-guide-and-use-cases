@@ -1,7 +1,7 @@
 <a id="case-997"></a>
 ### Fall 997: [Kurzfilm·Anime @gadi_neelesh](https://x.com/gadi_neelesh/status/2131672916047917237) (von [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[Zur Galerie](../../README_de.md#case-997) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-997) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

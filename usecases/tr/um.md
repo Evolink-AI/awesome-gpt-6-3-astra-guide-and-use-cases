@@ -1,7 +1,7 @@
 <a id="case-1102"></a>
 ### Örnek 1102: [Kısa film·Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (yazan [@liyue_ai](https://x.com/liyue_ai))
 
-[Galeriye dön](../../README_tr.md#case-1102) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1102) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

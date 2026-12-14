@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### Case 451: [Short film · Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (by [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[Back to gallery](../README.md#case-451) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

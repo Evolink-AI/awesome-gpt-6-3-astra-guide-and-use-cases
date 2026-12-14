@@ -1,7 +1,7 @@
 <a id="case-642"></a>
 ### 案例 642: [游戲·SkyRift](https://x.com/PlayAstrocade/status/2131795096723206491) (作者 [@PlayAstrocade](https://x.com/PlayAstrocade))
 
-[返回畫廊](../../README_zh-TW.md#case-642) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-642) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

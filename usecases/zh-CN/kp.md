@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### 案例 745: [游戏·地图](https://x.com/LumenGameDev/status/2131753865142022325) (作者 [@LumenGameDev](https://x.com/LumenGameDev))
 
-[返回画廊](../../README_zh-CN.md#case-745) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

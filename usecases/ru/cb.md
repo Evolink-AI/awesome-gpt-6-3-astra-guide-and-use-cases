@@ -1,7 +1,7 @@
 <a id="case-443"></a>
 ### Пример 443: [Игра Open world](https://x.com/AshizawaKamome/status/2131911246832419215) (автор [@AshizawaKamome](https://x.com/AshizawaKamome))
 
-[К галерее](../../README_ru.md#case-443) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-443) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

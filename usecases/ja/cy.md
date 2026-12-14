@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### 事例 466: [楽譜·Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
 
-[一覧に戻る](../../README_ja.md#case-466) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### Case 1054: [Promotional film · MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (by [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[Back to gallery](../README.md#case-1054) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

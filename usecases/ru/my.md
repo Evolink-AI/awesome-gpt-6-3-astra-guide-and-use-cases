@@ -1,7 +1,7 @@
 <a id="case-826"></a>
 ### Пример 826: [Кино 武蔵小山](https://x.com/musashi_koyama/status/2131731625939816725) (автор [@musashi_koyama](https://x.com/musashi_koyama))
 
-[К галерее](../../README_ru.md#case-826) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-826) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

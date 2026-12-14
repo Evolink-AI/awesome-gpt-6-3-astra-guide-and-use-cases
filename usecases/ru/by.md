@@ -1,7 +1,7 @@
 <a id="case-430"></a>
 ### Пример 430: [Опыт Fabric](https://x.com/Da7_Tech/status/2131919942597349687) (автор [@Da7_Tech](https://x.com/Da7_Tech))
 
-[К галерее](../../README_ru.md#case-430) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-430) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

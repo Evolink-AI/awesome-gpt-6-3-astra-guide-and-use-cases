@@ -1,7 +1,7 @@
 <a id="case-845"></a>
 ### Cas 845: [Décor·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (par [@mosesbabychrist](https://x.com/mosesbabychrist))
 
-[Retour à la galerie](../../README_fr.md#case-845) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-845) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

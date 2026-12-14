@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### Fall 994: [3D-Umgebung·PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (von [@29meat_ai](https://x.com/29meat_ai))
 
-[Zur Galerie](../../README_de.md#case-994) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

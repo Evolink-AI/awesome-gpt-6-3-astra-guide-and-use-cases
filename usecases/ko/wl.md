@@ -1,7 +1,7 @@
 <a id="case-1173"></a>
 ### 사례 1173: [단편·酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (제작자 [@elidlicom](https://x.com/elidlicom))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1173) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1173) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

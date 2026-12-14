@@ -1,7 +1,7 @@
 <a id="case-1042"></a>
 ### Case 1042: [Music video · ちびなべ子](https://x.com/nabe_ai_dev_pt/status/2131656624184177062) (by [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt))
 
-[Back to gallery](../README.md#case-1042) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1042) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

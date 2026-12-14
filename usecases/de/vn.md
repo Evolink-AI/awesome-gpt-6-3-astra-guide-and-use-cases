@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### Fall 1139: [Kurzfilm·黑独山](https://x.com/zdz4vr/status/2131601771957301715) (von [@zdz4vr](https://x.com/zdz4vr))
 
-[Zur Galerie](../../README_de.md#case-1139) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

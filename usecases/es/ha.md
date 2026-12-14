@@ -1,7 +1,7 @@
 <a id="case-622"></a>
 ### Caso 622: [Partitura·Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (por [@nihui](https://x.com/nihui))
 
-[Volver a la galería](../../README_es.md#case-622) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
 **Sigue una frase musical y marca los cambios de ritmo o acento.**
 

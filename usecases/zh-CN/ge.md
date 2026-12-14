@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### 案例 590: [剪辑·Python](https://x.com/reach_vb/status/2131819093120471546) (作者 [@reach_vb](https://x.com/reach_vb))
 
-[返回画廊](../../README_zh-CN.md#case-590) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

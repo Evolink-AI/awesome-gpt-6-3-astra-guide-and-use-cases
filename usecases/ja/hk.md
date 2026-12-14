@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### 事例 632: [背景·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (作者 [@haydenbleasel](https://x.com/haydenbleasel))
 
-[一覧に戻る](../../README_ja.md#case-632) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

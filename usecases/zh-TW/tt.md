@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### 案例 1073: [場景·Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (作者 [@pragyamisra](https://x.com/pragyamisra))
 
-[返回畫廊](../../README_zh-TW.md#case-1073) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

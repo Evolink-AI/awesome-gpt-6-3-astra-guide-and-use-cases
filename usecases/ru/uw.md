@@ -1,7 +1,7 @@
 <a id="case-1112"></a>
 ### Пример 1112: [Мир Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (автор [@dummerspast39](https://x.com/dummerspast39))
 
-[К галерее](../../README_ru.md#case-1112) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

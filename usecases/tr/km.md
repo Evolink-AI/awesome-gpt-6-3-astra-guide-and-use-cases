@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### Örnek 742: [Ses ve müzik·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (yazan [@krassenstein](https://x.com/krassenstein))
 
-[Galeriye dön](../../README_tr.md#case-742) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

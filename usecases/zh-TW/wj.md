@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### 案例 1171: [建模·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (作者 [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[返回畫廊](../../README_zh-TW.md#case-1171) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

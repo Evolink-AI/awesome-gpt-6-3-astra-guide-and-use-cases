@@ -1,7 +1,7 @@
 <a id="case-860"></a>
 ### Пример 860: [Монтаж After Effects](https://x.com/qinghuanchi/status/2131722764444934160) (автор [@qinghuanchi](https://x.com/qinghuanchi))
 
-[К галерее](../../README_ru.md#case-860) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

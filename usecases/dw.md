@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### Case 500: [Motion recreation · Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (by [@Nekoronda222](https://x.com/Nekoronda222))
 
-[Back to gallery](../README.md#case-500) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

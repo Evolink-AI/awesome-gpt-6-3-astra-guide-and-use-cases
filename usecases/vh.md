@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### Case 1133: [Game demo · VFX](https://x.com/morizou12011/status/2131604032494108868) (by [@morizou12011](https://x.com/morizou12011))
 
-[Back to gallery](../README.md#case-1133) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

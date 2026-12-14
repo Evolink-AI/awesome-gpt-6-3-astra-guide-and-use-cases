@@ -1,7 +1,7 @@
 <a id="case-848"></a>
 ### 案例 848: [短片·RhB](https://x.com/kunal_twts/status/2131726114188079181) (作者 [@kunal_twts](https://x.com/kunal_twts))
 
-[返回畫廊](../../README_zh-TW.md#case-848) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-848) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

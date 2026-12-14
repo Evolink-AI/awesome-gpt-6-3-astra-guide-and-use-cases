@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### Fall 766: [Simulationsversuch·Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (von [@Jaenam97](https://x.com/Jaenam97))
 
-[Zur Galerie](../../README_de.md#case-766) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

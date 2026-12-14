@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### Пример 766: [Опыт Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (автор [@Jaenam97](https://x.com/Jaenam97))
 
-[К галерее](../../README_ru.md#case-766) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

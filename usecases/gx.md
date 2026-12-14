@@ -1,7 +1,7 @@
 <a id="case-609"></a>
 ### Case 609: [3D environment · Afterlight](https://x.com/Dimillian/status/2131810176155972062) (by [@Dimillian](https://x.com/Dimillian))
 
-[Back to gallery](../README.md#case-609) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-609) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

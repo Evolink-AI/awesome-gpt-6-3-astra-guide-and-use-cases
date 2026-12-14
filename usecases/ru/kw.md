@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### Пример 752: [Ролик 見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (автор [@junhagemay](https://x.com/junhagemay))
 
-[К галерее](../../README_ru.md#case-752) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

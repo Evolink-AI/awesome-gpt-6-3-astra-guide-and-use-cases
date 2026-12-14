@@ -1,7 +1,7 @@
 <a id="case-899"></a>
 ### Case 899: [Gameplay concept · Robot RPG](https://x.com/jl19831113/status/2131710380787515518) (by [@jl19831113](https://x.com/jl19831113))
 
-[Back to gallery](../README.md#case-899) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-899) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

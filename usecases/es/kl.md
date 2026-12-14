@@ -1,7 +1,7 @@
 <a id="case-741"></a>
 ### Caso 741: [Escena·Stanford](https://x.com/tunguz/status/2131755338353279484) (por [@tunguz](https://x.com/tunguz))
 
-[Volver a la galería](../../README_es.md#case-741) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-741) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

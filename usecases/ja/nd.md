@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### 事例 841: [編集·Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
 
-[一覧に戻る](../../README_ja.md#case-841) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

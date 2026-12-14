@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### Cas 1110: [Film·Interstellar](https://x.com/j4kcdq/status/2131609992218202535) (par [@j4kcdq](https://x.com/j4kcdq))
 
-[Retour à la galerie](../../README_fr.md#case-1110) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-702"></a>
 ### Пример 702: [Игра Rooftop](https://x.com/ChaosWalk3r/status/2131775253349269734) (автор [@ChaosWalk3r](https://x.com/ChaosWalk3r))
 
-[К галерее](../../README_ru.md#case-702) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-702) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

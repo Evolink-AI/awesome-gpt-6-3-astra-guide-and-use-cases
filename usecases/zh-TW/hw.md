@@ -1,7 +1,7 @@
 <a id="case-644"></a>
 ### 案例 644: [動作·網格](https://x.com/Lumitri_x/status/2131794910550352199) (作者 [@Lumitri_x](https://x.com/Lumitri_x))
 
-[返回畫廊](../../README_zh-TW.md#case-644) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-644) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

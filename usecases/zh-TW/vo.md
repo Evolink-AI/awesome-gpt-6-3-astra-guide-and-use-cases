@@ -1,7 +1,7 @@
 <a id="case-1140"></a>
 ### 案例 1140: [短片·抽卡 @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (作者 [@gigabit_million](https://x.com/gigabit_million))
 
-[返回畫廊](../../README_zh-TW.md#case-1140) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1140) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

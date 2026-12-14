@@ -1,7 +1,7 @@
 <a id="case-1135"></a>
 ### Cas 1135: [Décor·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (par [@Jessie19_0509](https://x.com/Jessie19_0509))
 
-[Retour à la galerie](../../README_fr.md#case-1135) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

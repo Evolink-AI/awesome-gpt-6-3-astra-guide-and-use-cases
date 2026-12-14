@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### Fall 913: [3D-Umgebung·C++](https://x.com/wdko/status/2131705534848082161) (von [@wdko](https://x.com/wdko))
 
-[Zur Galerie](../../README_de.md#case-913) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

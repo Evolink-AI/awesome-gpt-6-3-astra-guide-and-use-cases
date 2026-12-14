@@ -1,7 +1,7 @@
 <a id="case-1072"></a>
 ### Caso 1072: [Simulação·中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (por [@kaityou0514](https://x.com/kaityou0514))
 
-[Voltar à galeria](../../README_pt.md#case-1072) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-1072) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

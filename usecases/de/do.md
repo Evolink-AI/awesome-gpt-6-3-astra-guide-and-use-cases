@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### Fall 492: [3D-Umgebung·Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (von [@ghosttyped](https://x.com/ghosttyped))
 
-[Zur Galerie](../../README_de.md#case-492) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

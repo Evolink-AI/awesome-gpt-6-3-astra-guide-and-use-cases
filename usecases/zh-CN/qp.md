@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### 案例 961: [剪辑·中国城市](https://x.com/Elleelledu/status/2131686799483548040) (作者 [@Elleelledu](https://x.com/Elleelledu))
 
-[返回画廊](../../README_zh-CN.md#case-961) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

@@ -1,7 +1,7 @@
 <a id="case-467"></a>
 ### 案例 467: [游戏·RTS](https://x.com/condzxyz/status/2131890806285836466) (作者 [@condzxyz](https://x.com/condzxyz))
 
-[返回画廊](../../README_zh-CN.md#case-467) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-467) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### Fall 1100: [Klang und Musik·Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (von [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[Zur Galerie](../../README_de.md#case-1100) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

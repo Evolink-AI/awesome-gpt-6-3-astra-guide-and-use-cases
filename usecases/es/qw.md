@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### Caso 968: [Corto·History](https://x.com/HarveenChadha/status/2131683015575400528) (por [@HarveenChadha](https://x.com/HarveenChadha))
 
-[Volver a la galería](../../README_es.md#case-968) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

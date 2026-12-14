@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### Cas 878: [Décor·Koi](https://x.com/notjazii/status/2131715277297787129) (par [@notjazii](https://x.com/notjazii))
 
-[Retour à la galerie](../../README_fr.md#case-878) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

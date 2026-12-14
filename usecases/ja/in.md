@@ -1,7 +1,7 @@
 <a id="case-671"></a>
 ### 事例 671: [短編·Mirror symmetry](https://x.com/morinomichi_311/status/2131785484749938703) (作者 [@morinomichi_311](https://x.com/morinomichi_311))
 
-[一覧に戻る](../../README_ja.md#case-671) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-671) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

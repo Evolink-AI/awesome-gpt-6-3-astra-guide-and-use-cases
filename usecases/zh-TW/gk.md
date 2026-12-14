@@ -1,7 +1,7 @@
 <a id="case-596"></a>
 ### 案例 596: [宣傳片·Opendesk](https://x.com/meszmatew/status/2131816429435641972) (作者 [@meszmatew](https://x.com/meszmatew))
 
-[返回畫廊](../../README_zh-TW.md#case-596) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-596) · GPT-6.3 Astra
 
 **先靜音觀看，記錄第一次看清主題的時間。**
 

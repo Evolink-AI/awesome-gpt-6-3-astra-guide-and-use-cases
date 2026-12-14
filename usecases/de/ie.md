@@ -1,7 +1,7 @@
 <a id="case-662"></a>
 ### Fall 662: [3D-Umgebung·Dining room](https://x.com/notjazii/status/2131788331474399324) (von [@notjazii](https://x.com/notjazii))
 
-[Zur Galerie](../../README_de.md#case-662) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-662) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

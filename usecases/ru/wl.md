@@ -1,7 +1,7 @@
 <a id="case-1173"></a>
 ### Пример 1173: [Кино 酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (автор [@elidlicom](https://x.com/elidlicom))
 
-[К галерее](../../README_ru.md#case-1173) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1173) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

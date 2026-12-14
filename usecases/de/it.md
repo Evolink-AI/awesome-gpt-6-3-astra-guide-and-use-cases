@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### Fall 677: [Spieldemo·Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (von [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[Zur Galerie](../../README_de.md#case-677) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

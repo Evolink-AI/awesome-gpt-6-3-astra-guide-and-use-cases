@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### 事例 750: [造形·Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (作者 [@erik_kokalj](https://x.com/erik_kokalj))
 
-[一覧に戻る](../../README_ja.md#case-750) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

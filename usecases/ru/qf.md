@@ -1,7 +1,7 @@
 <a id="case-951"></a>
 ### Пример 951: [Макет Case Atlas](https://x.com/ChrisHKAI/status/2131690528005619864) (автор [@ChrisHKAI](https://x.com/ChrisHKAI))
 
-[К галерее](../../README_ru.md#case-951) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-951) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

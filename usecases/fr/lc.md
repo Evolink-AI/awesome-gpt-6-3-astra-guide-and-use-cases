@@ -1,7 +1,7 @@
 <a id="case-768"></a>
 ### Cas 768: [Film·Humanity](https://x.com/ivanainai/status/2131746050108998072) (par [@ivanainai](https://x.com/ivanainai))
 
-[Retour à la galerie](../../README_fr.md#case-768) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-768) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

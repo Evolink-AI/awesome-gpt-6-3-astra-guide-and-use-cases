@@ -1,7 +1,7 @@
 <a id="case-591"></a>
 ### 事例 591: [造形·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (作者 [@conpachi1](https://x.com/conpachi1))
 
-[一覧に戻る](../../README_ja.md#case-591) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-591) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

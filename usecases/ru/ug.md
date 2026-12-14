@@ -1,7 +1,7 @@
 <a id="case-1096"></a>
 ### Пример 1096: [Кино 三体](https://x.com/FiniYang/status/2131614281733185743) (автор [@FiniYang](https://x.com/FiniYang))
 
-[К галерее](../../README_ru.md#case-1096) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1096) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

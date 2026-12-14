@@ -1,7 +1,7 @@
 <a id="case-779"></a>
 ### Örnek 779: [Tekrar analizi·PUBG](https://x.com/abaranche/status/2131743890059477141) (yazan [@abaranche](https://x.com/abaranche))
 
-[Galeriye dön](../../README_tr.md#case-779) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

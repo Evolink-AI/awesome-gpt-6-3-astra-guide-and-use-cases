@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### Örnek 645: [3B ortam·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (yazan [@VeniceAI](https://x.com/VeniceAI))
 
-[Galeriye dön](../../README_tr.md#case-645) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

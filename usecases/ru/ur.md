@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### Пример 1107: [Модель Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (автор [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[К галерее](../../README_ru.md#case-1107) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

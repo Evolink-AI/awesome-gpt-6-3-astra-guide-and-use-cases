@@ -1,7 +1,7 @@
 <a id="case-431"></a>
 ### 案例 431: [游戏·格斗](https://x.com/ZryMiller/status/2131918853018144772) (作者 [@ZryMiller](https://x.com/ZryMiller))
 
-[返回画廊](../../README_zh-CN.md#case-431) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-431) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

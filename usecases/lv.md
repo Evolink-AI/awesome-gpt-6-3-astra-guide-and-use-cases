@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### Case 787: [Interface design · Agents](https://x.com/wescld/status/2131742070947856746) (by [@wescld](https://x.com/wescld))
 
-[Back to gallery](../README.md#case-787) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **Identify the first action the layout invites and check what competes for attention.**
 

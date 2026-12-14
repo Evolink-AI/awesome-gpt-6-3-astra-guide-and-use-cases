@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### Örnek 590: [Video düzenleme·Python](https://x.com/reach_vb/status/2131819093120471546) (yazan [@reach_vb](https://x.com/reach_vb))
 
-[Galeriye dön](../../README_tr.md#case-590) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

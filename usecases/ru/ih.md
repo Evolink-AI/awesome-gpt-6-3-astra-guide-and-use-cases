@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### Пример 665: [Монтаж Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (автор [@AIWarper](https://x.com/AIWarper))
 
-[К галерее](../../README_ru.md#case-665) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

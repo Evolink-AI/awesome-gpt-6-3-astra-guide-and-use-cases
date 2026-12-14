@@ -1,7 +1,7 @@
 <a id="case-922"></a>
 ### Пример 922: [Кино 千里江山](https://x.com/Rainandust/status/2131701062138835011) (автор [@Rainandust](https://x.com/Rainandust))
 
-[К галерее](../../README_ru.md#case-922) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-922) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

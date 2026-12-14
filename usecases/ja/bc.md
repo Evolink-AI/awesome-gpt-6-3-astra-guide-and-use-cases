@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### 事例 408: [短編·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (作者 [@studio_yebisu](https://x.com/studio_yebisu))
 
-[一覧に戻る](../../README_ja.md#case-408) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

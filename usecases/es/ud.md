@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### Caso 1093: [Modelo·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (por [@Justin1219666](https://x.com/Justin1219666))
 
-[Volver a la galería](../../README_es.md#case-1093) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

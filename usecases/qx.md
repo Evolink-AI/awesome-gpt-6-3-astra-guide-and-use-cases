@@ -1,7 +1,7 @@
 <a id="case-969"></a>
 ### Case 969: [Short film · Warehouse](https://x.com/xKaka1456/status/2131681992953737587) (by [@xKaka1456](https://x.com/xKaka1456))
 
-[Back to gallery](../README.md#case-969) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-969) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

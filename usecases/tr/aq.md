@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### Örnek 386: [Hareket canlandırma·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Galeriye dön](../../README_tr.md#case-386) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

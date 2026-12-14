@@ -1,7 +1,7 @@
 <a id="case-1170"></a>
 ### Case 1170: [3D environment · Unity](https://x.com/AmirMushich/status/2131664180268728370) (by [@AmirMushich](https://x.com/AmirMushich))
 
-[Back to gallery](../README.md#case-1170) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

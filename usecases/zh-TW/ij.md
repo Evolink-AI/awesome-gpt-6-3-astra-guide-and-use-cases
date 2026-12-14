@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### 案例 667: [短片·玄霆](https://x.com/Dav338876/status/2131786777992257956) (作者 [@Dav338876](https://x.com/Dav338876))
 
-[返回畫廊](../../README_zh-TW.md#case-667) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

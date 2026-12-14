@@ -1,7 +1,7 @@
 <a id="case-675"></a>
 ### 사례 675: [광고·Podcast](https://x.com/stalman/status/2131784187539787913) (제작자 [@stalman](https://x.com/stalman))
 
-[갤러리로 돌아가기](../../README_ko.md#case-675) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-675) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

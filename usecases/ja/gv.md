@@ -1,7 +1,7 @@
 <a id="case-607"></a>
 ### 事例 607: [短編·Time travel](https://x.com/AravSrinivas/status/2131810313263882598) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[一覧に戻る](../../README_ja.md#case-607) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-607) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

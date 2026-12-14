@@ -1,7 +1,7 @@
 <a id="case-1173"></a>
 ### Fall 1173: [Kurzfilm·酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (von [@elidlicom](https://x.com/elidlicom))
 
-[Zur Galerie](../../README_de.md#case-1173) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1173) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### Пример 571: [Тест 1654](https://x.com/DannyIO/status/2131831380246134890) (автор [@DannyIO](https://x.com/DannyIO))
 
-[К галерее](../../README_ru.md#case-571) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

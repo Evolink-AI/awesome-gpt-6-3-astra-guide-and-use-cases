@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### 案例 608: [场景·工业厂房](https://x.com/dken_w/status/2131810298994819306) (作者 [@dken_w](https://x.com/dken_w))
 
-[返回画廊](../../README_zh-CN.md#case-608) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

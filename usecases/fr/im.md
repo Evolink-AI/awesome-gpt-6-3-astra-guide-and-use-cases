@@ -1,7 +1,7 @@
 <a id="case-670"></a>
 ### Cas 670: [Décor·Three.js @thtbee_](https://x.com/thtbee_/status/2131785765676016084) (par [@thtbee_](https://x.com/thtbee_))
 
-[Retour à la galerie](../../README_fr.md#case-670) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-670) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

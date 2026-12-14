@@ -1,7 +1,7 @@
 <a id="case-820"></a>
 ### 事例 820: [ゲーム·Rhythm](https://x.com/vinaph0t0/status/2131733062396563573) (作者 [@vinaph0t0](https://x.com/vinaph0t0))
 
-[一覧に戻る](../../README_ja.md#case-820) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-820) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-528"></a>
 ### 案例 528: [短片·Ashen](https://x.com/mansfieldrv6/status/2131852652082291160) (作者 [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[返回畫廊](../../README_zh-TW.md#case-528) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-528) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

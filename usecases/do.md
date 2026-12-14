@@ -1,7 +1,7 @@
 <a id="case-492"></a>
 ### Case 492: [3D environment · Williamsburg](https://x.com/ghosttyped/status/2131874414576726046) (by [@ghosttyped](https://x.com/ghosttyped))
 
-[Back to gallery](../README.md#case-492) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-492) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

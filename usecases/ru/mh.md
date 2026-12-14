@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### Пример 809: [Макет Chat](https://x.com/kanon_chikin/status/2131736933298848128) (автор [@kanon_chikin](https://x.com/kanon_chikin))
 
-[К галерее](../../README_ru.md#case-809) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

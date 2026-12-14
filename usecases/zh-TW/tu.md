@@ -1,7 +1,7 @@
 <a id="case-1074"></a>
 ### 案例 1074: [MV剪輯·Suno @DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) (作者 [@DokeiHi](https://x.com/DokeiHi))
 
-[返回畫廊](../../README_zh-TW.md#case-1074) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1074) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

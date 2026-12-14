@@ -1,7 +1,7 @@
 <a id="case-677"></a>
 ### 사례 677: [게임·Pod racing](https://x.com/MelihKarakelle/status/2131783967187890384) (제작자 [@MelihKarakelle](https://x.com/MelihKarakelle))
 
-[갤러리로 돌아가기](../../README_ko.md#case-677) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-677) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

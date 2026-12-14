@@ -1,7 +1,7 @@
 <a id="case-1142"></a>
 ### Fall 1142: [Kurzfilm·はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (von [@EARL_med_tw](https://x.com/EARL_med_tw))
 
-[Zur Galerie](../../README_de.md#case-1142) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1142) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### Пример 896: [Кино ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (автор [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[К галерее](../../README_ru.md#case-896) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

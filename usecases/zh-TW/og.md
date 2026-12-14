@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### 案例 880: [短片·城市](https://x.com/YxzRainy/status/2131715050457182567) (作者 [@YxzRainy](https://x.com/YxzRainy))
 
-[返回畫廊](../../README_zh-TW.md#case-880) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

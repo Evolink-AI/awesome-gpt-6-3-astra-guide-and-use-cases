@@ -1,7 +1,7 @@
 <a id="case-703"></a>
 ### Пример 703: [Игра Paper Snow](https://x.com/k2sbhai/status/2131773419624796487) (автор [@k2sbhai](https://x.com/k2sbhai))
 
-[К галерее](../../README_ru.md#case-703) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-703) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

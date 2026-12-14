@@ -1,7 +1,7 @@
 <a id="case-1031"></a>
 ### Caso 1031: [Cena·Maze](https://x.com/Aprilzz423/status/2131662439364354217) (por [@Aprilzz423](https://x.com/Aprilzz423))
 
-[Voltar à galeria](../../README_pt.md#case-1031) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1031) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

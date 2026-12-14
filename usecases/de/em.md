@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### Fall 526: [Videoschnitt·Open brief](https://x.com/vimjoyer/status/2131852880592179476) (von [@vimjoyer](https://x.com/vimjoyer))
 
-[Zur Galerie](../../README_de.md#case-526) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

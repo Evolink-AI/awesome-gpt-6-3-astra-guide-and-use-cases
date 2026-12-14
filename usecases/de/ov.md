@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### Fall 895: [Kurzfilm·Cyberpunk @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (von [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[Zur Galerie](../../README_de.md#case-895) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

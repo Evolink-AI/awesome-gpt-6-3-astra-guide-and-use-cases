@@ -1,7 +1,7 @@
 <a id="case-535"></a>
 ### Пример 535: [Игра Indie](https://x.com/angelbrodin/status/2131849794754908369) (автор [@angelbrodin](https://x.com/angelbrodin))
 
-[К галерее](../../README_ru.md#case-535) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-535) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

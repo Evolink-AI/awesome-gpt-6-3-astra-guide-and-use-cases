@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### Caso 628: [Cena·Expo](https://x.com/AI_News_KACKY/status/2131799858927620380) (por [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[Voltar à galeria](../../README_pt.md#case-628) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

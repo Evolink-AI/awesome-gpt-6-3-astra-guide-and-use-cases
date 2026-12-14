@@ -1,7 +1,7 @@
 <a id="case-850"></a>
 ### Fall 850: [Bewegungsstudie·Mixar](https://x.com/mixie3D/status/2131725636045779023) (von [@mixie3D](https://x.com/mixie3D))
 
-[Zur Galerie](../../README_de.md#case-850) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-850) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

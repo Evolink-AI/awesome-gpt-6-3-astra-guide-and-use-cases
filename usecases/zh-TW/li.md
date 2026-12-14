@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### 案例 774: [短片·烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (作者 [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[返回畫廊](../../README_zh-TW.md#case-774) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

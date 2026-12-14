@@ -1,7 +1,7 @@
 <a id="case-879"></a>
 ### Cas 879: [Clip·Workshop](https://x.com/koch0/status/2131715147886633115) (par [@koch0](https://x.com/koch0))
 
-[Retour à la galerie](../../README_fr.md#case-879) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-879) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

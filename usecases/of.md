@@ -1,7 +1,7 @@
 <a id="case-879"></a>
 ### Case 879: [Music video · Workshop](https://x.com/koch0/status/2131715147886633115) (by [@koch0](https://x.com/koch0))
 
-[Back to gallery](../README.md#case-879) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-879) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

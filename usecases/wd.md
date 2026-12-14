@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### Case 1165: [Short film · Rice fields](https://x.com/neetman3/status/2131690568376045983) (by [@neetman3](https://x.com/neetman3))
 
-[Back to gallery](../README.md#case-1165) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

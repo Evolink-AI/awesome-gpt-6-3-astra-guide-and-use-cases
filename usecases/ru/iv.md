@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### Пример 679: [Кино Cookie knights](https://x.com/0X_Vetra/status/2131783510503346576) (автор [@0X_Vetra](https://x.com/0X_Vetra))
 
-[К галерее](../../README_ru.md#case-679) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

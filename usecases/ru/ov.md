@@ -1,7 +1,7 @@
 <a id="case-895"></a>
 ### Пример 895: [Кино Cyberpunk @KawaiiSamizu](https://x.com/KawaiiSamizu/status/2131710962956648825) (автор [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
-[К галерее](../../README_ru.md#case-895) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-895) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

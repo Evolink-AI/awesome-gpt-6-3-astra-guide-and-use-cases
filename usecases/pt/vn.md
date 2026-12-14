@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### Caso 1139: [Curta·黑独山](https://x.com/zdz4vr/status/2131601771957301715) (por [@zdz4vr](https://x.com/zdz4vr))
 
-[Voltar à galeria](../../README_pt.md#case-1139) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

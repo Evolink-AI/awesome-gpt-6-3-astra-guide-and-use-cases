@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### Cas 387: [Essai·FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (par [@0xfflock](https://x.com/0xfflock))
 
-[Retour à la galerie](../../README_fr.md#case-387) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

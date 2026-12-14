@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### 사례 420: [단편·Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (제작자 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[갤러리로 돌아가기](../../README_ko.md#case-420) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

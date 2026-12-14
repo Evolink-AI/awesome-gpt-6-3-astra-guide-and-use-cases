@@ -1,7 +1,7 @@
 <a id="case-771"></a>
 ### Fall 771: [Kurzfilm·Ultra](https://x.com/Vtuber7144/status/2131745372427169933) (von [@Vtuber7144](https://x.com/Vtuber7144))
 
-[Zur Galerie](../../README_de.md#case-771) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-771) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

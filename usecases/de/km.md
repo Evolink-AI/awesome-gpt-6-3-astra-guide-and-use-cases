@@ -1,7 +1,7 @@
 <a id="case-742"></a>
 ### Fall 742: [Klang und Musik·1990–2020](https://x.com/krassenstein/status/2131755260008087793) (von [@krassenstein](https://x.com/krassenstein))
 
-[Zur Galerie](../../README_de.md#case-742) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

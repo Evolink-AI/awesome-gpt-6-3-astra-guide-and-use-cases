@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### 事例 679: [短編·Cookie knights](https://x.com/0X_Vetra/status/2131783510503346576) (作者 [@0X_Vetra](https://x.com/0X_Vetra))
 
-[一覧に戻る](../../README_ja.md#case-679) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### 案例 572: [實驗·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (作者 [@Michaelskywal](https://x.com/Michaelskywal))
 
-[返回畫廊](../../README_zh-TW.md#case-572) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 

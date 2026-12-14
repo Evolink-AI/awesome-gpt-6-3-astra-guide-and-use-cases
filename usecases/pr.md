@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### Case 927: [Short film · 3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (by [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[Back to gallery](../README.md#case-927) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

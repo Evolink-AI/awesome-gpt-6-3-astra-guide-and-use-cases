@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### Caso 812: [Cena·Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (por [@diegocabezas01](https://x.com/diegocabezas01))
 
-[Voltar à galeria](../../README_pt.md#case-812) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

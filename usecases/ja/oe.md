@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### 事例 878: [背景·Koi](https://x.com/notjazii/status/2131715277297787129) (作者 [@notjazii](https://x.com/notjazii))
 
-[一覧に戻る](../../README_ja.md#case-878) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

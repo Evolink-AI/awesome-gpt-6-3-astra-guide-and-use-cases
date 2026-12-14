@@ -1,7 +1,7 @@
 <a id="case-1143"></a>
 ### 案例 1143: [建模·燈具](https://x.com/csodafactory/status/2131600344660717881) (作者 [@csodafactory](https://x.com/csodafactory))
 
-[返回畫廊](../../README_zh-TW.md#case-1143) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1143) · GPT-6.3 Astra
 
 **先看輪廓，再檢查細節處的表面銜接。**
 

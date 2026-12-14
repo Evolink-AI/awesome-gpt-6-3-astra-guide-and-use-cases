@@ -1,7 +1,7 @@
 <a id="case-629"></a>
 ### Cas 629: [Décor·Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (par [@danikkk_wqs](https://x.com/danikkk_wqs))
 
-[Retour à la galerie](../../README_fr.md#case-629) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-629) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

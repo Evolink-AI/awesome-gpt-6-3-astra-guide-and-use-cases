@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### 案例 495: [短片·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (作者 [@chrisfirst](https://x.com/chrisfirst))
 
-[返回画廊](../../README_zh-CN.md#case-495) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

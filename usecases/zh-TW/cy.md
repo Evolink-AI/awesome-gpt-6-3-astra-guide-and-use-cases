@@ -1,7 +1,7 @@
 <a id="case-466"></a>
 ### 案例 466: [樂譜·樂譜圖像](https://x.com/aug5thmusic/status/2131891214815486186) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
 
-[返回畫廊](../../README_zh-TW.md#case-466) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-466) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

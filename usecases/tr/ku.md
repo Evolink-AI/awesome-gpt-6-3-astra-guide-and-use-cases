@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### Örnek 750: [3B model·Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (yazan [@erik_kokalj](https://x.com/erik_kokalj))
 
-[Galeriye dön](../../README_tr.md#case-750) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

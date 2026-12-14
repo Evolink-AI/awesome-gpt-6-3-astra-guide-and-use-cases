@@ -1,7 +1,7 @@
 <a id="case-1106"></a>
 ### 案例 1106: [短片·Möbius](https://x.com/kurumiku0712/status/2131611209661100369) (作者 [@kurumiku0712](https://x.com/kurumiku0712))
 
-[返回画廊](../../README_zh-CN.md#case-1106) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1106) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

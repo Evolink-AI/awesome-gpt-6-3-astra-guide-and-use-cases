@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### 案例 813: [MV剪輯·角色 @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (作者 [@sacher10610](https://x.com/sacher10610))
 
-[返回畫廊](../../README_zh-TW.md#case-813) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

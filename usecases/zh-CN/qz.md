@@ -1,7 +1,7 @@
 <a id="case-971"></a>
 ### 案例 971: [场景·EVE](https://x.com/iamai_omni/status/2131681563251560879) (作者 [@iamai_omni](https://x.com/iamai_omni))
 
-[返回画廊](../../README_zh-CN.md#case-971) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-971) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

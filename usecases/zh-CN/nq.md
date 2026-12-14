@@ -1,7 +1,7 @@
 <a id="case-854"></a>
 ### 案例 854: [游戏·Apex Postcard](https://x.com/PenguinWeb3/status/2131724115522531371) (作者 [@PenguinWeb3](https://x.com/PenguinWeb3))
 
-[返回画廊](../../README_zh-CN.md#case-854) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-854) · GPT-6.3 Astra
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 

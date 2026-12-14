@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### 案例 562: [音乐·管弦乐](https://x.com/Freeeman_Gordon/status/2131835317531664892) (作者 [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[返回画廊](../../README_zh-CN.md#case-562) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 

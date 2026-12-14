@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### Fall 449: [3D-Umgebung·Monet](https://x.com/afrop_afr/status/2131907185756229668) (von [@afrop_afr](https://x.com/afrop_afr))
 
-[Zur Galerie](../../README_de.md#case-449) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

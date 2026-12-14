@@ -1,7 +1,7 @@
 <a id="case-984"></a>
 ### 사례 984: [단편·Dragon @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (제작자 [@0xTanlang](https://x.com/0xTanlang))
 
-[갤러리로 돌아가기](../../README_ko.md#case-984) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-984) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

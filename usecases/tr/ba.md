@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### Örnek 406: [Teknik deney·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (yazan [@AgentMsgr](https://x.com/AgentMsgr))
 
-[Galeriye dön](../../README_tr.md#case-406) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

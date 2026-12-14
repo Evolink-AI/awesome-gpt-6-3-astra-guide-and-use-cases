@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### Пример 1100: [Звук Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (автор [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[К галерее](../../README_ru.md#case-1100) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

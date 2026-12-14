@@ -1,7 +1,7 @@
 <a id="case-856"></a>
 ### Cas 856: [Jeu·Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (par [@BerithPress](https://x.com/BerithPress))
 
-[Retour à la galerie](../../README_fr.md#case-856) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-856) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

@@ -1,7 +1,7 @@
 <a id="case-889"></a>
 ### Case 889: [Short film · Spring](https://x.com/leo114119/status/2131713172155277497) (by [@leo114119](https://x.com/leo114119))
 
-[Back to gallery](../README.md#case-889) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-889) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

@@ -1,7 +1,7 @@
 <a id="case-776"></a>
 ### 사례 776: [뮤직비디오·Suno @rei080717689](https://x.com/rei080717689/status/2131744970285695168) (제작자 [@rei080717689](https://x.com/rei080717689))
 
-[갤러리로 돌아가기](../../README_ko.md#case-776) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-776) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### Case 1144: [Short film · 权谋](https://x.com/xiangning0/status/2131600177840415118) (by [@xiangning0](https://x.com/xiangning0))
 
-[Back to gallery](../README.md#case-1144) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

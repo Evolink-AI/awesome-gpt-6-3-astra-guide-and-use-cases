@@ -1,7 +1,7 @@
 <a id="case-702"></a>
 ### Örnek 702: [Oyun demosu·Rooftop](https://x.com/ChaosWalk3r/status/2131775253349269734) (yazan [@ChaosWalk3r](https://x.com/ChaosWalk3r))
 
-[Galeriye dön](../../README_tr.md#case-702) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-702) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

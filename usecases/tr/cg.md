@@ -1,7 +1,7 @@
 <a id="case-448"></a>
 ### Örnek 448: [Oyun demosu·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (yazan [@dynamicwangs](https://x.com/dynamicwangs))
 
-[Galeriye dön](../../README_tr.md#case-448) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-448) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

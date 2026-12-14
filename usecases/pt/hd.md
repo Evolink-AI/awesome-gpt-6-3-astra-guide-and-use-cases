@@ -1,7 +1,7 @@
 <a id="case-625"></a>
 ### Caso 625: [Jogo·Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (por [@cahwar413](https://x.com/cahwar413))
 
-[Voltar à galeria](../../README_pt.md#case-625) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-625) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

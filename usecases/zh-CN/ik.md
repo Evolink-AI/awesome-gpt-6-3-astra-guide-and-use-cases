@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### 案例 668: [动作·WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (作者 [@xyz2maureen](https://x.com/xyz2maureen))
 
-[返回画廊](../../README_zh-CN.md#case-668) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

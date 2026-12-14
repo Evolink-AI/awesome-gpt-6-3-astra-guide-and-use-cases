@@ -1,7 +1,7 @@
 <a id="case-1055"></a>
 ### Пример 1055: [Монтаж Neon](https://x.com/369Serena/status/2131626759481180169) (автор [@369Serena](https://x.com/369Serena))
 
-[К галерее](../../README_ru.md#case-1055) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

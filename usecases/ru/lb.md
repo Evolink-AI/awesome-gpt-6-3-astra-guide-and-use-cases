@@ -1,7 +1,7 @@
 <a id="case-767"></a>
 ### Пример 767: [Макет Ski](https://x.com/ianneo_ai/status/2131746500971827541) (автор [@ianneo_ai](https://x.com/ianneo_ai))
 
-[К галерее](../../README_ru.md#case-767) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

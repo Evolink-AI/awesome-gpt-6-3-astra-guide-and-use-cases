@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### Caso 667: [Corto·玄霆](https://x.com/Dav338876/status/2131786777992257956) (por [@Dav338876](https://x.com/Dav338876))
 
-[Volver a la galería](../../README_es.md#case-667) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

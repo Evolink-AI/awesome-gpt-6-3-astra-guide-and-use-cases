@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### 사례 862: [동작·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (제작자 [@Canario19XX](https://x.com/Canario19XX))
 
-[갤러리로 돌아가기](../../README_ko.md#case-862) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 

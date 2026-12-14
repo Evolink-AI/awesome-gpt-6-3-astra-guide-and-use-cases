@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### Cas 628: [Décor·Expo](https://x.com/AI_News_KACKY/status/2131799858927620380) (par [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[Retour à la galerie](../../README_fr.md#case-628) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

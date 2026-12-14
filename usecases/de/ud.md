@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### Fall 1093: [3D-Modell·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (von [@Justin1219666](https://x.com/Justin1219666))
 
-[Zur Galerie](../../README_de.md#case-1093) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

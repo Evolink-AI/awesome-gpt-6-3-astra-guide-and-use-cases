@@ -1,7 +1,7 @@
 <a id="case-930"></a>
 ### Caso 930: [Curta·Gacha @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (por [@haru_yanagi](https://x.com/haru_yanagi))
 
-[Voltar à galeria](../../README_pt.md#case-930) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-930) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

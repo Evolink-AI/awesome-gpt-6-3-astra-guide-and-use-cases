@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### Örnek 925: [Tanıtım filmi·Capy](https://x.com/lnkiai/status/2131699738562920888) (yazan [@lnkiai](https://x.com/lnkiai))
 
-[Galeriye dön](../../README_tr.md#case-925) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

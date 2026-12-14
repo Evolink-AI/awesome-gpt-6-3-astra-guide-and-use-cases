@@ -1,7 +1,7 @@
 <a id="case-958"></a>
 ### Пример 958: [Кино Sky](https://x.com/m_ferreira28/status/2131687256788545581) (автор [@m_ferreira28](https://x.com/m_ferreira28))
 
-[К галерее](../../README_ru.md#case-958) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-958) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

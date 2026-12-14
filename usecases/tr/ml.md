@@ -1,7 +1,7 @@
 <a id="case-813"></a>
 ### Örnek 813: [Müzik klibi·Character @sacher10610](https://x.com/sacher10610/status/2131736298297643157) (yazan [@sacher10610](https://x.com/sacher10610))
 
-[Galeriye dön](../../README_tr.md#case-813) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-813) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

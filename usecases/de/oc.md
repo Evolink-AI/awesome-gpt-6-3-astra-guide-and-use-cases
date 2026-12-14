@@ -1,7 +1,7 @@
 <a id="case-876"></a>
 ### Fall 876: [Spieldemo·Six chapters](https://x.com/chongdashu/status/2131715650477584773) (von [@chongdashu](https://x.com/chongdashu))
 
-[Zur Galerie](../../README_de.md#case-876) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-876) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

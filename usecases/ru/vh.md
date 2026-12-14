@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### Пример 1133: [Игра VFX](https://x.com/morizou12011/status/2131604032494108868) (автор [@morizou12011](https://x.com/morizou12011))
 
-[К галерее](../../README_ru.md#case-1133) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

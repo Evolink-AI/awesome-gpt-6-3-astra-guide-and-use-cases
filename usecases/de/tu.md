@@ -1,7 +1,7 @@
 <a id="case-1074"></a>
 ### Fall 1074: [Musikvideo·Suno @DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) (von [@DokeiHi](https://x.com/DokeiHi))
 
-[Zur Galerie](../../README_de.md#case-1074) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-1074) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

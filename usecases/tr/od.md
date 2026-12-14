@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### Örnek 877: [Kısa film·Chips](https://x.com/mikepat711/status/2131715575730561401) (yazan [@mikepat711](https://x.com/mikepat711))
 
-[Galeriye dön](../../README_tr.md#case-877) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

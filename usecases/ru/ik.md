@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### Пример 668: [Жест WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (автор [@xyz2maureen](https://x.com/xyz2maureen))
 
-[К галерее](../../README_ru.md#case-668) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

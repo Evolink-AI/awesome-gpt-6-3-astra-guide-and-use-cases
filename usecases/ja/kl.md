@@ -1,7 +1,7 @@
 <a id="case-741"></a>
 ### 事例 741: [背景·Stanford](https://x.com/tunguz/status/2131755338353279484) (作者 [@tunguz](https://x.com/tunguz))
 
-[一覧に戻る](../../README_ja.md#case-741) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-741) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

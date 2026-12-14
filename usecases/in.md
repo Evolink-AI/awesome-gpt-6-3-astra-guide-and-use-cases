@@ -1,7 +1,7 @@
 <a id="case-671"></a>
 ### Case 671: [Short film · Mirror symmetry](https://x.com/morinomichi_311/status/2131785484749938703) (by [@morinomichi_311](https://x.com/morinomichi_311))
 
-[Back to gallery](../README.md#case-671) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-671) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

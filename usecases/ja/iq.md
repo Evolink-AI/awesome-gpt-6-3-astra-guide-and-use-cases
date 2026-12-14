@@ -1,7 +1,7 @@
 <a id="case-674"></a>
 ### 事例 674: [楽譜·Chords](https://x.com/marekl/status/2131784734069932418) (作者 [@marekl](https://x.com/marekl))
 
-[一覧に戻る](../../README_ja.md#case-674) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

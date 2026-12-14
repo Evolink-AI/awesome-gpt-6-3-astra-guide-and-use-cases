@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### Cas 630: [Partition·Karuizawa](https://x.com/nekr28/status/2131798639400104144) (par [@nekr28](https://x.com/nekr28))
 
-[Retour à la galerie](../../README_fr.md#case-630) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

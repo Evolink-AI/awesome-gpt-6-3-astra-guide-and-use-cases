@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### Fall 665: [Videoschnitt·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (von [@AIWarper](https://x.com/AIWarper))
 
-[Zur Galerie](../../README_de.md#case-665) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

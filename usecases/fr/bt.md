@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### Cas 425: [Clip·ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (par [@notoro_ai](https://x.com/notoro_ai))
 
-[Retour à la galerie](../../README_fr.md#case-425) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

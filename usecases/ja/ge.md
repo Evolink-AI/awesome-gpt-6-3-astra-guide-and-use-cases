@@ -1,7 +1,7 @@
 <a id="case-590"></a>
 ### 事例 590: [編集·Python](https://x.com/reach_vb/status/2131819093120471546) (作者 [@reach_vb](https://x.com/reach_vb))
 
-[一覧に戻る](../../README_ja.md#case-590) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

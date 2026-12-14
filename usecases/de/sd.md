@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### Fall 1021: [Kurzfilm·Creativity](https://x.com/alightinastorm/status/2131667152197583020) (von [@alightinastorm](https://x.com/alightinastorm))
 
-[Zur Galerie](../../README_de.md#case-1021) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

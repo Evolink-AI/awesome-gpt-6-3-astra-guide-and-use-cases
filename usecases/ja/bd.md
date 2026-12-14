@@ -1,7 +1,7 @@
 <a id="case-409"></a>
 ### 事例 409: [短編·Fantasy](https://x.com/siantgirl/status/2131947179938107848) (作者 [@siantgirl](https://x.com/siantgirl))
 
-[一覧に戻る](../../README_ja.md#case-409) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-409) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

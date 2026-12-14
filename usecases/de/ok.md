@@ -1,7 +1,7 @@
 <a id="case-884"></a>
 ### Fall 884: [Spieldemo·Dungeon](https://x.com/Qusai_Allaham/status/2131713794342621625) (von [@Qusai_Allaham](https://x.com/Qusai_Allaham))
 
-[Zur Galerie](../../README_de.md#case-884) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-884) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

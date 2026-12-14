@@ -1,7 +1,7 @@
 <a id="case-445"></a>
 ### Пример 445: [Опыт Office robots](https://x.com/localghost/status/2131909673792274477) (автор [@localghost](https://x.com/localghost))
 
-[К галерее](../../README_ru.md#case-445) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-445) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

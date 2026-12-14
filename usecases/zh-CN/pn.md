@@ -1,7 +1,7 @@
 <a id="case-923"></a>
 ### 案例 923: [插画·图层](https://x.com/korodesign/status/2131700335127515530) (作者 [@korodesign](https://x.com/korodesign))
 
-[返回画廊](../../README_zh-CN.md#case-923) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-923) · GPT-6.3 Astra
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 

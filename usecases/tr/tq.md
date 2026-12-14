@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### Örnek 1070: [3B ortam·Python](https://x.com/Leviwoyun/status/2131620077044994372) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Galeriye dön](../../README_tr.md#case-1070) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

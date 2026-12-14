@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### 사례 982: [공간·圆明园](https://x.com/Delroy715/status/2131678339857625329) (제작자 [@Delroy715](https://x.com/Delroy715))
 
-[갤러리로 돌아가기](../../README_ko.md#case-982) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

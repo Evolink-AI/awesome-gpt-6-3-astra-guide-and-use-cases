@@ -1,7 +1,7 @@
 <a id="case-924"></a>
 ### Caso 924: [Videoclipe·Illustration](https://x.com/oigami_777/status/2131700294593773721) (por [@oigami_777](https://x.com/oigami_777))
 
-[Voltar à galeria](../../README_pt.md#case-924) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-924) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

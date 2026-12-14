@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### Örnek 897: [3B ortam·Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (yazan [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[Galeriye dön](../../README_tr.md#case-897) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

@@ -1,7 +1,7 @@
 <a id="case-919"></a>
 ### Пример 919: [Опыт Town](https://x.com/AnikaCodes/status/2131702614626812082) (автор [@AnikaCodes](https://x.com/AnikaCodes))
 
-[К галерее](../../README_ru.md#case-919) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-919) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

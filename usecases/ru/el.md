@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### Пример 525: [Тест PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (автор [@rameadows](https://x.com/rameadows))
 
-[К галерее](../../README_ru.md#case-525) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **Отделите видимый результат от заявленных технических ограничений.**
 

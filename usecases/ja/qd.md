@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### 事例 949: [音楽映像·Original](https://x.com/COU194982032450/status/2131690775645741126) (作者 [@COU194982032450](https://x.com/COU194982032450))
 
-[一覧に戻る](../../README_ja.md#case-949) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

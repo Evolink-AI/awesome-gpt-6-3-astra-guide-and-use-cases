@@ -1,7 +1,7 @@
 <a id="case-1093"></a>
 ### Пример 1093: [Модель Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (автор [@Justin1219666](https://x.com/Justin1219666))
 
-[К галерее](../../README_ru.md#case-1093) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1093) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

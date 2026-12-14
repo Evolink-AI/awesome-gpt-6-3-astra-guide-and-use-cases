@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### 事例 1139: [短編·黑独山](https://x.com/zdz4vr/status/2131601771957301715) (作者 [@zdz4vr](https://x.com/zdz4vr))
 
-[一覧に戻る](../../README_ja.md#case-1139) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

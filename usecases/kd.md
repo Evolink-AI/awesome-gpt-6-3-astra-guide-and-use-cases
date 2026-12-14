@@ -1,7 +1,7 @@
 <a id="case-733"></a>
 ### Case 733: [Short film · Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (by [@abxxai](https://x.com/abxxai))
 
-[Back to gallery](../README.md#case-733) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-733) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

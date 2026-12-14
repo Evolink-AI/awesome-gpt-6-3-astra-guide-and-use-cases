@@ -1,7 +1,7 @@
 <a id="case-1098"></a>
 ### Caso 1098: [Escena·Revision](https://x.com/alin_zone/status/2131613273611247986) (por [@alin_zone](https://x.com/alin_zone))
 
-[Volver a la galería](../../README_es.md#case-1098) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1098) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1000"></a>
 ### Örnek 1000: [Kısa film·BMX](https://x.com/SahilPanhotra/status/2131670940987818235) (yazan [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Galeriye dön](../../README_tr.md#case-1000) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

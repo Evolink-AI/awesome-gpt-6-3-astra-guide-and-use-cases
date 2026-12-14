@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### Fall 853: [Spieldemo·EV racing](https://x.com/DistinctLee/status/2131724303699730654) (von [@DistinctLee](https://x.com/DistinctLee))
 
-[Zur Galerie](../../README_de.md#case-853) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

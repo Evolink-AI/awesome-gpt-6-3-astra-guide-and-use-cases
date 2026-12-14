@@ -1,7 +1,7 @@
 <a id="case-805"></a>
 ### Fall 805: [Musikvideo·Suno @RRRanyu_ai](https://x.com/RRRanyu_ai/status/2131737573668352452) (von [@RRRanyu_ai](https://x.com/RRRanyu_ai))
 
-[Zur Galerie](../../README_de.md#case-805) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-805) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

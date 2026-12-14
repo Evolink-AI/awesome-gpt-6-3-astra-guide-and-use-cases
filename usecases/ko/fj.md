@@ -1,7 +1,7 @@
 <a id="case-559"></a>
 ### 사례 559: [게임·Shooter](https://x.com/HagovWarhammer/status/2131836690650272155) (제작자 [@HagovWarhammer](https://x.com/HagovWarhammer))
 
-[갤러리로 돌아가기](../../README_ko.md#case-559) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-559) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

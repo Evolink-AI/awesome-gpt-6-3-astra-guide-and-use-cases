@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### 案例 841: [剪輯·亞歷山大大帝](https://x.com/imjustnewatai/status/2131729804185493842) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
 
-[返回畫廊](../../README_zh-TW.md#case-841) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

@@ -1,7 +1,7 @@
 <a id="case-712"></a>
 ### Пример 712: [Игра Three.js @majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) (автор [@majidmanzarpour](https://x.com/majidmanzarpour))
 
-[К галерее](../../README_ru.md#case-712) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-712) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

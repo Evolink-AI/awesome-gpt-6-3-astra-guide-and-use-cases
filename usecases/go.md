@@ -1,7 +1,7 @@
 <a id="case-600"></a>
 ### Case 600: [3D environment · Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (by [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Back to gallery](../README.md#case-600) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-600) · GPT-6.3 Astra
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 

@@ -1,7 +1,7 @@
 <a id="case-634"></a>
 ### Fall 634: [Kurzfilm·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (von [@reach_vb](https://x.com/reach_vb))
 
-[Zur Galerie](../../README_de.md#case-634) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-634) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

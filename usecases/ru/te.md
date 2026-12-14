@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### Пример 1058: [Звук NumPy](https://x.com/nakasyou0/status/2131626280206717416) (автор [@nakasyou0](https://x.com/nakasyou0))
 
-[К галерее](../../README_ru.md#case-1058) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

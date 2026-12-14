@@ -1,7 +1,7 @@
 <a id="case-603"></a>
 ### Cas 603: [Modèle·Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (par [@The_Alex](https://x.com/The_Alex))
 
-[Retour à la galerie](../../README_fr.md#case-603) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-603) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

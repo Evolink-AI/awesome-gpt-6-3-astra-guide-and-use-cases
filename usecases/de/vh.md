@@ -1,7 +1,7 @@
 <a id="case-1133"></a>
 ### Fall 1133: [Spieldemo·VFX](https://x.com/morizou12011/status/2131604032494108868) (von [@morizou12011](https://x.com/morizou12011))
 
-[Zur Galerie](../../README_de.md#case-1133) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

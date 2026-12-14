@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### 사례 502: [공간·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (제작자 [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[갤러리로 돌아가기](../../README_ko.md#case-502) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

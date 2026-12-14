@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### 案例 954: [場景·方壶胜境](https://x.com/trentct/status/2131689800948420682) (作者 [@trentct](https://x.com/trentct))
 
-[返回畫廊](../../README_zh-TW.md#case-954) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

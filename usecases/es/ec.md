@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### Caso 516: [Corto·Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (por [@flowersslop](https://x.com/flowersslop))
 
-[Volver a la galería](../../README_es.md#case-516) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

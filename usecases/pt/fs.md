@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### Caso 568: [Curta·Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (por [@baran__robin](https://x.com/baran__robin))
 
-[Voltar à galeria](../../README_pt.md#case-568) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

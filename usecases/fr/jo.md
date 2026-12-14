@@ -1,7 +1,7 @@
 <a id="case-708"></a>
 ### Cas 708: [Modèle·Three.js @MengTo](https://x.com/MengTo/status/2131771385957773449) (par [@MengTo](https://x.com/MengTo))
 
-[Retour à la galerie](../../README_fr.md#case-708) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-708) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

@@ -1,7 +1,7 @@
 <a id="case-1139"></a>
 ### Пример 1139: [Кино 黑独山](https://x.com/zdz4vr/status/2131601771957301715) (автор [@zdz4vr](https://x.com/zdz4vr))
 
-[К галерее](../../README_ru.md#case-1139) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1139) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

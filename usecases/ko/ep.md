@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### 사례 529: [공간·NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (제작자 [@zengtao197](https://x.com/zengtao197))
 
-[갤러리로 돌아가기](../../README_ko.md#case-529) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

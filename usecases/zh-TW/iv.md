@@ -1,7 +1,7 @@
 <a id="case-679"></a>
 ### 案例 679: [短片·餅乾騎士](https://x.com/0X_Vetra/status/2131783510503346576) (作者 [@0X_Vetra](https://x.com/0X_Vetra))
 
-[返回畫廊](../../README_zh-TW.md#case-679) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-679) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

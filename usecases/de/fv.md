@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### Fall 571: [Technikversuch·1654](https://x.com/DannyIO/status/2131831380246134890) (von [@DannyIO](https://x.com/DannyIO))
 
-[Zur Galerie](../../README_de.md#case-571) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

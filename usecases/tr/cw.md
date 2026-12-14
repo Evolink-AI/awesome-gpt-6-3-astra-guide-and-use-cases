@@ -1,7 +1,7 @@
 <a id="case-464"></a>
 ### Örnek 464: [3B model·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (yazan [@ForwardEditor](https://x.com/ForwardEditor))
 
-[Galeriye dön](../../README_tr.md#case-464) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-464) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

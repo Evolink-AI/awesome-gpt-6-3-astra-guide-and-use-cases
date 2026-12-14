@@ -1,7 +1,7 @@
 <a id="case-882"></a>
 ### 事例 882: [造形·Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (作者 [@hayushuu1ft](https://x.com/hayushuu1ft))
 
-[一覧に戻る](../../README_ja.md#case-882) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-882) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

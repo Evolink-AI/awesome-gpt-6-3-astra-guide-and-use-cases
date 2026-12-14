@@ -1,7 +1,7 @@
 <a id="case-444"></a>
 ### 事例 444: [背景·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (作者 [@IMAX_cinema](https://x.com/IMAX_cinema))
 
-[一覧に戻る](../../README_ja.md#case-444) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-444) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

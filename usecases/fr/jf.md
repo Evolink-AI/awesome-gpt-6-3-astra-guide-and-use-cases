@@ -1,7 +1,7 @@
 <a id="case-699"></a>
 ### Cas 699: [Jeu·Battlestone](https://x.com/morganlinton/status/2131776439552983229) (par [@morganlinton](https://x.com/morganlinton))
 
-[Retour à la galerie](../../README_fr.md#case-699) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-699) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

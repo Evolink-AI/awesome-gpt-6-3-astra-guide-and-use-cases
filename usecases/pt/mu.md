@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### Caso 822: [Movimento·60 fps](https://x.com/lkzxst/status/2131732711031402751) (por [@lkzxst](https://x.com/lkzxst))
 
-[Voltar à galeria](../../README_pt.md#case-822) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

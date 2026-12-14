@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### Caso 911: [Cena·Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (por [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[Voltar à galeria](../../README_pt.md#case-911) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

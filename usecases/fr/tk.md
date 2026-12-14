@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### Cas 1064: [Essai·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (par [@AILogDev](https://x.com/AILogDev))
 
-[Retour à la galerie](../../README_fr.md#case-1064) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

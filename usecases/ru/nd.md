@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### Пример 841: [Монтаж Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (автор [@imjustnewatai](https://x.com/imjustnewatai))
 
-[К галерее](../../README_ru.md#case-841) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

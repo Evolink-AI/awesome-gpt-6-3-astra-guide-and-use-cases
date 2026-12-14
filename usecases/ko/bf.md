@@ -1,7 +1,7 @@
 <a id="case-411"></a>
 ### 사례 411: [단편·Deadlock](https://x.com/DXtR_OW/status/2131943762959970543) (제작자 [@DXtR_OW](https://x.com/DXtR_OW))
 
-[갤러리로 돌아가기](../../README_ko.md#case-411) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-411) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

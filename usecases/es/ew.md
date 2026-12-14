@@ -1,7 +1,7 @@
 <a id="case-536"></a>
 ### Caso 536: [Juego·Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (por [@petergostev](https://x.com/petergostev))
 
-[Volver a la galería](../../README_es.md#case-536) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-536) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### Пример 992: [Мир New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[К галерее](../../README_ru.md#case-992) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

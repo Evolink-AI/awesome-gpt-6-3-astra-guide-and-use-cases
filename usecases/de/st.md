@@ -1,7 +1,7 @@
 <a id="case-1037"></a>
 ### Fall 1037: [3D-Umgebung·Blender @MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) (von [@MarcileneO61550](https://x.com/MarcileneO61550))
 
-[Zur Galerie](../../README_de.md#case-1037) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1037) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

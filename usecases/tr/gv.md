@@ -1,7 +1,7 @@
 <a id="case-607"></a>
 ### Örnek 607: [Kısa film·Time travel](https://x.com/AravSrinivas/status/2131810313263882598) (yazan [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Galeriye dön](../../README_tr.md#case-607) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-607) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

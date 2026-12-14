@@ -1,7 +1,7 @@
 <a id="case-496"></a>
 ### 事例 496: [模擬·Water](https://x.com/BlendiByl/status/2131872051397062794) (作者 [@BlendiByl](https://x.com/BlendiByl))
 
-[一覧に戻る](../../README_ja.md#case-496) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-496) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

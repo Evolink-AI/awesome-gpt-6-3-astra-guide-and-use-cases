@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### Örnek 752: [Tanıtım filmi·見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (yazan [@junhagemay](https://x.com/junhagemay))
 
-[Galeriye dön](../../README_tr.md#case-752) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

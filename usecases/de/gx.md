@@ -1,7 +1,7 @@
 <a id="case-609"></a>
 ### Fall 609: [3D-Umgebung·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (von [@Dimillian](https://x.com/Dimillian))
 
-[Zur Galerie](../../README_de.md#case-609) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-609) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

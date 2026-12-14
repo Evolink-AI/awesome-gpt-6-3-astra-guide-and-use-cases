@@ -1,7 +1,7 @@
 <a id="case-808"></a>
 ### Пример 808: [Игра Horror](https://x.com/kimmonismus/status/2131737136378659038) (автор [@kimmonismus](https://x.com/kimmonismus))
 
-[К галерее](../../README_ru.md#case-808) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-808) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### Caso 1020: [Curta·Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (por [@EianLu](https://x.com/EianLu))
 
-[Voltar à galeria](../../README_pt.md#case-1020) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

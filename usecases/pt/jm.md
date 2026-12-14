@@ -1,7 +1,7 @@
 <a id="case-706"></a>
 ### Caso 706: [Curta·Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (por [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Voltar à galeria](../../README_pt.md#case-706) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-706) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

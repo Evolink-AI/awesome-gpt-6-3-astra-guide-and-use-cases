@@ -1,7 +1,7 @@
 <a id="case-704"></a>
 ### Fall 704: [Oberflächendesign·Liquid Glass @double_asa](https://x.com/double_asa/status/2131772863501976055) (von [@double_asa](https://x.com/double_asa))
 
-[Zur Galerie](../../README_de.md#case-704) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-704) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

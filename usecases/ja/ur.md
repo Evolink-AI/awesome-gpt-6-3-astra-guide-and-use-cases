@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### 事例 1107: [造形·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (作者 [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[一覧に戻る](../../README_ja.md#case-1107) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

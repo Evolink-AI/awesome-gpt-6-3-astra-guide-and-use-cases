@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### 案例 705: [场景·水晶宫 @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (作者 [@AndrewGinns](https://x.com/AndrewGinns))
 
-[返回画廊](../../README_zh-CN.md#case-705) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

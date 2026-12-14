@@ -1,7 +1,7 @@
 <a id="case-840"></a>
 ### Пример 840: [Игра GTA @j4kcdq](https://x.com/j4kcdq/status/2131729804835885274) (автор [@j4kcdq](https://x.com/j4kcdq))
 
-[К галерее](../../README_ru.md#case-840) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-840) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

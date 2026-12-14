@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### 事例 1070: [背景·Python](https://x.com/Leviwoyun/status/2131620077044994372) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
 
-[一覧に戻る](../../README_ja.md#case-1070) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

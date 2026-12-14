@@ -1,7 +1,7 @@
 <a id="case-899"></a>
 ### 案例 899: [概念片·機器人角色扮演](https://x.com/jl19831113/status/2131710380787515518) (作者 [@jl19831113](https://x.com/jl19831113))
 
-[返回畫廊](../../README_zh-TW.md#case-899) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-899) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

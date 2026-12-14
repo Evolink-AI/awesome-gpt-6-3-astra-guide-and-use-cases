@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### Пример 500: [Жест Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (автор [@Nekoronda222](https://x.com/Nekoronda222))
 
-[К галерее](../../README_ru.md#case-500) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

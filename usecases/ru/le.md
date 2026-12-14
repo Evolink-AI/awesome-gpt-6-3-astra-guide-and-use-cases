@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### Пример 770: [Обзор 2015](https://x.com/YijiaHE1019/status/2131745854919004254) (автор [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[К галерее](../../README_ru.md#case-770) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

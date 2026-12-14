@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### Örnek 913: [3B ortam·C++](https://x.com/wdko/status/2131705534848082161) (yazan [@wdko](https://x.com/wdko))
 
-[Galeriye dön](../../README_tr.md#case-913) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

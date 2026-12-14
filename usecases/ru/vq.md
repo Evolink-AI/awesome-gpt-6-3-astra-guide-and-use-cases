@@ -1,7 +1,7 @@
 <a id="case-1142"></a>
 ### Пример 1142: [Кино はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (автор [@EARL_med_tw](https://x.com/EARL_med_tw))
 
-[К галерее](../../README_ru.md#case-1142) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1142) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

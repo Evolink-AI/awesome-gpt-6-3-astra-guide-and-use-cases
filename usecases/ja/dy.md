@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### 事例 502: [背景·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (作者 [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[一覧に戻る](../../README_ja.md#case-502) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### Cas 1130: [Montage·Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (par [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Retour à la galerie](../../README_fr.md#case-1130) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

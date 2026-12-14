@@ -1,7 +1,7 @@
 <a id="case-568"></a>
 ### Örnek 568: [Kısa film·Self-introduction](https://x.com/baran__robin/status/2131832887301329112) (yazan [@baran__robin](https://x.com/baran__robin))
 
-[Galeriye dön](../../README_tr.md#case-568) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-568) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

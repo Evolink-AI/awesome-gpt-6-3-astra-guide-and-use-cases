@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### Пример 451: [Кино Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (автор [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[К галерее](../../README_ru.md#case-451) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

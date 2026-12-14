@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### Örnek 666: [3B ortam·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (yazan [@HamidoAI1](https://x.com/HamidoAI1))
 
-[Galeriye dön](../../README_tr.md#case-666) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

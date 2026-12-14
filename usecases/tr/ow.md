@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### Örnek 896: [Kısa film·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (yazan [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[Galeriye dön](../../README_tr.md#case-896) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

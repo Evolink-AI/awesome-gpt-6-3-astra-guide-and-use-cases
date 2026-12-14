@@ -1,7 +1,7 @@
 <a id="case-825"></a>
 ### 事例 825: [検証·MSL](https://x.com/paseriINU/status/2131732107584295081) (作者 [@paseriINU](https://x.com/paseriINU))
 
-[一覧に戻る](../../README_ja.md#case-825) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-825) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

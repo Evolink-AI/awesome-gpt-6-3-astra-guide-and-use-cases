@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### Caso 413: [Escena·Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (por [@realEstateTrent](https://x.com/realEstateTrent))
 
-[Volver a la galería](../../README_es.md#case-413) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

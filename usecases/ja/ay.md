@@ -1,7 +1,7 @@
 <a id="case-394"></a>
 ### 事例 394: [検証·Miso](https://x.com/0interestrates/status/2131960796792099179) (作者 [@0interestrates](https://x.com/0interestrates))
 
-[一覧に戻る](../../README_ja.md#case-394) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-394) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-745"></a>
 ### Case 745: [Game demo · Map](https://x.com/LumenGameDev/status/2131753865142022325) (by [@LumenGameDev](https://x.com/LumenGameDev))
 
-[Back to gallery](../README.md#case-745) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-745) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

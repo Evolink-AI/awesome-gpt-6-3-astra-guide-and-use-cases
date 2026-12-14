@@ -1,7 +1,7 @@
 <a id="case-925"></a>
 ### 사례 925: [광고·Capy](https://x.com/lnkiai/status/2131699738562920888) (제작자 [@lnkiai](https://x.com/lnkiai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-925) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-925) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

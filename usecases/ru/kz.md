@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### Пример 755: [Мир 風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (автор [@sepianote](https://x.com/sepianote))
 
-[К галерее](../../README_ru.md#case-755) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### Örnek 452: [Oyun demosu·San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (yazan [@dimapyanov](https://x.com/dimapyanov))
 
-[Galeriye dön](../../README_tr.md#case-452) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

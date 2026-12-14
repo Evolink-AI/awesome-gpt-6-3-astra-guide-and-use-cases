@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### 案例 538: [場景·巴比倫](https://x.com/ARTiV3RSE/status/2131848350781620703) (作者 [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[返回畫廊](../../README_zh-TW.md#case-538) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

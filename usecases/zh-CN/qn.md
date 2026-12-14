@@ -1,7 +1,7 @@
 <a id="case-959"></a>
 ### 案例 959: [MV剪辑·吉他](https://x.com/brandyrs0802/status/2131687197820723502) (作者 [@brandyrs0802](https://x.com/brandyrs0802))
 
-[返回画廊](../../README_zh-CN.md#case-959) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

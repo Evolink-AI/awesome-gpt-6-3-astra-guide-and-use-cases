@@ -1,7 +1,7 @@
 <a id="case-497"></a>
 ### Örnek 497: [Kısa film·ECG](https://x.com/pridgenmd/status/2131870826349961606) (yazan [@pridgenmd](https://x.com/pridgenmd))
 
-[Galeriye dön](../../README_tr.md#case-497) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-497) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### 案例 782: [模擬·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[返回畫廊](../../README_zh-TW.md#case-782) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

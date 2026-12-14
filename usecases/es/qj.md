@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### Caso 955: [Montaje·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (por [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Volver a la galería](../../README_es.md#case-955) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-622"></a>
 ### Örnek 622: [Nota yazımı·Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (yazan [@nihui](https://x.com/nihui))
 
-[Galeriye dön](../../README_tr.md#case-622) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

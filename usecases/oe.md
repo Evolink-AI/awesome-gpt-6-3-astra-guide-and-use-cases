@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### Case 878: [3D environment · Koi](https://x.com/notjazii/status/2131715277297787129) (by [@notjazii](https://x.com/notjazii))
 
-[Back to gallery](../README.md#case-878) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

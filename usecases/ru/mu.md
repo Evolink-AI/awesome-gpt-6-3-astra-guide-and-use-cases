@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### Пример 822: [Жест 60 fps](https://x.com/lkzxst/status/2131732711031402751) (автор [@lkzxst](https://x.com/lkzxst))
 
-[К галерее](../../README_ru.md#case-822) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

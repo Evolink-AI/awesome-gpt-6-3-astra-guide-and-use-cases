@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### 案例 891: [復盤·足球 @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (作者 [@jgsestier](https://x.com/jgsestier))
 
-[返回畫廊](../../README_zh-TW.md#case-891) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **在關鍵動作處暫停，核對解說與畫面是否吻合。**
 

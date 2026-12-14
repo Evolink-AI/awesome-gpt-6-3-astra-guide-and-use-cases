@@ -1,7 +1,7 @@
 <a id="case-982"></a>
 ### Cas 982: [Décor·圆明园](https://x.com/Delroy715/status/2131678339857625329) (par [@Delroy715](https://x.com/Delroy715))
 
-[Retour à la galerie](../../README_fr.md#case-982) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-982) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

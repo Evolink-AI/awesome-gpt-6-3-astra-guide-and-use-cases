@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### Пример 791: [Игра Tycoon](https://x.com/nateliason/status/2131740942574973122) (автор [@nateliason](https://x.com/nateliason))
 
-[К галерее](../../README_ru.md#case-791) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

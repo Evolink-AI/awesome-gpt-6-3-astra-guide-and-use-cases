@@ -1,7 +1,7 @@
 <a id="case-522"></a>
 ### Örnek 522: [3B model·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (yazan [@alexgilev](https://x.com/alexgilev))
 
-[Galeriye dön](../../README_tr.md#case-522) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-522) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

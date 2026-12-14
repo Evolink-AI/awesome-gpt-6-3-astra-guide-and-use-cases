@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### Fall 635: [Spieldemo·Rio](https://x.com/magdiel_rb/status/2131796517593682083) (von [@magdiel_rb](https://x.com/magdiel_rb))
 
-[Zur Galerie](../../README_de.md#case-635) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

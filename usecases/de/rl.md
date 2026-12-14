@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### Fall 993: [3D-Modell·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (von [@ErenAILab](https://x.com/ErenAILab))
 
-[Zur Galerie](../../README_de.md#case-993) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

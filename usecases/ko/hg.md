@@ -1,7 +1,7 @@
 <a id="case-628"></a>
 ### 사례 628: [공간·Expo](https://x.com/AI_News_KACKY/status/2131799858927620380) (제작자 [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
-[갤러리로 돌아가기](../../README_ko.md#case-628) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-628) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

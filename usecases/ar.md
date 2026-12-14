@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### Case 387: [Technical experiment · FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (by [@0xfflock](https://x.com/0xfflock))
 
-[Back to gallery](../README.md#case-387) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

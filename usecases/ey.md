@@ -1,7 +1,7 @@
 <a id="case-538"></a>
 ### Case 538: [3D environment · Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (by [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
-[Back to gallery](../README.md#case-538) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-538) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

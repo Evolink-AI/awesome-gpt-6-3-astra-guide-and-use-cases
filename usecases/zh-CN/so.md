@@ -1,7 +1,7 @@
 <a id="case-1032"></a>
 ### 案例 1032: [建模·照片 @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (作者 [@oran_ge](https://x.com/oran_ge))
 
-[返回画廊](../../README_zh-CN.md#case-1032) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

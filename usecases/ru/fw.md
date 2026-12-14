@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### Пример 572: [Тест USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (автор [@Michaelskywal](https://x.com/Michaelskywal))
 
-[К галерее](../../README_ru.md#case-572) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

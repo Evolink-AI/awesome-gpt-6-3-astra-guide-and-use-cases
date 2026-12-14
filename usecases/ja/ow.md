@@ -1,7 +1,7 @@
 <a id="case-896"></a>
 ### 事例 896: [短編·ASCII](https://x.com/gadi_neelesh/status/2131710842773307445) (作者 [@gadi_neelesh](https://x.com/gadi_neelesh))
 
-[一覧に戻る](../../README_ja.md#case-896) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-896) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

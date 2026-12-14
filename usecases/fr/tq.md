@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### Cas 1070: [Décor·Python](https://x.com/Leviwoyun/status/2131620077044994372) (par [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Retour à la galerie](../../README_fr.md#case-1070) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

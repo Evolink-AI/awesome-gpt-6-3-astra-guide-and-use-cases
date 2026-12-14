@@ -1,7 +1,7 @@
 <a id="case-1126"></a>
 ### Caso 1126: [Corto·Three.js @midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) (por [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[Volver a la galería](../../README_es.md#case-1126) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1126) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

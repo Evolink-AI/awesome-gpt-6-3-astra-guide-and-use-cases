@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### Örnek 695: [Nota yazımı·MIDI](https://x.com/danniepicks/status/2131777772129251669) (yazan [@danniepicks](https://x.com/danniepicks))
 
-[Galeriye dön](../../README_tr.md#case-695) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

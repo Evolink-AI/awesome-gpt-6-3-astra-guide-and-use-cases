@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### Örnek 521: [Ses ve müzik·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (yazan [@bomberfish77](https://x.com/bomberfish77))
 
-[Galeriye dön](../../README_tr.md#case-521) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

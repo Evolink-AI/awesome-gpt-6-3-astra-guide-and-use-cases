@@ -1,7 +1,7 @@
 <a id="case-999"></a>
 ### Пример 999: [Кино Fireball](https://x.com/masato_51/status/2131671571995750495) (автор [@masato_51](https://x.com/masato_51))
 
-[К галерее](../../README_ru.md#case-999) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-999) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

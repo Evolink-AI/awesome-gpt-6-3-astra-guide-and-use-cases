@@ -1,7 +1,7 @@
 <a id="case-664"></a>
 ### 사례 664: [악보·Piano @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (제작자 [@WestRootGSO](https://x.com/WestRootGSO))
 
-[갤러리로 돌아가기](../../README_ko.md#case-664) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-664) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

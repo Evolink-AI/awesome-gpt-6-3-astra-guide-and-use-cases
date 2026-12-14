@@ -1,7 +1,7 @@
 <a id="case-420"></a>
 ### Örnek 420: [Kısa film·Café](https://x.com/Kashiko_AIart/status/2131925207028019537) (yazan [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
-[Galeriye dön](../../README_tr.md#case-420) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-420) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

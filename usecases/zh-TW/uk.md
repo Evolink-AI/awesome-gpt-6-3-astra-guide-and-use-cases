@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### 案例 1100: [音樂·節奏](https://x.com/Ada_Lovelace49/status/2131613138042916872) (作者 [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[返回畫廊](../../README_zh-TW.md#case-1100) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 

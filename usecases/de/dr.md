@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### Fall 495: [Kurzfilm·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (von [@chrisfirst](https://x.com/chrisfirst))
 
-[Zur Galerie](../../README_de.md#case-495) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

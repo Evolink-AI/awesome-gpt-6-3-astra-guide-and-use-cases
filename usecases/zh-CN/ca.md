@@ -1,7 +1,7 @@
 <a id="case-442"></a>
 ### 案例 442: [动作·Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (作者 [@grmchn4ai](https://x.com/grmchn4ai))
 
-[返回画廊](../../README_zh-CN.md#case-442) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-442) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

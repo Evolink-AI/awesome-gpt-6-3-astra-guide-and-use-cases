@@ -1,7 +1,7 @@
 <a id="case-503"></a>
 ### 事例 503: [音楽映像·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (作者 [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
-[一覧に戻る](../../README_ja.md#case-503) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

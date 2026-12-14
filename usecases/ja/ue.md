@@ -1,7 +1,7 @@
 <a id="case-1094"></a>
 ### 事例 1094: [背景·Voxel](https://x.com/op7418/status/2131614998304841943) (作者 [@op7418](https://x.com/op7418))
 
-[一覧に戻る](../../README_ja.md#case-1094) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1094) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-853"></a>
 ### 사례 853: [게임·EV racing](https://x.com/DistinctLee/status/2131724303699730654) (제작자 [@DistinctLee](https://x.com/DistinctLee))
 
-[갤러리로 돌아가기](../../README_ko.md#case-853) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-853) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

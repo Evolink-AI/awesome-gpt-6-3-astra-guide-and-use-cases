@@ -1,7 +1,7 @@
 <a id="case-880"></a>
 ### Case 880: [Short film · City](https://x.com/YxzRainy/status/2131715050457182567) (by [@YxzRainy](https://x.com/YxzRainy))
 
-[Back to gallery](../README.md#case-880) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-880) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

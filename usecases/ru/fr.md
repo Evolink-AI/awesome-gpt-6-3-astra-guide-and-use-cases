@@ -1,7 +1,7 @@
 <a id="case-567"></a>
 ### Пример 567: [Игра Minecraft @Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) (автор [@Angaisb_](https://x.com/Angaisb_))
 
-[К галерее](../../README_ru.md#case-567) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-567) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

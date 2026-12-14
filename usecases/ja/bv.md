@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### 事例 427: [画面·PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (作者 [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[一覧に戻る](../../README_ja.md#case-427) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

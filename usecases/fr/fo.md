@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### Cas 564: [Interface·Apps](https://x.com/soareso/status/2131835196043595877) (par [@soareso](https://x.com/soareso))
 
-[Retour à la galerie](../../README_fr.md#case-564) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **Identifiez la première action proposée et les distractions visuelles.**
 

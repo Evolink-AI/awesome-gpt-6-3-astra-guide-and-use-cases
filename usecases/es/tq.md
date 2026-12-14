@@ -1,7 +1,7 @@
 <a id="case-1070"></a>
 ### Caso 1070: [Escena·Python](https://x.com/Leviwoyun/status/2131620077044994372) (por [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Volver a la galería](../../README_es.md#case-1070) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

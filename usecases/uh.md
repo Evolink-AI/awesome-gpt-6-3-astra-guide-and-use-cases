@@ -1,7 +1,7 @@
 <a id="case-1097"></a>
 ### Case 1097: [3D environment · Crystal Palace @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (by [@Dimillian](https://x.com/Dimillian))
 
-[Back to gallery](../README.md#case-1097) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1097) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

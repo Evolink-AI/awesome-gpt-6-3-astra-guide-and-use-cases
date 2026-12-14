@@ -1,7 +1,7 @@
 <a id="case-768"></a>
 ### Пример 768: [Кино Humanity](https://x.com/ivanainai/status/2131746050108998072) (автор [@ivanainai](https://x.com/ivanainai))
 
-[К галерее](../../README_ru.md#case-768) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-768) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### 사례 782: [모의·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (제작자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[갤러리로 돌아가기](../../README_ko.md#case-782) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

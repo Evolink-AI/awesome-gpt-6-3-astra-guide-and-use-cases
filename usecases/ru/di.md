@@ -1,7 +1,7 @@
 <a id="case-486"></a>
 ### Пример 486: [Кино AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (автор [@justalexoki](https://x.com/justalexoki))
 
-[К галерее](../../README_ru.md#case-486) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-486) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

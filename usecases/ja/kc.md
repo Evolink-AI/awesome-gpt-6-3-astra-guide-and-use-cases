@@ -1,7 +1,7 @@
 <a id="case-732"></a>
 ### 事例 732: [ゲーム·GU Unchained](https://x.com/tMAIS0N/status/2131760428476928465) (作者 [@tMAIS0N](https://x.com/tMAIS0N))
 
-[一覧に戻る](../../README_ja.md#case-732) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-732) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

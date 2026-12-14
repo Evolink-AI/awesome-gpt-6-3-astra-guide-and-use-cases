@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### 案例 412: [场景·西湖](https://x.com/Nutllwhy/status/2131940822765695319) (作者 [@Nutllwhy](https://x.com/Nutllwhy))
 
-[返回画廊](../../README_zh-CN.md#case-412) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

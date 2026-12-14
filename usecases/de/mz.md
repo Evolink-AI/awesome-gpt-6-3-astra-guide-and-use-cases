@@ -1,7 +1,7 @@
 <a id="case-827"></a>
 ### Fall 827: [Spieldemo·烬月](https://x.com/leo114119/status/2131731543391437207) (von [@leo114119](https://x.com/leo114119))
 
-[Zur Galerie](../../README_de.md#case-827) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-827) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

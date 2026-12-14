@@ -1,7 +1,7 @@
 <a id="case-1094"></a>
 ### Пример 1094: [Мир Voxel](https://x.com/op7418/status/2131614998304841943) (автор [@op7418](https://x.com/op7418))
 
-[К галерее](../../README_ru.md#case-1094) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1094) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

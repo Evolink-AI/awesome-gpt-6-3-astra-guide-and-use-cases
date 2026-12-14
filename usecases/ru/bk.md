@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### Пример 416: [Игра Racing @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (автор [@vib3coded](https://x.com/vib3coded))
 
-[К галерее](../../README_ru.md#case-416) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

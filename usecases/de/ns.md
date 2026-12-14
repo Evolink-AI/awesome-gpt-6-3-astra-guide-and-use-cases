@@ -1,7 +1,7 @@
 <a id="case-856"></a>
 ### Fall 856: [Spieldemo·Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (von [@BerithPress](https://x.com/BerithPress))
 
-[Zur Galerie](../../README_de.md#case-856) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-856) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

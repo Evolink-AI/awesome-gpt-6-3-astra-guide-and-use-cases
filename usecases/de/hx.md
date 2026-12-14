@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### Fall 645: [3D-Umgebung·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (von [@VeniceAI](https://x.com/VeniceAI))
 
-[Zur Galerie](../../README_de.md#case-645) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

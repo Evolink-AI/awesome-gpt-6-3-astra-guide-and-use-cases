@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### Fall 658: [Bildstudie·Rain](https://x.com/argofowl/status/2131788938046246978) (von [@argofowl](https://x.com/argofowl))
 
-[Zur Galerie](../../README_de.md#case-658) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

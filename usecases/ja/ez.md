@@ -1,7 +1,7 @@
 <a id="case-539"></a>
 ### 事例 539: [短編·Hydraulics](https://x.com/csaba_kissi/status/2131845729417343070) (作者 [@csaba_kissi](https://x.com/csaba_kissi))
 
-[一覧に戻る](../../README_ja.md#case-539) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-539) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

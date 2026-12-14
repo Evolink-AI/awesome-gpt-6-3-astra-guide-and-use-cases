@@ -1,7 +1,7 @@
 <a id="case-807"></a>
 ### Örnek 807: [Oyun konsepti·City driving](https://x.com/jl19831113/status/2131737329802834275) (yazan [@jl19831113](https://x.com/jl19831113))
 
-[Galeriye dön](../../README_tr.md#case-807) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-807) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-791"></a>
 ### Örnek 791: [Oyun demosu·Tycoon](https://x.com/nateliason/status/2131740942574973122) (yazan [@nateliason](https://x.com/nateliason))
 
-[Galeriye dön](../../README_tr.md#case-791) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-791) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

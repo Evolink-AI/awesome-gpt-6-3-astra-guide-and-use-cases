@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### 事例 452: [ゲーム·San Francisco @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (作者 [@dimapyanov](https://x.com/dimapyanov))
 
-[一覧に戻る](../../README_ja.md#case-452) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

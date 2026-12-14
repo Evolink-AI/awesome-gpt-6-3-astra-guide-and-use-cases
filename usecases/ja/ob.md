@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### 事例 875: [造形·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (作者 [@hectorVFX](https://x.com/hectorVFX))
 
-[一覧に戻る](../../README_ja.md#case-875) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

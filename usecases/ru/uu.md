@@ -1,7 +1,7 @@
 <a id="case-1110"></a>
 ### Пример 1110: [Кино Interstellar](https://x.com/j4kcdq/status/2131609992218202535) (автор [@j4kcdq](https://x.com/j4kcdq))
 
-[К галерее](../../README_ru.md#case-1110) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1110) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

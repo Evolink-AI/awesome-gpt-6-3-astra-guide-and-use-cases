@@ -1,7 +1,7 @@
 <a id="case-861"></a>
 ### 사례 861: [악보·Music](https://x.com/farnam_violin/status/2131722419270197731) (제작자 [@farnam_violin](https://x.com/farnam_violin))
 
-[갤러리로 돌아가기](../../README_ko.md#case-861) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

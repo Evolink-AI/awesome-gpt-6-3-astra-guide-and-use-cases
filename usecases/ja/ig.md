@@ -1,7 +1,7 @@
 <a id="case-664"></a>
 ### 事例 664: [楽譜·Piano @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (作者 [@WestRootGSO](https://x.com/WestRootGSO))
 
-[一覧に戻る](../../README_ja.md#case-664) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-664) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

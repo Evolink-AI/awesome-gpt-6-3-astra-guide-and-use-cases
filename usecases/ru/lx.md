@@ -1,7 +1,7 @@
 <a id="case-789"></a>
 ### Пример 789: [Монтаж Interview](https://x.com/ronkavv/status/2131741740172251508) (автор [@ronkavv](https://x.com/ronkavv))
 
-[К галерее](../../README_ru.md#case-789) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

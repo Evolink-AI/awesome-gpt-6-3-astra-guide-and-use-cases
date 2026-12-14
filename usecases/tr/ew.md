@@ -1,7 +1,7 @@
 <a id="case-536"></a>
 ### Örnek 536: [Oyun demosu·Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (yazan [@petergostev](https://x.com/petergostev))
 
-[Galeriye dön](../../README_tr.md#case-536) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-536) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

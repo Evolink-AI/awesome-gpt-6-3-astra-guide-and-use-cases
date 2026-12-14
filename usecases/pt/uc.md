@@ -1,7 +1,7 @@
 <a id="case-1092"></a>
 ### Caso 1092: [Edição·Script](https://x.com/jamisafari/status/2131615258536235100) (por [@jamisafari](https://x.com/jamisafari))
 
-[Voltar à galeria](../../README_pt.md#case-1092) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1092) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

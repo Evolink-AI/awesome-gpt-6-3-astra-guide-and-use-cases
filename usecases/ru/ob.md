@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### Пример 875: [Модель Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (автор [@hectorVFX](https://x.com/hectorVFX))
 
-[К галерее](../../README_ru.md#case-875) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

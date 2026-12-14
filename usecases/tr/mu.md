@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### Örnek 822: [Hareket canlandırma·60 fps](https://x.com/lkzxst/status/2131732711031402751) (yazan [@lkzxst](https://x.com/lkzxst))
 
-[Galeriye dön](../../README_tr.md#case-822) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

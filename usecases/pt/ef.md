@@ -1,7 +1,7 @@
 <a id="case-519"></a>
 ### Caso 519: [Jogo·Strategy](https://x.com/GergelyOrosz/status/2131858958533181566) (por [@GergelyOrosz](https://x.com/GergelyOrosz))
 
-[Voltar à galeria](../../README_pt.md#case-519) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-519) · GPT-6.3 Astra
 
 **Use duas escalas para distinguir composição e textura.**
 

@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### Örnek 480: [Hareket canlandırma·Train](https://x.com/ryanvogel/status/2131885052086874347) (yazan [@ryanvogel](https://x.com/ryanvogel))
 
-[Galeriye dön](../../README_tr.md#case-480) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

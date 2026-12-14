@@ -1,7 +1,7 @@
 <a id="case-533"></a>
 ### Fall 533: [Spieldemo·Mecha @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (von [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Zur Galerie](../../README_de.md#case-533) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-533) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

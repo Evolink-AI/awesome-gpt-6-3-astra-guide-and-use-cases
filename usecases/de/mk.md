@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### Fall 812: [3D-Umgebung·Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (von [@diegocabezas01](https://x.com/diegocabezas01))
 
-[Zur Galerie](../../README_de.md#case-812) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

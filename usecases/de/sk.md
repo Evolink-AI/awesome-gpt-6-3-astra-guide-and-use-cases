@@ -1,7 +1,7 @@
 <a id="case-1028"></a>
 ### Fall 1028: [3D-Modell·Procedural](https://x.com/SamGCoder/status/2131664668850790627) (von [@SamGCoder](https://x.com/SamGCoder))
 
-[Zur Galerie](../../README_de.md#case-1028) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1028) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

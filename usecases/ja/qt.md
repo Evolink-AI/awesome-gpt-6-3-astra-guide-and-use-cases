@@ -1,7 +1,7 @@
 <a id="case-965"></a>
 ### 事例 965: [造形·Python](https://x.com/Leviwoyun/status/2131683780322836545) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
 
-[一覧に戻る](../../README_ja.md#case-965) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-965) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

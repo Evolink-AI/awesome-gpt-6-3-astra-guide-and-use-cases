@@ -1,7 +1,7 @@
 <a id="case-599"></a>
 ### 사례 599: [공간·Home @doomdave](https://x.com/doomdave/status/2131814818164424718) (제작자 [@doomdave](https://x.com/doomdave))
 
-[갤러리로 돌아가기](../../README_ko.md#case-599) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-599) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

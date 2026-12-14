@@ -1,7 +1,7 @@
 <a id="case-386"></a>
 ### Пример 386: [Жест Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (автор [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[К галерее](../../README_ru.md#case-386) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-386) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

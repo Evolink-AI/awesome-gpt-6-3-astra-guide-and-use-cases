@@ -1,7 +1,7 @@
 <a id="case-610"></a>
 ### Fall 610: [Musikvideo·Reference material](https://x.com/rai_kotonoha/status/2131809451514683473) (von [@rai_kotonoha](https://x.com/rai_kotonoha))
 
-[Zur Galerie](../../README_de.md#case-610) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-610) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

@@ -1,7 +1,7 @@
 <a id="case-428"></a>
 ### Örnek 428: [Tanıtım filmi·StackChan](https://x.com/cgnot996/status/2131920692832796901) (yazan [@cgnot996](https://x.com/cgnot996))
 
-[Galeriye dön](../../README_tr.md#case-428) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-428) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

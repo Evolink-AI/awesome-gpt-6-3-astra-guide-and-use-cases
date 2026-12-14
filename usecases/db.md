@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### Case 479: [3D model · Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (by [@sibucho_labo](https://x.com/sibucho_labo))
 
-[Back to gallery](../README.md#case-479) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

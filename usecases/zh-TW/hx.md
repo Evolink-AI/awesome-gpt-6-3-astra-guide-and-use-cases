@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### 案例 645: [場景·Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (作者 [@VeniceAI](https://x.com/VeniceAI))
 
-[返回畫廊](../../README_zh-TW.md#case-645) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

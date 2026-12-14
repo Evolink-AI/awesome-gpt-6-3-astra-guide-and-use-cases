@@ -1,7 +1,7 @@
 <a id="case-966"></a>
 ### 사례 966: [단편·Anime @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (제작자 [@athrix_codes](https://x.com/athrix_codes))
 
-[갤러리로 돌아가기](../../README_ko.md#case-966) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-966) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-926"></a>
 ### Пример 926: [Мир Red Fort](https://x.com/KrishnaBuildsAI/status/2131698233122636147) (автор [@KrishnaBuildsAI](https://x.com/KrishnaBuildsAI))
 
-[К галерее](../../README_ru.md#case-926) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-926) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

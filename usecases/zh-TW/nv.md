@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### 案例 859: [場景·West Pier](https://x.com/charliejhills/status/2131723139512217715) (作者 [@charliejhills](https://x.com/charliejhills))
 
-[返回畫廊](../../README_zh-TW.md#case-859) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

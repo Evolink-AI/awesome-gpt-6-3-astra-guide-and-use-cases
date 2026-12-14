@@ -1,7 +1,7 @@
 <a id="case-388"></a>
 ### Пример 388: [Игра Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (автор [@chunxiangai](https://x.com/chunxiangai))
 
-[К галерее](../../README_ru.md#case-388) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-388) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

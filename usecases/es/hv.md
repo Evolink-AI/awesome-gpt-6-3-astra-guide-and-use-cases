@@ -1,7 +1,7 @@
 <a id="case-643"></a>
 ### Caso 643: [Videoclip·Suno @tsuchinao83](https://x.com/tsuchinao83/status/2131795068814238181) (por [@tsuchinao83](https://x.com/tsuchinao83))
 
-[Volver a la galería](../../README_es.md#case-643) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-643) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-971"></a>
 ### Fall 971: [3D-Umgebung·EVE](https://x.com/iamai_omni/status/2131681563251560879) (von [@iamai_omni](https://x.com/iamai_omni))
 
-[Zur Galerie](../../README_de.md#case-971) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-971) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

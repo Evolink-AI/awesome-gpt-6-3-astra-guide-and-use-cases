@@ -1,7 +1,7 @@
 <a id="case-897"></a>
 ### Пример 897: [Мир Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (автор [@OiiOii_AI](https://x.com/OiiOii_AI))
 
-[К галерее](../../README_ru.md#case-897) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-897) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

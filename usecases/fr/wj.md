@@ -1,7 +1,7 @@
 <a id="case-1171"></a>
 ### Cas 1171: [Modèle·Railway carriage](https://x.com/watayuki_334BM/status/2131655523133218898) (par [@watayuki_334BM](https://x.com/watayuki_334BM))
 
-[Retour à la galerie](../../README_fr.md#case-1171) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

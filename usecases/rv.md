@@ -1,7 +1,7 @@
 <a id="case-1003"></a>
 ### Case 1003: [Technical experiment · HTML @ShazXcode](https://x.com/ShazXcode/status/2131670509154930991) (by [@ShazXcode](https://x.com/ShazXcode))
 
-[Back to gallery](../README.md#case-1003) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1003) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

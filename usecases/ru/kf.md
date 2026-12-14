@@ -1,7 +1,7 @@
 <a id="case-735"></a>
 ### Пример 735: [Этюд Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (автор [@developedbyed](https://x.com/developedbyed))
 
-[К галерее](../../README_ru.md#case-735) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-735) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

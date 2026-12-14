@@ -1,7 +1,7 @@
 <a id="case-574"></a>
 ### 事例 574: [ゲーム·Godot](https://x.com/kiyoshi_shin/status/2131826236519489812) (作者 [@kiyoshi_shin](https://x.com/kiyoshi_shin))
 
-[一覧に戻る](../../README_ja.md#case-574) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-574) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

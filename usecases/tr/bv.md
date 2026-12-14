@@ -1,7 +1,7 @@
 <a id="case-427"></a>
 ### Örnek 427: [Arayüz tasarımı·PowerPoint](https://x.com/yamachan_ai_log/status/2131921918324592919) (yazan [@yamachan_ai_log](https://x.com/yamachan_ai_log))
 
-[Galeriye dön](../../README_tr.md#case-427) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-427) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

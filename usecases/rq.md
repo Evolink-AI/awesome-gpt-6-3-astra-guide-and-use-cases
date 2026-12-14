@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### Case 998: [Visual study · Anime](https://x.com/yygqdkqk/status/2131672577596924182) (by [@yygqdkqk](https://x.com/yygqdkqk))
 
-[Back to gallery](../README.md#case-998) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **Inspect the image at two scales to separate composition from surface detail.**
 

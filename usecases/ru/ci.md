@@ -1,7 +1,7 @@
 <a id="case-450"></a>
 ### Пример 450: [Звук Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (автор [@velzied](https://x.com/velzied))
 
-[К галерее](../../README_ru.md#case-450) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-450) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

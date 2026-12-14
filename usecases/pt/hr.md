@@ -1,7 +1,7 @@
 <a id="case-639"></a>
 ### Caso 639: [Música·Yodel](https://x.com/cocktailpeanut/status/2131795830822572159) (por [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[Voltar à galeria](../../README_pt.md#case-639) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-639) · GPT-6.3 Astra
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 

@@ -1,7 +1,7 @@
 <a id="case-409"></a>
 ### Örnek 409: [Kısa film·Fantasy](https://x.com/siantgirl/status/2131947179938107848) (yazan [@siantgirl](https://x.com/siantgirl))
 
-[Galeriye dön](../../README_tr.md#case-409) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-409) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

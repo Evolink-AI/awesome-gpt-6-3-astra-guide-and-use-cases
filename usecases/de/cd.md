@@ -1,7 +1,7 @@
 <a id="case-445"></a>
 ### Fall 445: [Simulationsversuch·Office robots](https://x.com/localghost/status/2131909673792274477) (von [@localghost](https://x.com/localghost))
 
-[Zur Galerie](../../README_de.md#case-445) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-445) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

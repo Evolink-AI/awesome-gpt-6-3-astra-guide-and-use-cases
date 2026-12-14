@@ -1,7 +1,7 @@
 <a id="case-632"></a>
 ### Case 632: [3D environment · Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (by [@haydenbleasel](https://x.com/haydenbleasel))
 
-[Back to gallery](../README.md#case-632) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-632) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

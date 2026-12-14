@@ -1,7 +1,7 @@
 <a id="case-812"></a>
 ### Case 812: [3D environment · Bellagio](https://x.com/diegocabezas01/status/2131736325703536980) (by [@diegocabezas01](https://x.com/diegocabezas01))
 
-[Back to gallery](../README.md#case-812) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-812) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

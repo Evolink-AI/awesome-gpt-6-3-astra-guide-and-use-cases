@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### Caso 991: [Escena·Tokyo Tower](https://x.com/hak/status/2131675526834348206) (por [@hak](https://x.com/hak))
 
-[Volver a la galería](../../README_es.md#case-991) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

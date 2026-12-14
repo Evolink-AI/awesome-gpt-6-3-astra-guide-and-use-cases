@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### Caso 731: [Movimiento·VRM](https://x.com/hajimetwi3/status/2131760961291981154) (por [@hajimetwi3](https://x.com/hajimetwi3))
 
-[Volver a la galería](../../README_es.md#case-731) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

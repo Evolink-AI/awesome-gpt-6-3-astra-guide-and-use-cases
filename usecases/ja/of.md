@@ -1,7 +1,7 @@
 <a id="case-879"></a>
 ### 事例 879: [音楽映像·Workshop](https://x.com/koch0/status/2131715147886633115) (作者 [@koch0](https://x.com/koch0))
 
-[一覧に戻る](../../README_ja.md#case-879) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-879) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### Cas 695: [Partition·MIDI](https://x.com/danniepicks/status/2131777772129251669) (par [@danniepicks](https://x.com/danniepicks))
 
-[Retour à la galerie](../../README_fr.md#case-695) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

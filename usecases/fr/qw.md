@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### Cas 968: [Film·History](https://x.com/HarveenChadha/status/2131683015575400528) (par [@HarveenChadha](https://x.com/HarveenChadha))
 
-[Retour à la galerie](../../README_fr.md#case-968) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

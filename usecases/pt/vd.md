@@ -1,7 +1,7 @@
 <a id="case-1129"></a>
 ### Caso 1129: [Cena·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (por [@nicekate8888](https://x.com/nicekate8888))
 
-[Voltar à galeria](../../README_pt.md#case-1129) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1129) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

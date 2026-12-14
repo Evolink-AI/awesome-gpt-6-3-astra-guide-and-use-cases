@@ -1,7 +1,7 @@
 <a id="case-985"></a>
 ### 事例 985: [動作·きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (作者 [@spiral_666_life](https://x.com/spiral_666_life))
 
-[一覧に戻る](../../README_ja.md#case-985) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-985) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

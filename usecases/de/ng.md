@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### Fall 844: [Kurzfilm·Music theory](https://x.com/rvm0n_/status/2131728130058645597) (von [@rvm0n_](https://x.com/rvm0n_))
 
-[Zur Galerie](../../README_de.md#case-844) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### Caso 391: [Prueba·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (por [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[Volver a la galería](../../README_es.md#case-391) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 

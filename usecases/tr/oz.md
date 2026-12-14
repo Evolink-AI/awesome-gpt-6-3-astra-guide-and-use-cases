@@ -1,7 +1,7 @@
 <a id="case-899"></a>
 ### Örnek 899: [Oyun konsepti·Robot RPG](https://x.com/jl19831113/status/2131710380787515518) (yazan [@jl19831113](https://x.com/jl19831113))
 
-[Galeriye dön](../../README_tr.md#case-899) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-899) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

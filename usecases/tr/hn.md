@@ -1,7 +1,7 @@
 <a id="case-635"></a>
 ### Örnek 635: [Oyun demosu·Rio](https://x.com/magdiel_rb/status/2131796517593682083) (yazan [@magdiel_rb](https://x.com/magdiel_rb))
 
-[Galeriye dön](../../README_tr.md#case-635) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-635) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

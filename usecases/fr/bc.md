@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### Cas 408: [Film·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (par [@studio_yebisu](https://x.com/studio_yebisu))
 
-[Retour à la galerie](../../README_fr.md#case-408) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-533"></a>
 ### 案例 533: [游戲·機甲 @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[返回畫廊](../../README_zh-TW.md#case-533) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-533) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

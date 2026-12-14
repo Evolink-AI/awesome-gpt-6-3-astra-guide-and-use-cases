@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### Fall 408: [Kurzfilm·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (von [@studio_yebisu](https://x.com/studio_yebisu))
 
-[Zur Galerie](../../README_de.md#case-408) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

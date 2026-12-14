@@ -1,7 +1,7 @@
 <a id="case-659"></a>
 ### Case 659: [Game demo · Browser @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (by [@ryma_jp](https://x.com/ryma_jp))
 
-[Back to gallery](../README.md#case-659) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-659) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

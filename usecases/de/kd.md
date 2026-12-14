@@ -1,7 +1,7 @@
 <a id="case-733"></a>
 ### Fall 733: [Kurzfilm·Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (von [@abxxai](https://x.com/abxxai))
 
-[Zur Galerie](../../README_de.md#case-733) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-733) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

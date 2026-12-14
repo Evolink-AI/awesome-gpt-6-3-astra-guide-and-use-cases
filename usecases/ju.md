@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### Case 714: [Game demo · Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (by [@Lummox_eth](https://x.com/Lummox_eth))
 
-[Back to gallery](../README.md#case-714) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

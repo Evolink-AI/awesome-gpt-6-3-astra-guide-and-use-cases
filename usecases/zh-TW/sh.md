@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### 案例 1025: [短片·光線追蹤](https://x.com/karyabangjumawa/status/2131666078208274535) (作者 [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[返回畫廊](../../README_zh-TW.md#case-1025) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### 案例 877: [短片·芯片製造](https://x.com/mikepat711/status/2131715575730561401) (作者 [@mikepat711](https://x.com/mikepat711))
 
-[返回畫廊](../../README_zh-TW.md#case-877) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

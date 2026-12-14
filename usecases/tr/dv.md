@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### Örnek 499: [3B model·Serenity](https://x.com/martin_casado/status/2131870214698778818) (yazan [@martin_casado](https://x.com/martin_casado))
 
-[Galeriye dön](../../README_tr.md#case-499) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

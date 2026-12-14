@@ -1,7 +1,7 @@
 <a id="case-562"></a>
 ### Örnek 562: [Ses ve müzik·Orchestra](https://x.com/Freeeman_Gordon/status/2131835317531664892) (yazan [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
-[Galeriye dön](../../README_tr.md#case-562) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-1025"></a>
 ### Case 1025: [Short film · Ray tracing](https://x.com/karyabangjumawa/status/2131666078208274535) (by [@karyabangjumawa](https://x.com/karyabangjumawa))
 
-[Back to gallery](../README.md#case-1025) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

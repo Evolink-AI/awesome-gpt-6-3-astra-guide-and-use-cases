@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### 案例 1064: [实验·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (作者 [@AILogDev](https://x.com/AILogDev))
 
-[返回画廊](../../README_zh-CN.md#case-1064) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

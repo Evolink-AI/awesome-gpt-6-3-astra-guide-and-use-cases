@@ -1,7 +1,7 @@
 <a id="case-517"></a>
 ### Caso 517: [Escena·Alexandria](https://x.com/ramintahbaz/status/2131859966751613432) (por [@ramintahbaz](https://x.com/ramintahbaz))
 
-[Volver a la galería](../../README_es.md#case-517) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-517) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1022"></a>
 ### Cas 1022: [Modèle·Illustration](https://x.com/akakuma0219/status/2131667015366828162) (par [@akakuma0219](https://x.com/akakuma0219))
 
-[Retour à la galerie](../../README_fr.md#case-1022) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1022) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

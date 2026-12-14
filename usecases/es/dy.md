@@ -1,7 +1,7 @@
 <a id="case-502"></a>
 ### Caso 502: [Escena·O’Neill](https://x.com/Dr_Singularity/status/2131869270233522260) (por [@Dr_Singularity](https://x.com/Dr_Singularity))
 
-[Volver a la galería](../../README_es.md#case-502) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-502) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

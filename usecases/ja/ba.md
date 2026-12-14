@@ -1,7 +1,7 @@
 <a id="case-406"></a>
 ### 事例 406: [検証·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (作者 [@AgentMsgr](https://x.com/AgentMsgr))
 
-[一覧に戻る](../../README_ja.md#case-406) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-406) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

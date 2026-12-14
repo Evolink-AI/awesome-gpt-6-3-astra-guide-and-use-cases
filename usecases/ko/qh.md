@@ -1,7 +1,7 @@
 <a id="case-953"></a>
 ### 사례 953: [뮤직비디오·Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (제작자 [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[갤러리로 돌아가기](../../README_ko.md#case-953) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

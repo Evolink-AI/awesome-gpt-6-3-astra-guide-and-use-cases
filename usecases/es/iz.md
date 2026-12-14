@@ -1,7 +1,7 @@
 <a id="case-683"></a>
 ### Caso 683: [Corto·Chair](https://x.com/Zyphorrl/status/2131781987471921551) (por [@Zyphorrl](https://x.com/Zyphorrl))
 
-[Volver a la galería](../../README_es.md#case-683) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-683) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

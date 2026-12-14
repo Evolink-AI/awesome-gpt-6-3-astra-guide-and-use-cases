@@ -1,7 +1,7 @@
 <a id="case-932"></a>
 ### Пример 932: [Игра Racing @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (автор [@Xiemaimai610](https://x.com/Xiemaimai610))
 
-[К галерее](../../README_ru.md#case-932) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-932) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

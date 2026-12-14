@@ -1,7 +1,7 @@
 <a id="case-809"></a>
 ### 사례 809: [화면·Chat](https://x.com/kanon_chikin/status/2131736933298848128) (제작자 [@kanon_chikin](https://x.com/kanon_chikin))
 
-[갤러리로 돌아가기](../../README_ko.md#case-809) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-809) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

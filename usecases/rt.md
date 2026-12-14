@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### Case 1001: [Promotional film · Harness](https://x.com/peculiarvivek/status/2131670818539401334) (by [@peculiarvivek](https://x.com/peculiarvivek))
 
-[Back to gallery](../README.md#case-1001) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **Watch once without sound and mark when the subject becomes clear.**
 

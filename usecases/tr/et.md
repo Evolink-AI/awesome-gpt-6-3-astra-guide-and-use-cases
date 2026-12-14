@@ -1,7 +1,7 @@
 <a id="case-533"></a>
 ### Örnek 533: [Oyun demosu·Mecha @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (yazan [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Galeriye dön](../../README_tr.md#case-533) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-533) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-985"></a>
 ### Fall 985: [Bewegungsstudie·きなぼう](https://x.com/spiral_666_life/status/2131677709323624854) (von [@spiral_666_life](https://x.com/spiral_666_life))
 
-[Zur Galerie](../../README_de.md#case-985) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-985) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

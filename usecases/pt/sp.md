@@ -1,7 +1,7 @@
 <a id="case-1033"></a>
 ### Caso 1033: [Curta·Dragon @j4kcdq](https://x.com/j4kcdq/status/2131661044225614059) (por [@j4kcdq](https://x.com/j4kcdq))
 
-[Voltar à galeria](../../README_pt.md#case-1033) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1033) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

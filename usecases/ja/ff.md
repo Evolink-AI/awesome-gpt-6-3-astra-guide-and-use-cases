@@ -1,7 +1,7 @@
 <a id="case-555"></a>
 ### 事例 555: [ゲーム·VRChat](https://x.com/pichikyo/status/2131838967578521843) (作者 [@pichikyo](https://x.com/pichikyo))
 
-[一覧に戻る](../../README_ja.md#case-555) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-555) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

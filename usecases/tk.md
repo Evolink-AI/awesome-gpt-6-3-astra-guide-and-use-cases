@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### Case 1064: [Technical experiment · Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (by [@AILogDev](https://x.com/AILogDev))
 
-[Back to gallery](../README.md#case-1064) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

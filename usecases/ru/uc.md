@@ -1,7 +1,7 @@
 <a id="case-1092"></a>
 ### Пример 1092: [Монтаж Script](https://x.com/jamisafari/status/2131615258536235100) (автор [@jamisafari](https://x.com/jamisafari))
 
-[К галерее](../../README_ru.md#case-1092) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1092) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

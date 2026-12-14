@@ -1,7 +1,7 @@
 <a id="case-709"></a>
 ### Caso 709: [Movimiento·Monocular](https://x.com/DerekNee/status/2131771166012661948) (por [@DerekNee](https://x.com/DerekNee))
 
-[Volver a la galería](../../README_es.md#case-709) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-709) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

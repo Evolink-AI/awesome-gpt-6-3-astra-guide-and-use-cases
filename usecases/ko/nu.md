@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### 사례 858: [편집·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (제작자 [@Aonox3](https://x.com/Aonox3))
 
-[갤러리로 돌아가기](../../README_ko.md#case-858) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-672"></a>
 ### Fall 672: [Werbefilm·Minimalism](https://x.com/jaesmail/status/2131785325962035277) (von [@jaesmail](https://x.com/jaesmail))
 
-[Zur Galerie](../../README_de.md#case-672) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-672) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

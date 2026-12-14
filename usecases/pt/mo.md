@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### Caso 816: [Cena·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (por [@m_ferreira28](https://x.com/m_ferreira28))
 
-[Voltar à galeria](../../README_pt.md#case-816) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

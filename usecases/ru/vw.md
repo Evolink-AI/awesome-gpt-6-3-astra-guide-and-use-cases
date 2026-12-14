@@ -1,7 +1,7 @@
 <a id="case-1148"></a>
 ### Пример 1148: [Игра Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (автор [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
-[К галерее](../../README_ru.md#case-1148) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

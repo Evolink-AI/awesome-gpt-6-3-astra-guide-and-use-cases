@@ -1,7 +1,7 @@
 <a id="case-930"></a>
 ### 案例 930: [短片·抽卡 @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (作者 [@haru_yanagi](https://x.com/haru_yanagi))
 
-[返回画廊](../../README_zh-CN.md#case-930) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-930) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

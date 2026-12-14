@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### 案例 387: [實驗·FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (作者 [@0xfflock](https://x.com/0xfflock))
 
-[返回畫廊](../../README_zh-TW.md#case-387) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

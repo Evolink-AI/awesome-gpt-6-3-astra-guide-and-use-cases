@@ -1,7 +1,7 @@
 <a id="case-1141"></a>
 ### Caso 1141: [Movimento·菲比](https://x.com/forgivingbaby/status/2131600749062963609) (por [@forgivingbaby](https://x.com/forgivingbaby))
 
-[Voltar à galeria](../../README_pt.md#case-1141) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 

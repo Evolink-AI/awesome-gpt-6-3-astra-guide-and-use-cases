@@ -1,7 +1,7 @@
 <a id="case-826"></a>
 ### 事例 826: [短編·武蔵小山](https://x.com/musashi_koyama/status/2131731625939816725) (作者 [@musashi_koyama](https://x.com/musashi_koyama))
 
-[一覧に戻る](../../README_ja.md#case-826) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-826) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

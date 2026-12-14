@@ -1,7 +1,7 @@
 <a id="case-537"></a>
 ### 事例 537: [解説·Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (作者 [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
-[一覧に戻る](../../README_ja.md#case-537) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-537) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

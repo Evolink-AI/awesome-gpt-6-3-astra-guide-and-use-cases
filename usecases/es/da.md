@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### Caso 478: [Movimiento·Sprint](https://x.com/papertoplay/status/2131886823366598800) (por [@papertoplay](https://x.com/papertoplay))
 
-[Volver a la galería](../../README_es.md#case-478) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

@@ -1,7 +1,7 @@
 <a id="case-846"></a>
 ### Case 846: [Game demo · GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (by [@shub0414](https://x.com/shub0414))
 
-[Back to gallery](../README.md#case-846) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-846) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

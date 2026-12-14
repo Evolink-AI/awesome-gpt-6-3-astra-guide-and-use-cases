@@ -1,7 +1,7 @@
 <a id="case-450"></a>
 ### 事例 450: [音楽·Scary Monsters and Nice Sprites](https://x.com/velzied/status/2131906012286189604) (作者 [@velzied](https://x.com/velzied))
 
-[一覧に戻る](../../README_ja.md#case-450) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-450) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

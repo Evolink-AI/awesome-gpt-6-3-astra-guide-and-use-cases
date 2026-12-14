@@ -1,7 +1,7 @@
 <a id="case-639"></a>
 ### Örnek 639: [Ses ve müzik·Yodel](https://x.com/cocktailpeanut/status/2131795830822572159) (yazan [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[Galeriye dön](../../README_tr.md#case-639) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-639) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

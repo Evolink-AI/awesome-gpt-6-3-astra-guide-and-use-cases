@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### 事例 705: [背景·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (作者 [@AndrewGinns](https://x.com/AndrewGinns))
 
-[一覧に戻る](../../README_ja.md#case-705) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

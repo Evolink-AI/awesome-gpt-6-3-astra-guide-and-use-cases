@@ -1,7 +1,7 @@
 <a id="case-988"></a>
 ### 事例 988: [ゲーム·Pixelcore](https://x.com/aiiii498/status/2131676905854353818) (作者 [@aiiii498](https://x.com/aiiii498))
 
-[一覧に戻る](../../README_ja.md#case-988) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-988) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

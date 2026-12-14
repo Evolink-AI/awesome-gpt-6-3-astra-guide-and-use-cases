@@ -1,7 +1,7 @@
 <a id="case-525"></a>
 ### 案例 525: [实验·PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (作者 [@rameadows](https://x.com/rameadows))
 
-[返回画廊](../../README_zh-CN.md#case-525) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-525) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

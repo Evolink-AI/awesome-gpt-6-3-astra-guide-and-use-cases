@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### Пример 824: [Кино Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (автор [@gota_bara](https://x.com/gota_bara))
 
-[К галерее](../../README_ru.md#case-824) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

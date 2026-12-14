@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### Caso 994: [Escena·PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (por [@29meat_ai](https://x.com/29meat_ai))
 
-[Volver a la galería](../../README_es.md#case-994) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

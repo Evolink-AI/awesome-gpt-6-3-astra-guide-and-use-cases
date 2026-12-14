@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### 案例 516: [短片·Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (作者 [@flowersslop](https://x.com/flowersslop))
 
-[返回畫廊](../../README_zh-TW.md#case-516) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

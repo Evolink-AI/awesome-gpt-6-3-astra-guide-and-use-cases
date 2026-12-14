@@ -1,7 +1,7 @@
 <a id="case-886"></a>
 ### Пример 886: [Мир Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (автор [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
-[К галерее](../../README_ru.md#case-886) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-886) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### Case 993: [3D model · Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (by [@ErenAILab](https://x.com/ErenAILab))
 
-[Back to gallery](../README.md#case-993) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

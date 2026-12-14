@@ -1,7 +1,7 @@
 <a id="case-953"></a>
 ### Caso 953: [Videoclipe·Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (por [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[Voltar à galeria](../../README_pt.md#case-953) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

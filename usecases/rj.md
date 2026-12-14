@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### Case 991: [3D environment · Tokyo Tower](https://x.com/hak/status/2131675526834348206) (by [@hak](https://x.com/hak))
 
-[Back to gallery](../README.md#case-991) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

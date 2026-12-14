@@ -1,7 +1,7 @@
 <a id="case-954"></a>
 ### Cas 954: [Décor·方壶胜境](https://x.com/trentct/status/2131689800948420682) (par [@trentct](https://x.com/trentct))
 
-[Retour à la galerie](../../README_fr.md#case-954) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-954) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

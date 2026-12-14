@@ -1,7 +1,7 @@
 <a id="case-1079"></a>
 ### 事例 1079: [造形·WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (作者 [@teddyaisi](https://x.com/teddyaisi))
 
-[一覧に戻る](../../README_ja.md#case-1079) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

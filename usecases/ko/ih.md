@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### 사례 665: [편집·Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (제작자 [@AIWarper](https://x.com/AIWarper))
 
-[갤러리로 돌아가기](../../README_ko.md#case-665) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

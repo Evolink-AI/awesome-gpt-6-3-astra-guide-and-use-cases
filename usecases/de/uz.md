@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### Fall 1115: [Bewegungsstudie·Catchlight](https://x.com/rickye55/status/2131609515237744753) (von [@rickye55](https://x.com/rickye55))
 
-[Zur Galerie](../../README_de.md#case-1115) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

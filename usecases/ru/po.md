@@ -1,7 +1,7 @@
 <a id="case-924"></a>
 ### Пример 924: [Клип Illustration](https://x.com/oigami_777/status/2131700294593773721) (автор [@oigami_777](https://x.com/oigami_777))
 
-[К галерее](../../README_ru.md#case-924) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-924) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

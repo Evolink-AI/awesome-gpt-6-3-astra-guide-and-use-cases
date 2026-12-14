@@ -1,7 +1,7 @@
 <a id="case-671"></a>
 ### 案例 671: [短片·镜像对称](https://x.com/morinomichi_311/status/2131785484749938703) (作者 [@morinomichi_311](https://x.com/morinomichi_311))
 
-[返回画廊](../../README_zh-CN.md#case-671) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-671) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

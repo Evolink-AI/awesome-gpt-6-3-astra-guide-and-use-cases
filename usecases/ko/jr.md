@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### 사례 711: [편집·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (제작자 [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[갤러리로 돌아가기](../../README_ko.md#case-711) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

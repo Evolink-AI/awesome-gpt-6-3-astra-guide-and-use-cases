@@ -1,7 +1,7 @@
 <a id="case-1097"></a>
 ### 사례 1097: [공간·Crystal Palace @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (제작자 [@Dimillian](https://x.com/Dimillian))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1097) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1097) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### Пример 1146: [Ролик Gameplay](https://x.com/clanhj611/status/2131619134916198851) (автор [@clanhj611](https://x.com/clanhj611))
 
-[К галерее](../../README_ru.md#case-1146) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

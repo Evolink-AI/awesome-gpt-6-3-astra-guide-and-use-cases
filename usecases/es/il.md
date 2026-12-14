@@ -1,7 +1,7 @@
 <a id="case-669"></a>
 ### Caso 669: [Corto·Tree](https://x.com/icreatelife/status/2131786153502138770) (por [@icreatelife](https://x.com/icreatelife))
 
-[Volver a la galería](../../README_es.md#case-669) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-669) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

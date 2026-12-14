@@ -1,7 +1,7 @@
 <a id="case-1055"></a>
 ### 案例 1055: [剪辑·Neon](https://x.com/369Serena/status/2131626759481180169) (作者 [@369Serena](https://x.com/369Serena))
 
-[返回画廊](../../README_zh-CN.md#case-1055) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
 **找出两个版本中的同一处细节，用相同尺度比较。**
 

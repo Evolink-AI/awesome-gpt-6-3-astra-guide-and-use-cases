@@ -1,7 +1,7 @@
 <a id="case-1072"></a>
 ### 案例 1072: [模擬·中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (作者 [@kaityou0514](https://x.com/kaityou0514))
 
-[返回畫廊](../../README_zh-TW.md#case-1072) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-1072) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

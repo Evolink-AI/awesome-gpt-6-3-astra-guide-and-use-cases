@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### Örnek 1104: [Tanıtım filmi·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (yazan [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[Galeriye dön](../../README_tr.md#case-1104) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 

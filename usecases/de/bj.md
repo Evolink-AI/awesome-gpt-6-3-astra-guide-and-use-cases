@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### Fall 415: [Werbefilm·Raptor 3](https://x.com/superalesha/status/2131936067129573447) (von [@superalesha](https://x.com/superalesha))
 
-[Zur Galerie](../../README_de.md#case-415) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

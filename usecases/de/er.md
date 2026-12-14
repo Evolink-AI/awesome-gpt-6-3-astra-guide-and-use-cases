@@ -1,7 +1,7 @@
 <a id="case-531"></a>
 ### Fall 531: [Spieldemo·Co-op](https://x.com/RezAIT00/status/2131851593683468638) (von [@RezAIT00](https://x.com/RezAIT00))
 
-[Zur Galerie](../../README_de.md#case-531) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-531) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

@@ -1,7 +1,7 @@
 <a id="case-714"></a>
 ### Fall 714: [Spieldemo·Alien invasion](https://x.com/Lummox_eth/status/2131767529282376074) (von [@Lummox_eth](https://x.com/Lummox_eth))
 
-[Zur Galerie](../../README_de.md#case-714) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-714) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

@@ -1,7 +1,7 @@
 <a id="case-731"></a>
 ### Case 731: [Motion recreation · VRM](https://x.com/hajimetwi3/status/2131760961291981154) (by [@hajimetwi3](https://x.com/hajimetwi3))
 
-[Back to gallery](../README.md#case-731) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-731) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

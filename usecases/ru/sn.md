@@ -1,7 +1,7 @@
 <a id="case-1031"></a>
 ### Пример 1031: [Мир Maze](https://x.com/Aprilzz423/status/2131662439364354217) (автор [@Aprilzz423](https://x.com/Aprilzz423))
 
-[К галерее](../../README_ru.md#case-1031) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1031) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

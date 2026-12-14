@@ -1,7 +1,7 @@
 <a id="case-1108"></a>
 ### Caso 1108: [Jogo·Elden Ring](https://x.com/intheworldofai/status/2131610999903920218) (por [@intheworldofai](https://x.com/intheworldofai))
 
-[Voltar à galeria](../../README_pt.md#case-1108) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-1108) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

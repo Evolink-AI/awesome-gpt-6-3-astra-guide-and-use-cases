@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### Case 412: [3D environment · West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (by [@Nutllwhy](https://x.com/Nutllwhy))
 
-[Back to gallery](../README.md#case-412) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

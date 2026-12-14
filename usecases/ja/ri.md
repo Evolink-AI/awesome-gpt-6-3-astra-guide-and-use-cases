@@ -1,7 +1,7 @@
 <a id="case-990"></a>
 ### 事例 990: [画面·Portfolio @Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) (作者 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
-[一覧に戻る](../../README_ja.md#case-990) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 

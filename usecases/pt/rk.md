@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### Caso 992: [Cena·New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Voltar à galeria](../../README_pt.md#case-992) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

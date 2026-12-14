@@ -1,7 +1,7 @@
 <a id="case-994"></a>
 ### Cas 994: [Décor·PLATEAU](https://x.com/29meat_ai/status/2131674071087841455) (par [@29meat_ai](https://x.com/29meat_ai))
 
-[Retour à la galerie](../../README_fr.md#case-994) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-994) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

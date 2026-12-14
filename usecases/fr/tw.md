@@ -1,7 +1,7 @@
 <a id="case-1076"></a>
 ### Cas 1076: [Décor·Home @Dimillian](https://x.com/Dimillian/status/2131619082755555557) (par [@Dimillian](https://x.com/Dimillian))
 
-[Retour à la galerie](../../README_fr.md#case-1076) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-1076) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

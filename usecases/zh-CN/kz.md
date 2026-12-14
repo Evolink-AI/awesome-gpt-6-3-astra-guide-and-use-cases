@@ -1,7 +1,7 @@
 <a id="case-755"></a>
 ### 案例 755: [场景·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (作者 [@sepianote](https://x.com/sepianote))
 
-[返回画廊](../../README_zh-CN.md#case-755) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-755) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

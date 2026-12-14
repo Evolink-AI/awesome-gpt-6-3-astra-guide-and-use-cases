@@ -1,7 +1,7 @@
 <a id="case-1038"></a>
 ### 案例 1038: [場景·材質](https://x.com/higgsfield_ai/status/2131659460141879553) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-1038) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1038) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

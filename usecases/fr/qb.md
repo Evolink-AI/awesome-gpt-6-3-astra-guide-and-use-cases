@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### Cas 947: [Décor·Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (par [@arsh_goyal](https://x.com/arsh_goyal))
 
-[Retour à la galerie](../../README_fr.md#case-947) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

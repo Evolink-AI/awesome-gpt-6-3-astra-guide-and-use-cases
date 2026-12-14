@@ -1,7 +1,7 @@
 <a id="case-887"></a>
 ### 案例 887: [短片·聲音設計](https://x.com/birdabo/status/2131713577698672935) (作者 [@birdabo](https://x.com/birdabo))
 
-[返回畫廊](../../README_zh-TW.md#case-887) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-887) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

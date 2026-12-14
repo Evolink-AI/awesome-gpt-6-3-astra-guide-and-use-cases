@@ -1,7 +1,7 @@
 <a id="case-711"></a>
 ### 案例 711: [剪輯·動漫](https://x.com/0xMrWzrd/status/2131770409179664865) (作者 [@0xMrWzrd](https://x.com/0xMrWzrd))
 
-[返回畫廊](../../README_zh-TW.md#case-711) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### Пример 991: [Мир Tokyo Tower](https://x.com/hak/status/2131675526834348206) (автор [@hak](https://x.com/hak))
 
-[К галерее](../../README_ru.md#case-991) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

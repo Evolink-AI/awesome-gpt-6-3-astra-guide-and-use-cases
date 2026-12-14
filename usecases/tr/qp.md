@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Örnek 961: [Video düzenleme·China](https://x.com/Elleelledu/status/2131686799483548040) (yazan [@Elleelledu](https://x.com/Elleelledu))
 
-[Galeriye dön](../../README_tr.md#case-961) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 

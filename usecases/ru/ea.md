@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### Пример 514: [Звук DJ](https://x.com/GuliMoreno/status/2131861655885652026) (автор [@GuliMoreno](https://x.com/GuliMoreno))
 
-[К галерее](../../README_ru.md#case-514) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

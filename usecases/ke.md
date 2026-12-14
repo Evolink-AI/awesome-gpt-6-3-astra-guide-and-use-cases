@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### Case 734: [Motion recreation · Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (by [@Yobert88ace](https://x.com/Yobert88ace))
 
-[Back to gallery](../README.md#case-734) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

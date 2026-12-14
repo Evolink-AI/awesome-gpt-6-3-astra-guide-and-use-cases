@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### Örnek 806: [Oyun demosu·Pelican](https://x.com/MacArray/status/2131737379740496167) (yazan [@MacArray](https://x.com/MacArray))
 
-[Galeriye dön](../../README_tr.md#case-806) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

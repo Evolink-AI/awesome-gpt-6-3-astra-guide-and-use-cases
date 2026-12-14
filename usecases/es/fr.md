@@ -1,7 +1,7 @@
 <a id="case-567"></a>
 ### Caso 567: [Juego·Minecraft @Angaisb_](https://x.com/Angaisb_/status/2131833622932156424) (por [@Angaisb_](https://x.com/Angaisb_))
 
-[Volver a la galería](../../README_es.md#case-567) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-567) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 

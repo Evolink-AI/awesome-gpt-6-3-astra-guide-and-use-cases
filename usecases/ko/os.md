@@ -1,7 +1,7 @@
 <a id="case-892"></a>
 ### 사례 892: [모델·Splatting](https://x.com/Vochsel/status/2131712056412012927) (제작자 [@Vochsel](https://x.com/Vochsel))
 
-[갤러리로 돌아가기](../../README_ko.md#case-892) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-892) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

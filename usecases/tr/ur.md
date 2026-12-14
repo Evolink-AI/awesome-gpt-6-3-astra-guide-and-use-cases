@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### Örnek 1107: [3B model·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (yazan [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[Galeriye dön](../../README_tr.md#case-1107) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

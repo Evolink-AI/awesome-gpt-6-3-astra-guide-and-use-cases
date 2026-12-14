@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### Пример 918: [Ноты Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (автор [@tirthaexe](https://x.com/tirthaexe))
 
-[К галерее](../../README_ru.md#case-918) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

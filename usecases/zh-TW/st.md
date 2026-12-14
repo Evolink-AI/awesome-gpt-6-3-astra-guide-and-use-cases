@@ -1,7 +1,7 @@
 <a id="case-1037"></a>
 ### 案例 1037: [場景·Blender @MarcileneO61550](https://x.com/MarcileneO61550/status/2131659513149145356) (作者 [@MarcileneO61550](https://x.com/MarcileneO61550))
 
-[返回畫廊](../../README_zh-TW.md#case-1037) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1037) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

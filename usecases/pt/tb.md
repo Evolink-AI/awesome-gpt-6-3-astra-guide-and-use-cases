@@ -1,7 +1,7 @@
 <a id="case-1055"></a>
 ### Caso 1055: [Edição·Neon](https://x.com/369Serena/status/2131626759481180169) (por [@369Serena](https://x.com/369Serena))
 
-[Voltar à galeria](../../README_pt.md#case-1055) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 

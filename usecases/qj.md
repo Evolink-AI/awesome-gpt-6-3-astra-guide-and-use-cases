@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### Case 955: [Video editing · Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (by [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Back to gallery](../README.md#case-955) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

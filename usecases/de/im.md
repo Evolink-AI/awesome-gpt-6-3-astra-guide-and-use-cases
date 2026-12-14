@@ -1,7 +1,7 @@
 <a id="case-670"></a>
 ### Fall 670: [3D-Umgebung·Three.js @thtbee_](https://x.com/thtbee_/status/2131785765676016084) (von [@thtbee_](https://x.com/thtbee_))
 
-[Zur Galerie](../../README_de.md#case-670) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-670) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

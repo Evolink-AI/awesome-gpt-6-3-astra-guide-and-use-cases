@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### Cas 449: [Décor·Monet](https://x.com/afrop_afr/status/2131907185756229668) (par [@afrop_afr](https://x.com/afrop_afr))
 
-[Retour à la galerie](../../README_fr.md#case-449) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

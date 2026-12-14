@@ -1,7 +1,7 @@
 <a id="case-718"></a>
 ### 事例 718: [背景·Kedarnath](https://x.com/HimUpreti/status/2131766026706526423) (作者 [@HimUpreti](https://x.com/HimUpreti))
 
-[一覧に戻る](../../README_ja.md#case-718) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-718) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

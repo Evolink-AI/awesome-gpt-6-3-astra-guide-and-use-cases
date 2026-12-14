@@ -1,7 +1,7 @@
 <a id="case-852"></a>
 ### Cas 852: [Essai de simulation·Collapse](https://x.com/PhotoGarrido/status/2131724472788857105) (par [@PhotoGarrido](https://x.com/PhotoGarrido))
 
-[Retour à la galerie](../../README_fr.md#case-852) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-852) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

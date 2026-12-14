@@ -1,7 +1,7 @@
 <a id="case-750"></a>
 ### Case 750: [3D model · Digital twin](https://x.com/erik_kokalj/status/2131750932090343431) (by [@erik_kokalj](https://x.com/erik_kokalj))
 
-[Back to gallery](../README.md#case-750) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-750) · GPT-6.3 Astra
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 

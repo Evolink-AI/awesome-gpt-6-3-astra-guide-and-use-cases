@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### 事例 630: [楽譜·Karuizawa](https://x.com/nekr28/status/2131798639400104144) (作者 [@nekr28](https://x.com/nekr28))
 
-[一覧に戻る](../../README_ja.md#case-630) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

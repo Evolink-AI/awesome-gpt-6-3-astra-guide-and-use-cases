@@ -1,7 +1,7 @@
 <a id="case-658"></a>
 ### Cas 658: [Dessin·Rain](https://x.com/argofowl/status/2131788938046246978) (par [@argofowl](https://x.com/argofowl))
 
-[Retour à la galerie](../../README_fr.md#case-658) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-658) · GPT-6.3 Astra
 
 **Examinez deux échelles pour distinguer composition et texture.**
 

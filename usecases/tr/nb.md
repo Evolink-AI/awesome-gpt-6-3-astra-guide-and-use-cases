@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### Örnek 839: [Kısa film·Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (yazan [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Galeriye dön](../../README_tr.md#case-839) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

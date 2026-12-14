@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### 事例 992: [背景·New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[一覧に戻る](../../README_ja.md#case-992) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

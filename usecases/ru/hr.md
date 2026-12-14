@@ -1,7 +1,7 @@
 <a id="case-639"></a>
 ### Пример 639: [Звук Yodel](https://x.com/cocktailpeanut/status/2131795830822572159) (автор [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[К галерее](../../README_ru.md#case-639) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-639) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

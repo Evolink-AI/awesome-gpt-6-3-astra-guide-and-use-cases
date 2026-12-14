@@ -1,7 +1,7 @@
 <a id="case-875"></a>
 ### Cas 875: [Modèle·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (par [@hectorVFX](https://x.com/hectorVFX))
 
-[Retour à la galerie](../../README_fr.md#case-875) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-875) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

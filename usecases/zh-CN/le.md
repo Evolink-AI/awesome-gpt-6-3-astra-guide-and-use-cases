@@ -1,7 +1,7 @@
 <a id="case-770"></a>
 ### 案例 770: [复盘·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (作者 [@YijiaHE1019](https://x.com/YijiaHE1019))
 
-[返回画廊](../../README_zh-CN.md#case-770) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 

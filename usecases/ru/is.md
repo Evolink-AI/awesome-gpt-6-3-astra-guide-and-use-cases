@@ -1,7 +1,7 @@
 <a id="case-676"></a>
 ### Пример 676: [Игра YoruguaSoccer](https://x.com/dacelmomac/status/2131784017552756944) (автор [@dacelmomac](https://x.com/dacelmomac))
 
-[К галерее](../../README_ru.md#case-676) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-676) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

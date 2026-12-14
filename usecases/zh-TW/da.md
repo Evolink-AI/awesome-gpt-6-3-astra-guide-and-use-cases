@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### 案例 478: [動作·短跑](https://x.com/papertoplay/status/2131886823366598800) (作者 [@papertoplay](https://x.com/papertoplay))
 
-[返回畫廊](../../README_zh-TW.md#case-478) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

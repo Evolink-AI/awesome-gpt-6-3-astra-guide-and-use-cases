@@ -1,7 +1,7 @@
 <a id="case-915"></a>
 ### Caso 915: [Videoclipe·ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (por [@liliacyber](https://x.com/liliacyber))
 
-[Voltar à galeria](../../README_pt.md#case-915) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-915) · GPT-6.3 Astra
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 

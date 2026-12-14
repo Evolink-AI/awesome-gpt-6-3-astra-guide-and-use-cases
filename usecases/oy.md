@@ -1,7 +1,7 @@
 <a id="case-898"></a>
 ### Case 898: [Short film · Cat](https://x.com/apple_ai_club1/status/2131710393009803682) (by [@apple_ai_club1](https://x.com/apple_ai_club1))
 
-[Back to gallery](../README.md#case-898) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-898) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

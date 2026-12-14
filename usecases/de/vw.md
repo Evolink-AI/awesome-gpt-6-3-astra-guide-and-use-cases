@@ -1,7 +1,7 @@
 <a id="case-1148"></a>
 ### Fall 1148: [Spieldemo·Backrooms](https://x.com/kevin_t_ngo/status/2131618841864343621) (von [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
-[Zur Galerie](../../README_de.md#case-1148) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

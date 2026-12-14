@@ -1,7 +1,7 @@
 <a id="case-1032"></a>
 ### 事例 1032: [造形·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (作者 [@oran_ge](https://x.com/oran_ge))
 
-[一覧に戻る](../../README_ja.md#case-1032) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

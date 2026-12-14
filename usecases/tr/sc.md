@@ -1,7 +1,7 @@
 <a id="case-1020"></a>
 ### Örnek 1020: [Kısa film·Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (yazan [@EianLu](https://x.com/EianLu))
 
-[Galeriye dön](../../README_tr.md#case-1020) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

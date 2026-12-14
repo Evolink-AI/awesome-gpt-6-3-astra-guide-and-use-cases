@@ -1,7 +1,7 @@
 <a id="case-786"></a>
 ### Cas 786: [Jeu·2v2](https://x.com/Capetlevrai/status/2131742247939133882) (par [@Capetlevrai](https://x.com/Capetlevrai))
 
-[Retour à la galerie](../../README_fr.md#case-786) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-786) · GPT-6.3 Astra
 
 **Examinez deux échelles pour distinguer composition et texture.**
 

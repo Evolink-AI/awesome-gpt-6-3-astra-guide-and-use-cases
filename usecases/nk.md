@@ -1,7 +1,7 @@
 <a id="case-848"></a>
 ### Case 848: [Short film · RhB](https://x.com/kunal_twts/status/2131726114188079181) (by [@kunal_twts](https://x.com/kunal_twts))
 
-[Back to gallery](../README.md#case-848) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-848) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

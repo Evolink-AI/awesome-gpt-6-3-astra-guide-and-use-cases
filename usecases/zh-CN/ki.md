@@ -1,7 +1,7 @@
 <a id="case-738"></a>
 ### 案例 738: [宣传片·文章](https://x.com/packyM/status/2131756994801414183) (作者 [@packyM](https://x.com/packyM))
 
-[返回画廊](../../README_zh-CN.md#case-738) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-738) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

@@ -1,7 +1,7 @@
 <a id="case-968"></a>
 ### Пример 968: [Кино History](https://x.com/HarveenChadha/status/2131683015575400528) (автор [@HarveenChadha](https://x.com/HarveenChadha))
 
-[К галерее](../../README_ru.md#case-968) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-968) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

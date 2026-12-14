@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### 사례 1064: [실험·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (제작자 [@AILogDev](https://x.com/AILogDev))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1064) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 

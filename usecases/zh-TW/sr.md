@@ -1,7 +1,7 @@
 <a id="case-1035"></a>
 ### 案例 1035: [短片·定格動畫](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) (作者 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
-[返回畫廊](../../README_zh-TW.md#case-1035) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

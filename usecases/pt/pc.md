@@ -1,7 +1,7 @@
 <a id="case-912"></a>
 ### Caso 912: [Jogo·Fight Club](https://x.com/DonPudgy/status/2131706585340580264) (por [@DonPudgy](https://x.com/DonPudgy))
 
-[Voltar à galeria](../../README_pt.md#case-912) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-912) · GPT-6.3 Astra
 
 **Siga uma ação e veja como a cena indica o resultado.**
 

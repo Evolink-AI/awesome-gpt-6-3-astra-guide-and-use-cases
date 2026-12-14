@@ -1,7 +1,7 @@
 <a id="case-891"></a>
 ### Пример 891: [Обзор Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (автор [@jgsestier](https://x.com/jgsestier))
 
-[К галерее](../../README_ru.md#case-891) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

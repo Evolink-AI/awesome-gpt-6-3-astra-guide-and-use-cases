@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### Fall 630: [Musiknotation·Karuizawa](https://x.com/nekr28/status/2131798639400104144) (von [@nekr28](https://x.com/nekr28))
 
-[Zur Galerie](../../README_de.md#case-630) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 

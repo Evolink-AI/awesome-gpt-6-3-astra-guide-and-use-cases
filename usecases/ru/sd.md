@@ -1,7 +1,7 @@
 <a id="case-1021"></a>
 ### Пример 1021: [Кино Creativity](https://x.com/alightinastorm/status/2131667152197583020) (автор [@alightinastorm](https://x.com/alightinastorm))
 
-[К галерее](../../README_ru.md#case-1021) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1021) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

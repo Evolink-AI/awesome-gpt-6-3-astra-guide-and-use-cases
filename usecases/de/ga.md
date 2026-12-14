@@ -1,7 +1,7 @@
 <a id="case-586"></a>
 ### Fall 586: [Spieldemo·Twisted Together 2](https://x.com/GameDevMicah/status/2131821298028552269) (von [@GameDevMicah](https://x.com/GameDevMicah))
 
-[Zur Galerie](../../README_de.md#case-586) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-586) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

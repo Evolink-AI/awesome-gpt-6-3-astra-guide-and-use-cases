@@ -1,7 +1,7 @@
 <a id="case-391"></a>
 ### Cas 391: [Essai·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (par [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
-[Retour à la galerie](../../README_fr.md#case-391) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-391) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

@@ -1,7 +1,7 @@
 <a id="case-932"></a>
 ### Cas 932: [Jeu·Racing @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (par [@Xiemaimai610](https://x.com/Xiemaimai610))
 
-[Retour à la galerie](../../README_fr.md#case-932) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-932) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

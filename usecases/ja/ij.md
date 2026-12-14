@@ -1,7 +1,7 @@
 <a id="case-667"></a>
 ### 事例 667: [短編·玄霆](https://x.com/Dav338876/status/2131786777992257956) (作者 [@Dav338876](https://x.com/Dav338876))
 
-[一覧に戻る](../../README_ja.md#case-667) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-667) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

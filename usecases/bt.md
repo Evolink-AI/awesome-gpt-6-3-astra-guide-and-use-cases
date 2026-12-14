@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### Case 425: [Music video · ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (by [@notoro_ai](https://x.com/notoro_ai))
 
-[Back to gallery](../README.md#case-425) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

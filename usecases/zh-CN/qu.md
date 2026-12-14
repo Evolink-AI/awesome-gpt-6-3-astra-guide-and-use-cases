@@ -1,7 +1,7 @@
 <a id="case-966"></a>
 ### 案例 966: [短片·动漫 @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (作者 [@athrix_codes](https://x.com/athrix_codes))
 
-[返回画廊](../../README_zh-CN.md#case-966) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-966) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

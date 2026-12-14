@@ -1,7 +1,7 @@
 <a id="case-702"></a>
 ### 事例 702: [ゲーム·Rooftop](https://x.com/ChaosWalk3r/status/2131775253349269734) (作者 [@ChaosWalk3r](https://x.com/ChaosWalk3r))
 
-[一覧に戻る](../../README_ja.md#case-702) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-702) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

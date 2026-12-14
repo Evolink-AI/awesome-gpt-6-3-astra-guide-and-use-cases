@@ -1,7 +1,7 @@
 <a id="case-665"></a>
 ### Case 665: [Video editing · Grok @AIWarper](https://x.com/AIWarper/status/2131787627892531639) (by [@AIWarper](https://x.com/AIWarper))
 
-[Back to gallery](../README.md#case-665) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-665) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

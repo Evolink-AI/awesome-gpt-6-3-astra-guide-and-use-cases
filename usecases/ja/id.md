@@ -1,7 +1,7 @@
 <a id="case-661"></a>
 ### 事例 661: [背景·大稻埕](https://x.com/pirrer/status/2131788345491784027) (作者 [@pirrer](https://x.com/pirrer))
 
-[一覧に戻る](../../README_ja.md#case-661) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-661) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

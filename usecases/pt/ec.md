@@ -1,7 +1,7 @@
 <a id="case-516"></a>
 ### Caso 516: [Curta·Marienplatz](https://x.com/flowersslop/status/2131860973388484806) (por [@flowersslop](https://x.com/flowersslop))
 
-[Voltar à galeria](../../README_pt.md#case-516) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-516) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

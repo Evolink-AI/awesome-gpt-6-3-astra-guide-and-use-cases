@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### 事例 554: [背景·Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (作者 [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[一覧に戻る](../../README_ja.md#case-554) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

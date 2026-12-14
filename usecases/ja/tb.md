@@ -1,7 +1,7 @@
 <a id="case-1055"></a>
 ### 事例 1055: [編集·Neon](https://x.com/369Serena/status/2131626759481180169) (作者 [@369Serena](https://x.com/369Serena))
 
-[一覧に戻る](../../README_ja.md#case-1055) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-449"></a>
 ### Örnek 449: [3B ortam·Monet](https://x.com/afrop_afr/status/2131907185756229668) (yazan [@afrop_afr](https://x.com/afrop_afr))
 
-[Galeriye dön](../../README_tr.md#case-449) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-449) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### Fall 859: [3D-Umgebung·West Pier](https://x.com/charliejhills/status/2131723139512217715) (von [@charliejhills](https://x.com/charliejhills))
 
-[Zur Galerie](../../README_de.md#case-859) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

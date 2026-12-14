@@ -1,7 +1,7 @@
 <a id="case-953"></a>
 ### 事例 953: [音楽映像·Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (作者 [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[一覧に戻る](../../README_ja.md#case-953) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

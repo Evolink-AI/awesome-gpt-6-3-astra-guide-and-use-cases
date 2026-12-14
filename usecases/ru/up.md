@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### Пример 1105: [Монтаж Monid](https://x.com/gengdaJ/status/2131611509314752754) (автор [@gengdaJ](https://x.com/gengdaJ))
 
-[К галерее](../../README_ru.md#case-1105) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

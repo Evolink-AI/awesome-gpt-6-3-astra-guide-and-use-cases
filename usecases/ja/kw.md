@@ -1,7 +1,7 @@
 <a id="case-752"></a>
 ### 事例 752: [広告·見送り同伴](https://x.com/junhagemay/status/2131749875700412764) (作者 [@junhagemay](https://x.com/junhagemay))
 
-[一覧に戻る](../../README_ja.md#case-752) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-752) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

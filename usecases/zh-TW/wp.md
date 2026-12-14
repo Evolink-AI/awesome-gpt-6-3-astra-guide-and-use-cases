@@ -1,7 +1,7 @@
 <a id="case-1177"></a>
 ### 案例 1177: [游戲·Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (作者 [@CHAPTER0423](https://x.com/CHAPTER0423))
 
-[返回畫廊](../../README_zh-TW.md#case-1177) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

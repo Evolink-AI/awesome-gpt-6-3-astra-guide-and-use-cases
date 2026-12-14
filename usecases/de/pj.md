@@ -1,7 +1,7 @@
 <a id="case-919"></a>
 ### Fall 919: [Simulationsversuch·Town](https://x.com/AnikaCodes/status/2131702614626812082) (von [@AnikaCodes](https://x.com/AnikaCodes))
 
-[Zur Galerie](../../README_de.md#case-919) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-919) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

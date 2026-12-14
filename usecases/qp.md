@@ -1,7 +1,7 @@
 <a id="case-961"></a>
 ### Case 961: [Video editing · China](https://x.com/Elleelledu/status/2131686799483548040) (by [@Elleelledu](https://x.com/Elleelledu))
 
-[Back to gallery](../README.md#case-961) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

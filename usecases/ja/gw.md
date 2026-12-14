@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### 事例 608: [背景·Industrial hall](https://x.com/dken_w/status/2131810298994819306) (作者 [@dken_w](https://x.com/dken_w))
 
-[一覧に戻る](../../README_ja.md#case-608) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

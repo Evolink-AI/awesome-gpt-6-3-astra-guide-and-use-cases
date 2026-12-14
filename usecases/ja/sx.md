@@ -1,7 +1,7 @@
 <a id="case-1041"></a>
 ### 事例 1041: [広告·5000 years](https://x.com/miomm0766/status/2131656787577475471) (作者 [@miomm0766](https://x.com/miomm0766))
 
-[一覧に戻る](../../README_ja.md#case-1041) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 

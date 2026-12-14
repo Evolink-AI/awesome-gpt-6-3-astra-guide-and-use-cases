@@ -1,7 +1,7 @@
 <a id="case-572"></a>
 ### 事例 572: [検証·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (作者 [@Michaelskywal](https://x.com/Michaelskywal))
 
-[一覧に戻る](../../README_ja.md#case-572) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-572) · GPT-6.3 Astra
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 

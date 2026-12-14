@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### 事例 858: [編集·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (作者 [@Aonox3](https://x.com/Aonox3))
 
-[一覧に戻る](../../README_ja.md#case-858) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

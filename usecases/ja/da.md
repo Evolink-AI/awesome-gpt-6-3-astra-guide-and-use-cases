@@ -1,7 +1,7 @@
 <a id="case-478"></a>
 ### 事例 478: [動作·Sprint](https://x.com/papertoplay/status/2131886823366598800) (作者 [@papertoplay](https://x.com/papertoplay))
 
-[一覧に戻る](../../README_ja.md#case-478) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-478) · GPT-6.3 Astra
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 

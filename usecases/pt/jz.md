@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### Caso 719: [Cena·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (por [@RezAIT00](https://x.com/RezAIT00))
 
-[Voltar à galeria](../../README_pt.md#case-719) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

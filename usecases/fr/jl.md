@@ -1,7 +1,7 @@
 <a id="case-705"></a>
 ### Cas 705: [Décor·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (par [@AndrewGinns](https://x.com/AndrewGinns))
 
-[Retour à la galerie](../../README_fr.md#case-705) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-705) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

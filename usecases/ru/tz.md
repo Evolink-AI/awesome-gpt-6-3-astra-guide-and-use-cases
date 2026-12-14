@@ -1,7 +1,7 @@
 <a id="case-1079"></a>
 ### Пример 1079: [Модель WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (автор [@teddyaisi](https://x.com/teddyaisi))
 
-[К галерее](../../README_ru.md#case-1079) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 

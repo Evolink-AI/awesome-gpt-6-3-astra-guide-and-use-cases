@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### 사례 630: [악보·Karuizawa](https://x.com/nekr28/status/2131798639400104144) (제작자 [@nekr28](https://x.com/nekr28))
 
-[갤러리로 돌아가기](../../README_ko.md#case-630) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

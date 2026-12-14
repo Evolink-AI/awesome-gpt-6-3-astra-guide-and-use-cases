@@ -1,7 +1,7 @@
 <a id="case-890"></a>
 ### 案例 890: [模拟·海洋](https://x.com/painn_x/status/2131712900297289810) (作者 [@painn_x](https://x.com/painn_x))
 
-[返回画廊](../../README_zh-CN.md#case-890) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-890) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

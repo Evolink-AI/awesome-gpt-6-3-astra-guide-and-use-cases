@@ -1,7 +1,7 @@
 <a id="case-1062"></a>
 ### Пример 1062: [Кино 2ndbrickstudio](https://x.com/noahsolomon/status/2131624390706225449) (автор [@noahsolomon](https://x.com/noahsolomon))
 
-[К галерее](../../README_ru.md#case-1062) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1062) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

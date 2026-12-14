@@ -1,7 +1,7 @@
 <a id="case-856"></a>
 ### Пример 856: [Игра Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (автор [@BerithPress](https://x.com/BerithPress))
 
-[К галерее](../../README_ru.md#case-856) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-856) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

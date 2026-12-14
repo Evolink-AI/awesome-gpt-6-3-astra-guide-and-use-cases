@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### 案例 451: [短片·圣诞节](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (作者 [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[返回画廊](../../README_zh-CN.md#case-451) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

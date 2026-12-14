@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### Case 480: [Motion recreation · Train](https://x.com/ryanvogel/status/2131885052086874347) (by [@ryanvogel](https://x.com/ryanvogel))
 
-[Back to gallery](../README.md#case-480) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

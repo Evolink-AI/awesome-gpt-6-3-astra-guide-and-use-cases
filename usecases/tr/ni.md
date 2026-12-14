@@ -1,7 +1,7 @@
 <a id="case-846"></a>
 ### Örnek 846: [Oyun demosu·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (yazan [@shub0414](https://x.com/shub0414))
 
-[Galeriye dön](../../README_tr.md#case-846) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-846) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

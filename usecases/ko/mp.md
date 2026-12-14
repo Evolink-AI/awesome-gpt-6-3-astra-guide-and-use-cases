@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### 사례 817: [화면·Website](https://x.com/SiftByte/status/2131734375377289498) (제작자 [@SiftByte](https://x.com/SiftByte))
 
-[갤러리로 돌아가기](../../README_ko.md#case-817) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

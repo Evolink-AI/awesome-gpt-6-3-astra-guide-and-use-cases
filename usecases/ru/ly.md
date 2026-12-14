@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### Пример 790: [Жест Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (автор [@GOROman](https://x.com/GOROman))
 
-[К галерее](../../README_ru.md#case-790) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

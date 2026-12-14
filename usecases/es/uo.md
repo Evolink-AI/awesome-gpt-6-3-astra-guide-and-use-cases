@@ -1,7 +1,7 @@
 <a id="case-1104"></a>
 ### Caso 1104: [Anuncio·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (por [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
-[Volver a la galería](../../README_es.md#case-1104) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1104) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

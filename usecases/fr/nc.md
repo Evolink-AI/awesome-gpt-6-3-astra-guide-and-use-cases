@@ -1,7 +1,7 @@
 <a id="case-840"></a>
 ### Cas 840: [Jeu·GTA @j4kcdq](https://x.com/j4kcdq/status/2131729804835885274) (par [@j4kcdq](https://x.com/j4kcdq))
 
-[Retour à la galerie](../../README_fr.md#case-840) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-840) · GPT-6.3 Astra
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 

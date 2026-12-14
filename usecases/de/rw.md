@@ -1,7 +1,7 @@
 <a id="case-1004"></a>
 ### Fall 1004: [Kurzfilm·Presentation](https://x.com/dougbotapp/status/2131670229734633810) (von [@dougbotapp](https://x.com/dougbotapp))
 
-[Zur Galerie](../../README_de.md#case-1004) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1004) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

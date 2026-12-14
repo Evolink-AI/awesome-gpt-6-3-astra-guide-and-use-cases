@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### Пример 747: [Модель Depth](https://x.com/AmirMushich/status/2131752179845546132) (автор [@AmirMushich](https://x.com/AmirMushich))
 
-[К галерее](../../README_ru.md#case-747) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 

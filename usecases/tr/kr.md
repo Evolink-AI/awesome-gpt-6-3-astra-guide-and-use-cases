@@ -1,7 +1,7 @@
 <a id="case-747"></a>
 ### Örnek 747: [3B model·Depth](https://x.com/AmirMushich/status/2131752179845546132) (yazan [@AmirMushich](https://x.com/AmirMushich))
 
-[Galeriye dön](../../README_tr.md#case-747) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-747) · GPT-6.3 Astra
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-1030"></a>
 ### Пример 1030: [Мир Portfolio](https://x.com/MengTo/status/2131663119051350087) (автор [@MengTo](https://x.com/MengTo))
 
-[К галерее](../../README_ru.md#case-1030) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1030) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

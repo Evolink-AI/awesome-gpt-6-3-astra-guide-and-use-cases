@@ -1,7 +1,7 @@
 <a id="case-514"></a>
 ### 사례 514: [음악·DJ](https://x.com/GuliMoreno/status/2131861655885652026) (제작자 [@GuliMoreno](https://x.com/GuliMoreno))
 
-[갤러리로 돌아가기](../../README_ko.md#case-514) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-514) · GPT-6.3 Astra
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 

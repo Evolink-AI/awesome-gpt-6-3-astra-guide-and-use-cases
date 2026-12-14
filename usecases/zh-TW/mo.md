@@ -1,7 +1,7 @@
 <a id="case-816"></a>
 ### 案例 816: [場景·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
 
-[返回畫廊](../../README_zh-TW.md#case-816) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-816) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

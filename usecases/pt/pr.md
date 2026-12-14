@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### Caso 927: [Curta·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (por [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[Voltar à galeria](../../README_pt.md#case-927) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

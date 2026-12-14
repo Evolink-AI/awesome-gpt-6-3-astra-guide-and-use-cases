@@ -1,7 +1,7 @@
 <a id="case-637"></a>
 ### 案例 637: [模擬·3v3](https://x.com/nickbaumann_/status/2131796222448894131) (作者 [@nickbaumann_](https://x.com/nickbaumann_))
 
-[返回畫廊](../../README_zh-TW.md#case-637) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-637) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

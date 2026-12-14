@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### Örnek 608: [3B ortam·Industrial hall](https://x.com/dken_w/status/2131810298994819306) (yazan [@dken_w](https://x.com/dken_w))
 
-[Galeriye dön](../../README_tr.md#case-608) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

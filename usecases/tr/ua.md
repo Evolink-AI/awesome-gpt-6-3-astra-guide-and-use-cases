@@ -1,7 +1,7 @@
 <a id="case-1090"></a>
 ### Örnek 1090: [Simülasyon·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (yazan [@SamGCoder](https://x.com/SamGCoder))
 
-[Galeriye dön](../../README_tr.md#case-1090) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1090) · GPT-6.3 Astra
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 

@@ -1,7 +1,7 @@
 <a id="case-1130"></a>
 ### Case 1130: [Video editing · Sam Altman](https://x.com/JaydenDavisNC/status/2131605398977138900) (by [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
-[Back to gallery](../README.md#case-1130) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

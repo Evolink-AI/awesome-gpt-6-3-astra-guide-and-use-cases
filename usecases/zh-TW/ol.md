@@ -1,7 +1,7 @@
 <a id="case-885"></a>
 ### 案例 885: [插畫·Sam Altman](https://x.com/CodeByPoonam/status/2131713738000699435) (作者 [@CodeByPoonam](https://x.com/CodeByPoonam))
 
-[返回畫廊](../../README_zh-TW.md#case-885) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-885) · GPT-6.3 Astra
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 

@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### 事例 1100: [音楽·Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (作者 [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[一覧に戻る](../../README_ja.md#case-1100) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

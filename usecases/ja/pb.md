@@ -1,7 +1,7 @@
 <a id="case-911"></a>
 ### 事例 911: [背景·Cosmic turtle](https://x.com/SahilPanhotra/status/2131706622993117595) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
-[一覧に戻る](../../README_ja.md#case-911) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-911) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

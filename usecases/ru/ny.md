@@ -1,7 +1,7 @@
 <a id="case-862"></a>
 ### Пример 862: [Жест Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (автор [@Canario19XX](https://x.com/Canario19XX))
 
-[К галерее](../../README_ru.md#case-862) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-862) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

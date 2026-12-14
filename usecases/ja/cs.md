@@ -1,7 +1,7 @@
 <a id="case-460"></a>
 ### 事例 460: [音楽映像·ググガガ](https://x.com/piyoroppi/status/2131894367644250270) (作者 [@piyoroppi](https://x.com/piyoroppi))
 
-[一覧に戻る](../../README_ja.md#case-460) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

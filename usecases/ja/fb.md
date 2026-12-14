@@ -1,7 +1,7 @@
 <a id="case-551"></a>
 ### 事例 551: [短編·Code of Life](https://x.com/gokayfem/status/2131840435026821544) (作者 [@gokayfem](https://x.com/gokayfem))
 
-[一覧に戻る](../../README_ja.md#case-551) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-551) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

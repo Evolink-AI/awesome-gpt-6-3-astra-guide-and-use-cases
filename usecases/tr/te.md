@@ -1,7 +1,7 @@
 <a id="case-1058"></a>
 ### Örnek 1058: [Ses ve müzik·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (yazan [@nakasyou0](https://x.com/nakasyou0))
 
-[Galeriye dön](../../README_tr.md#case-1058) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 

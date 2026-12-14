@@ -1,7 +1,7 @@
 <a id="case-804"></a>
 ### Case 804: [Music video · Dance](https://x.com/Leviwoyun/status/2131737716085911845) (by [@Leviwoyun](https://x.com/Leviwoyun))
 
-[Back to gallery](../README.md#case-804) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-804) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

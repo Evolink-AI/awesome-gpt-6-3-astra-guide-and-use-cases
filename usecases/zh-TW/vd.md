@@ -1,7 +1,7 @@
 <a id="case-1129"></a>
 ### 案例 1129: [場景·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
-[返回畫廊](../../README_zh-TW.md#case-1129) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1129) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

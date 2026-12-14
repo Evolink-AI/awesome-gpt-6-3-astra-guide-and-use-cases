@@ -1,7 +1,7 @@
 <a id="case-1166"></a>
 ### Пример 1166: [Монтаж BananaBench](https://x.com/pigeon__s/status/2131685988170907822) (автор [@pigeon__s](https://x.com/pigeon__s))
 
-[К галерее](../../README_ru.md#case-1166) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1166) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

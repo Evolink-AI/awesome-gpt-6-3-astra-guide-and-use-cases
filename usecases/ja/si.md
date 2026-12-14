@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### 事例 1026: [背景·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (作者 [@wanxubo](https://x.com/wanxubo))
 
-[一覧に戻る](../../README_ja.md#case-1026) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

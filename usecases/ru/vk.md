@@ -1,7 +1,7 @@
 <a id="case-1136"></a>
 ### Пример 1136: [Кино Milky Way](https://x.com/softpoo/status/2131603154680848591) (автор [@softpoo](https://x.com/softpoo))
 
-[К галерее](../../README_ru.md#case-1136) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1136) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

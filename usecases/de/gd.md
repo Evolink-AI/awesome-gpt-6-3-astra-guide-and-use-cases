@@ -1,7 +1,7 @@
 <a id="case-589"></a>
 ### Fall 589: [Bildstudie·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (von [@aliceisplaying](https://x.com/aliceisplaying))
 
-[Zur Galerie](../../README_de.md#case-589) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-589) · GPT-6.3 Astra
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 

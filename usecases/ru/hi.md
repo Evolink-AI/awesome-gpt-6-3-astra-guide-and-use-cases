@@ -1,7 +1,7 @@
 <a id="case-630"></a>
 ### Пример 630: [Ноты Karuizawa](https://x.com/nekr28/status/2131798639400104144) (автор [@nekr28](https://x.com/nekr28))
 
-[К галерее](../../README_ru.md#case-630) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

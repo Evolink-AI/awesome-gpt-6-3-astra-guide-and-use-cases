@@ -1,7 +1,7 @@
 <a id="case-1079"></a>
 ### Örnek 1079: [3B model·WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (yazan [@teddyaisi](https://x.com/teddyaisi))
 
-[Galeriye dön](../../README_tr.md#case-1079) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 

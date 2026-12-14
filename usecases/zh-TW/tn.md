@@ -1,7 +1,7 @@
 <a id="case-1067"></a>
 ### 案例 1067: [模擬·重力](https://x.com/xiangning0/status/2131622323467718861) (作者 [@xiangning0](https://x.com/xiangning0))
 
-[返回畫廊](../../README_zh-TW.md#case-1067) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-1067) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

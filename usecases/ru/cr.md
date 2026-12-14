@@ -1,7 +1,7 @@
 <a id="case-459"></a>
 ### Пример 459: [Обзор Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (автор [@TypeNora](https://x.com/TypeNora))
 
-[К галерее](../../README_ru.md#case-459) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-459) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

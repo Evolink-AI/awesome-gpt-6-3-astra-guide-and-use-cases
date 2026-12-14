@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### 案例 839: [短片·人體結構](https://x.com/omercoskun_tech/status/2131729888453312619) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[返回畫廊](../../README_zh-TW.md#case-839) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

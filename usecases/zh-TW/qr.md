@@ -1,7 +1,7 @@
 <a id="case-963"></a>
 ### 案例 963: [MV剪輯·角色 @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (作者 [@neiro_suno05](https://x.com/neiro_suno05))
 
-[返回畫廊](../../README_zh-TW.md#case-963) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 

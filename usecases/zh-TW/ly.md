@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### 案例 790: [動作·舞蹈 @GOROman](https://x.com/GOROman/status/2131741718378889625) (作者 [@GOROman](https://x.com/GOROman))
 
-[返回畫廊](../../README_zh-TW.md#case-790) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **在方向變化處暫停，對照前後的形態。**
 

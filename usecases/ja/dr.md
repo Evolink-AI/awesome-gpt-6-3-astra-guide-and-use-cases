@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### 事例 495: [短編·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (作者 [@chrisfirst](https://x.com/chrisfirst))
 
-[一覧に戻る](../../README_ja.md#case-495) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

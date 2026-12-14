@@ -1,7 +1,7 @@
 <a id="case-971"></a>
 ### Пример 971: [Мир EVE](https://x.com/iamai_omni/status/2131681563251560879) (автор [@iamai_omni](https://x.com/iamai_omni))
 
-[К галерее](../../README_ru.md#case-971) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-971) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

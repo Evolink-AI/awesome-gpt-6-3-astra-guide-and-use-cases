@@ -1,7 +1,7 @@
 <a id="case-1136"></a>
 ### Caso 1136: [Corto·Milky Way](https://x.com/softpoo/status/2131603154680848591) (por [@softpoo](https://x.com/softpoo))
 
-[Volver a la galería](../../README_es.md#case-1136) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1136) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

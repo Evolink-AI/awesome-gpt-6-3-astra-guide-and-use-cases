@@ -1,7 +1,7 @@
 <a id="case-877"></a>
 ### Пример 877: [Кино Chips](https://x.com/mikepat711/status/2131715575730561401) (автор [@mikepat711](https://x.com/mikepat711))
 
-[К галерее](../../README_ru.md#case-877) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-877) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

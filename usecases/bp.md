@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### Case 421: [Technical experiment · PoE](https://x.com/bherbruckx/status/2131925035610931322) (by [@bherbruckx](https://x.com/bherbruckx))
 
-[Back to gallery](../README.md#case-421) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

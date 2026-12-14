@@ -1,7 +1,7 @@
 <a id="case-894"></a>
 ### 사례 894: [모델·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (제작자 [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
-[갤러리로 돌아가기](../../README_ko.md#case-894) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-894) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

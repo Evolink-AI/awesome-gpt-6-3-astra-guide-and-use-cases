@@ -1,7 +1,7 @@
 <a id="case-991"></a>
 ### Cas 991: [Décor·Tokyo Tower](https://x.com/hak/status/2131675526834348206) (par [@hak](https://x.com/hak))
 
-[Retour à la galerie](../../README_fr.md#case-991) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-991) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

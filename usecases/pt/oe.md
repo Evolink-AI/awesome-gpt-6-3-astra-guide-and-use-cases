@@ -1,7 +1,7 @@
 <a id="case-878"></a>
 ### Caso 878: [Cena·Koi](https://x.com/notjazii/status/2131715277297787129) (por [@notjazii](https://x.com/notjazii))
 
-[Voltar à galeria](../../README_pt.md#case-878) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-878) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

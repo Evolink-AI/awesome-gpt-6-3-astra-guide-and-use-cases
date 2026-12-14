@@ -1,7 +1,7 @@
 <a id="case-716"></a>
 ### Пример 716: [Кино Anatomy of Awe](https://x.com/JasonSilva/status/2131766558091579813) (автор [@JasonSilva](https://x.com/JasonSilva))
 
-[К галерее](../../README_ru.md#case-716) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-716) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

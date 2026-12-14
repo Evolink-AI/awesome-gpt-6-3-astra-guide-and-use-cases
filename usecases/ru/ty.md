@@ -1,7 +1,7 @@
 <a id="case-1078"></a>
 ### Пример 1078: [Мир Banff](https://x.com/tokifyi/status/2131618510321385852) (автор [@tokifyi](https://x.com/tokifyi))
 
-[К галерее](../../README_ru.md#case-1078) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

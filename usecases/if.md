@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### Case 663: [Short film · AI slop @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (by [@jasonemkay](https://x.com/jasonemkay))
 
-[Back to gallery](../README.md#case-663) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

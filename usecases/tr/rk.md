@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### Örnek 992: [3B ortam·New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Galeriye dön](../../README_tr.md#case-992) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

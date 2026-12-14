@@ -1,7 +1,7 @@
 <a id="case-824"></a>
 ### Fall 824: [Kurzfilm·Anime @gota_bara](https://x.com/gota_bara/status/2131732145635017167) (von [@gota_bara](https://x.com/gota_bara))
 
-[Zur Galerie](../../README_de.md#case-824) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-824) · GPT-6.3 Astra
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 

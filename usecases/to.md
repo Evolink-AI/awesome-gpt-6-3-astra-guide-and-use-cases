@@ -1,7 +1,7 @@
 <a id="case-1068"></a>
 ### Case 1068: [Video editing · Singularity](https://x.com/1337isnot1337/status/2131622011835154889) (by [@1337isnot1337](https://x.com/1337isnot1337))
 
-[Back to gallery](../README.md#case-1068) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-1068) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

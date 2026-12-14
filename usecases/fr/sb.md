@@ -1,7 +1,7 @@
 <a id="case-1019"></a>
 ### Cas 1019: [Film·SVG](https://x.com/op7418/status/2131667425284505865) (par [@op7418](https://x.com/op7418))
 
-[Retour à la galerie](../../README_fr.md#case-1019) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1019) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

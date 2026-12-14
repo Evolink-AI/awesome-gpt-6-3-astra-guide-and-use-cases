@@ -1,7 +1,7 @@
 <a id="case-1061"></a>
 ### Пример 1061: [Кино Blender @piyoroppi](https://x.com/piyoroppi/status/2131624585087058054) (автор [@piyoroppi](https://x.com/piyoroppi))
 
-[К галерее](../../README_ru.md#case-1061) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

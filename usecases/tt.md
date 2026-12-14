@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### Case 1073: [3D environment · Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (by [@pragyamisra](https://x.com/pragyamisra))
 
-[Back to gallery](../README.md#case-1073) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

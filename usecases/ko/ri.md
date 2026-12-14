@@ -1,7 +1,7 @@
 <a id="case-990"></a>
 ### 사례 990: [화면·Portfolio @Bunnyyxtan](https://x.com/Bunnyyxtan/status/2131676048496701600) (제작자 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
-[갤러리로 돌아가기](../../README_ko.md#case-990) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

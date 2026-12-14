@@ -1,7 +1,7 @@
 <a id="case-958"></a>
 ### 事例 958: [短編·Sky](https://x.com/m_ferreira28/status/2131687256788545581) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
 
-[一覧に戻る](../../README_ja.md#case-958) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-958) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

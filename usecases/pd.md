@@ -1,7 +1,7 @@
 <a id="case-913"></a>
 ### Case 913: [3D environment · C++](https://x.com/wdko/status/2131705534848082161) (by [@wdko](https://x.com/wdko))
 
-[Back to gallery](../README.md#case-913) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-913) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

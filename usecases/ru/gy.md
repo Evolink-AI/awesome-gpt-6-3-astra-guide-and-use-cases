@@ -1,7 +1,7 @@
 <a id="case-610"></a>
 ### Пример 610: [Клип Reference material](https://x.com/rai_kotonoha/status/2131809451514683473) (автор [@rai_kotonoha](https://x.com/rai_kotonoha))
 
-[К галерее](../../README_ru.md#case-610) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-610) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

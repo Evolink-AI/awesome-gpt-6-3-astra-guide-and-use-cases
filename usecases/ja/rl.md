@@ -1,7 +1,7 @@
 <a id="case-993"></a>
 ### 事例 993: [造形·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (作者 [@ErenAILab](https://x.com/ErenAILab))
 
-[一覧に戻る](../../README_ja.md#case-993) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-993) · GPT-6.3 Astra
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 

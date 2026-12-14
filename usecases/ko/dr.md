@@ -1,7 +1,7 @@
 <a id="case-495"></a>
 ### 사례 495: [단편·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (제작자 [@chrisfirst](https://x.com/chrisfirst))
 
-[갤러리로 돌아가기](../../README_ko.md#case-495) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-495) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

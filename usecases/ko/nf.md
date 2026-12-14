@@ -1,7 +1,7 @@
 <a id="case-843"></a>
 ### 사례 843: [단편·C++](https://x.com/LanzhiAI/status/2131728564194340971) (제작자 [@LanzhiAI](https://x.com/LanzhiAI))
 
-[갤러리로 돌아가기](../../README_ko.md#case-843) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-843) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

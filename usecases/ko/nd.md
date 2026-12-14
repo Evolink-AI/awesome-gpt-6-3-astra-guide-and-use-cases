@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### 사례 841: [편집·Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (제작자 [@imjustnewatai](https://x.com/imjustnewatai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-841) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 

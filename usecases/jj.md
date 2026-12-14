@@ -1,7 +1,7 @@
 <a id="case-703"></a>
 ### Case 703: [Game demo · Paper Snow](https://x.com/k2sbhai/status/2131773419624796487) (by [@k2sbhai](https://x.com/k2sbhai))
 
-[Back to gallery](../README.md#case-703) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-703) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

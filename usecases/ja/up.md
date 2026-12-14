@@ -1,7 +1,7 @@
 <a id="case-1105"></a>
 ### 事例 1105: [編集·Monid](https://x.com/gengdaJ/status/2131611509314752754) (作者 [@gengdaJ](https://x.com/gengdaJ))
 
-[一覧に戻る](../../README_ja.md#case-1105) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1105) · GPT-6.3 Astra
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-539"></a>
 ### Cas 539: [Film·Hydraulics](https://x.com/csaba_kissi/status/2131845729417343070) (par [@csaba_kissi](https://x.com/csaba_kissi))
 
-[Retour à la galerie](../../README_fr.md#case-539) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-539) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

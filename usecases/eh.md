@@ -1,7 +1,7 @@
 <a id="case-521"></a>
 ### Case 521: [Sound and music · Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (by [@bomberfish77](https://x.com/bomberfish77))
 
-[Back to gallery](../README.md#case-521) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

@@ -1,7 +1,7 @@
 <a id="case-838"></a>
 ### Örnek 838: [Kısa film·KİRALIK](https://x.com/oguzhankocakli/status/2131730391631380871) (yazan [@oguzhankocakli](https://x.com/oguzhankocakli))
 
-[Galeriye dön](../../README_tr.md#case-838) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-838) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

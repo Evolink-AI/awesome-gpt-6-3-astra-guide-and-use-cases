@@ -1,7 +1,7 @@
 <a id="case-839"></a>
 ### Cas 839: [Film·Anatomy](https://x.com/omercoskun_tech/status/2131729888453312619) (par [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[Retour à la galerie](../../README_fr.md#case-839) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-839) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

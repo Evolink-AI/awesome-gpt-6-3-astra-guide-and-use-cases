@@ -1,7 +1,7 @@
 <a id="case-817"></a>
 ### Пример 817: [Макет Website](https://x.com/SiftByte/status/2131734375377289498) (автор [@SiftByte](https://x.com/SiftByte))
 
-[К галерее](../../README_ru.md#case-817) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-817) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

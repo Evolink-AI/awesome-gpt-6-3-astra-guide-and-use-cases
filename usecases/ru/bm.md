@@ -1,7 +1,7 @@
 <a id="case-418"></a>
 ### Пример 418: [Макет Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (автор [@takekapp](https://x.com/takekapp))
 
-[К галерее](../../README_ru.md#case-418) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-418) · GPT-6.3 Astra
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 

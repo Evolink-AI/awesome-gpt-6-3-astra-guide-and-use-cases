@@ -1,7 +1,7 @@
 <a id="case-719"></a>
 ### 事例 719: [背景·World Slices XXL](https://x.com/RezAIT00/status/2131765093293576291) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
-[一覧に戻る](../../README_ja.md#case-719) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-719) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

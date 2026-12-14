@@ -1,7 +1,7 @@
 <a id="case-1142"></a>
 ### 사례 1142: [단편·はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (제작자 [@EARL_med_tw](https://x.com/EARL_med_tw))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1142) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1142) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

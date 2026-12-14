@@ -1,7 +1,7 @@
 <a id="case-775"></a>
 ### Пример 775: [Жест Stairs](https://x.com/_MaxBlade/status/2131744997863031157) (автор [@_MaxBlade](https://x.com/_MaxBlade))
 
-[К галерее](../../README_ru.md#case-775) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-775) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

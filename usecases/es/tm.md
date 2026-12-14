@@ -1,7 +1,7 @@
 <a id="case-1066"></a>
 ### Caso 1066: [Corto·隔壁有海](https://x.com/gengdaJ/status/2131622534596718738) (por [@gengdaJ](https://x.com/gengdaJ))
 
-[Volver a la galería](../../README_es.md#case-1066) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1066) · GPT-6.3 Astra
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 

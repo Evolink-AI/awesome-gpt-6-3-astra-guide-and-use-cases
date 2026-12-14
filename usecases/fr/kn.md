@@ -1,7 +1,7 @@
 <a id="case-743"></a>
 ### Cas 743: [Modèle·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (par [@hasky_yamagata](https://x.com/hasky_yamagata))
 
-[Retour à la galerie](../../README_fr.md#case-743) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-743) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

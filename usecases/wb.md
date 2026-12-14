@@ -1,7 +1,7 @@
 <a id="case-1163"></a>
 ### Case 1163: [Game demo · Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (by [@misebo2001](https://x.com/misebo2001))
 
-[Back to gallery](../README.md#case-1163) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-1163) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

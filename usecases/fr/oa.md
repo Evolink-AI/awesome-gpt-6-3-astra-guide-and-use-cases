@@ -1,7 +1,7 @@
 <a id="case-874"></a>
 ### Cas 874: [Analyse·Tennis × 7](https://x.com/coolish/status/2131717019678712177) (par [@coolish](https://x.com/coolish))
 
-[Retour à la galerie](../../README_fr.md#case-874) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-874) · GPT-6.3 Astra
 
 **Arrêtez sur l’action clé et confrontez le commentaire à l’image.**
 

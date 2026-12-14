@@ -1,7 +1,7 @@
 <a id="case-412"></a>
 ### Cas 412: [Décor·West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (par [@Nutllwhy](https://x.com/Nutllwhy))
 
-[Retour à la galerie](../../README_fr.md#case-412) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-412) · GPT-6.3 Astra
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 

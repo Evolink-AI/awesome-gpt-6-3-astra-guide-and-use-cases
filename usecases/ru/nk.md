@@ -1,7 +1,7 @@
 <a id="case-848"></a>
 ### Пример 848: [Кино RhB](https://x.com/kunal_twts/status/2131726114188079181) (автор [@kunal_twts](https://x.com/kunal_twts))
 
-[К галерее](../../README_ru.md#case-848) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-848) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

@@ -1,7 +1,7 @@
 <a id="case-1115"></a>
 ### Caso 1115: [Movimiento·Catchlight](https://x.com/rickye55/status/2131609515237744753) (por [@rickye55](https://x.com/rickye55))
 
-[Volver a la galería](../../README_es.md#case-1115) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 

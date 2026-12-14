@@ -1,7 +1,7 @@
 <a id="case-960"></a>
 ### Cas 960: [Film·Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (par [@YxzRainy](https://x.com/YxzRainy))
 
-[Retour à la galerie](../../README_fr.md#case-960) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-960) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### Caso 841: [Montaje·Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (por [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Volver a la galería](../../README_es.md#case-841) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **Repite una transición y observa qué une los dos planos.**
 

@@ -1,7 +1,7 @@
 <a id="case-1165"></a>
 ### 案例 1165: [短片·Rice fields](https://x.com/neetman3/status/2131690568376045983) (作者 [@neetman3](https://x.com/neetman3))
 
-[返回画廊](../../README_zh-CN.md#case-1165) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1165) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

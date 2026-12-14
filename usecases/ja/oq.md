@@ -1,7 +1,7 @@
 <a id="case-890"></a>
 ### 事例 890: [模擬·Ocean](https://x.com/painn_x/status/2131712900297289810) (作者 [@painn_x](https://x.com/painn_x))
 
-[一覧に戻る](../../README_ja.md#case-890) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-890) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

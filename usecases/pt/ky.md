@@ -1,7 +1,7 @@
 <a id="case-754"></a>
 ### Caso 754: [Modelo·Blender @SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) (por [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
 
-[Voltar à galeria](../../README_pt.md#case-754) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-754) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

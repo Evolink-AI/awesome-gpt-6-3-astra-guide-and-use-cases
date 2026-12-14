@@ -1,7 +1,7 @@
 <a id="case-790"></a>
 ### Örnek 790: [Hareket canlandırma·Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (yazan [@GOROman](https://x.com/GOROman))
 
-[Galeriye dön](../../README_tr.md#case-790) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-790) · GPT-6.3 Astra
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 

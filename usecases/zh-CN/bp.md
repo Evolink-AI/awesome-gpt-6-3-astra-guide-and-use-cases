@@ -1,7 +1,7 @@
 <a id="case-421"></a>
 ### 案例 421: [实验·PoE](https://x.com/bherbruckx/status/2131925035610931322) (作者 [@bherbruckx](https://x.com/bherbruckx))
 
-[返回画廊](../../README_zh-CN.md#case-421) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-421) · GPT-6.3 Astra
 
 **分别记录画面效果和作者说明的实现限制。**
 

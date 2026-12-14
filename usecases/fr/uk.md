@@ -1,7 +1,7 @@
 <a id="case-1100"></a>
 ### Cas 1100: [Musique·Rhythm](https://x.com/Ada_Lovelace49/status/2131613138042916872) (par [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
-[Retour à la galerie](../../README_fr.md#case-1100) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 

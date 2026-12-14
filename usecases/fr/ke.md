@@ -1,7 +1,7 @@
 <a id="case-734"></a>
 ### Cas 734: [Mouvement·Multi-shot](https://x.com/Yobert88ace/status/2131759729537868068) (par [@Yobert88ace](https://x.com/Yobert88ace))
 
-[Retour à la galerie](../../README_fr.md#case-734) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-734) · GPT-6.3 Astra
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 

@@ -1,7 +1,7 @@
 <a id="case-706"></a>
 ### Пример 706: [Кино Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (автор [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[К галерее](../../README_ru.md#case-706) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-706) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

@@ -1,7 +1,7 @@
 <a id="case-841"></a>
 ### Case 841: [Video editing · Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (by [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Back to gallery](../README.md#case-841) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-841) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

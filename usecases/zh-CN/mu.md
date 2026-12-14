@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### 案例 822: [动作·60 fps](https://x.com/lkzxst/status/2131732711031402751) (作者 [@lkzxst](https://x.com/lkzxst))
 
-[返回画廊](../../README_zh-CN.md#case-822) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **在方向变化处暂停，对照前后的形态。**
 

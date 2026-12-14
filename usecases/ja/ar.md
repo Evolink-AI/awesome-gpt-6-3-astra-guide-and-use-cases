@@ -1,7 +1,7 @@
 <a id="case-387"></a>
 ### 事例 387: [検証·FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (作者 [@0xfflock](https://x.com/0xfflock))
 
-[一覧に戻る](../../README_ja.md#case-387) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-387) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

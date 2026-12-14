@@ -1,7 +1,7 @@
 <a id="case-419"></a>
 ### Пример 419: [Этюд Coffee](https://x.com/guilippert_v4/status/2131925733282927105) (автор [@guilippert_v4](https://x.com/guilippert_v4))
 
-[К галерее](../../README_ru.md#case-419) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-419) · GPT-6.3 Astra
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 

@@ -1,7 +1,7 @@
 <a id="case-1073"></a>
 ### Örnek 1073: [3B ortam·Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (yazan [@pragyamisra](https://x.com/pragyamisra))
 
-[Galeriye dön](../../README_tr.md#case-1073) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1073) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

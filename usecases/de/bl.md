@@ -1,7 +1,7 @@
 <a id="case-417"></a>
 ### Fall 417: [Spieldemo·Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (von [@KingBootoshi](https://x.com/KingBootoshi))
 
-[Zur Galerie](../../README_de.md#case-417) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-play.md#case-417) · GPT-6.3 Astra
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 

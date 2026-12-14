@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### Caso 415: [Anuncio·Raptor 3](https://x.com/superalesha/status/2131936067129573447) (por [@superalesha](https://x.com/superalesha))
 
-[Volver a la galería](../../README_es.md#case-415) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **Mira sin sonido y anota cuándo queda claro el tema.**
 

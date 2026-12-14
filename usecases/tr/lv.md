@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### Örnek 787: [Arayüz tasarımı·Agents](https://x.com/wescld/status/2131742070947856746) (yazan [@wescld](https://x.com/wescld))
 
-[Galeriye dön](../../README_tr.md#case-787) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 

@@ -1,7 +1,7 @@
 <a id="case-622"></a>
 ### Case 622: [Music notation · Infinity Nikki](https://x.com/nihui/status/2131803134431474058) (by [@nihui](https://x.com/nihui))
 
-[Back to gallery](../README.md#case-622) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 

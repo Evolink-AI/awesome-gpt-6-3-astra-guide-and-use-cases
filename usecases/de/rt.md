@@ -1,7 +1,7 @@
 <a id="case-1001"></a>
 ### Fall 1001: [Werbefilm·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (von [@peculiarvivek](https://x.com/peculiarvivek))
 
-[Zur Galerie](../../README_de.md#case-1001) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 

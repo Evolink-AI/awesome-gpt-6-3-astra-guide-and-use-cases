@@ -1,7 +1,7 @@
 <a id="case-998"></a>
 ### 事例 998: [作画·Anime](https://x.com/yygqdkqk/status/2131672577596924182) (作者 [@yygqdkqk](https://x.com/yygqdkqk))
 
-[一覧に戻る](../../README_ja.md#case-998) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-998) · GPT-6.3 Astra
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 

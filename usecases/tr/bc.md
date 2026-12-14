@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### Örnek 408: [Kısa film·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (yazan [@studio_yebisu](https://x.com/studio_yebisu))
 
-[Galeriye dön](../../README_tr.md#case-408) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

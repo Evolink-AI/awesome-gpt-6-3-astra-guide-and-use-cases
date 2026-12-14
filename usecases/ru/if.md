@@ -1,7 +1,7 @@
 <a id="case-663"></a>
 ### Пример 663: [Кино AI slop @jasonemkay](https://x.com/jasonemkay/status/2131787859799548002) (автор [@jasonemkay](https://x.com/jasonemkay))
 
-[К галерее](../../README_ru.md#case-663) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-663) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

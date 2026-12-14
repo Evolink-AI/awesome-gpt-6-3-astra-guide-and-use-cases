@@ -1,7 +1,7 @@
 <a id="case-415"></a>
 ### 案例 415: [宣传片·Raptor 3](https://x.com/superalesha/status/2131936067129573447) (作者 [@superalesha](https://x.com/superalesha))
 
-[返回画廊](../../README_zh-CN.md#case-415) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-415) · GPT-6.3 Astra
 
 **先静音观看，记录第一次看清主题的时间。**
 

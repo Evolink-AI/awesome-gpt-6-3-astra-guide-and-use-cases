@@ -1,7 +1,7 @@
 <a id="case-1147"></a>
 ### Örnek 1147: [Oyun demosu·Zelda](https://x.com/intheworldofai/status/2131619101118193714) (yazan [@intheworldofai](https://x.com/intheworldofai))
 
-[Galeriye dön](../../README_tr.md#case-1147) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1147) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

@@ -1,7 +1,7 @@
 <a id="case-1106"></a>
 ### Case 1106: [Short film · Möbius](https://x.com/kurumiku0712/status/2131611209661100369) (by [@kurumiku0712](https://x.com/kurumiku0712))
 
-[Back to gallery](../README.md#case-1106) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1106) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

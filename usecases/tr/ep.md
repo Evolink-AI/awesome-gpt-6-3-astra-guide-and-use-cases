@@ -1,7 +1,7 @@
 <a id="case-529"></a>
 ### Örnek 529: [3B ortam·NeurIPS](https://x.com/zengtao197/status/2131852267401932843) (yazan [@zengtao197](https://x.com/zengtao197))
 
-[Galeriye dön](../../README_tr.md#case-529) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-529) · GPT-6.3 Astra
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 

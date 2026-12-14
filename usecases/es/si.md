@@ -1,7 +1,7 @@
 <a id="case-1026"></a>
 ### Caso 1026: [Escena·Terracotta](https://x.com/wanxubo/status/2131665505706786894) (por [@wanxubo](https://x.com/wanxubo))
 
-[Volver a la galería](../../README_es.md#case-1026) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1026) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

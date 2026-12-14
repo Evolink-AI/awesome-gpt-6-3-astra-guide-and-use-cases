@@ -1,7 +1,7 @@
 <a id="case-1174"></a>
 ### Caso 1174: [Cena·Hyperion Cantos](https://x.com/nicky_sap/status/2131615026851225741) (por [@nicky_sap](https://x.com/nicky_sap))
 
-[Voltar à galeria](../../README_pt.md#case-1174) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1174) · GPT-6.3 Astra
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 

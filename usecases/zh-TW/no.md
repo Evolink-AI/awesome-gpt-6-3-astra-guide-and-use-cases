@@ -1,7 +1,7 @@
 <a id="case-852"></a>
 ### 案例 852: [模擬·坍塌](https://x.com/PhotoGarrido/status/2131724472788857105) (作者 [@PhotoGarrido](https://x.com/PhotoGarrido))
 
-[返回畫廊](../../README_zh-TW.md#case-852) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-852) · GPT-6.3 Astra
 
 **分別記錄畫面效果和作者說明的實現限制。**
 

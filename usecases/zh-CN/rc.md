@@ -1,7 +1,7 @@
 <a id="case-984"></a>
 ### 案例 984: [短片·龙 @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (作者 [@0xTanlang](https://x.com/0xTanlang))
 
-[返回画廊](../../README_zh-CN.md#case-984) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-984) · GPT-6.3 Astra
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 

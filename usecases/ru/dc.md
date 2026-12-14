@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### Пример 480: [Жест Train](https://x.com/ryanvogel/status/2131885052086874347) (автор [@ryanvogel](https://x.com/ryanvogel))
 
-[К галерее](../../README_ru.md#case-480) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **Остановитесь на смене направления и сравните соседние позы.**
 

@@ -1,7 +1,7 @@
 <a id="case-806"></a>
 ### Пример 806: [Игра Pelican](https://x.com/MacArray/status/2131737379740496167) (автор [@MacArray](https://x.com/MacArray))
 
-[К галерее](../../README_ru.md#case-806) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-806) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

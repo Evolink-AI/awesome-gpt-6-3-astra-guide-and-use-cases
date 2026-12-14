@@ -1,7 +1,7 @@
 <a id="case-774"></a>
 ### Case 774: [Short film · 烟花之前](https://x.com/Vivienyxxx/status/2131745231246962884) (by [@Vivienyxxx](https://x.com/Vivienyxxx))
 
-[Back to gallery](../README.md#case-774) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-774) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

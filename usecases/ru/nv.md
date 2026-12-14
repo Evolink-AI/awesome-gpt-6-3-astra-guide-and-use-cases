@@ -1,7 +1,7 @@
 <a id="case-859"></a>
 ### Пример 859: [Мир West Pier](https://x.com/charliejhills/status/2131723139512217715) (автор [@charliejhills](https://x.com/charliejhills))
 
-[К галерее](../../README_ru.md#case-859) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-859) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

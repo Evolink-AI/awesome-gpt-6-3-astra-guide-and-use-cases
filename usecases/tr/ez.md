@@ -1,7 +1,7 @@
 <a id="case-539"></a>
 ### Örnek 539: [Kısa film·Hydraulics](https://x.com/csaba_kissi/status/2131845729417343070) (yazan [@csaba_kissi](https://x.com/csaba_kissi))
 
-[Galeriye dön](../../README_tr.md#case-539) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-539) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

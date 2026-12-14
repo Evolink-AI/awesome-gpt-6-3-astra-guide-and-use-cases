@@ -1,7 +1,7 @@
 <a id="case-1146"></a>
 ### 사례 1146: [광고·Gameplay](https://x.com/clanhj611/status/2131619134916198851) (제작자 [@clanhj611](https://x.com/clanhj611))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1146) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1146) · GPT-6.3 Astra
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 

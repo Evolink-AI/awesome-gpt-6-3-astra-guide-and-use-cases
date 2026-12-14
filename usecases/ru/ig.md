@@ -1,7 +1,7 @@
 <a id="case-664"></a>
 ### Пример 664: [Ноты Piano @WestRootGSO](https://x.com/WestRootGSO/status/2131787712529314205) (автор [@WestRootGSO](https://x.com/WestRootGSO))
 
-[К галерее](../../README_ru.md#case-664) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-664) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

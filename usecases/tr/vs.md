@@ -1,7 +1,7 @@
 <a id="case-1144"></a>
 ### Örnek 1144: [Kısa film·权谋](https://x.com/xiangning0/status/2131600177840415118) (yazan [@xiangning0](https://x.com/xiangning0))
 
-[Galeriye dön](../../README_tr.md#case-1144) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1144) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

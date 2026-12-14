@@ -1,7 +1,7 @@
 <a id="case-949"></a>
 ### 案例 949: [MV剪辑·原创](https://x.com/COU194982032450/status/2131690775645741126) (作者 [@COU194982032450](https://x.com/COU194982032450))
 
-[返回画廊](../../README_zh-CN.md#case-949) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-949) · GPT-6.3 Astra
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 

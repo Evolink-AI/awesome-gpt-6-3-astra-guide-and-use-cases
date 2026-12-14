@@ -1,7 +1,7 @@
 <a id="case-992"></a>
 ### Fall 992: [3D-Umgebung·New York @higgsfield_ai](https://x.com/higgsfield_ai/status/2131675348559700403) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Zur Galerie](../../README_de.md#case-992) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-992) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-827"></a>
 ### Case 827: [Game demo · 烬月](https://x.com/leo114119/status/2131731543391437207) (by [@leo114119](https://x.com/leo114119))
 
-[Back to gallery](../README.md#case-827) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-827) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

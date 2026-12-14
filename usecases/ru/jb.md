@@ -1,7 +1,7 @@
 <a id="case-695"></a>
 ### Пример 695: [Ноты MIDI](https://x.com/danniepicks/status/2131777772129251669) (автор [@danniepicks](https://x.com/danniepicks))
 
-[К галерее](../../README_ru.md#case-695) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 

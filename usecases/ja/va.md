@@ -1,7 +1,7 @@
 <a id="case-1126"></a>
 ### 事例 1126: [短編·Three.js @midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) (作者 [@midori_tatsuta](https://x.com/midori_tatsuta))
 
-[一覧に戻る](../../README_ja.md#case-1126) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1126) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

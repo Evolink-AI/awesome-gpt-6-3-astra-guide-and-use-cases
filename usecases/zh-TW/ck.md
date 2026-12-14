@@ -1,7 +1,7 @@
 <a id="case-452"></a>
 ### 案例 452: [游戲·舊金山 @dimapyanov](https://x.com/dimapyanov/status/2131903891814207958) (作者 [@dimapyanov](https://x.com/dimapyanov))
 
-[返回畫廊](../../README_zh-TW.md#case-452) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-452) · GPT-6.3 Astra
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 

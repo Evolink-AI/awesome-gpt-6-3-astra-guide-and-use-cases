@@ -1,7 +1,7 @@
 <a id="case-610"></a>
 ### Cas 610: [Clip·Reference material](https://x.com/rai_kotonoha/status/2131809451514683473) (par [@rai_kotonoha](https://x.com/rai_kotonoha))
 
-[Retour à la galerie](../../README_fr.md#case-610) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-610) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

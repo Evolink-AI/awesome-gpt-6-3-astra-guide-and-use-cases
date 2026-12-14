@@ -1,7 +1,7 @@
 <a id="case-451"></a>
 ### Cas 451: [Film·Christmas](https://x.com/_EdgeOfTheWeb/status/2131905024234049719) (par [@_EdgeOfTheWeb](https://x.com/_EdgeOfTheWeb))
 
-[Retour à la galerie](../../README_fr.md#case-451) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-film.md#case-451) · GPT-6.3 Astra
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 

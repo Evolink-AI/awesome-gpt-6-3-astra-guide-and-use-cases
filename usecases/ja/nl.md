@@ -1,7 +1,7 @@
 <a id="case-849"></a>
 ### 事例 849: [短編·Anime @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (作者 [@nnanchi_uma](https://x.com/nnanchi_uma))
 
-[一覧に戻る](../../README_ja.md#case-849) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-849) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

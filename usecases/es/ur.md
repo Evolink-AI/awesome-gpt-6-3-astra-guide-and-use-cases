@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### Caso 1107: [Modelo·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (por [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[Volver a la galería](../../README_es.md#case-1107) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **Revisa la silueta y después las uniones entre superficies.**
 

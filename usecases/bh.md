@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### Case 413: [3D environment · Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (by [@realEstateTrent](https://x.com/realEstateTrent))
 
-[Back to gallery](../README.md#case-413) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

@@ -1,7 +1,7 @@
 <a id="case-1172"></a>
 ### Case 1172: [Short film · Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (by [@xiaoyuboi](https://x.com/xiaoyuboi))
 
-[Back to gallery](../README.md#case-1172) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

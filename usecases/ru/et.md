@@ -1,7 +1,7 @@
 <a id="case-533"></a>
 ### Пример 533: [Игра Mecha @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (автор [@AravSrinivas](https://x.com/AravSrinivas))
 
-[К галерее](../../README_ru.md#case-533) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-533) · GPT-6.3 Astra
 
 **Проследите одно действие игрока и отклик сцены.**
 

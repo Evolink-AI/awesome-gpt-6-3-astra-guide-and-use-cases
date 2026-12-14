@@ -1,7 +1,7 @@
 <a id="case-569"></a>
 ### 事例 569: [短編·Viewport](https://x.com/yasuya_x2/status/2131832290917720185) (作者 [@yasuya_x2](https://x.com/yasuya_x2))
 
-[一覧に戻る](../../README_ja.md#case-569) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-569) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

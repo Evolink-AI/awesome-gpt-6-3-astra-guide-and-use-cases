@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### Case 947: [3D environment · Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (by [@arsh_goyal](https://x.com/arsh_goyal))
 
-[Back to gallery](../README.md#case-947) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

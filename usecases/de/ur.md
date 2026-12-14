@@ -1,7 +1,7 @@
 <a id="case-1107"></a>
 ### Fall 1107: [3D-Modell·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (von [@brad_rothenberg](https://x.com/brad_rothenberg))
 
-[Zur Galerie](../../README_de.md#case-1107) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-1107) · GPT-6.3 Astra
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 

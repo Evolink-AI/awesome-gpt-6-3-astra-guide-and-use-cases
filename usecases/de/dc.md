@@ -1,7 +1,7 @@
 <a id="case-480"></a>
 ### Fall 480: [Bewegungsstudie·Train](https://x.com/ryanvogel/status/2131885052086874347) (von [@ryanvogel](https://x.com/ryanvogel))
 
-[Zur Galerie](../../README_de.md#case-480) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-480) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

@@ -1,7 +1,7 @@
 <a id="case-499"></a>
 ### 案例 499: [建模·Serenity](https://x.com/martin_casado/status/2131870214698778818) (作者 [@martin_casado](https://x.com/martin_casado))
 
-[返回画廊](../../README_zh-CN.md#case-499) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-499) · GPT-6.3 Astra
 
 **先看轮廓，再检查细节处的表面衔接。**
 

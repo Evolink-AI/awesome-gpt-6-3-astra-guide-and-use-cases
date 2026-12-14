@@ -1,7 +1,7 @@
 <a id="case-668"></a>
 ### Case 668: [Motion recreation · WorldString+](https://x.com/xyz2maureen/status/2131786361560875245) (by [@xyz2maureen](https://x.com/xyz2maureen))
 
-[Back to gallery](../README.md#case-668) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-668) · GPT-6.3 Astra
 
 **Pause at a change in direction and compare the poses on either side.**
 

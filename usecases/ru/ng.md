@@ -1,7 +1,7 @@
 <a id="case-844"></a>
 ### Пример 844: [Кино Music theory](https://x.com/rvm0n_/status/2131728130058645597) (автор [@rvm0n_](https://x.com/rvm0n_))
 
-[К галерее](../../README_ru.md#case-844) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-844) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

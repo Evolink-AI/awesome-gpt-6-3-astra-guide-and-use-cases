@@ -1,7 +1,7 @@
 <a id="case-1043"></a>
 ### Örnek 1043: [Oyun demosu·Neon @MMaxFan](https://x.com/MMaxFan/status/2131656233010753642) (yazan [@MMaxFan](https://x.com/MMaxFan))
 
-[Galeriye dön](../../README_tr.md#case-1043) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-1043) · GPT-6.3 Astra
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 

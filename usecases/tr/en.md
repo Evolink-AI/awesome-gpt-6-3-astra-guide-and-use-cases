@@ -1,7 +1,7 @@
 <a id="case-527"></a>
 ### Örnek 527: [Kısa film·Three.js @chetaslua](https://x.com/chetaslua/status/2131852695753707870) (yazan [@chetaslua](https://x.com/chetaslua))
 
-[Galeriye dön](../../README_tr.md#case-527) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-527) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

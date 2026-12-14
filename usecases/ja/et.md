@@ -1,7 +1,7 @@
 <a id="case-533"></a>
 ### 事例 533: [ゲーム·Mecha @AravSrinivas](https://x.com/AravSrinivas/status/2131850007171244512) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[一覧に戻る](../../README_ja.md#case-533) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-533) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

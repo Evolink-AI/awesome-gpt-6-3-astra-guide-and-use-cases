@@ -1,7 +1,7 @@
 <a id="case-1108"></a>
 ### 사례 1108: [게임·Elden Ring](https://x.com/intheworldofai/status/2131610999903920218) (제작자 [@intheworldofai](https://x.com/intheworldofai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1108) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-1108) · GPT-6.3 Astra
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 

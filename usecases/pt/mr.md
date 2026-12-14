@@ -1,7 +1,7 @@
 <a id="case-819"></a>
 ### Caso 819: [Modelo·Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (por [@AIMind_Ai](https://x.com/AIMind_Ai))
 
-[Voltar à galeria](../../README_pt.md#case-819) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-819) · GPT-6.3 Astra
 
 **Examine a silhueta e depois as junções das superfícies.**
 

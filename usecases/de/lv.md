@@ -1,7 +1,7 @@
 <a id="case-787"></a>
 ### Fall 787: [Oberflächendesign·Agents](https://x.com/wescld/status/2131742070947856746) (von [@wescld](https://x.com/wescld))
 
-[Zur Galerie](../../README_de.md#case-787) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 

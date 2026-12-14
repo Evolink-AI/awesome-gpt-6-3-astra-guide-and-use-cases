@@ -1,7 +1,7 @@
 <a id="case-645"></a>
 ### Case 645: [3D environment · Alcatraz](https://x.com/VeniceAI/status/2131794296324145282) (by [@VeniceAI](https://x.com/VeniceAI))
 
-[Back to gallery](../README.md#case-645) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-645) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

@@ -1,7 +1,7 @@
 <a id="case-707"></a>
 ### Case 707: [3D environment · Christmas](https://x.com/princess414141/status/2131771811931238722) (by [@princess414141](https://x.com/princess414141))
 
-[Back to gallery](../README.md#case-707) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-707) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

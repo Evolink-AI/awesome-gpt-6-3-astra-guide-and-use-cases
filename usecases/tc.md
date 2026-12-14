@@ -1,7 +1,7 @@
 <a id="case-1056"></a>
 ### Case 1056: [Short film · 15 s](https://x.com/vincent_ddup/status/2131626576554987698) (by [@vincent_ddup](https://x.com/vincent_ddup))
 
-[Back to gallery](../README.md#case-1056) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-film.md#case-1056) · GPT-6.3 Astra
 
 **Track a foreground edge against the background to judge camera movement.**
 

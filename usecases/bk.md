@@ -1,7 +1,7 @@
 <a id="case-416"></a>
 ### Case 416: [Game demo · Racing @vib3coded](https://x.com/vib3coded/status/2131933685738016863) (by [@vib3coded](https://x.com/vib3coded))
 
-[Back to gallery](../README.md#case-416) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-416) · GPT-6.3 Astra
 
 **Follow one player action and check how the scene signals its result.**
 

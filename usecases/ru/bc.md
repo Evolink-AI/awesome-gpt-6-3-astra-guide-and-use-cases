@@ -1,7 +1,7 @@
 <a id="case-408"></a>
 ### Пример 408: [Кино explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (автор [@studio_yebisu](https://x.com/studio_yebisu))
 
-[К галерее](../../README_ru.md#case-408) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-408) · GPT-6.3 Astra
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 

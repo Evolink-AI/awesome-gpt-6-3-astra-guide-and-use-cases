@@ -1,7 +1,7 @@
 <a id="case-1097"></a>
 ### 事例 1097: [背景·Crystal Palace @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (作者 [@Dimillian](https://x.com/Dimillian))
 
-[一覧に戻る](../../README_ja.md#case-1097) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1097) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

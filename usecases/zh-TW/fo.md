@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### 案例 564: [界面·應用界面](https://x.com/soareso/status/2131835196043595877) (作者 [@soareso](https://x.com/soareso))
 
-[返回畫廊](../../README_zh-TW.md#case-564) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 

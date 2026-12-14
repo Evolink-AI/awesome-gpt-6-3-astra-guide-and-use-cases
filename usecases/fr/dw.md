@@ -1,7 +1,7 @@
 <a id="case-500"></a>
 ### Cas 500: [Mouvement·Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (par [@Nekoronda222](https://x.com/Nekoronda222))
 
-[Retour à la galerie](../../README_fr.md#case-500) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-500) · GPT-6.3 Astra
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 

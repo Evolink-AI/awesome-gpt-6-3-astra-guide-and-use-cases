@@ -1,7 +1,7 @@
 <a id="case-959"></a>
 ### Case 959: [Music video · Guitar](https://x.com/brandyrs0802/status/2131687197820723502) (by [@brandyrs0802](https://x.com/brandyrs0802))
 
-[Back to gallery](../README.md#case-959) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

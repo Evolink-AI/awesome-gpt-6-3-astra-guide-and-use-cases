@@ -1,7 +1,7 @@
 <a id="case-666"></a>
 ### Case 666: [3D environment · 24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (by [@HamidoAI1](https://x.com/HamidoAI1))
 
-[Back to gallery](../README.md#case-666) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-666) · GPT-6.3 Astra
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 

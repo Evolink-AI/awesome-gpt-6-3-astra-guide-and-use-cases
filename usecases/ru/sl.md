@@ -1,7 +1,7 @@
 <a id="case-1029"></a>
 ### Пример 1029: [Обзор Tennis × 3](https://x.com/coolish/status/2131664006205341734) (автор [@coolish](https://x.com/coolish))
 
-[К галерее](../../README_ru.md#case-1029) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 

@@ -1,7 +1,7 @@
 <a id="case-706"></a>
 ### 案例 706: [短片·水力發電](https://x.com/omercoskun_tech/status/2131771869099417608) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
 
-[返回畫廊](../../README_zh-TW.md#case-706) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-706) · GPT-6.3 Astra
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 

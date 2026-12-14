@@ -1,7 +1,7 @@
 <a id="case-1164"></a>
 ### Caso 1164: [Teste·Fragment shaders](https://x.com/gokayfem/status/2131694921220579587) (por [@gokayfem](https://x.com/gokayfem))
 
-[Voltar à galeria](../../README_pt.md#case-1164) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-1164) · GPT-6.3 Astra
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 

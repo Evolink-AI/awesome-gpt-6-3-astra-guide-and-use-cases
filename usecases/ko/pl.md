@@ -1,7 +1,7 @@
 <a id="case-921"></a>
 ### 사례 921: [공간·Bosch](https://x.com/odin_free/status/2131701352963137971) (제작자 [@odin_free](https://x.com/odin_free))
 
-[갤러리로 돌아가기](../../README_ko.md#case-921) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-921) · GPT-6.3 Astra
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 

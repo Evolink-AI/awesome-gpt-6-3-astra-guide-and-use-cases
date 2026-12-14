@@ -1,7 +1,7 @@
 <a id="case-608"></a>
 ### Fall 608: [3D-Umgebung·Industrial hall](https://x.com/dken_w/status/2131810298994819306) (von [@dken_w](https://x.com/dken_w))
 
-[Zur Galerie](../../README_de.md#case-608) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-608) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-526"></a>
 ### Case 526: [Video editing · Open brief](https://x.com/vimjoyer/status/2131852880592179476) (by [@vimjoyer](https://x.com/vimjoyer))
 
-[Back to gallery](../README.md#case-526) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-526) · GPT-6.3 Astra
 
 **Replay a transition and check what carries the viewer into the next shot.**
 

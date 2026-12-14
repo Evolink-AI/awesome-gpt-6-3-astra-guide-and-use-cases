@@ -1,7 +1,7 @@
 <a id="case-740"></a>
 ### 事例 740: [背景·Belur](https://x.com/umesh_ai/status/2131756326116114736) (作者 [@umesh_ai](https://x.com/umesh_ai))
 
-[一覧に戻る](../../README_ja.md#case-740) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-740) · GPT-6.3 Astra
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 

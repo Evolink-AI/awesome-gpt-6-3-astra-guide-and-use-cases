@@ -1,7 +1,7 @@
 <a id="case-1064"></a>
 ### Fall 1064: [Technikversuch·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (von [@AILogDev](https://x.com/AILogDev))
 
-[Zur Galerie](../../README_de.md#case-1064) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 

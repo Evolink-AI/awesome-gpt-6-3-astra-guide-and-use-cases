@@ -1,7 +1,7 @@
 <a id="case-741"></a>
 ### Fall 741: [3D-Umgebung·Stanford](https://x.com/tunguz/status/2131755338353279484) (von [@tunguz](https://x.com/tunguz))
 
-[Zur Galerie](../../README_de.md#case-741) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-741) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

@@ -1,7 +1,7 @@
 <a id="case-918"></a>
 ### 事例 918: [楽譜·Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (作者 [@tirthaexe](https://x.com/tirthaexe))
 
-[一覧に戻る](../../README_ja.md#case-918) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 

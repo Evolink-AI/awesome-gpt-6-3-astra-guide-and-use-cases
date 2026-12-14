@@ -1,7 +1,7 @@
 <a id="case-425"></a>
 ### Пример 425: [Клип ACE Music @notoro_ai](https://x.com/notoro_ai/status/2131923256752193733) (автор [@notoro_ai](https://x.com/notoro_ai))
 
-[К галерее](../../README_ru.md#case-425) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-425) · GPT-6.3 Astra
 
 **Пересмотрите переход и найдите связь между кадрами.**
 

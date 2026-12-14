@@ -1,7 +1,7 @@
 <a id="case-571"></a>
 ### Cas 571: [Essai·1654](https://x.com/DannyIO/status/2131831380246134890) (par [@DannyIO](https://x.com/DannyIO))
 
-[Retour à la galerie](../../README_fr.md#case-571) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-571) · GPT-6.3 Astra
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 

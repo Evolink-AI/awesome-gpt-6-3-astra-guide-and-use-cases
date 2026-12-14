@@ -1,7 +1,7 @@
 <a id="case-457"></a>
 ### Пример 457: [Мир Café](https://x.com/turingou/status/2131898800461816154) (автор [@turingou](https://x.com/turingou))
 
-[К галерее](../../README_ru.md#case-457) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-457) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

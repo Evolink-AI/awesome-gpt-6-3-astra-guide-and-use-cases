@@ -1,7 +1,7 @@
 <a id="case-927"></a>
 ### 事例 927: [短編·3D tutorial](https://x.com/OmoriTakashiPT/status/2131697868440576387) (作者 [@OmoriTakashiPT](https://x.com/OmoriTakashiPT))
 
-[一覧に戻る](../../README_ja.md#case-927) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-927) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

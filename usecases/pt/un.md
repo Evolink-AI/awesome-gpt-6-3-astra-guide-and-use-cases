@@ -1,7 +1,7 @@
 <a id="case-1103"></a>
 ### Caso 1103: [Curta·Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (por [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
-[Voltar à galeria](../../README_pt.md#case-1103) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 

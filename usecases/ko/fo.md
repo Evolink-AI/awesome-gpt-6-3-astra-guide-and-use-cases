@@ -1,7 +1,7 @@
 <a id="case-564"></a>
 ### 사례 564: [화면·Apps](https://x.com/soareso/status/2131835196043595877) (제작자 [@soareso](https://x.com/soareso))
 
-[갤러리로 돌아가기](../../README_ko.md#case-564) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-564) · GPT-6.3 Astra
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 

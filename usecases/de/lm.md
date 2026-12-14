@@ -1,7 +1,7 @@
 <a id="case-778"></a>
 ### Fall 778: [3D-Umgebung·Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (von [@teddyaisi](https://x.com/teddyaisi))
 
-[Zur Galerie](../../README_de.md#case-778) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-778) · GPT-6.3 Astra
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 

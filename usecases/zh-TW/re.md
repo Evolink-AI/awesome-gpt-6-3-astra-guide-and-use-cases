@@ -1,7 +1,7 @@
 <a id="case-986"></a>
 ### 案例 986: [場景·Three.js @_3912657840](https://x.com/_3912657840/status/2131677338085753129) (作者 [@_3912657840](https://x.com/_3912657840))
 
-[返回畫廊](../../README_zh-TW.md#case-986) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-986) · GPT-6.3 Astra
 
 **選一個地標，用周圍物體判斷它的尺度。**
 

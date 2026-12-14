@@ -1,7 +1,7 @@
 <a id="case-413"></a>
 ### Пример 413: [Мир Charlie Munger](https://x.com/realEstateTrent/status/2131938811169132587) (автор [@realEstateTrent](https://x.com/realEstateTrent))
 
-[К галерее](../../README_ru.md#case-413) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-413) · GPT-6.3 Astra
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 

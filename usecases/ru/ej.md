@@ -1,7 +1,7 @@
 <a id="case-523"></a>
 ### Пример 523: [Ролик Launch video](https://x.com/backnotprop/status/2131854235465912698) (автор [@backnotprop](https://x.com/backnotprop))
 
-[К галерее](../../README_ru.md#case-523) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-523) · GPT-6.3 Astra
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 

@@ -1,7 +1,7 @@
 <a id="case-744"></a>
 ### 事例 744: [ゲーム·TPS](https://x.com/medal_kuro/status/2131753965520027709) (作者 [@medal_kuro](https://x.com/medal_kuro))
 
-[一覧に戻る](../../README_ja.md#case-744) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-744) · GPT-6.3 Astra
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 

@@ -1,7 +1,7 @@
 <a id="case-930"></a>
 ### Örnek 930: [Kısa film·Gacha @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (yazan [@haru_yanagi](https://x.com/haru_yanagi))
 
-[Galeriye dön](../../README_tr.md#case-930) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-930) · GPT-6.3 Astra
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 

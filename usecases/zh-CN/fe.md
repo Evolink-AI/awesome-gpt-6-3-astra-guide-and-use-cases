@@ -1,7 +1,7 @@
 <a id="case-554"></a>
 ### 案例 554: [场景·电影布景 @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (作者 [@eliott__mogenet](https://x.com/eliott__mogenet))
 
-[返回画廊](../../README_zh-CN.md#case-554) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-554) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

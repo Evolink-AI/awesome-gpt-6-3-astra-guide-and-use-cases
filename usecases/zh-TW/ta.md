@@ -1,7 +1,7 @@
 <a id="case-1054"></a>
 ### 案例 1054: [宣傳片·MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (作者 [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
-[返回畫廊](../../README_zh-TW.md#case-1054) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1054) · GPT-6.3 Astra
 
 **先靜音觀看，記錄第一次看清主題的時間。**
 

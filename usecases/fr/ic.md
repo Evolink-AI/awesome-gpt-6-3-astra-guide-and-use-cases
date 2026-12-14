@@ -1,7 +1,7 @@
 <a id="case-660"></a>
 ### Cas 660: [Modèle·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (par [@GrantSlatton](https://x.com/GrantSlatton))
 
-[Retour à la galerie](../../README_fr.md#case-660) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-660) · GPT-6.3 Astra
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 

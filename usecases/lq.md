@@ -1,7 +1,7 @@
 <a id="case-782"></a>
 ### Case 782: [Simulation · Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (by [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
-[Back to gallery](../README.md#case-782) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-782) · GPT-6.3 Astra
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 

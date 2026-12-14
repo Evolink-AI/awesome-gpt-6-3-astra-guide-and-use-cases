@@ -1,7 +1,7 @@
 <a id="case-822"></a>
 ### Fall 822: [Bewegungsstudie·60 fps](https://x.com/lkzxst/status/2131732711031402751) (von [@lkzxst](https://x.com/lkzxst))
 
-[Zur Galerie](../../README_de.md#case-822) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-822) · GPT-6.3 Astra
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 

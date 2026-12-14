@@ -1,7 +1,7 @@
 <a id="case-560"></a>
 ### 사례 560: [단편·Attention](https://x.com/omarsar0/status/2131836634903801925) (제작자 [@omarsar0](https://x.com/omarsar0))
 
-[갤러리로 돌아가기](../../README_ko.md#case-560) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-560) · GPT-6.3 Astra
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 

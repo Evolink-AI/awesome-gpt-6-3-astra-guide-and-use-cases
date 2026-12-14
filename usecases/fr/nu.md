@@ -1,7 +1,7 @@
 <a id="case-858"></a>
 ### Cas 858: [Montage·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (par [@Aonox3](https://x.com/Aonox3))
 
-[Retour à la galerie](../../README_fr.md#case-858) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-858) · GPT-6.3 Astra
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 

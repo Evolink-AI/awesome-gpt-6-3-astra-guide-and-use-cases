@@ -1,7 +1,7 @@
 <a id="case-947"></a>
 ### Caso 947: [Escena·Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (por [@arsh_goyal](https://x.com/arsh_goyal))
 
-[Volver a la galería](../../README_es.md#case-947) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-947) · GPT-6.3 Astra
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 

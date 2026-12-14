@@ -1,7 +1,7 @@
 <a id="case-955"></a>
 ### Fall 955: [Videoschnitt·Dario Amodei](https://x.com/imjustnewatai/status/2131689732363170281) (von [@imjustnewatai](https://x.com/imjustnewatai))
 
-[Zur Galerie](../../README_de.md#case-955) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 

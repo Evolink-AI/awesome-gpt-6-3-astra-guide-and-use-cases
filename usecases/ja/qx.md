@@ -1,7 +1,7 @@
 <a id="case-969"></a>
 ### 事例 969: [短編·Warehouse](https://x.com/xKaka1456/status/2131681992953737587) (作者 [@xKaka1456](https://x.com/xKaka1456))
 
-[一覧に戻る](../../README_ja.md#case-969) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-969) · GPT-6.3 Astra
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 

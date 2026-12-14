@@ -1,7 +1,7 @@
 <a id="case-778"></a>
 ### 案例 778: [场景·大教堂](https://x.com/teddyaisi/status/2131744766681653569) (作者 [@teddyaisi](https://x.com/teddyaisi))
 
-[返回画廊](../../README_zh-CN.md#case-778) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-778) · GPT-6.3 Astra
 
 **选一个地标，用周围物体判断它的尺度。**
 

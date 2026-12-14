@@ -1,7 +1,7 @@
 <a id="case-766"></a>
 ### 事例 766: [模擬·Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (作者 [@Jaenam97](https://x.com/Jaenam97))
 
-[一覧に戻る](../../README_ja.md#case-766) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-766) · GPT-6.3 Astra
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 

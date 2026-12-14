@@ -1,7 +1,7 @@
 <a id="case-479"></a>
 ### 사례 479: [모델·Toy lathe](https://x.com/sibucho_labo/status/2131886821898678758) (제작자 [@sibucho_labo](https://x.com/sibucho_labo))
 
-[갤러리로 돌아가기](../../README_ko.md#case-479) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-479) · GPT-6.3 Astra
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 

@@ -1,7 +1,7 @@
 <a id="case-534"></a>
 ### Caso 534: [Juego·Smart Imposters](https://x.com/SamGCoder/status/2131849805936898365) (por [@SamGCoder](https://x.com/SamGCoder))
 
-[Volver a la galería](../../README_es.md#case-534) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-534) · GPT-6.3 Astra
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
