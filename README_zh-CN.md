@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="city-arc-montage-skill"></a>
+
+## 🎞️ Skill：城市同构图快切片
+
+给 agent 一个城市名。它自己调研 36–40 样当地的东西（每样附出处），全部按同一个构图出画面，配上 AI 音乐，按节拍剪成一支 20 秒的 1080p 快切片。
+
+**安装到 Claude Code**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**安装到 Codex**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+然后说: `做一支潮汕的城市片。`
+
+需要 Python 3.9+（带 numpy）、ffmpeg 和 Node.js 22+。图片、视频和音乐通过 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) 生成；按公开价一支约 $5，花钱前 agent 会先给你看报价。 [Skill 文件](skills/city-arc-montage/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 目录</summary>
 
+- [🎞️ Skill：城市同构图快切片](#city-arc-montage-skill)
 - [🎬 GPT-6.3 Astra 案例画廊](#astra-63-gallery) (1281)
   - [🎵 音乐创作与视听理解](#astra-63-audio) (93)
   - [🎬 代码渲染与动画制作](#astra-63-film) (279)

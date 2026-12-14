@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="city-arc-montage-skill"></a>
+
+## 🎞️ Skill: City Arc Montage
+
+Ajanınıza bir şehir verin. O şehre ait 36–40 şeyi kaynaklarıyla araştırır, her planı aynı kompozisyonla üretir, yapay zekâ müziği ekler ve ritme göre 20 saniyelik 1080p bir montaj keser.
+
+**Claude Code için kur**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex için kur**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Sonra şunu yazın: `İstanbul için bir city arc montage yap.`
+
+Python 3.9+ (numpy), ffmpeg ve Node.js 22+ gerekir. Görseller, video ve müzik [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) üzerinden üretilir; bir filmin herkese açık fiyatlarla maliyeti yaklaşık 5 $'dır ve ajan harcamadan önce fiyat teklifini gösterir. [Skill dosyaları](skills/city-arc-montage/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 İçindekiler</summary>
 
+- [🎞️ Skill: City Arc Montage](#city-arc-montage-skill)
 - [🎬 GPT-6.3 Astra Galerisi](#astra-63-gallery) (1281)
   - [🎵 Müzik üretimi ve görsel işitsel kavrayış](#astra-63-audio) (93)
   - [🎬 Kodla kısa film ve animasyon üretimi](#astra-63-film) (279)

@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="city-arc-montage-skill"></a>
+
+## 🎞️ Skill: City Arc Montage
+
+Give your agent one city. It researches 36–40 local things with sources, shoots every one in the same locked composition, scores the film with AI music and cuts a 20-second 1080p montage to the beat.
+
+**Install for Claude Code**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Install for Codex**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Then ask: `Make a city arc montage of Kyoto.`
+
+Needs Python 3.9+ with numpy, ffmpeg and Node.js 22+. Images, video and music are generated through [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); a full film is quoted at about $5 at public prices, and the agent shows the quote before it spends anything. [Skill files](skills/city-arc-montage/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Menu</summary>
 
+- [🎞️ Skill: City Arc Montage](#city-arc-montage-skill)
 - [🎬 GPT-6.3 Astra Gallery](#astra-63-gallery) (1281)
   - [🎵 Music creation and audiovisual understanding](#astra-63-audio) (93)
   - [🎬 Code-rendered films and animation](#astra-63-film) (279)

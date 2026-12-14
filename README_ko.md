@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="city-arc-montage-skill"></a>
+
+## 🎞️ 스킬: City Arc Montage
+
+에이전트에게 도시 이름 하나만 주세요. 그 지역의 것 36–40가지를 출처와 함께 조사하고, 모두 같은 구도로 화면을 만든 뒤 AI 음악을 입혀 비트에 맞춘 20초 1080p 몽타주로 편집합니다.
+
+**Claude Code에 설치**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex에 설치**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+그다음 이렇게 요청하세요: `부산으로 시티 아크 몽타주를 만들어 줘.`
+
+Python 3.9+(numpy), ffmpeg, Node.js 22+가 필요합니다. 이미지·영상·음악은 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill)로 생성하며, 한 편에 공개 가격 기준 약 $5입니다. 비용이 들기 전에 에이전트가 견적을 먼저 보여 줍니다. [스킬 파일](skills/city-arc-montage/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 목차</summary>
 
+- [🎞️ 스킬: City Arc Montage](#city-arc-montage-skill)
 - [🎬 GPT-6.3 Astra 사례 갤러리](#astra-63-gallery) (1281)
   - [🎵 음악 창작과 시청각 이해](#astra-63-audio) (93)
   - [🎬 코드 렌더링과 애니메이션 제작](#astra-63-film) (279)
