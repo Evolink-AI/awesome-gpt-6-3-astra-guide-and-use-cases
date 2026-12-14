@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="city-arc-montage-skill"></a>
+
+## 🎞️ スキル：City Arc Montage
+
+都市名をひとつ渡すだけ。エージェントがその土地のもの 36〜40 点を出典つきで調べ、すべて同じ構図で画を作り、AI 音楽をつけて、ビートに合わせた 20 秒の 1080p モンタージュに仕上げます。
+
+**Claude Code にインストール**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex にインストール**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+あとはこう頼むだけ: `京都のシティ・アーク・モンタージュを作って。`
+
+Python 3.9 以上（numpy）、ffmpeg、Node.js 22 以上が必要です。画像・動画・音楽は [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) で生成します。1 本あたり公開価格で約 $5 で、費用が発生する前にエージェントが見積もりを提示します。 [スキルのファイル](skills/city-arc-montage/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 目次</summary>
 
+- [🎞️ スキル：City Arc Montage](#city-arc-montage-skill)
 - [🎬 GPT-6.3 Astra 事例ギャラリー](#astra-63-gallery) (1281)
   - [🎵 音楽制作と映像・音声の理解](#astra-63-audio) (93)
   - [🎬 コードによる映像制作とアニメーション](#astra-63-film) (279)

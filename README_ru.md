@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="city-arc-montage-skill"></a>
+
+## 🎞️ Скилл: City Arc Montage
+
+Дайте агенту название города. Он соберёт 36–40 местных вещей с источниками, сгенерирует каждый кадр в одной и той же композиции, добавит ИИ-музыку и смонтирует 20-секундный ролик 1080p в ритм.
+
+**Установка для Claude Code**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Установка для Codex**
+
+```bash
+npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Затем попросите: `Сделай city arc montage про Казань.`
+
+Нужны Python 3.9+ с numpy, ffmpeg и Node.js 22+. Изображения, видео и музыка генерируются через [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); один ролик по публичным ценам стоит около $5, и агент показывает расчёт до любых трат. [Файлы скилла](skills/city-arc-montage/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Оглавление</summary>
 
+- [🎞️ Скилл: City Arc Montage](#city-arc-montage-skill)
 - [🎬 Галерея GPT-6.3 Astra](#astra-63-gallery) (1281)
   - [🎵 Создание музыки и анализ звука и видео](#astra-63-audio) (93)
   - [🎬 Фильмы и анимация с помощью кода](#astra-63-film) (279)
