@@ -1,0 +1,192 @@
+{
+  "limit_bytes": 460800,
+  "locales": {
+    "en": {
+      "pages": {
+        "astra-63-audio": "gallery/en/astra-63-audio.md",
+        "astra-63-film": "gallery/en/astra-63-film.md",
+        "astra-63-cut": "gallery/en/astra-63-cut.md",
+        "astra-63-world": "gallery/en/astra-63-world.md",
+        "astra-63-play": "gallery/en/astra-63-play.md",
+        "astra-63-build": "gallery/en/astra-63-build.md",
+        "astra-63-visual": "gallery/en/astra-63-visual.md",
+        "astra-63-art": "gallery/en/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/en/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/en/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/en/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/en/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 566464
+    },
+    "de": {
+      "pages": {
+        "astra-63-audio": "gallery/de/astra-63-audio.md",
+        "astra-63-film": "gallery/de/astra-63-film.md",
+        "astra-63-cut": "gallery/de/astra-63-cut.md",
+        "astra-63-world": "gallery/de/astra-63-world.md",
+        "astra-63-play": "gallery/de/astra-63-play.md",
+        "astra-63-build": "gallery/de/astra-63-build.md",
+        "astra-63-visual": "gallery/de/astra-63-visual.md",
+        "astra-63-art": "gallery/de/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/de/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/de/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/de/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/de/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 572141
+    },
+    "es": {
+      "pages": {
+        "astra-63-audio": "gallery/es/astra-63-audio.md",
+        "astra-63-film": "gallery/es/astra-63-film.md",
+        "astra-63-cut": "gallery/es/astra-63-cut.md",
+        "astra-63-world": "gallery/es/astra-63-world.md",
+        "astra-63-play": "gallery/es/astra-63-play.md",
+        "astra-63-build": "gallery/es/astra-63-build.md",
+        "astra-63-visual": "gallery/es/astra-63-visual.md",
+        "astra-63-art": "gallery/es/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/es/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/es/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/es/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/es/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 567260
+    },
+    "fr": {
+      "pages": {
+        "astra-63-audio": "gallery/fr/astra-63-audio.md",
+        "astra-63-film": "gallery/fr/astra-63-film.md",
+        "astra-63-cut": "gallery/fr/astra-63-cut.md",
+        "astra-63-world": "gallery/fr/astra-63-world.md",
+        "astra-63-play": "gallery/fr/astra-63-play.md",
+        "astra-63-build": "gallery/fr/astra-63-build.md",
+        "astra-63-visual": "gallery/fr/astra-63-visual.md",
+        "astra-63-art": "gallery/fr/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/fr/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/fr/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/fr/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/fr/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 566557
+    },
+    "ja": {
+      "pages": {
+        "astra-63-audio": "gallery/ja/astra-63-audio.md",
+        "astra-63-film": "gallery/ja/astra-63-film.md",
+        "astra-63-cut": "gallery/ja/astra-63-cut.md",
+        "astra-63-world": "gallery/ja/astra-63-world.md",
+        "astra-63-play": "gallery/ja/astra-63-play.md",
+        "astra-63-build": "gallery/ja/astra-63-build.md",
+        "astra-63-visual": "gallery/ja/astra-63-visual.md",
+        "astra-63-art": "gallery/ja/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/ja/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/ja/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/ja/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/ja/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 568454
+    },
+    "ko": {
+      "pages": {
+        "astra-63-audio": "gallery/ko/astra-63-audio.md",
+        "astra-63-film": "gallery/ko/astra-63-film.md",
+        "astra-63-cut": "gallery/ko/astra-63-cut.md",
+        "astra-63-world": "gallery/ko/astra-63-world.md",
+        "astra-63-play": "gallery/ko/astra-63-play.md",
+        "astra-63-build": "gallery/ko/astra-63-build.md",
+        "astra-63-visual": "gallery/ko/astra-63-visual.md",
+        "astra-63-art": "gallery/ko/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/ko/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/ko/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/ko/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/ko/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 566551
+    },
+    "pt": {
+      "pages": {
+        "astra-63-audio": "gallery/pt/astra-63-audio.md",
+        "astra-63-film": "gallery/pt/astra-63-film.md",
+        "astra-63-cut": "gallery/pt/astra-63-cut.md",
+        "astra-63-world": "gallery/pt/astra-63-world.md",
+        "astra-63-play": "gallery/pt/astra-63-play.md",
+        "astra-63-build": "gallery/pt/astra-63-build.md",
+        "astra-63-visual": "gallery/pt/astra-63-visual.md",
+        "astra-63-art": "gallery/pt/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/pt/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/pt/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/pt/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/pt/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 566424
+    },
+    "ru": {
+      "pages": {
+        "astra-63-audio": "gallery/ru/astra-63-audio.md",
+        "astra-63-film": "gallery/ru/astra-63-film.md",
+        "astra-63-cut": "gallery/ru/astra-63-cut.md",
+        "astra-63-world": "gallery/ru/astra-63-world.md",
+        "astra-63-play": "gallery/ru/astra-63-play.md",
+        "astra-63-build": "gallery/ru/astra-63-build.md",
+        "astra-63-visual": "gallery/ru/astra-63-visual.md",
+        "astra-63-art": "gallery/ru/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/ru/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/ru/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/ru/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/ru/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 574273
+    },
+    "tr": {
+      "pages": {
+        "astra-63-audio": "gallery/tr/astra-63-audio.md",
+        "astra-63-film": "gallery/tr/astra-63-film.md",
+        "astra-63-cut": "gallery/tr/astra-63-cut.md",
+        "astra-63-world": "gallery/tr/astra-63-world.md",
+        "astra-63-play": "gallery/tr/astra-63-play.md",
+        "astra-63-build": "gallery/tr/astra-63-build.md",
+        "astra-63-visual": "gallery/tr/astra-63-visual.md",
+        "astra-63-art": "gallery/tr/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/tr/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/tr/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/tr/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/tr/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 573563
+    },
+    "zh-CN": {
+      "pages": {
+        "astra-63-audio": "gallery/zh-CN/astra-63-audio.md",
+        "astra-63-film": "gallery/zh-CN/astra-63-film.md",
+        "astra-63-cut": "gallery/zh-CN/astra-63-cut.md",
+        "astra-63-world": "gallery/zh-CN/astra-63-world.md",
+        "astra-63-play": "gallery/zh-CN/astra-63-play.md",
+        "astra-63-build": "gallery/zh-CN/astra-63-build.md",
+        "astra-63-visual": "gallery/zh-CN/astra-63-visual.md",
+        "astra-63-art": "gallery/zh-CN/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/zh-CN/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/zh-CN/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/zh-CN/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/zh-CN/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 572409
+    },
+    "zh-TW": {
+      "pages": {
+        "astra-63-audio": "gallery/zh-TW/astra-63-audio.md",
+        "astra-63-film": "gallery/zh-TW/astra-63-film.md",
+        "astra-63-cut": "gallery/zh-TW/astra-63-cut.md",
+        "astra-63-world": "gallery/zh-TW/astra-63-world.md",
+        "astra-63-play": "gallery/zh-TW/astra-63-play.md",
+        "astra-63-build": "gallery/zh-TW/astra-63-build.md",
+        "astra-63-visual": "gallery/zh-TW/astra-63-visual.md",
+        "astra-63-art": "gallery/zh-TW/astra-63-art.md",
+        "astra-62-3d-animation": "gallery/zh-TW/astra-62-3d-animation.md",
+        "astra-62-illustration": "gallery/zh-TW/astra-62-illustration.md",
+        "astra-62-games-scenes": "gallery/zh-TW/astra-62-games-scenes.md",
+        "astra-62-front-end-motion": "gallery/zh-TW/astra-62-front-end-motion.md"
+      },
+      "single_bytes": 572436
+    }
+  }
+}

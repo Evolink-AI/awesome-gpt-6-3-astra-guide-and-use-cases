@@ -27,3 +27,7 @@ With the Model Repo Pipeline and external review files available, run these chec
 python3 "$PIPELINE_ROOT/bundled-skills/usecase-update-loop/scripts/verify_usecase_update.py" --repo . --config "$ASTRA_EVIDENCE_DIR/namespace.json" --inventory "$ASTRA_EVIDENCE_DIR/inventory.json"
 python3 "$PIPELINE_ROOT/scripts/verify_localized_readmes.py" --repo . --shape usecase --run-mode recurring-update --inventory "$ASTRA_EVIDENCE_DIR/inventory.json" --usecase-schema "$ASTRA_EVIDENCE_DIR/gallery-schema.json" --usecase-schema-sha256 "$SCHEMA_SHA256"
 ```
+
+## Language editions
+
+Measure the complete compact README for each language separately. Keep editions under 450 KiB on one page. For larger editions, list the category pages in data/gallery-pages.json and retain all case anchors on the homepage. Check each menu count, recent addition, tool link and return path. Verify that each case appears in exactly one gallery in its language.
