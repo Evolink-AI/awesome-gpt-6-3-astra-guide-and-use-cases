@@ -1,7 +1,9 @@
 <a id="case-1001"></a>
-### 事例 1001: [広告·Harness](https://x.com/peculiarvivek/status/2131670818539401334) (作者 [@peculiarvivek](https://x.com/peculiarvivek))
+### 事例 1001: [広告·Harness](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@peculiarvivek](https://x.com/peculiarvivek))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-1001) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/peculiarvivek/status/2131670818539401334)
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-1d4e3b3ade98cf4175.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-1d4e3b3ade98cf4175.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="広告·Harness"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="広告·Harness"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="広告·Harness">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="広告·Harness"></a>

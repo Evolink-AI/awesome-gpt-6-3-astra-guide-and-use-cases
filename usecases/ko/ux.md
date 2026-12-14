@@ -1,7 +1,9 @@
 <a id="case-1113"></a>
-### 사례 1113: [뮤직비디오·Idol](https://x.com/nayuengin/status/2131609650802176153) (제작자 [@nayuengin](https://x.com/nayuengin))
+### 사례 1113: [뮤직비디오·Idol](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@nayuengin](https://x.com/nayuengin))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1113) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/nayuengin/status/2131609650802176153)
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-5f4dcc2a3d0d938881.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-5f4dcc2a3d0d938881.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-poster-fd74391b4254dbddf9.jpg" alt="뮤직비디오·Idol"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-poster-fd74391b4254dbddf9.jpg" alt="뮤직비디오·Idol"></a>

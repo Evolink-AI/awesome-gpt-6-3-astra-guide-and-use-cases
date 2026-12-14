@@ -1,7 +1,9 @@
 <a id="case-666"></a>
-### Fall 666: [3D-Umgebung·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (von [@HamidoAI1](https://x.com/HamidoAI1))
+### Fall 666: [3D-Umgebung·24 mm](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@HamidoAI1](https://x.com/HamidoAI1))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-666) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/HamidoAI1/status/2131787161708147030)
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-poster-d42aaf59fb8efe910a.jpg" alt="3D-Umgebung·24 mm"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-poster-d42aaf59fb8efe910a.jpg" alt="3D-Umgebung·24 mm"></a>

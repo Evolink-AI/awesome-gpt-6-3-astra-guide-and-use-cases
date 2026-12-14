@@ -1,7 +1,9 @@
 <a id="case-572"></a>
-### 案例 572: [實驗·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (作者 [@Michaelskywal](https://x.com/Michaelskywal))
+### 案例 572: [實驗·USB-C](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Michaelskywal](https://x.com/Michaelskywal))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-572) · GPT-6.3 Astra
+
+[查看原文](https://x.com/Michaelskywal/status/2131829425377305054)
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 
@@ -17,4 +19,4 @@ Astra and Fable received the same USB-C board layout exercise. Compare the place
 
 Type: Evaluation | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="實驗·USB-C">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="實驗·USB-C"></a>

@@ -1,7 +1,9 @@
 <a id="case-674"></a>
-### Fall 674: [Musiknotation·Chords](https://x.com/marekl/status/2131784734069932418) (von [@marekl](https://x.com/marekl))
+### Fall 674: [Musiknotation·Chords](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@marekl](https://x.com/marekl))
 
 [Zur Galerie](../../gallery/de/astra-63-audio.md#case-674) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/marekl/status/2131784734069932418)
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -17,8 +19,8 @@ The musician used recordings as the basis for identifying notes and chords.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="Musiknotation·Chords">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="Musiknotation·Chords"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="Musiknotation·Chords">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="Musiknotation·Chords"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="Musiknotation·Chords">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="Musiknotation·Chords"></a>

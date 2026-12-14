@@ -1,7 +1,9 @@
 <a id="case-566"></a>
-### 사례 566: [화면·Widgets](https://x.com/rahulbhadoriiya/status/2131833957394305249) (제작자 [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
+### 사례 566: [화면·Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
 [갤러리로 돌아가기](../../README_ko.md#case-566) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-c09c20ecf1e8bf60ef.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-c09c20ecf1e8bf60ef.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-poster-391ed66d5a90684c68.jpg" alt="화면·Widgets"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-poster-391ed66d5a90684c68.jpg" alt="화면·Widgets"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-1-f35adc11c4f8c5e889.jpg" alt="화면·Widgets">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-1-f35adc11c4f8c5e889.jpg" alt="화면·Widgets"></a>

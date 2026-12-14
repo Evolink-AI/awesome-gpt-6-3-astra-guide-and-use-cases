@@ -1,7 +1,9 @@
 <a id="case-747"></a>
-### 案例 747: [建模·深度掃描](https://x.com/AmirMushich/status/2131752179845546132) (作者 [@AmirMushich](https://x.com/AmirMushich))
+### 案例 747: [建模·深度掃描](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AmirMushich](https://x.com/AmirMushich))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-747) · GPT-6.3 Astra
+
+[查看原文](https://x.com/AmirMushich/status/2131752179845546132)
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-poster-00b9c9e5d7480f6c74.jpg" alt="建模·深度掃描"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-poster-00b9c9e5d7480f6c74.jpg" alt="建模·深度掃描"></a>

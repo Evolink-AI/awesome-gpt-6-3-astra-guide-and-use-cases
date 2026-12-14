@@ -1,7 +1,9 @@
 <a id="case-842"></a>
-### 事例 842: [検証·ミクロコスモス](https://x.com/DEGwer3456/status/2131729098930348386) (作者 [@DEGwer3456](https://x.com/DEGwer3456))
+### 事例 842: [検証·ミクロコスモス](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@DEGwer3456](https://x.com/DEGwer3456))
 
 [一覧に戻る](../../README_ja.md#case-842) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/DEGwer3456/status/2131729098930348386)
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -17,4 +19,4 @@ The experiment revisits the opening moves of a long shogi puzzle.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="検証·ミクロコスモス">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="検証·ミクロコスモス"></a>

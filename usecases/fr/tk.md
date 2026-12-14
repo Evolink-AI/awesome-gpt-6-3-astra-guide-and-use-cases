@@ -1,7 +1,9 @@
 <a id="case-1064"></a>
-### Cas 1064: [Essai·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (par [@AILogDev](https://x.com/AILogDev))
+### Cas 1064: [Essai·Irodori TTS](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@AILogDev](https://x.com/AILogDev))
 
 [Retour à la galerie](../../gallery/fr/astra-63-build.md#case-1064) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/AILogDev/status/2131623820557709373)
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 
@@ -17,4 +19,4 @@ The test measures changes to Irodori speech synthesis on an Android neural proce
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="Essai·Irodori TTS">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="Essai·Irodori TTS"></a>

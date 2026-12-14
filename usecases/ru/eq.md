@@ -1,7 +1,9 @@
 <a id="case-530"></a>
-### Пример 530: [Мир Convenience store](https://x.com/norio/status/2131851686276956167) (автор [@norio](https://x.com/norio))
+### Пример 530: [Мир Convenience store](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@norio](https://x.com/norio))
 
 [К галерее](../../README_ru.md#case-530) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/norio/status/2131851686276956167)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-135c5247fb58d6eefc.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-135c5247fb58d6eefc.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-poster-88d693f2141730e011.jpg" alt="Мир Convenience store"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851686276956167-0-poster-88d693f2141730e011.jpg" alt="Мир Convenience store"></a>

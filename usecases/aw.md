@@ -1,7 +1,9 @@
 <a id="case-392"></a>
-### Case 392: [Sound and music · Beat It](https://x.com/_mnat_/status/2131961432640258138) (by [@_mnat_](https://x.com/_mnat_))
+### Case 392: [Sound and music · Beat It](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@_mnat_](https://x.com/_mnat_))
 
 [Back to gallery](../README.md#case-392) · GPT-6.3 Astra
+
+[Original post](https://x.com/_mnat_/status/2131961432640258138)
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-13
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961432640258138-0-c19a6848cd0aacc567.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961432640258138-0-c19a6848cd0aacc567.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961432640258138-0-poster-6190df82cba27e4d28.jpg" alt="Sound and music · Beat It"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961432640258138-0-poster-6190df82cba27e4d28.jpg" alt="Sound and music · Beat It"></a>

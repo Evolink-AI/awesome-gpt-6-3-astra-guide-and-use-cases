@@ -1,7 +1,9 @@
 <a id="case-1170"></a>
-### 案例 1170: [场景·Unity](https://x.com/AmirMushich/status/2131664180268728370) (作者 [@AmirMushich](https://x.com/AmirMushich))
+### 案例 1170: [场景·Unity](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AmirMushich](https://x.com/AmirMushich))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1170) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/AmirMushich/status/2131664180268728370)
 
 **选一个地标，用周围物体判断它的尺度。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-c23b7ce2b735d312e6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-c23b7ce2b735d312e6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-poster-2110a20afe27f5a74b.jpg" alt="场景·Unity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-poster-2110a20afe27f5a74b.jpg" alt="场景·Unity"></a>

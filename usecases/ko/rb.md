@@ -1,7 +1,9 @@
 <a id="case-983"></a>
-### 사례 983: [미술·Paint @microdurian](https://x.com/microdurian/status/2131678000555164074) (제작자 [@microdurian](https://x.com/microdurian))
+### 사례 983: [미술·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@microdurian](https://x.com/microdurian))
 
 [갤러리로 돌아가기](../../README_ko.md#case-983) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/microdurian/status/2131678000555164074)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-b0a4d07133bad94ed6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-b0a4d07133bad94ed6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-poster-e7e7c784da46202a51.jpg" alt="미술·Paint @microdurian"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-poster-e7e7c784da46202a51.jpg" alt="미술·Paint"></a>

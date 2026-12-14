@@ -1,7 +1,9 @@
 <a id="case-779"></a>
-### 案例 779: [復盤·PUBG](https://x.com/abaranche/status/2131743890059477141) (作者 [@abaranche](https://x.com/abaranche))
+### 案例 779: [復盤·PUBG](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@abaranche](https://x.com/abaranche))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-779) · GPT-6.3 Astra
+
+[查看原文](https://x.com/abaranche/status/2131743890059477141)
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="復盤·PUBG"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="復盤·PUBG"></a>

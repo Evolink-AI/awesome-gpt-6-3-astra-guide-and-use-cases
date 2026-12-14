@@ -1,7 +1,9 @@
 <a id="case-1165"></a>
-### Fall 1165: [Kurzfilm·Rice fields](https://x.com/neetman3/status/2131690568376045983) (von [@neetman3](https://x.com/neetman3))
+### Fall 1165: [Kurzfilm·Rice fields](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@neetman3](https://x.com/neetman3))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-1165) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/neetman3/status/2131690568376045983)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-a579812c2fc451fa86.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-poster-3a553151f4d8c4976b.jpg" alt="Kurzfilm·Rice fields"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-0-poster-3a553151f4d8c4976b.jpg" alt="Kurzfilm·Rice fields"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-1-8766b506fdd05cb447.jpg" alt="Kurzfilm·Rice fields">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690568376045983-1-8766b506fdd05cb447.jpg" alt="Kurzfilm·Rice fields"></a>

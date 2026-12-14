@@ -1,7 +1,9 @@
 <a id="case-928"></a>
-### Örnek 928: [3B ortam·Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (yazan [@ann_nnng](https://x.com/ann_nnng))
+### Örnek 928: [3B ortam·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@ann_nnng](https://x.com/ann_nnng))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-928) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/ann_nnng/status/2131697001763148184)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-542ada4d02a80266de.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-542ada4d02a80266de.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-poster-2d12c23fdd3e1f735a.jpg" alt="3B ortam·Blender @ann_nnng"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-poster-2d12c23fdd3e1f735a.jpg" alt="3B ortam·Blender"></a>

@@ -1,7 +1,9 @@
 <a id="case-698"></a>
-### Fall 698: [Musikvideo·Beat sync](https://x.com/cocktailpeanut/status/2131776862833811569) (von [@cocktailpeanut](https://x.com/cocktailpeanut))
+### Fall 698: [Musikvideo·Beat sync](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@cocktailpeanut](https://x.com/cocktailpeanut))
 
 [Zur Galerie](../../README_de.md#case-698) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/cocktailpeanut/status/2131776862833811569)
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-b5ce9147c29891ed1c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-b5ce9147c29891ed1c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-poster-e40fc754aed2b53fce.jpg" alt="Musikvideo·Beat sync"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-poster-e40fc754aed2b53fce.jpg" alt="Musikvideo·Beat sync"></a>

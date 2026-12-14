@@ -1,7 +1,9 @@
 <a id="case-515"></a>
-### Caso 515: [Audiovisual·Handwriting @saad_im5](https://x.com/saad_im5/status/2131861614479769869) (por [@saad_im5](https://x.com/saad_im5))
+### Caso 515: [Audiovisual·Handwriting](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@saad_im5](https://x.com/saad_im5))
 
 [Voltar à galeria](../../README_pt.md#case-515) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/saad_im5/status/2131861614479769869)
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131861614479769869-0-836b48e726b225be99.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131861614479769869-0-836b48e726b225be99.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131861614479769869-0-poster-acfd1990be5afd7e75.jpg" alt="Audiovisual·Handwriting @saad_im5"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131861614479769869-0-poster-acfd1990be5afd7e75.jpg" alt="Audiovisual·Handwriting"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131861614479769869-1-a11000fcf4b70a2909.jpg" alt="Audiovisual·Handwriting @saad_im5">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131861614479769869-1-a11000fcf4b70a2909.jpg" alt="Audiovisual·Handwriting"></a>

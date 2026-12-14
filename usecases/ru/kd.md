@@ -1,7 +1,9 @@
 <a id="case-733"></a>
-### Пример 733: [Кино Seedance @abxxai](https://x.com/abxxai/status/2131760151069933870) (автор [@abxxai](https://x.com/abxxai))
+### Пример 733: [Кино Seedance](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@abxxai](https://x.com/abxxai))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-733) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/abxxai/status/2131760151069933870)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760151069933870-0-743407d7c8e3b7bc4a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760151069933870-0-743407d7c8e3b7bc4a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760151069933870-0-poster-a0e523e6c95bb8d164.jpg" alt="Кино Seedance @abxxai"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760151069933870-0-poster-a0e523e6c95bb8d164.jpg" alt="Кино Seedance"></a>

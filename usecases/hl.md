@@ -1,7 +1,9 @@
 <a id="case-633"></a>
-### Case 633: [Technical experiment · Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (by [@1337isnot1337](https://x.com/1337isnot1337))
+### Case 633: [Technical experiment · Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@1337isnot1337](https://x.com/1337isnot1337))
 
 [Back to gallery](../README.md#case-633) · GPT-6.3 Astra
+
+[Original post](https://x.com/1337isnot1337/status/2131797120118116416)
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 1168 × 840
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Technical experiment · Erdős">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Technical experiment · Erdős"></a>

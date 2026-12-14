@@ -1,7 +1,9 @@
 <a id="case-922"></a>
-### 事例 922: [短編·千里江山](https://x.com/Rainandust/status/2131701062138835011) (作者 [@Rainandust](https://x.com/Rainandust))
+### 事例 922: [短編·千里江山](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Rainandust](https://x.com/Rainandust))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-922) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Rainandust/status/2131701062138835011)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-335615c45ca700e24d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-335615c45ca700e24d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-poster-59020ba0a6ec0c58ca.jpg" alt="短編·千里江山"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-poster-59020ba0a6ec0c58ca.jpg" alt="短編·千里江山"></a>

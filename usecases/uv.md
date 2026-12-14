@@ -1,7 +1,9 @@
 <a id="case-1111"></a>
-### Case 1111: [Music video · リーチ](https://x.com/1oveWolfgirl/status/2131609989924184102) (by [@1oveWolfgirl](https://x.com/1oveWolfgirl))
+### Case 1111: [Music video · リーチ](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@1oveWolfgirl](https://x.com/1oveWolfgirl))
 
 [Back to gallery](../gallery/en/astra-63-cut.md#case-1111) · GPT-6.3 Astra
+
+[Original post](https://x.com/1oveWolfgirl/status/2131609989924184102)
 
 **Replay a transition and check what carries the viewer into the next shot.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609989924184102-0-6faff7ed051810f61e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609989924184102-0-6faff7ed051810f61e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609989924184102-0-poster-c9b5fa7bf8115c5bf2.jpg" alt="Music video · リーチ"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609989924184102-0-poster-c9b5fa7bf8115c5bf2.jpg" alt="Music video · リーチ"></a>

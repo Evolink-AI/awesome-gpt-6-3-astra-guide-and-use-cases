@@ -1,7 +1,9 @@
 <a id="case-952"></a>
-### Case 952: [Short film · Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (by [@manxlab](https://x.com/manxlab))
+### Case 952: [Short film · Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@manxlab](https://x.com/manxlab))
 
 [Back to gallery](../gallery/en/astra-63-film.md#case-952) · GPT-6.3 Astra
+
+[Original post](https://x.com/manxlab/status/2131690517624971515)
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 
@@ -13,4 +15,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-04978806bcab73fa7c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-04978806bcab73fa7c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-poster-febf1f74efd22b9b92.jpg" alt="Short film · Three.js @manxlab"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-poster-febf1f74efd22b9b92.jpg" alt="Short film · Three.js"></a>

@@ -1,7 +1,9 @@
 <a id="case-601"></a>
-### Пример 601: [Ролик Startup @tkisrage](https://x.com/tkisrage/status/2131812858925297919) (автор [@tkisrage](https://x.com/tkisrage))
+### Пример 601: [Ролик Startup](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@tkisrage](https://x.com/tkisrage))
 
 [К галерее](../../README_ru.md#case-601) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/tkisrage/status/2131812858925297919)
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-0020cc2efb26cf356d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-0020cc2efb26cf356d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-poster-b42283a9745dbf5554.jpg" alt="Ролик Startup @tkisrage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-poster-b42283a9745dbf5554.jpg" alt="Ролик Startup"></a>

@@ -1,7 +1,9 @@
 <a id="case-1104"></a>
-### Пример 1104: [Ролик レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (автор [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
+### Пример 1104: [Ролик レーレ](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-1104) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/AnthemOfTheLegs/status/2131611694480920640)
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-17ca806a784aa1d6ad.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-17ca806a784aa1d6ad.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-poster-bc0da46e28c9ad1def.jpg" alt="Ролик レーレ"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-poster-bc0da46e28c9ad1def.jpg" alt="Ролик レーレ"></a>

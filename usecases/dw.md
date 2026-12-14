@@ -1,7 +1,9 @@
 <a id="case-500"></a>
-### Case 500: [Motion recreation · Miniature car](https://x.com/Nekoronda222/status/2131870047694110869) (by [@Nekoronda222](https://x.com/Nekoronda222))
+### Case 500: [Motion recreation · Miniature car](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@Nekoronda222](https://x.com/Nekoronda222))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-500) · GPT-6.3 Astra
+
+[Original post](https://x.com/Nekoronda222/status/2131870047694110869)
 
 **Pause at a change in direction and compare the poses on either side.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870047694110869-0-3ece9469e0174db07b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870047694110869-0-3ece9469e0174db07b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870047694110869-0-poster-6ad95c51e563e65969.jpg" alt="Motion recreation · Miniature car"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870047694110869-0-poster-6ad95c51e563e65969.jpg" alt="Motion recreation · Miniature car"></a>

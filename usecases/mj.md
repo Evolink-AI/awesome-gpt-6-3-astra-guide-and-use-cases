@@ -1,7 +1,9 @@
 <a id="case-811"></a>
-### Case 811: [Replay analysis · Manchester United](https://x.com/F_Edits/status/2131736420746182822) (by [@F_Edits](https://x.com/F_Edits))
+### Case 811: [Replay analysis · Manchester United](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@F_Edits](https://x.com/F_Edits))
 
 [Back to gallery](../gallery/en/astra-63-cut.md#case-811) · GPT-6.3 Astra
+
+[Original post](https://x.com/F_Edits/status/2131736420746182822)
 
 **Inspect the image at two scales to separate composition from surface detail.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 960 × 540
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aY3-Atacocp.jpg" alt="Replay analysis · Manchester United">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aY3-Atacocp.jpg" alt="Replay analysis · Manchester United"></a>

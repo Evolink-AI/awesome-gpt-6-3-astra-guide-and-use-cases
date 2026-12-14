@@ -1,7 +1,9 @@
 <a id="case-735"></a>
-### Пример 735: [Этюд Pixel art @developedbyed](https://x.com/developedbyed/status/2131758140966224351) (автор [@developedbyed](https://x.com/developedbyed))
+### Пример 735: [Этюд Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@developedbyed](https://x.com/developedbyed))
 
 [К галерее](../../gallery/ru/astra-63-art.md#case-735) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/developedbyed/status/2131758140966224351)
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-0df9a2c29e672b770f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-0df9a2c29e672b770f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-poster-2be7f56f16373b245c.jpg" alt="Этюд Pixel art @developedbyed"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-poster-2be7f56f16373b245c.jpg" alt="Этюд Pixel art"></a>

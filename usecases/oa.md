@@ -1,7 +1,9 @@
 <a id="case-874"></a>
-### Case 874: [Replay analysis · Tennis × 7](https://x.com/coolish/status/2131717019678712177) (by [@coolish](https://x.com/coolish))
+### Case 874: [Replay analysis · Tennis × 7](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@coolish](https://x.com/coolish))
 
 [Back to gallery](../gallery/en/astra-63-cut.md#case-874) · GPT-6.3 Astra
+
+[Original post](https://x.com/coolish/status/2131717019678712177)
 
 **Pause at the key play and check whether the commentary matches the visible action.**
 
@@ -13,8 +15,8 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-491098bc8873c9d456.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-491098bc8873c9d456.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-poster-7d2105668859b2adcc.jpg" alt="Replay analysis · Tennis × 7"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-poster-7d2105668859b2adcc.jpg" alt="Replay analysis · Tennis × 7"></a>
 
 [Watch full video 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-3b83bcac2f5dd55cd8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-3b83bcac2f5dd55cd8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-poster-702453b57d5d227e06.jpg" alt="Replay analysis · Tennis × 7"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-poster-702453b57d5d227e06.jpg" alt="Replay analysis · Tennis × 7"></a>

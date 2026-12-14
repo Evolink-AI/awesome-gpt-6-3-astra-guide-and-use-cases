@@ -1,7 +1,9 @@
 <a id="case-782"></a>
-### 案例 782: [模拟·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+### 案例 782: [模拟·Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 [返回画廊](../../gallery/zh-CN/astra-63-build.md#case-782) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/KanaWorks_AI/status/2131743125647614228)
 
 **分别记录画面效果和作者说明的实现限制。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-c7e103cef17f23d803.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-c7e103cef17f23d803.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-poster-9baa6b5c04d56d890d.jpg" alt="模拟·Boat"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-poster-9baa6b5c04d56d890d.jpg" alt="模拟·Boat"></a>

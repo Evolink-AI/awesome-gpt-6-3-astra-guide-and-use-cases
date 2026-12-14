@@ -1,7 +1,9 @@
 <a id="case-711"></a>
-### 事例 711: [編集·Anime](https://x.com/0xMrWzrd/status/2131770409179664865) (作者 [@0xMrWzrd](https://x.com/0xMrWzrd))
+### 事例 711: [編集·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@0xMrWzrd](https://x.com/0xMrWzrd))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-711) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/0xMrWzrd/status/2131770409179664865)
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-poster-dc8eda4e57b641db9c.jpg" alt="編集·Anime"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-poster-dc8eda4e57b641db9c.jpg" alt="編集·Anime"></a>

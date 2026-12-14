@@ -1,7 +1,9 @@
 <a id="case-959"></a>
-### 案例 959: [MV剪輯·吉他](https://x.com/brandyrs0802/status/2131687197820723502) (作者 [@brandyrs0802](https://x.com/brandyrs0802))
+### 案例 959: [MV剪輯·吉他](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@brandyrs0802](https://x.com/brandyrs0802))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-959) · GPT-6.3 Astra
+
+[查看原文](https://x.com/brandyrs0802/status/2131687197820723502)
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-51c1d0c701fbb43564.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-51c1d0c701fbb43564.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-poster-8b2c2ccf4c2f8a408f.jpg" alt="MV剪輯·吉他"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-poster-8b2c2ccf4c2f8a408f.jpg" alt="MV剪輯·吉他"></a>

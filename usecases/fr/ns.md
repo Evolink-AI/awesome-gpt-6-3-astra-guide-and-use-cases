@@ -1,7 +1,9 @@
 <a id="case-856"></a>
-### Cas 856: [Jeu·Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (par [@BerithPress](https://x.com/BerithPress))
+### Cas 856: [Jeu·Pilgrim’s Progress](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@BerithPress](https://x.com/BerithPress))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-856) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/BerithPress/status/2131723723451387944)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-40603d7aee3927dc1a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-40603d7aee3927dc1a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-poster-195a5d102ddd9e3e91.jpg" alt="Jeu·Pilgrim’s Progress"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-poster-195a5d102ddd9e3e91.jpg" alt="Jeu·Pilgrim’s Progress"></a>

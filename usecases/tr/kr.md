@@ -1,7 +1,9 @@
 <a id="case-747"></a>
-### Örnek 747: [3B model·Depth](https://x.com/AmirMushich/status/2131752179845546132) (yazan [@AmirMushich](https://x.com/AmirMushich))
+### Örnek 747: [3B model·Depth](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@AmirMushich](https://x.com/AmirMushich))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-747) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/AmirMushich/status/2131752179845546132)
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-2822be82ec66d5cf21.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-poster-00b9c9e5d7480f6c74.jpg" alt="3B model·Depth"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752179845546132-0-poster-00b9c9e5d7480f6c74.jpg" alt="3B model·Depth"></a>

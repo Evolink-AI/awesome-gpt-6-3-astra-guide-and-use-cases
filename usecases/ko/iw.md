@@ -1,7 +1,9 @@
 <a id="case-680"></a>
-### 사례 680: [미술·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (제작자 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+### 사례 680: [미술·Poster](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-680) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Davidvsrlbi/status/2131782592563229027)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -17,4 +19,4 @@ The creator designed a character poster to mark the new edition.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="미술·Poster">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="미술·Poster"></a>

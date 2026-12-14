@@ -1,7 +1,9 @@
 <a id="case-666"></a>
-### 案例 666: [場景·24 mm](https://x.com/HamidoAI1/status/2131787161708147030) (作者 [@HamidoAI1](https://x.com/HamidoAI1))
+### 案例 666: [場景·24 mm](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@HamidoAI1](https://x.com/HamidoAI1))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-666) · GPT-6.3 Astra
+
+[查看原文](https://x.com/HamidoAI1/status/2131787161708147030)
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-3a02c295ee808d779f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-poster-d42aaf59fb8efe910a.jpg" alt="場景·24 mm"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131787161708147030-0-poster-d42aaf59fb8efe910a.jpg" alt="場景·24 mm"></a>

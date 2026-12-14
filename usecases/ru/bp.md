@@ -1,7 +1,9 @@
 <a id="case-421"></a>
-### Пример 421: [Тест PoE](https://x.com/bherbruckx/status/2131925035610931322) (автор [@bherbruckx](https://x.com/bherbruckx))
+### Пример 421: [Тест PoE](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@bherbruckx](https://x.com/bherbruckx))
 
 [К галерее](../../gallery/ru/astra-63-build.md#case-421) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/bherbruckx/status/2131925035610931322)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -17,6 +19,6 @@ The design combines power over Ethernet with a vision processor in a tscircuit b
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="Тест PoE">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="Тест PoE"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="Тест PoE">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="Тест PoE"></a>

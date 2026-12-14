@@ -1,7 +1,9 @@
 <a id="case-1140"></a>
-### Örnek 1140: [Kısa film·Gacha @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (yazan [@gigabit_million](https://x.com/gigabit_million))
+### Örnek 1140: [Kısa film·Gacha](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@gigabit_million](https://x.com/gigabit_million))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-1140) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/gigabit_million/status/2131601732006486331)
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-aef005336f413f350d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-aef005336f413f350d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-poster-ac0b87eda011d9fbb8.jpg" alt="Kısa film·Gacha @gigabit_million"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-poster-ac0b87eda011d9fbb8.jpg" alt="Kısa film·Gacha"></a>

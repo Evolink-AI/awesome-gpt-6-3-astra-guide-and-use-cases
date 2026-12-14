@@ -1,7 +1,9 @@
 <a id="case-590"></a>
-### Пример 590: [Монтаж Python](https://x.com/reach_vb/status/2131819093120471546) (автор [@reach_vb](https://x.com/reach_vb))
+### Пример 590: [Монтаж Python](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@reach_vb](https://x.com/reach_vb))
 
 [К галерее](../../gallery/ru/astra-63-cut.md#case-590) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/reach_vb/status/2131819093120471546)
 
 **Пересмотрите переход и найдите связь между кадрами.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-4eda03a48a04e03b59.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-4eda03a48a04e03b59.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-poster-95fa12cbdecfe2d085.jpg" alt="Монтаж Python"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-poster-95fa12cbdecfe2d085.jpg" alt="Монтаж Python"></a>

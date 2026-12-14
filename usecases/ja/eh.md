@@ -1,7 +1,9 @@
 <a id="case-521"></a>
-### 事例 521: [音楽·Daft Punk](https://x.com/bomberfish77/status/2131856248303706163) (作者 [@bomberfish77](https://x.com/bomberfish77))
+### 事例 521: [音楽·Daft Punk](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@bomberfish77](https://x.com/bomberfish77))
 
 [一覧に戻る](../../gallery/ja/astra-63-audio.md#case-521) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/bomberfish77/status/2131856248303706163)
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-f9ed8a763e59aef34a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-f9ed8a763e59aef34a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="音楽·Daft Punk"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="音楽·Daft Punk"></a>

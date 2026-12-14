@@ -1,7 +1,9 @@
 <a id="case-841"></a>
-### Caso 841: [Edição·Alexander the Great](https://x.com/imjustnewatai/status/2131729804185493842) (por [@imjustnewatai](https://x.com/imjustnewatai))
+### Caso 841: [Edição·Alexander the Great](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@imjustnewatai](https://x.com/imjustnewatai))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-841) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/imjustnewatai/status/2131729804185493842)
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729804185493842-0-c6161d0883a26d6810.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729804185493842-0-c6161d0883a26d6810.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729804185493842-0-poster-805bcf0246f03608d5.jpg" alt="Edição·Alexander the Great"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729804185493842-0-poster-805bcf0246f03608d5.jpg" alt="Edição·Alexander the Great"></a>

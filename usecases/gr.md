@@ -1,7 +1,9 @@
 <a id="case-603"></a>
-### Case 603: [3D model · Blender @The_Alex](https://x.com/The_Alex/status/2131811320211390713) (by [@The_Alex](https://x.com/The_Alex))
+### Case 603: [3D model · Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@The_Alex](https://x.com/The_Alex))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-603) · GPT-6.3 Astra
+
+[Original post](https://x.com/The_Alex/status/2131811320211390713)
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320211390713-0-d2258aa34c42d7b6b2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320211390713-0-d2258aa34c42d7b6b2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320211390713-0-poster-9dbe22a508753d975a.jpg" alt="3D model · Blender @The_Alex"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320211390713-0-poster-9dbe22a508753d975a.jpg" alt="3D model · Blender"></a>

@@ -1,7 +1,9 @@
 <a id="case-635"></a>
-### 事例 635: [ゲーム·Rio](https://x.com/magdiel_rb/status/2131796517593682083) (作者 [@magdiel_rb](https://x.com/magdiel_rb))
+### 事例 635: [ゲーム·Rio](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@magdiel_rb](https://x.com/magdiel_rb))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-635) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/magdiel_rb/status/2131796517593682083)
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796517593682083-0-40b1af6757b85c723f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796517593682083-0-40b1af6757b85c723f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796517593682083-0-poster-a6f789aff7f8df150f.jpg" alt="ゲーム·Rio"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796517593682083-0-poster-a6f789aff7f8df150f.jpg" alt="ゲーム·Rio"></a>

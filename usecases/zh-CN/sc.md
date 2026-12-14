@@ -1,7 +1,9 @@
 <a id="case-1020"></a>
-### 案例 1020: [短片·Ford Mustang](https://x.com/EianLu/status/2131667270367633532) (作者 [@EianLu](https://x.com/EianLu))
+### 案例 1020: [短片·Ford Mustang](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@EianLu](https://x.com/EianLu))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1020) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/EianLu/status/2131667270367633532)
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-8a95772aa4b97f8998.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-8a95772aa4b97f8998.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-poster-2fcd11f260b77d68b2.jpg" alt="短片·Ford Mustang"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-poster-2fcd11f260b77d68b2.jpg" alt="短片·Ford Mustang"></a>

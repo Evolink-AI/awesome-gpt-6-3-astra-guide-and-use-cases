@@ -1,7 +1,9 @@
 <a id="case-741"></a>
-### Örnek 741: [3B ortam·Stanford](https://x.com/tunguz/status/2131755338353279484) (yazan [@tunguz](https://x.com/tunguz))
+### Örnek 741: [3B ortam·Stanford](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@tunguz](https://x.com/tunguz))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-741) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/tunguz/status/2131755338353279484)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -17,4 +19,4 @@ Online photographs and plans guided a Node.js reconstruction of Stanford’s Mai
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="3B ortam·Stanford">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="3B ortam·Stanford"></a>

@@ -1,7 +1,9 @@
 <a id="case-1176"></a>
-### 案例 1176: [实验·Gothic towers](https://x.com/emollick/status/2131606595498893821) (作者 [@emollick](https://x.com/emollick))
+### 案例 1176: [实验·Gothic towers](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@emollick](https://x.com/emollick))
 
 [返回画廊](../../README_zh-CN.md#case-1176) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/emollick/status/2131606595498893821)
 
 **分别记录画面效果和作者说明的实现限制。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-2d725636e94ce5a5dd.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-2d725636e94ce5a5dd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-poster-a6a9bca4706620b78a.jpg" alt="实验·Gothic towers"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-poster-a6a9bca4706620b78a.jpg" alt="实验·Gothic towers"></a>

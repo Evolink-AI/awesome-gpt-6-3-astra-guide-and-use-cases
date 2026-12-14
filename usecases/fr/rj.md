@@ -1,7 +1,9 @@
 <a id="case-991"></a>
-### Cas 991: [Décor·Tokyo Tower](https://x.com/hak/status/2131675526834348206) (par [@hak](https://x.com/hak))
+### Cas 991: [Décor·Tokyo Tower](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@hak](https://x.com/hak))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-991) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/hak/status/2131675526834348206)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-79d046c463bbf371b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-poster-926f34af9f8ad2cc73.jpg" alt="Décor·Tokyo Tower"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-0-poster-926f34af9f8ad2cc73.jpg" alt="Décor·Tokyo Tower"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-1-a51442d2ebde6b3ce5.jpg" alt="Décor·Tokyo Tower">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131675526834348206-1-a51442d2ebde6b3ce5.jpg" alt="Décor·Tokyo Tower"></a>

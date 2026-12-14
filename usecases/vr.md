@@ -1,7 +1,9 @@
 <a id="case-1143"></a>
-### Case 1143: [3D model · Lamp](https://x.com/csodafactory/status/2131600344660717881) (by [@csodafactory](https://x.com/csodafactory))
+### Case 1143: [3D model · Lamp](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@csodafactory](https://x.com/csodafactory))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-1143) · GPT-6.3 Astra
+
+[Original post](https://x.com/csodafactory/status/2131600344660717881)
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-d22f8cdf20882c4d68.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-d22f8cdf20882c4d68.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-poster-db8fbfb342c5a47687.jpg" alt="3D model · Lamp"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-poster-db8fbfb342c5a47687.jpg" alt="3D model · Lamp"></a>

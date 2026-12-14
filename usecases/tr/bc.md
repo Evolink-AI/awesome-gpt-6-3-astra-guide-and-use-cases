@@ -1,7 +1,9 @@
 <a id="case-408"></a>
-### Örnek 408: [Kısa film·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (yazan [@studio_yebisu](https://x.com/studio_yebisu))
+### Örnek 408: [Kısa film·explainer-video](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@studio_yebisu](https://x.com/studio_yebisu))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-408) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/studio_yebisu/status/2131948631620309423)
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-ee0888c81374849160.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-ee0888c81374849160.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-poster-53aae9c961c61d669e.jpg" alt="Kısa film·explainer-video"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-poster-53aae9c961c61d669e.jpg" alt="Kısa film·explainer-video"></a>

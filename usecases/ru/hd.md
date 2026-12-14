@@ -1,7 +1,9 @@
 <a id="case-625"></a>
-### Пример 625: [Игра Roblox Studio](https://x.com/cahwar413/status/2131802322154016954) (автор [@cahwar413](https://x.com/cahwar413))
+### Пример 625: [Игра Roblox Studio](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@cahwar413](https://x.com/cahwar413))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-625) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/cahwar413/status/2131802322154016954)
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-e30436e65a0513cd84.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-e30436e65a0513cd84.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-poster-86deb6c56f0136b942.jpg" alt="Игра Roblox Studio"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802322154016954-0-poster-86deb6c56f0136b942.jpg" alt="Игра Roblox Studio"></a>

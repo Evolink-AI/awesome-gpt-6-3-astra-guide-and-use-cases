@@ -1,7 +1,9 @@
 <a id="case-1112"></a>
-### 사례 1112: [공간·Hogwarts](https://x.com/dummerspast39/status/2131609756762563053) (제작자 [@dummerspast39](https://x.com/dummerspast39))
+### 사례 1112: [공간·Hogwarts](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@dummerspast39](https://x.com/dummerspast39))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1112) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/dummerspast39/status/2131609756762563053)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-poster-cf05fd5ffe51500e79.jpg" alt="공간·Hogwarts"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-poster-cf05fd5ffe51500e79.jpg" alt="공간·Hogwarts"></a>

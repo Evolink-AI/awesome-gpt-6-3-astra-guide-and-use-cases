@@ -1,7 +1,9 @@
 <a id="case-1173"></a>
-### Пример 1173: [Кино 酒剑仙](https://x.com/elidlicom/status/2131625590663025135) (автор [@elidlicom](https://x.com/elidlicom))
+### Пример 1173: [Кино 酒剑仙](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@elidlicom](https://x.com/elidlicom))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-1173) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/elidlicom/status/2131625590663025135)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131625590663025135-0-d1c3a087b316a1a3ef.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131625590663025135-0-d1c3a087b316a1a3ef.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131625590663025135-0-poster-b35cec144f893eccc7.jpg" alt="Кино 酒剑仙"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131625590663025135-0-poster-b35cec144f893eccc7.jpg" alt="Кино 酒剑仙"></a>

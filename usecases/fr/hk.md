@@ -1,7 +1,9 @@
 <a id="case-632"></a>
-### Cas 632: [Décor·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (par [@haydenbleasel](https://x.com/haydenbleasel))
+### Cas 632: [Décor·Aretuza](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@haydenbleasel](https://x.com/haydenbleasel))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-632) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/haydenbleasel/status/2131798038519967754)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-0c3c8d6c4b40735de3.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-0c3c8d6c4b40735de3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-poster-a50512da59a189a0e7.jpg" alt="Décor·Aretuza"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-poster-a50512da59a189a0e7.jpg" alt="Décor·Aretuza"></a>

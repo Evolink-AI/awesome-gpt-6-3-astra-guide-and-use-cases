@@ -1,7 +1,9 @@
 <a id="case-1002"></a>
-### Örnek 1002: [Kısa film·Ferrari](https://x.com/Melothemyth777/status/2131670599596650608) (yazan [@Melothemyth777](https://x.com/Melothemyth777))
+### Örnek 1002: [Kısa film·Ferrari](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Melothemyth777](https://x.com/Melothemyth777))
 
 [Galeriye dön](../../README_tr.md#case-1002) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/Melothemyth777/status/2131670599596650608)
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-d4ca528eadb2571781.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-d4ca528eadb2571781.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-poster-3ea5660a3d660abea8.jpg" alt="Kısa film·Ferrari"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-poster-3ea5660a3d660abea8.jpg" alt="Kısa film·Ferrari"></a>

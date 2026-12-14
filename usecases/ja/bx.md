@@ -1,7 +1,9 @@
 <a id="case-429"></a>
-### 事例 429: [画面·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (作者 [@Yanagi_1112](https://x.com/Yanagi_1112))
+### 事例 429: [画面·Kyoto](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Yanagi_1112](https://x.com/Yanagi_1112))
 
 [一覧に戻る](../../gallery/ja/astra-63-visual.md#case-429) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Yanagi_1112/status/2131920505813029177)
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 
@@ -17,4 +19,4 @@ The author adapted a Kyoto exhibition website for phone screens.
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="画面·Kyoto">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="画面·Kyoto"></a>

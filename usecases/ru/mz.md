@@ -1,7 +1,9 @@
 <a id="case-827"></a>
-### Пример 827: [Игра 烬月](https://x.com/leo114119/status/2131731543391437207) (автор [@leo114119](https://x.com/leo114119))
+### Пример 827: [Игра 烬月](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@leo114119](https://x.com/leo114119))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-827) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/leo114119/status/2131731543391437207)
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731543391437207-0-42391c34b9cf2458eb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731543391437207-0-42391c34b9cf2458eb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731543391437207-0-poster-e82cc2aa1556d7e57e.jpg" alt="Игра 烬月"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731543391437207-0-poster-e82cc2aa1556d7e57e.jpg" alt="Игра 烬月"></a>

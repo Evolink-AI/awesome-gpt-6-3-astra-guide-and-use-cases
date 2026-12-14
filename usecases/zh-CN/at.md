@@ -1,7 +1,9 @@
 <a id="case-389"></a>
-### 案例 389: [游戏·角色移动](https://x.com/daniel_nguyenx/status/2131966397328843036) (作者 [@daniel_nguyenx](https://x.com/daniel_nguyenx))
+### 案例 389: [游戏·角色移动](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@daniel_nguyenx](https://x.com/daniel_nguyenx))
 
 [返回画廊](../../README_zh-CN.md#case-389) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/daniel_nguyenx/status/2131966397328843036)
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-13
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-706486e4b824092ce8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-706486e4b824092ce8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-poster-b7281d425a6c7043af.jpg" alt="游戏·角色移动"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-poster-b7281d425a6c7043af.jpg" alt="游戏·角色移动"></a>

@@ -1,7 +1,9 @@
 <a id="case-701"></a>
-### 사례 701: [뮤직비디오·KAMINAKAZA](https://x.com/starlight_ueno/status/2131775890766127299) (제작자 [@starlight_ueno](https://x.com/starlight_ueno))
+### 사례 701: [뮤직비디오·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@starlight_ueno](https://x.com/starlight_ueno))
 
 [갤러리로 돌아가기](../../README_ko.md#case-701) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/starlight_ueno/status/2131775890766127299)
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-d66a1e4d73dc86665a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-d66a1e4d73dc86665a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-poster-c70d2a1a980b5fae5c.jpg" alt="뮤직비디오·KAMINAKAZA"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-poster-c70d2a1a980b5fae5c.jpg" alt="뮤직비디오·KAMINAKAZA"></a>

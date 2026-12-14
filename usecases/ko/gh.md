@@ -1,7 +1,9 @@
 <a id="case-593"></a>
-### 사례 593: [편집·Astra](https://x.com/blueemi99/status/2131817670559625458) (제작자 [@blueemi99](https://x.com/blueemi99))
+### 사례 593: [편집·Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@blueemi99](https://x.com/blueemi99))
 
 [갤러리로 돌아가기](../../README_ko.md#case-593) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/blueemi99/status/2131817670559625458)
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-d02a731c44c9efb772.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-d02a731c44c9efb772.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-poster-e1fefee305ccaedd14.jpg" alt="편집·Astra"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131817670559625458-0-poster-e1fefee305ccaedd14.jpg" alt="편집·Astra"></a>

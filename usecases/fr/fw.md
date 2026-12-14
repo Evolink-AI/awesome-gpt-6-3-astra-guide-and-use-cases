@@ -1,7 +1,9 @@
 <a id="case-572"></a>
-### Cas 572: [Essai·USB-C](https://x.com/Michaelskywal/status/2131829425377305054) (par [@Michaelskywal](https://x.com/Michaelskywal))
+### Cas 572: [Essai·USB-C](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@Michaelskywal](https://x.com/Michaelskywal))
 
 [Retour à la galerie](../../gallery/fr/astra-63-build.md#case-572) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/Michaelskywal/status/2131829425377305054)
 
 **Comparez le même détail des deux versions à la même échelle.**
 
@@ -17,4 +19,4 @@ Astra and Fable received the same USB-C board layout exercise. Compare the place
 
 Type: Evaluation | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="Essai·USB-C">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="Essai·USB-C"></a>

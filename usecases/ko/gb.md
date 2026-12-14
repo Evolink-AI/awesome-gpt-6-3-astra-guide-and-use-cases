@@ -1,7 +1,9 @@
 <a id="case-587"></a>
-### 사례 587: [공간·Three.js @max7dev](https://x.com/max7dev/status/2131820088084906209) (제작자 [@max7dev](https://x.com/max7dev))
+### 사례 587: [공간·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@max7dev](https://x.com/max7dev))
 
 [갤러리로 돌아가기](../../README_ko.md#case-587) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/max7dev/status/2131820088084906209)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-30e443dcaa70470131.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-30e443dcaa70470131.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-poster-90d97ebcfe7a0205df.jpg" alt="공간·Three.js @max7dev"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-poster-90d97ebcfe7a0205df.jpg" alt="공간·Three.js"></a>

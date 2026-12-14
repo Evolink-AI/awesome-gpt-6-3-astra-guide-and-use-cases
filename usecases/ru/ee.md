@@ -1,7 +1,9 @@
 <a id="case-518"></a>
-### Пример 518: [Этюд System design](https://x.com/rohandevs/status/2131859743794991114) (автор [@rohandevs](https://x.com/rohandevs))
+### Пример 518: [Этюд System design](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@rohandevs](https://x.com/rohandevs))
 
 [К галерее](../../gallery/ru/astra-63-art.md#case-518) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/rohandevs/status/2131859743794991114)
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 
@@ -17,4 +19,4 @@ The designer created custom graphics to illustrate a system design.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/azDE8l8G6Co.jpg" alt="Этюд System design">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/azDE8l8G6Co.jpg" alt="Этюд System design"></a>

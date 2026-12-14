@@ -1,7 +1,9 @@
 <a id="case-503"></a>
-### 사례 503: [뮤직비디오·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (제작자 [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
+### 사례 503: [뮤직비디오·Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-503) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795)
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-142d4db4a86a154b51.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-142d4db4a86a154b51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="뮤직비디오·Suno @a0mUYucgm3JTJp9"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="뮤직비디오·Suno"></a>

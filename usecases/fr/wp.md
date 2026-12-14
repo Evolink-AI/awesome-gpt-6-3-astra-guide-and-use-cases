@@ -1,7 +1,9 @@
 <a id="case-1177"></a>
-### Cas 1177: [Jeu·Daytona USA](https://x.com/CHAPTER0423/status/2131605217292783840) (par [@CHAPTER0423](https://x.com/CHAPTER0423))
+### Cas 1177: [Jeu·Daytona USA](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@CHAPTER0423](https://x.com/CHAPTER0423))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-1177) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/CHAPTER0423/status/2131605217292783840)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-4903a5760d21e2146c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-4903a5760d21e2146c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-poster-c39616419c396da1fe.jpg" alt="Jeu·Daytona USA"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-poster-c39616419c396da1fe.jpg" alt="Jeu·Daytona USA"></a>

@@ -1,7 +1,9 @@
 <a id="case-1102"></a>
-### Caso 1102: [Corto·Great Wall](https://x.com/liyue_ai/status/2131612240549921218) (por [@liyue_ai](https://x.com/liyue_ai))
+### Caso 1102: [Corto·Great Wall](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@liyue_ai](https://x.com/liyue_ai))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-1102) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/liyue_ai/status/2131612240549921218)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-297d19f21faa7746b9.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-297d19f21faa7746b9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-poster-8efb1403d53b2ba5d9.jpg" alt="Corto·Great Wall"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612240549921218-0-poster-8efb1403d53b2ba5d9.jpg" alt="Corto·Great Wall"></a>

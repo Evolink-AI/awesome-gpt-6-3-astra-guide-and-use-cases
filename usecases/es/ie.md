@@ -1,7 +1,9 @@
 <a id="case-662"></a>
-### Caso 662: [Escena·Dining room](https://x.com/notjazii/status/2131788331474399324) (por [@notjazii](https://x.com/notjazii))
+### Caso 662: [Escena·Dining room](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@notjazii](https://x.com/notjazii))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-662) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/notjazii/status/2131788331474399324)
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="Escena·Dining room"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="Escena·Dining room"></a>

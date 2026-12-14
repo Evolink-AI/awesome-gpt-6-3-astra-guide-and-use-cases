@@ -1,7 +1,9 @@
 <a id="case-888"></a>
-### Пример 888: [Тест PCB @meishengsimon](https://x.com/meishengsimon/status/2131713179856130080) (автор [@meishengsimon](https://x.com/meishengsimon))
+### Пример 888: [Тест PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@meishengsimon](https://x.com/meishengsimon))
 
 [К галерее](../../README_ru.md#case-888) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/meishengsimon/status/2131713179856130080)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -17,10 +19,10 @@ The author shares a two-layer circuit board layout. The post alone does not esta
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHD4f_I6UA3.png" alt="Тест PCB @meishengsimon">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHD4f_I6UA3.png" alt="Тест PCB"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713179856130080-1-c5609a5819ba4d534e.jpg" alt="Тест PCB @meishengsimon">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713179856130080-1-c5609a5819ba4d534e.jpg" alt="Тест PCB"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713179856130080-2-2b5d119c0b67d0a245.jpg" alt="Тест PCB @meishengsimon">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713179856130080-2-2b5d119c0b67d0a245.jpg" alt="Тест PCB"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713179856130080-3-3f3c757446523713b8.jpg" alt="Тест PCB @meishengsimon">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713179856130080-3-3f3c757446523713b8.jpg" alt="Тест PCB"></a>

@@ -1,7 +1,9 @@
 <a id="case-412"></a>
-### Пример 412: [Мир West Lake](https://x.com/Nutllwhy/status/2131940822765695319) (автор [@Nutllwhy](https://x.com/Nutllwhy))
+### Пример 412: [Мир West Lake](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Nutllwhy](https://x.com/Nutllwhy))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-412) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/Nutllwhy/status/2131940822765695319)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-82fe46ca540ee2ed9b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-82fe46ca540ee2ed9b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-poster-36347558badf2efe35.jpg" alt="Мир West Lake"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-poster-36347558badf2efe35.jpg" alt="Мир West Lake"></a>

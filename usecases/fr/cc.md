@@ -1,7 +1,9 @@
 <a id="case-444"></a>
-### Cas 444: [Décor·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (par [@IMAX_cinema](https://x.com/IMAX_cinema))
+### Cas 444: [Décor·IMAX](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@IMAX_cinema](https://x.com/IMAX_cinema))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-444) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/IMAX_cinema/status/2131909783947280497)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-13
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-e00082630bd8d6bb6d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-e00082630bd8d6bb6d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-poster-35dd806497775ab3f0.jpg" alt="Décor·IMAX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-poster-35dd806497775ab3f0.jpg" alt="Décor·IMAX"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-1-41c12eb35ec4818e7f.jpg" alt="Décor·IMAX">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-1-41c12eb35ec4818e7f.jpg" alt="Décor·IMAX"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-2-a50e8cb8e8ff0378b4.jpg" alt="Décor·IMAX">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-2-a50e8cb8e8ff0378b4.jpg" alt="Décor·IMAX"></a>

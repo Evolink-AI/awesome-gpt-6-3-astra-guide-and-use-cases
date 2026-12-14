@@ -1,7 +1,9 @@
 <a id="case-465"></a>
-### 事例 465: [短編·AI @Nik7517](https://x.com/Nik7517/status/2131891849992552930) (作者 [@Nik7517](https://x.com/Nik7517))
+### 事例 465: [短編·AI](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Nik7517](https://x.com/Nik7517))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-465) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Nik7517/status/2131891849992552930)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891849992552930-0-57cea58effa059e688.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891849992552930-0-57cea58effa059e688.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891849992552930-0-poster-cedec6f5a4f984a1df.jpg" alt="短編·AI @Nik7517"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891849992552930-0-poster-cedec6f5a4f984a1df.jpg" alt="短編·AI"></a>

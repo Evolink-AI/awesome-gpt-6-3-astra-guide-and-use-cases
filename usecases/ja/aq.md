@@ -1,7 +1,9 @@
 <a id="case-386"></a>
-### 事例 386: [動作·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+### 事例 386: [動作·Cat · Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-386) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/KanaWorks_AI/status/2131971943192772865)
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="動作·Cat · Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="動作·Cat · Three.js"></a>

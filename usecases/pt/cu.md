@@ -1,7 +1,9 @@
 <a id="case-462"></a>
-### Caso 462: [Curta·C++ × Metal](https://x.com/onofumi_AI/status/2131894163415421082) (por [@onofumi_AI](https://x.com/onofumi_AI))
+### Caso 462: [Curta·C++ × Metal](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@onofumi_AI](https://x.com/onofumi_AI))
 
 [Voltar à galeria](../../README_pt.md#case-462) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/onofumi_AI/status/2131894163415421082)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894163415421082-0-f1688b3e28d6465de2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894163415421082-0-f1688b3e28d6465de2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894163415421082-0-poster-43da4574fb5878fa99.jpg" alt="Curta·C++ × Metal"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894163415421082-0-poster-43da4574fb5878fa99.jpg" alt="Curta·C++ × Metal"></a>

@@ -1,7 +1,9 @@
 <a id="case-825"></a>
-### 事例 825: [検証·MSL](https://x.com/paseriINU/status/2131732107584295081) (作者 [@paseriINU](https://x.com/paseriINU))
+### 事例 825: [検証·MSL](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@paseriINU](https://x.com/paseriINU))
 
 [一覧に戻る](../../gallery/ja/astra-63-build.md#case-825) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/paseriINU/status/2131732107584295081)
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732107584295081-0-442c6a248ddac768bf.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732107584295081-0-442c6a248ddac768bf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732107584295081-0-poster-f0cc54b6ff5da9e1d2.jpg" alt="検証·MSL"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732107584295081-0-poster-f0cc54b6ff5da9e1d2.jpg" alt="検証·MSL"></a>

@@ -1,7 +1,9 @@
 <a id="case-535"></a>
-### Cas 535: [Jeu·Indie](https://x.com/angelbrodin/status/2131849794754908369) (par [@angelbrodin](https://x.com/angelbrodin))
+### Cas 535: [Jeu·Indie](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@angelbrodin](https://x.com/angelbrodin))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-535) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/angelbrodin/status/2131849794754908369)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="Jeu·Indie"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="Jeu·Indie"></a>

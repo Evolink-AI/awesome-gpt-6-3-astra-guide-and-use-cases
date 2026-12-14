@@ -1,7 +1,9 @@
 <a id="case-682"></a>
-### 案例 682: [MV剪輯·稻香](https://x.com/LanzhiAI/status/2131782281404506400) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
+### 案例 682: [MV剪輯·稻香](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
 
 [返回畫廊](../../README_zh-TW.md#case-682) · GPT-6.3 Astra
+
+[查看原文](https://x.com/LanzhiAI/status/2131782281404506400)
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-6b115ff7e49a207168.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-6b115ff7e49a207168.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-poster-788248927fa6d13b56.jpg" alt="MV剪輯·稻香"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-poster-788248927fa6d13b56.jpg" alt="MV剪輯·稻香"></a>

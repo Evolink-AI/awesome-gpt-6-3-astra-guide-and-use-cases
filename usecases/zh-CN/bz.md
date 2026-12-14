@@ -1,7 +1,9 @@
 <a id="case-431"></a>
-### 案例 431: [游戏·格斗](https://x.com/ZryMiller/status/2131918853018144772) (作者 [@ZryMiller](https://x.com/ZryMiller))
+### 案例 431: [游戏·格斗](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ZryMiller](https://x.com/ZryMiller))
 
 [返回画廊](../../gallery/zh-CN/astra-63-play.md#case-431) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/ZryMiller/status/2131918853018144772)
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-3fc1941420d049a205.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-3fc1941420d049a205.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-poster-358a42aed1fdbf1598.jpg" alt="游戏·格斗"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-poster-358a42aed1fdbf1598.jpg" alt="游戏·格斗"></a>

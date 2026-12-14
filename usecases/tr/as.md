@@ -1,7 +1,9 @@
 <a id="case-388"></a>
-### Örnek 388: [Oyun demosu·Pixel art](https://x.com/chunxiangai/status/2131966943485919579) (yazan [@chunxiangai](https://x.com/chunxiangai))
+### Örnek 388: [Oyun demosu·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@chunxiangai](https://x.com/chunxiangai))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-388) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/chunxiangai/status/2131966943485919579)
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966943485919579-0-91079d49833328fc05.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966943485919579-0-91079d49833328fc05.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966943485919579-0-poster-d8347f0e19eadffe05.jpg" alt="Oyun demosu·Pixel art"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966943485919579-0-poster-d8347f0e19eadffe05.jpg" alt="Oyun demosu·Pixel art"></a>

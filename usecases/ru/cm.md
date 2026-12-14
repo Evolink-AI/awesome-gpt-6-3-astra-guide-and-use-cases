@@ -1,7 +1,9 @@
 <a id="case-454"></a>
-### Пример 454: [Тест Blender × Boat](https://x.com/paukraft/status/2131903354020262241) (автор [@paukraft](https://x.com/paukraft))
+### Пример 454: [Тест Blender × Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@paukraft](https://x.com/paukraft))
 
 [К галерее](../../README_ru.md#case-454) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/paukraft/status/2131903354020262241)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903354020262241-0-4a5a7b92997d65e554.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903354020262241-0-4a5a7b92997d65e554.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903354020262241-0-poster-5b44777745d0fe6b1b.jpg" alt="Тест Blender × Boat"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903354020262241-0-poster-5b44777745d0fe6b1b.jpg" alt="Тест Blender × Boat"></a>

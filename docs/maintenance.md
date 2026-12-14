@@ -6,7 +6,7 @@ Keep the English gallery, its detail pages and astra-usecase-curated.json in syn
 
 ## Case format
 
-Use a stable case-N anchor in the gallery and on the detail page. Link the preview to that page and the title to the public source. Credit the creator, give a practical takeaway and describe the published task. Include Type and Date. Preserve any comparison conditions, secondary credits and uncertainty. Complete prompts are optional. Use the published wording when quoting one.
+Use a stable case-N anchor in the gallery and on the detail page. Link the preview and bold title to [Astra cases](https://evolink.ai/gpt-6-3-astra#astra-cases). Put the full @handle and a localized Details link on the next line. In the detail page, link the heading and covers to Astra cases, keep the creator profile and add a separate original post link and direct links to the full videos. Credit the creator, give a practical takeaway and describe the published task. Include Type and Date. Preserve any comparison conditions, secondary credits and uncertainty. Complete prompts are optional. Use the published wording when quoting one.
 
 ## Update checklist
 
@@ -30,6 +30,6 @@ python3 "$PIPELINE_ROOT/scripts/verify_localized_readmes.py" --repo . --shape us
 
 ## Ranked galleries
 
-Show up to 50 previews per category in the README. Keep the original three-column cards. Sort by X likes, breaking ties by ascending case number. The snapshot in data/gallery-pages.json records the 14 December 2026 counts. The seven IDs under previous_snapshot use the last available count from 13 December. Sources without X counts appear last. Preserve every case number and its individual page across all eleven editions.
+Show up to 50 previews per category in the README. Keep the three-column cards aligned at the top. Fit each preview inside 384 × 216 without cropping. Display it at 276 pixels wide. Retain the original asset in preview_original. Sort by X likes, breaking ties by ascending case number. The snapshot in data/gallery-pages.json records the 14 December 2026 counts. The seven IDs under previous_snapshot use the last available count from 13 December. Sources without X counts appear last. Preserve every case number and its individual page across all eleven editions.
 
-Link the remaining cards from their category to its continuation. Keep the case index on the README and point the detail page back to the card. Record additions in the update log. Keep the menu focused on categories and tools. Check counts, tools, links and the 450 KiB limit on each page. Keep the nine category reels in Chinese for both Chinese editions and English elsewhere.
+Link the remaining cards from their category to its continuation. Keep the case index on the README and point the detail page back to the card. Record additions in the update log. Place the collapsed menu after the language badges. Group categories under the two model versions and include counts and a tool link. Lead with the gallery and put Quick Start last. Keep the complete creator list in CREDITS.md. Check counts, tools, links and the 450 KiB limit on each page. Use animated previews and separate full-video links for the nine category reels in Chinese for both Chinese editions and English elsewhere.

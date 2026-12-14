@@ -1,7 +1,9 @@
 <a id="case-445"></a>
-### Cas 445: [Essai de simulation·Office robots](https://x.com/localghost/status/2131909673792274477) (par [@localghost](https://x.com/localghost))
+### Cas 445: [Essai de simulation·Office robots](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@localghost](https://x.com/localghost))
 
 [Retour à la galerie](../../gallery/fr/astra-63-build.md#case-445) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/localghost/status/2131909673792274477)
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-2b8443da0edbaff90c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-2b8443da0edbaff90c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-poster-1890291d17c69e7a0e.jpg" alt="Essai de simulation·Office robots"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909673792274477-0-poster-1890291d17c69e7a0e.jpg" alt="Essai de simulation·Office robots"></a>

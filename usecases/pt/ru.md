@@ -1,7 +1,9 @@
 <a id="case-1002"></a>
-### Caso 1002: [Curta·Ferrari](https://x.com/Melothemyth777/status/2131670599596650608) (por [@Melothemyth777](https://x.com/Melothemyth777))
+### Caso 1002: [Curta·Ferrari](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Melothemyth777](https://x.com/Melothemyth777))
 
 [Voltar à galeria](../../README_pt.md#case-1002) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/Melothemyth777/status/2131670599596650608)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-d4ca528eadb2571781.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-d4ca528eadb2571781.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-poster-3ea5660a3d660abea8.jpg" alt="Curta·Ferrari"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670599596650608-0-poster-3ea5660a3d660abea8.jpg" alt="Curta·Ferrari"></a>

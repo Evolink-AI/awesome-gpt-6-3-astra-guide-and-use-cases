@@ -1,7 +1,9 @@
 <a id="case-709"></a>
-### Cas 709: [Mouvement·Monocular](https://x.com/DerekNee/status/2131771166012661948) (par [@DerekNee](https://x.com/DerekNee))
+### Cas 709: [Mouvement·Monocular](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@DerekNee](https://x.com/DerekNee))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-709) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/DerekNee/status/2131771166012661948)
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-93a1d02b2ba913f70c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-93a1d02b2ba913f70c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-poster-5b9357264b11d8e9e4.jpg" alt="Mouvement·Monocular"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-poster-5b9357264b11d8e9e4.jpg" alt="Mouvement·Monocular"></a>

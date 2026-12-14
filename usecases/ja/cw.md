@@ -1,7 +1,9 @@
 <a id="case-464"></a>
-### 事例 464: [造形·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
+### 事例 464: [造形·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-464) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/ForwardEditor/status/2131892101147132138)
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 
@@ -17,4 +19,4 @@ The creator used their own cat as the subject for a Blender study. Compare the p
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="造形·Blender @ForwardEditor">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="造形·Blender"></a>

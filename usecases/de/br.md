@@ -1,7 +1,9 @@
 <a id="case-423"></a>
-### Fall 423: [Oberflächendesign·Butterfly Atlas](https://x.com/DeryaTR_/status/2131924562853921185) (von [@DeryaTR_](https://x.com/DeryaTR_))
+### Fall 423: [Oberflächendesign·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@DeryaTR_](https://x.com/DeryaTR_))
 
 [Zur Galerie](../../README_de.md#case-423) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/DeryaTR_/status/2131924562853921185)
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924562853921185-0-1de049edab29cd7a2b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924562853921185-0-1de049edab29cd7a2b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924562853921185-0-poster-c3a0b7ba5dad5d0f63.jpg" alt="Oberflächendesign·Butterfly Atlas"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924562853921185-0-poster-c3a0b7ba5dad5d0f63.jpg" alt="Oberflächendesign·Butterfly Atlas"></a>

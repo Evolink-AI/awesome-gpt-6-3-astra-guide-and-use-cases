@@ -1,7 +1,9 @@
 <a id="case-1099"></a>
-### 案例 1099: [插画·像素画 @KentonVarda](https://x.com/KentonVarda/status/2131613144229314738) (作者 [@KentonVarda](https://x.com/KentonVarda))
+### 案例 1099: [插画·像素画](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@KentonVarda](https://x.com/KentonVarda))
 
 [返回画廊](../../README_zh-CN.md#case-1099) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/KentonVarda/status/2131613144229314738)
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 
@@ -17,4 +19,4 @@ The creator tests pixel-level drawing and presents still examples for comparison
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="插画·像素画 @KentonVarda">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="插画·像素画"></a>

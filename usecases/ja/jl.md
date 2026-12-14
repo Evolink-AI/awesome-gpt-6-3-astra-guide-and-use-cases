@@ -1,7 +1,9 @@
 <a id="case-705"></a>
-### 事例 705: [背景·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (作者 [@AndrewGinns](https://x.com/AndrewGinns))
+### 事例 705: [背景·Crystal Palace](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AndrewGinns](https://x.com/AndrewGinns))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-705) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/AndrewGinns/status/2131772820065763656)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-e5000dccf77e10b953.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-e5000dccf77e10b953.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-poster-34e9a08874cc12e94b.jpg" alt="背景·Crystal Palace @AndrewGinns"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-poster-34e9a08874cc12e94b.jpg" alt="背景·Crystal Palace"></a>

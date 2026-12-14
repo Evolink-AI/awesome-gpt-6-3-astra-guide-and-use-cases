@@ -1,7 +1,9 @@
 <a id="case-987"></a>
-### 案例 987: [界面·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (作者 [@robinebers](https://x.com/robinebers))
+### 案例 987: [界面·OpenUsage](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@robinebers](https://x.com/robinebers))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-987) · GPT-6.3 Astra
+
+[查看原文](https://x.com/robinebers/status/2131677313012220390)
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 
@@ -17,4 +19,4 @@ The creator shared a redesign of the OpenUsage interface.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="界面·OpenUsage">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="界面·OpenUsage"></a>

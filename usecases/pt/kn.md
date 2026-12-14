@@ -1,7 +1,9 @@
 <a id="case-743"></a>
-### Caso 743: [Modelo·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (por [@hasky_yamagata](https://x.com/hasky_yamagata))
+### Caso 743: [Modelo·XML](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@hasky_yamagata](https://x.com/hasky_yamagata))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-743) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/hasky_yamagata/status/2131754629889437732)
 
 **Examine a silhueta e depois as junções das superfícies.**
 
@@ -17,6 +19,6 @@ The creator describes editing XML while revising the model of a vehicle.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="Modelo·XML">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="Modelo·XML"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="Modelo·XML">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="Modelo·XML"></a>

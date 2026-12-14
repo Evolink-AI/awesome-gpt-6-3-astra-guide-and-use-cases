@@ -1,7 +1,9 @@
 <a id="case-768"></a>
-### Caso 768: [Curta·Humanity](https://x.com/ivanainai/status/2131746050108998072) (por [@ivanainai](https://x.com/ivanainai))
+### Caso 768: [Curta·Humanity](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ivanainai](https://x.com/ivanainai))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-768) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/ivanainai/status/2131746050108998072)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-457f980f9139a3ca5d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-457f980f9139a3ca5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-poster-427c6247fbb112493d.jpg" alt="Curta·Humanity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-poster-427c6247fbb112493d.jpg" alt="Curta·Humanity"></a>

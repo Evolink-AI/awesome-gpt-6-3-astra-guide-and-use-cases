@@ -1,7 +1,9 @@
 <a id="case-1107"></a>
-### Fall 1107: [3D-Modell·Boeing 787](https://x.com/brad_rothenberg/status/2131611166182903827) (von [@brad_rothenberg](https://x.com/brad_rothenberg))
+### Fall 1107: [3D-Modell·Boeing 787](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@brad_rothenberg](https://x.com/brad_rothenberg))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-1107) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/brad_rothenberg/status/2131611166182903827)
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611166182903827-0-81f42a13ccac1a25f1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611166182903827-0-81f42a13ccac1a25f1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611166182903827-0-poster-bf26075db372e6b962.jpg" alt="3D-Modell·Boeing 787"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611166182903827-0-poster-bf26075db372e6b962.jpg" alt="3D-Modell·Boeing 787"></a>

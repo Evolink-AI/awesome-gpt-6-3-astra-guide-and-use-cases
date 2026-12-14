@@ -1,7 +1,9 @@
 <a id="case-751"></a>
-### Пример 751: [Анализ Handwriting @_wangbooth](https://x.com/_wangbooth/status/2131750398017012027) (автор [@_wangbooth](https://x.com/_wangbooth))
+### Пример 751: [Анализ Handwriting](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@_wangbooth](https://x.com/_wangbooth))
 
 [К галерее](../../README_ru.md#case-751) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/_wangbooth/status/2131750398017012027)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -19,14 +21,14 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-e3f7fa440452c469c4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-e3f7fa440452c469c4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-poster-e493898c39b2d2492f.jpg" alt="Анализ Handwriting @_wangbooth"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-1-poster-e493898c39b2d2492f.jpg" alt="Анализ Handwriting"></a>
 
 [Смотреть полное видео 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-5e7559feae97b5881c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-5e7559feae97b5881c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-poster-b47ab731dcc732f003.jpg" alt="Анализ Handwriting @_wangbooth"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-2-poster-b47ab731dcc732f003.jpg" alt="Анализ Handwriting"></a>
 
 [Смотреть полное видео 3](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-4db647e6574f28a23c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-4db647e6574f28a23c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-poster-be439d89406c2a078b.jpg" alt="Анализ Handwriting @_wangbooth"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-3-poster-be439d89406c2a078b.jpg" alt="Анализ Handwriting"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-0-b5d653dd406a836147.jpg" alt="Анализ Handwriting @_wangbooth">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131750398017012027-0-b5d653dd406a836147.jpg" alt="Анализ Handwriting"></a>

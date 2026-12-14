@@ -1,7 +1,9 @@
 <a id="case-537"></a>
-### 事例 537: [解説·Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (作者 [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
+### 事例 537: [解説·Football](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-537) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Ali_Shobeiri/status/2131849111016284399)
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 
@@ -17,6 +19,6 @@ The player submitted footage from local football matches for review.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="解説·Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="解説·Football"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="解説·Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="解説·Football"></a>

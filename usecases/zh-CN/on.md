@@ -1,7 +1,9 @@
 <a id="case-887"></a>
-### 案例 887: [短片·声音设计](https://x.com/birdabo/status/2131713577698672935) (作者 [@birdabo](https://x.com/birdabo))
+### 案例 887: [短片·声音设计](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@birdabo](https://x.com/birdabo))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-887) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/birdabo/status/2131713577698672935)
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-bcdad40ddca4edf81e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-bcdad40ddca4edf81e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-poster-1de9a0a3bbac4903ce.jpg" alt="短片·声音设计"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-poster-1de9a0a3bbac4903ce.jpg" alt="短片·声音设计"></a>

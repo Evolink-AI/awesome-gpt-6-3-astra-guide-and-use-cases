@@ -1,7 +1,9 @@
 <a id="case-1032"></a>
-### Caso 1032: [Modelo·Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (por [@oran_ge](https://x.com/oran_ge))
+### Caso 1032: [Modelo·Photo](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@oran_ge](https://x.com/oran_ge))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1032) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/oran_ge/status/2131661361600155665)
 
 **Examine a silhueta e depois as junções das superfícies.**
 
@@ -17,4 +19,4 @@ A single photograph supplied the reference for this modeling exercise.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="Modelo·Photo @oran_ge">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="Modelo·Photo"></a>

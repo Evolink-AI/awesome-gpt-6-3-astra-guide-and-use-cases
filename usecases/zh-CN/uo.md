@@ -1,7 +1,9 @@
 <a id="case-1104"></a>
-### 案例 1104: [宣传片·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (作者 [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
+### 案例 1104: [宣传片·レーレ](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1104) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/AnthemOfTheLegs/status/2131611694480920640)
 
 **先静音观看，记录第一次看清主题的时间。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-17ca806a784aa1d6ad.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-17ca806a784aa1d6ad.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-poster-bc0da46e28c9ad1def.jpg" alt="宣传片·レーレ"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-poster-bc0da46e28c9ad1def.jpg" alt="宣传片·レーレ"></a>

@@ -1,7 +1,9 @@
 <a id="case-1054"></a>
-### 事例 1054: [広告·MOSCO](https://x.com/SINNYA_HAIKAI/status/2131627328791077270) (作者 [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
+### 事例 1054: [広告·MOSCO](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@SINNYA_HAIKAI](https://x.com/SINNYA_HAIKAI))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-1054) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/SINNYA_HAIKAI/status/2131627328791077270)
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131627328791077270-0-d803f1a76da8a42cb4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131627328791077270-0-d803f1a76da8a42cb4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131627328791077270-0-poster-37f0825f6d998ee303.jpg" alt="広告·MOSCO"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131627328791077270-0-poster-37f0825f6d998ee303.jpg" alt="広告·MOSCO"></a>

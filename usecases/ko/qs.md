@@ -1,7 +1,9 @@
 <a id="case-964"></a>
-### 사례 964: [뮤직비디오·ACE Music @tokimeki3mg2](https://x.com/tokimeki3mg2/status/2131685305292112370) (제작자 [@tokimeki3mg2](https://x.com/tokimeki3mg2))
+### 사례 964: [뮤직비디오·ACE Music](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@tokimeki3mg2](https://x.com/tokimeki3mg2))
 
 [갤러리로 돌아가기](../../README_ko.md#case-964) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/tokimeki3mg2/status/2131685305292112370)
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-9643dc74dce51f8310.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-9643dc74dce51f8310.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-poster-c37bc5dd4d962fe8d1.jpg" alt="뮤직비디오·ACE Music @tokimeki3mg2"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-poster-c37bc5dd4d962fe8d1.jpg" alt="뮤직비디오·ACE Music"></a>

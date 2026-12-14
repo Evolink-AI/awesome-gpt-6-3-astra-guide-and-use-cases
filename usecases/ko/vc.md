@@ -1,7 +1,9 @@
 <a id="case-1128"></a>
-### 사례 1128: [단편·Zillow](https://x.com/venturetwins/status/2131605814012154240) (제작자 [@venturetwins](https://x.com/venturetwins))
+### 사례 1128: [단편·Zillow](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@venturetwins](https://x.com/venturetwins))
 
 [갤러리로 돌아가기](../../README_ko.md#case-1128) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/venturetwins/status/2131605814012154240)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-3a6aae352a07d42fda.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-3a6aae352a07d42fda.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-poster-19a72b8afff7908ca6.jpg" alt="단편·Zillow"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-poster-19a72b8afff7908ca6.jpg" alt="단편·Zillow"></a>

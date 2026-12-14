@@ -1,7 +1,9 @@
 <a id="case-745"></a>
-### Örnek 745: [Oyun demosu·Map](https://x.com/LumenGameDev/status/2131753865142022325) (yazan [@LumenGameDev](https://x.com/LumenGameDev))
+### Örnek 745: [Oyun demosu·Map](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@LumenGameDev](https://x.com/LumenGameDev))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-745) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/LumenGameDev/status/2131753865142022325)
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-85370b630a857759a4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-85370b630a857759a4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-poster-f183b364e88e8c0ba5.jpg" alt="Oyun demosu·Map"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-poster-f183b364e88e8c0ba5.jpg" alt="Oyun demosu·Map"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-1-d525606be494dfd7c8.jpg" alt="Oyun demosu·Map">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-1-d525606be494dfd7c8.jpg" alt="Oyun demosu·Map"></a>

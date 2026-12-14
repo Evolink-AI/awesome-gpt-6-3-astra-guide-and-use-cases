@@ -1,7 +1,9 @@
 <a id="case-1135"></a>
-### Caso 1135: [Cena·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (por [@Jessie19_0509](https://x.com/Jessie19_0509))
+### Caso 1135: [Cena·Coco](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Jessie19_0509](https://x.com/Jessie19_0509))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1135) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/Jessie19_0509/status/2131603250017354033)
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-c6c9857a33927c0f3b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-c6c9857a33927c0f3b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-poster-6d29b0dbbf0946b147.jpg" alt="Cena·Coco"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-poster-6d29b0dbbf0946b147.jpg" alt="Cena·Coco"></a>

@@ -1,7 +1,9 @@
 <a id="case-1034"></a>
-### Пример 1034: [Звук Erik Dalı](https://x.com/AIMevzulari/status/2131660325070188855) (автор [@AIMevzulari](https://x.com/AIMevzulari))
+### Пример 1034: [Звук Erik Dalı](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@AIMevzulari](https://x.com/AIMevzulari))
 
 [К галерее](../../README_ru.md#case-1034) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/AIMevzulari/status/2131660325070188855)
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-4b8a8fd27d6c125ba4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-4b8a8fd27d6c125ba4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-poster-afd8b0440734fa269f.jpg" alt="Звук Erik Dalı"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-poster-afd8b0440734fa269f.jpg" alt="Звук Erik Dalı"></a>

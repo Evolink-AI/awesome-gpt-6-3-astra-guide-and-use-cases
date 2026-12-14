@@ -1,7 +1,9 @@
 <a id="case-537"></a>
-### Fall 537: [Spielanalyse·Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (von [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
+### Fall 537: [Spielanalyse·Football](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-537) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/Ali_Shobeiri/status/2131849111016284399)
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -17,6 +19,6 @@ The player submitted footage from local football matches for review.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="Spielanalyse·Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="Spielanalyse·Football"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="Spielanalyse·Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="Spielanalyse·Football"></a>

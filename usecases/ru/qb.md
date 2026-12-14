@@ -1,7 +1,9 @@
 <a id="case-947"></a>
-### Пример 947: [Мир Golden Temple](https://x.com/arsh_goyal/status/2131691881562333536) (автор [@arsh_goyal](https://x.com/arsh_goyal))
+### Пример 947: [Мир Golden Temple](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@arsh_goyal](https://x.com/arsh_goyal))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-947) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/arsh_goyal/status/2131691881562333536)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691881562333536-0-98918e02d80a4655a9.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691881562333536-0-98918e02d80a4655a9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691881562333536-0-poster-ba1c1a572728a8c724.jpg" alt="Мир Golden Temple"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691881562333536-0-poster-ba1c1a572728a8c724.jpg" alt="Мир Golden Temple"></a>

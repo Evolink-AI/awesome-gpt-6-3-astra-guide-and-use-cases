@@ -1,7 +1,9 @@
 <a id="case-537"></a>
-### Case 537: [Replay analysis · Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (by [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
+### Case 537: [Replay analysis · Football](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
 [Back to gallery](../gallery/en/astra-63-cut.md#case-537) · GPT-6.3 Astra
+
+[Original post](https://x.com/Ali_Shobeiri/status/2131849111016284399)
 
 **Inspect the image at two scales to separate composition from surface detail.**
 
@@ -11,6 +13,6 @@ Published media · ▧ 1086 × 1448 / ▧ 1620 × 2070
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="Replay analysis · Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="Replay analysis · Football"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="Replay analysis · Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="Replay analysis · Football"></a>

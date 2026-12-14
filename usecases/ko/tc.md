@@ -1,7 +1,9 @@
 <a id="case-1056"></a>
-### 사례 1056: [단편·15 s](https://x.com/vincent_ddup/status/2131626576554987698) (제작자 [@vincent_ddup](https://x.com/vincent_ddup))
+### 사례 1056: [단편·15 s](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@vincent_ddup](https://x.com/vincent_ddup))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1056) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/vincent_ddup/status/2131626576554987698)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-89d71ac07597690844.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-89d71ac07597690844.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-poster-e05de2e14734ee0fc8.jpg" alt="단편·15 s"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-poster-e05de2e14734ee0fc8.jpg" alt="단편·15 s"></a>

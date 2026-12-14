@@ -1,7 +1,9 @@
 <a id="case-1103"></a>
-### Fall 1103: [Kurzfilm·Literature](https://x.com/CommunismHaruh1/status/2131612027617698261) (von [@CommunismHaruh1](https://x.com/CommunismHaruh1))
+### Fall 1103: [Kurzfilm·Literature](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-1103) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/CommunismHaruh1/status/2131612027617698261)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-d5796f56d17400507c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-d5796f56d17400507c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-poster-3bb396ec804e239634.jpg" alt="Kurzfilm·Literature"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-poster-3bb396ec804e239634.jpg" alt="Kurzfilm·Literature"></a>

@@ -1,7 +1,9 @@
 <a id="case-855"></a>
-### Fall 855: [Bildstudie·Wisteria](https://x.com/tadaima_sagashi/status/2131723752744657226) (von [@tadaima_sagashi](https://x.com/tadaima_sagashi))
+### Fall 855: [Bildstudie·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
 [Zur Galerie](../../README_de.md#case-855) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/tadaima_sagashi/status/2131723752744657226)
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -17,4 +19,4 @@ The portrait frames a face in profile between hanging clusters of wisteria.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="Bildstudie·Wisteria">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="Bildstudie·Wisteria"></a>

@@ -1,7 +1,9 @@
 <a id="case-948"></a>
-### Caso 948: [Videoclip·Nai](https://x.com/Multi_Serio_Ai/status/2131691223463416013) (por [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
+### Caso 948: [Videoclip·Nai](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
 [Volver a la galería](../../gallery/es/astra-63-cut.md#case-948) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/Multi_Serio_Ai/status/2131691223463416013)
 
 **Repite una transición y observa qué une los dos planos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-e48c4a8f769177c926.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-e48c4a8f769177c926.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-poster-61e69eeffc1d3cecf0.jpg" alt="Videoclip·Nai"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-poster-61e69eeffc1d3cecf0.jpg" alt="Videoclip·Nai"></a>

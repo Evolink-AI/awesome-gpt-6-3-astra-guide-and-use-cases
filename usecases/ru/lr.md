@@ -1,7 +1,9 @@
 <a id="case-783"></a>
-### Пример 783: [Кино Outsourcing](https://x.com/SyntheticBeef/status/2131742955312730260) (автор [@SyntheticBeef](https://x.com/SyntheticBeef))
+### Пример 783: [Кино Outsourcing](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@SyntheticBeef](https://x.com/SyntheticBeef))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-783) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/SyntheticBeef/status/2131742955312730260)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-0c14837fdd501a4270.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-0c14837fdd501a4270.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-poster-8ebd497f90ae45ba09.jpg" alt="Кино Outsourcing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-poster-8ebd497f90ae45ba09.jpg" alt="Кино Outsourcing"></a>

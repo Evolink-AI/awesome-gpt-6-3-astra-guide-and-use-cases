@@ -1,7 +1,9 @@
 <a id="case-705"></a>
-### Örnek 705: [3B ortam·Crystal Palace @AndrewGinns](https://x.com/AndrewGinns/status/2131772820065763656) (yazan [@AndrewGinns](https://x.com/AndrewGinns))
+### Örnek 705: [3B ortam·Crystal Palace](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@AndrewGinns](https://x.com/AndrewGinns))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-705) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/AndrewGinns/status/2131772820065763656)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-e5000dccf77e10b953.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-e5000dccf77e10b953.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-poster-34e9a08874cc12e94b.jpg" alt="3B ortam·Crystal Palace @AndrewGinns"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-poster-34e9a08874cc12e94b.jpg" alt="3B ortam·Crystal Palace"></a>

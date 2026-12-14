@@ -1,7 +1,9 @@
 <a id="case-713"></a>
-### Örnek 713: [Tekrar analizi·Baseball @newnanew253797](https://x.com/newnanew253797/status/2131768711820538351) (yazan [@newnanew253797](https://x.com/newnanew253797))
+### Örnek 713: [Tekrar analizi·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@newnanew253797](https://x.com/newnanew253797))
 
 [Galeriye dön](../../README_tr.md#case-713) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/newnanew253797/status/2131768711820538351)
 
 **Kritik anda durdurup anlatımı görüntüyle karşılaştırın.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-6e90197ab1e678986a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-6e90197ab1e678986a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-poster-874c218c576f411c3a.jpg" alt="Tekrar analizi·Baseball @newnanew253797"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-poster-874c218c576f411c3a.jpg" alt="Tekrar analizi·Baseball"></a>

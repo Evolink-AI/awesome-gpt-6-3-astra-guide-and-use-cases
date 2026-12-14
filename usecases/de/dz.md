@@ -1,7 +1,9 @@
 <a id="case-503"></a>
-### Fall 503: [Musikvideo·Suno @a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) (von [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
+### Fall 503: [Musikvideo·Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-503) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795)
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-142d4db4a86a154b51.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-142d4db4a86a154b51.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="Musikvideo·Suno @a0mUYucgm3JTJp9"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="Musikvideo·Suno"></a>

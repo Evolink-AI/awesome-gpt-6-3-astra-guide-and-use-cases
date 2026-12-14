@@ -1,7 +1,9 @@
 <a id="case-390"></a>
-### 사례 390: [동작·Dance practice](https://x.com/khajochi/status/2131963981061669166) (제작자 [@khajochi](https://x.com/khajochi))
+### 사례 390: [동작·Dance practice](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@khajochi](https://x.com/khajochi))
 
 [갤러리로 돌아가기](../../README_ko.md#case-390) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/khajochi/status/2131963981061669166)
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131963981061669166-0-2dde511db0d393e0f7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131963981061669166-0-2dde511db0d393e0f7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131963981061669166-0-poster-3ab23e693eb1bace64.jpg" alt="동작·Dance practice"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131963981061669166-0-poster-3ab23e693eb1bace64.jpg" alt="동작·Dance practice"></a>

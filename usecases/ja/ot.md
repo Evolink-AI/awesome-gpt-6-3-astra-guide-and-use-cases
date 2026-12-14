@@ -1,7 +1,9 @@
 <a id="case-893"></a>
-### 事例 893: [背景·Voxel reef](https://x.com/ivanfioravanti/status/2131711914095100017) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
+### 事例 893: [背景·Voxel reef](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-893) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/ivanfioravanti/status/2131711914095100017)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-f21690ca22b90f1ab8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-f21690ca22b90f1ab8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-poster-58e4efdf07e1b876dd.jpg" alt="背景·Voxel reef"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-poster-58e4efdf07e1b876dd.jpg" alt="背景·Voxel reef"></a>

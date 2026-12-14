@@ -1,7 +1,9 @@
 <a id="case-1064"></a>
-### 사례 1064: [실험·Irodori TTS](https://x.com/AILogDev/status/2131623820557709373) (제작자 [@AILogDev](https://x.com/AILogDev))
+### 사례 1064: [실험·Irodori TTS](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@AILogDev](https://x.com/AILogDev))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-1064) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/AILogDev/status/2131623820557709373)
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 
@@ -17,4 +19,4 @@ The test measures changes to Irodori speech synthesis on an Android neural proce
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="실험·Irodori TTS">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="실험·Irodori TTS"></a>

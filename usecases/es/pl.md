@@ -1,7 +1,9 @@
 <a id="case-921"></a>
-### Caso 921: [Escena·Bosch](https://x.com/odin_free/status/2131701352963137971) (por [@odin_free](https://x.com/odin_free))
+### Caso 921: [Escena·Bosch](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@odin_free](https://x.com/odin_free))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-921) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/odin_free/status/2131701352963137971)
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-3d8b560d759f24a3f2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-3d8b560d759f24a3f2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-poster-abe161d7882c3ac48f.jpg" alt="Escena·Bosch"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-poster-abe161d7882c3ac48f.jpg" alt="Escena·Bosch"></a>

@@ -1,7 +1,9 @@
 <a id="case-554"></a>
-### 事例 554: [背景·Film set @eliott__mogenet](https://x.com/eliott__mogenet/status/2131839966053310793) (作者 [@eliott__mogenet](https://x.com/eliott__mogenet))
+### 事例 554: [背景·Film set](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@eliott__mogenet](https://x.com/eliott__mogenet))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-554) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/eliott__mogenet/status/2131839966053310793)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-aaba252e2362caa145.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-aaba252e2362caa145.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-poster-176c98210cf8ed1884.jpg" alt="背景·Film set @eliott__mogenet"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-poster-176c98210cf8ed1884.jpg" alt="背景·Film set"></a>

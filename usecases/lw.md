@@ -1,7 +1,9 @@
 <a id="case-788"></a>
-### Case 788: [Visual study · Goku @teKa088](https://x.com/teKa088/status/2131741919051137442) (by [@teKa088](https://x.com/teKa088))
+### Case 788: [Visual study · Goku](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@teKa088](https://x.com/teKa088))
 
 [Back to gallery](../README.md#case-788) · GPT-6.3 Astra
+
+[Original post](https://x.com/teKa088/status/2131741919051137442)
 
 **Inspect the image at two scales to separate composition from surface detail.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-7db26b8d470035f8b8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-7db26b8d470035f8b8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-poster-0196e3c3235ccacc79.jpg" alt="Visual study · Goku @teKa088"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741919051137442-0-poster-0196e3c3235ccacc79.jpg" alt="Visual study · Goku"></a>

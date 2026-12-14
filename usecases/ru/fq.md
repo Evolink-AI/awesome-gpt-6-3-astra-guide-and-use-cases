@@ -1,7 +1,9 @@
 <a id="case-566"></a>
-### Пример 566: [Макет Widgets](https://x.com/rahulbhadoriiya/status/2131833957394305249) (автор [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
+### Пример 566: [Макет Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
 [К галерее](../../README_ru.md#case-566) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -19,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-c09c20ecf1e8bf60ef.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-c09c20ecf1e8bf60ef.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-poster-391ed66d5a90684c68.jpg" alt="Макет Widgets"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-0-poster-391ed66d5a90684c68.jpg" alt="Макет Widgets"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-1-f35adc11c4f8c5e889.jpg" alt="Макет Widgets">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833957394305249-1-f35adc11c4f8c5e889.jpg" alt="Макет Widgets"></a>

@@ -1,7 +1,9 @@
 <a id="case-575"></a>
-### Пример 575: [Опыт Clouds](https://x.com/OdinLovis/status/2131825651758125216) (автор [@OdinLovis](https://x.com/OdinLovis))
+### Пример 575: [Опыт Clouds](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@OdinLovis](https://x.com/OdinLovis))
 
 [К галерее](../../README_ru.md#case-575) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/OdinLovis/status/2131825651758125216)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131825651758125216-0-34142183431c6f71fa.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131825651758125216-0-34142183431c6f71fa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131825651758125216-0-poster-bb5840a1cebd822a0e.jpg" alt="Опыт Clouds"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131825651758125216-0-poster-bb5840a1cebd822a0e.jpg" alt="Опыт Clouds"></a>

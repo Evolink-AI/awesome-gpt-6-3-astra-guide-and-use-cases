@@ -1,7 +1,9 @@
 <a id="case-1138"></a>
-### Caso 1138: [Análisis·Mao Shimada](https://x.com/ishtarist/status/2131602779378766155) (por [@ishtarist](https://x.com/ishtarist))
+### Caso 1138: [Análisis·Mao Shimada](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ishtarist](https://x.com/ishtarist))
 
 [Volver a la galería](../../README_es.md#case-1138) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/ishtarist/status/2131602779378766155)
 
 **Pausa en la jugada clave y contrasta el comentario con la imagen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-8808d1faf091c55f88.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-8808d1faf091c55f88.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-poster-37e81371cf69264e85.jpg" alt="Análisis·Mao Shimada"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-poster-37e81371cf69264e85.jpg" alt="Análisis·Mao Shimada"></a>

@@ -1,7 +1,9 @@
 <a id="case-1091"></a>
-### 사례 1091: [미술·Pixel art @shaunralston](https://x.com/shaunralston/status/2131615412878189024) (제작자 [@shaunralston](https://x.com/shaunralston))
+### 사례 1091: [미술·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@shaunralston](https://x.com/shaunralston))
 
 [갤러리로 돌아가기](../../README_ko.md#case-1091) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/shaunralston/status/2131615412878189024)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615412878189024-0-c1400616a4116ff610.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615412878189024-0-c1400616a4116ff610.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615412878189024-0-poster-9cc4d8ed9bc69e5aec.jpg" alt="미술·Pixel art @shaunralston"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615412878189024-0-poster-9cc4d8ed9bc69e5aec.jpg" alt="미술·Pixel art"></a>

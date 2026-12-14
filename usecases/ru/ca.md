@@ -1,7 +1,9 @@
 <a id="case-442"></a>
-### Пример 442: [Жест Live2D @grmchn4ai](https://x.com/grmchn4ai/status/2131913181648044124) (автор [@grmchn4ai](https://x.com/grmchn4ai))
+### Пример 442: [Жест Live2D](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@grmchn4ai](https://x.com/grmchn4ai))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-442) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/grmchn4ai/status/2131913181648044124)
 
 **Остановитесь на смене направления и сравните соседние позы.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-9412cc49adaf9b786f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-9412cc49adaf9b786f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-poster-85b068e7fe374b7d64.jpg" alt="Жест Live2D @grmchn4ai"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131913181648044124-0-poster-85b068e7fe374b7d64.jpg" alt="Жест Live2D"></a>

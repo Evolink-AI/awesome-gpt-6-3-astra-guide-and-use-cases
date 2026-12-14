@@ -1,7 +1,9 @@
 <a id="case-393"></a>
-### Caso 393: [Movimento·Live2D @misakagogogo](https://x.com/misakagogogo/status/2131961229275197692) (por [@misakagogogo](https://x.com/misakagogogo))
+### Caso 393: [Movimento·Live2D](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@misakagogogo](https://x.com/misakagogogo))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-393) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/misakagogogo/status/2131961229275197692)
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-fa3a77bdc8f3df1e8b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-fa3a77bdc8f3df1e8b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-poster-e55f2fbe7f10b62500.jpg" alt="Movimento·Live2D @misakagogogo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-poster-e55f2fbe7f10b62500.jpg" alt="Movimento·Live2D"></a>

@@ -1,7 +1,9 @@
 <a id="case-790"></a>
-### Case 790: [Motion recreation · Dance @GOROman](https://x.com/GOROman/status/2131741718378889625) (by [@GOROman](https://x.com/GOROman))
+### Case 790: [Motion recreation · Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@GOROman](https://x.com/GOROman))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-790) · GPT-6.3 Astra
+
+[Original post](https://x.com/GOROman/status/2131741718378889625)
 
 **Pause at a change in direction and compare the poses on either side.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-46c9d373aa3f185e72.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-46c9d373aa3f185e72.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-poster-22966c812bc6e533e8.jpg" alt="Motion recreation · Dance @GOROman"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-poster-22966c812bc6e533e8.jpg" alt="Motion recreation · Dance"></a>

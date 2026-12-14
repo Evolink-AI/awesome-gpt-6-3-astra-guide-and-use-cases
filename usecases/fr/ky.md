@@ -1,7 +1,9 @@
 <a id="case-754"></a>
-### Cas 754: [Modèle·Blender @SKCATSTUDIO](https://x.com/SKCATSTUDIO/status/2131749247288832020) (par [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
+### Cas 754: [Modèle·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@SKCATSTUDIO](https://x.com/SKCATSTUDIO))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-754) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/SKCATSTUDIO/status/2131749247288832020)
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749247288832020-0-10ed6378fa5067fd1e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749247288832020-0-10ed6378fa5067fd1e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749247288832020-0-poster-a6f3f489f0788a1526.jpg" alt="Modèle·Blender @SKCATSTUDIO"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749247288832020-0-poster-a6f3f489f0788a1526.jpg" alt="Modèle·Blender"></a>

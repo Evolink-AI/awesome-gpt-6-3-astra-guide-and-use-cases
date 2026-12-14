@@ -1,7 +1,9 @@
 <a id="case-573"></a>
-### 案例 573: [游戏·Driver](https://x.com/m5aoi/status/2131827936475197532) (作者 [@m5aoi](https://x.com/m5aoi))
+### 案例 573: [游戏·Driver](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@m5aoi](https://x.com/m5aoi))
 
 [返回画廊](../../README_zh-CN.md#case-573) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/m5aoi/status/2131827936475197532)
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-49501c27f998b1a0a6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-49501c27f998b1a0a6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-poster-e637c6986e647f1f56.jpg" alt="游戏·Driver"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-poster-e637c6986e647f1f56.jpg" alt="游戏·Driver"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-0-5aa66b007914b9493b.jpg" alt="游戏·Driver">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-0-5aa66b007914b9493b.jpg" alt="游戏·Driver"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-1-16749dff9e75d7e7ae.jpg" alt="游戏·Driver">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-1-16749dff9e75d7e7ae.jpg" alt="游戏·Driver"></a>

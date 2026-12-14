@@ -1,7 +1,9 @@
 <a id="case-1169"></a>
-### 案例 1169: [插画·Manga storyboard](https://x.com/yuuri_aimanga/status/2131666058763497692) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### 案例 1169: [插画·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [返回画廊](../../README_zh-CN.md#case-1169) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/yuuri_aimanga/status/2131666058763497692)
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 
@@ -17,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="插画·Manga storyboard">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="插画·Manga storyboard"></a>

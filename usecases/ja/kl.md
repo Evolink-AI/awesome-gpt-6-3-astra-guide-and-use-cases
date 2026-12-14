@@ -1,7 +1,9 @@
 <a id="case-741"></a>
-### 事例 741: [背景·Stanford](https://x.com/tunguz/status/2131755338353279484) (作者 [@tunguz](https://x.com/tunguz))
+### 事例 741: [背景·Stanford](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tunguz](https://x.com/tunguz))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-741) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/tunguz/status/2131755338353279484)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -17,4 +19,4 @@ Online photographs and plans guided a Node.js reconstruction of Stanford’s Mai
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="背景·Stanford">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-Iz4zoURzj.jpg" alt="背景·Stanford"></a>

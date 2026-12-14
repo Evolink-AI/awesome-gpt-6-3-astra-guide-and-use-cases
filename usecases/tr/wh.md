@@ -1,7 +1,9 @@
 <a id="case-1169"></a>
-### Örnek 1169: [Görsel çalışma·Manga storyboard](https://x.com/yuuri_aimanga/status/2131666058763497692) (yazan [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### Örnek 1169: [Görsel çalışma·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [Galeriye dön](../../README_tr.md#case-1169) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/yuuri_aimanga/status/2131666058763497692)
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 
@@ -17,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Görsel çalışma·Manga storyboard">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Görsel çalışma·Manga storyboard"></a>

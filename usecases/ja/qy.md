@@ -1,7 +1,9 @@
 <a id="case-970"></a>
-### 事例 970: [短編·Midjourney @maxescu](https://x.com/maxescu/status/2131681890008441060) (作者 [@maxescu](https://x.com/maxescu))
+### 事例 970: [短編·Midjourney](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@maxescu](https://x.com/maxescu))
 
 [一覧に戻る](../../README_ja.md#case-970) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/maxescu/status/2131681890008441060)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681890008441060-0-74076425cdd75c369a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681890008441060-0-74076425cdd75c369a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681890008441060-0-poster-6a31ce7122565681b2.jpg" alt="短編·Midjourney @maxescu"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681890008441060-0-poster-6a31ce7122565681b2.jpg" alt="短編·Midjourney"></a>

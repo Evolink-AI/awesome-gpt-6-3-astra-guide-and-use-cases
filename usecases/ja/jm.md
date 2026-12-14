@@ -1,7 +1,9 @@
 <a id="case-706"></a>
-### 事例 706: [短編·Hydroelectricity](https://x.com/omercoskun_tech/status/2131771869099417608) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
+### 事例 706: [短編·Hydroelectricity](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-706) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/omercoskun_tech/status/2131771869099417608)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-663f18653a22ba00c6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-663f18653a22ba00c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-poster-64bce92b77345c4552.jpg" alt="短編·Hydroelectricity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-poster-64bce92b77345c4552.jpg" alt="短編·Hydroelectricity"></a>

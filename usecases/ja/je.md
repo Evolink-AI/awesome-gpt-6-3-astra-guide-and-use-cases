@@ -1,7 +1,9 @@
 <a id="case-698"></a>
-### 事例 698: [音楽映像·Beat sync](https://x.com/cocktailpeanut/status/2131776862833811569) (作者 [@cocktailpeanut](https://x.com/cocktailpeanut))
+### 事例 698: [音楽映像·Beat sync](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@cocktailpeanut](https://x.com/cocktailpeanut))
 
 [一覧に戻る](../../README_ja.md#case-698) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/cocktailpeanut/status/2131776862833811569)
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-b5ce9147c29891ed1c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-b5ce9147c29891ed1c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-poster-e40fc754aed2b53fce.jpg" alt="音楽映像·Beat sync"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776862833811569-0-poster-e40fc754aed2b53fce.jpg" alt="音楽映像·Beat sync"></a>

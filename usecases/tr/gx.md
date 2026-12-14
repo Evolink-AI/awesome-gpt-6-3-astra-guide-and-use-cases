@@ -1,7 +1,9 @@
 <a id="case-609"></a>
-### Örnek 609: [3B ortam·Afterlight](https://x.com/Dimillian/status/2131810176155972062) (yazan [@Dimillian](https://x.com/Dimillian))
+### Örnek 609: [3B ortam·Afterlight](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Dimillian](https://x.com/Dimillian))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-609) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/Dimillian/status/2131810176155972062)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -17,18 +19,18 @@ The stills document the empty Bassin 2 environment from Afterlight.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrDYTh3jtH.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrDYTh3jtH.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-1-00bc93d18a3eb19b74.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-1-00bc93d18a3eb19b74.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-2-b7dbf831c7dee4989b.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-2-b7dbf831c7dee4989b.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-3-77cb668b5146ff7e0a.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-3-77cb668b5146ff7e0a.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-4-d8ef21cec5b5c7f8fb.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-4-d8ef21cec5b5c7f8fb.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-5-7c1eac7909f4f45c2a.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-5-7c1eac7909f4f45c2a.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-6-e65c8bcfaaec2aecef.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-6-e65c8bcfaaec2aecef.jpg" alt="3B ortam·Afterlight"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-7-db4e3a66af28aefe23.jpg" alt="3B ortam·Afterlight">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810176155972062-7-db4e3a66af28aefe23.jpg" alt="3B ortam·Afterlight"></a>

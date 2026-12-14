@@ -1,7 +1,9 @@
 <a id="case-1104"></a>
-### Cas 1104: [Publicité·レーレ](https://x.com/AnthemOfTheLegs/status/2131611694480920640) (par [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
+### Cas 1104: [Publicité·レーレ](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@AnthemOfTheLegs](https://x.com/AnthemOfTheLegs))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1104) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/AnthemOfTheLegs/status/2131611694480920640)
 
 **Regardez sans son et notez quand le sujet devient clair.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-17ca806a784aa1d6ad.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-17ca806a784aa1d6ad.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-poster-bc0da46e28c9ad1def.jpg" alt="Publicité·レーレ"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611694480920640-0-poster-bc0da46e28c9ad1def.jpg" alt="Publicité·レーレ"></a>

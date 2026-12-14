@@ -1,7 +1,9 @@
 <a id="case-787"></a>
-### Case 787: [Interface design · Agents](https://x.com/wescld/status/2131742070947856746) (by [@wescld](https://x.com/wescld))
+### Case 787: [Interface design · Agents](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@wescld](https://x.com/wescld))
 
 [Back to gallery](../gallery/en/astra-63-visual.md#case-787) · GPT-6.3 Astra
+
+[Original post](https://x.com/wescld/status/2131742070947856746)
 
 **Identify the first action the layout invites and check what competes for attention.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 1394 × 582
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Interface design · Agents">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Interface design · Agents"></a>

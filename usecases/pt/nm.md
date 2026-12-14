@@ -1,7 +1,9 @@
 <a id="case-850"></a>
-### Caso 850: [Movimento·Mixar](https://x.com/mixie3D/status/2131725636045779023) (por [@mixie3D](https://x.com/mixie3D))
+### Caso 850: [Movimento·Mixar](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@mixie3D](https://x.com/mixie3D))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-850) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/mixie3D/status/2131725636045779023)
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-1bf2f4fc5d838480ac.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-1bf2f4fc5d838480ac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-poster-c3ab26e925b3c4188e.jpg" alt="Movimento·Mixar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-poster-c3ab26e925b3c4188e.jpg" alt="Movimento·Mixar"></a>

@@ -1,7 +1,9 @@
 <a id="case-633"></a>
-### Пример 633: [Тест Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (автор [@1337isnot1337](https://x.com/1337isnot1337))
+### Пример 633: [Тест Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@1337isnot1337](https://x.com/1337isnot1337))
 
 [К галерее](../../README_ru.md#case-633) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/1337isnot1337/status/2131797120118116416)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -17,4 +19,4 @@ The author reports running a collection of Erdős problems overnight. The propos
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Тест Erdős">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Тест Erdős"></a>

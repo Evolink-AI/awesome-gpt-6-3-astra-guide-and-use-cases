@@ -1,7 +1,9 @@
 <a id="case-913"></a>
-### Caso 913: [Escena·C++](https://x.com/wdko/status/2131705534848082161) (por [@wdko](https://x.com/wdko))
+### Caso 913: [Escena·C++](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@wdko](https://x.com/wdko))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-913) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/wdko/status/2131705534848082161)
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-0e3d3e6388d4711f7e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-0e3d3e6388d4711f7e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-poster-7d4fc192ead2c8191c.jpg" alt="Escena·C++"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-poster-7d4fc192ead2c8191c.jpg" alt="Escena·C++"></a>

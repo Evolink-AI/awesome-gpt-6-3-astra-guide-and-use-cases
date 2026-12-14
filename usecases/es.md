@@ -1,7 +1,9 @@
 <a id="case-532"></a>
-### Case 532: [Sound and music · Vocaloid @thataintmicroo](https://x.com/thataintmicroo/status/2131851489144623509) (by [@thataintmicroo](https://x.com/thataintmicroo))
+### Case 532: [Sound and music · Vocaloid](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@thataintmicroo](https://x.com/thataintmicroo))
 
 [Back to gallery](../README.md#case-532) · GPT-6.3 Astra
+
+[Original post](https://x.com/thataintmicroo/status/2131851489144623509)
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-a1f087f770f3f18a01.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-a1f087f770f3f18a01.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-poster-6479f414cd04b5aa32.jpg" alt="Sound and music · Vocaloid @thataintmicroo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-poster-6479f414cd04b5aa32.jpg" alt="Sound and music · Vocaloid"></a>

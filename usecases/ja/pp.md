@@ -1,7 +1,9 @@
 <a id="case-925"></a>
-### 事例 925: [広告·Capy](https://x.com/lnkiai/status/2131699738562920888) (作者 [@lnkiai](https://x.com/lnkiai))
+### 事例 925: [広告·Capy](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@lnkiai](https://x.com/lnkiai))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-925) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/lnkiai/status/2131699738562920888)
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-ec31c843e19a618f03.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-ec31c843e19a618f03.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-poster-ac52b70b14b61348da.jpg" alt="広告·Capy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-poster-ac52b70b14b61348da.jpg" alt="広告·Capy"></a>

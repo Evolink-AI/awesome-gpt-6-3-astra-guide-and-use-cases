@@ -1,7 +1,9 @@
 <a id="case-855"></a>
-### Örnek 855: [Görsel çalışma·Wisteria](https://x.com/tadaima_sagashi/status/2131723752744657226) (yazan [@tadaima_sagashi](https://x.com/tadaima_sagashi))
+### Örnek 855: [Görsel çalışma·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
 [Galeriye dön](../../README_tr.md#case-855) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/tadaima_sagashi/status/2131723752744657226)
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 
@@ -17,4 +19,4 @@ The portrait frames a face in profile between hanging clusters of wisteria.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="Görsel çalışma·Wisteria">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="Görsel çalışma·Wisteria"></a>

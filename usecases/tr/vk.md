@@ -1,7 +1,9 @@
 <a id="case-1136"></a>
-### Örnek 1136: [Kısa film·Milky Way](https://x.com/softpoo/status/2131603154680848591) (yazan [@softpoo](https://x.com/softpoo))
+### Örnek 1136: [Kısa film·Milky Way](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@softpoo](https://x.com/softpoo))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-1136) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/softpoo/status/2131603154680848591)
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-51dcb03bc361ea03ec.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-51dcb03bc361ea03ec.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-poster-4452db118bdbe02f90.jpg" alt="Kısa film·Milky Way"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-poster-4452db118bdbe02f90.jpg" alt="Kısa film·Milky Way"></a>

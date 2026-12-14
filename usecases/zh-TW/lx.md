@@ -1,7 +1,9 @@
 <a id="case-789"></a>
-### 案例 789: [剪輯·訪談](https://x.com/ronkavv/status/2131741740172251508) (作者 [@ronkavv](https://x.com/ronkavv))
+### 案例 789: [剪輯·訪談](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ronkavv](https://x.com/ronkavv))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-789) · GPT-6.3 Astra
+
+[查看原文](https://x.com/ronkavv/status/2131741740172251508)
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-52dd9e4252b82aded7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-52dd9e4252b82aded7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-poster-889ab7edbffe5a1b7c.jpg" alt="剪輯·訪談"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-poster-889ab7edbffe5a1b7c.jpg" alt="剪輯·訪談"></a>

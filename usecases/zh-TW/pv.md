@@ -1,7 +1,9 @@
 <a id="case-931"></a>
-### 案例 931: [短片·Three.js @lucian__03](https://x.com/lucian__03/status/2131695712278819034) (作者 [@lucian__03](https://x.com/lucian__03))
+### 案例 931: [短片·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@lucian__03](https://x.com/lucian__03))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-931) · GPT-6.3 Astra
+
+[查看原文](https://x.com/lucian__03/status/2131695712278819034)
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-9ef2a2480b399ed77b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-9ef2a2480b399ed77b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-poster-13f19639b9f67534de.jpg" alt="短片·Three.js @lucian__03"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695712278819034-0-poster-13f19639b9f67534de.jpg" alt="短片·Three.js"></a>

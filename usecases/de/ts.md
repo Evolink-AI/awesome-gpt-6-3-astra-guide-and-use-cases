@@ -1,7 +1,9 @@
 <a id="case-1072"></a>
-### Fall 1072: [Simulationsversuch·中日新聞杯](https://x.com/kaityou0514/status/2131619997571325986) (von [@kaityou0514](https://x.com/kaityou0514))
+### Fall 1072: [Simulationsversuch·中日新聞杯](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@kaityou0514](https://x.com/kaityou0514))
 
 [Zur Galerie](../../gallery/de/astra-63-build.md#case-1072) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/kaityou0514/status/2131619997571325986)
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619997571325986-0-ea0a21dea64a351c54.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619997571325986-0-ea0a21dea64a351c54.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619997571325986-0-poster-83accc45a6f0800c17.jpg" alt="Simulationsversuch·中日新聞杯"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619997571325986-0-poster-83accc45a6f0800c17.jpg" alt="Simulationsversuch·中日新聞杯"></a>

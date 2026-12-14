@@ -1,7 +1,9 @@
 <a id="case-674"></a>
-### 案例 674: [乐谱·和弦](https://x.com/marekl/status/2131784734069932418) (作者 [@marekl](https://x.com/marekl))
+### 案例 674: [乐谱·和弦](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@marekl](https://x.com/marekl))
 
 [返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-674) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/marekl/status/2131784734069932418)
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 
@@ -17,8 +19,8 @@ The musician used recordings as the basis for identifying notes and chords.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="乐谱·和弦">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="乐谱·和弦"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="乐谱·和弦">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="乐谱·和弦"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="乐谱·和弦">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="乐谱·和弦"></a>

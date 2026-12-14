@@ -1,7 +1,9 @@
 <a id="case-564"></a>
-### 事例 564: [画面·Apps](https://x.com/soareso/status/2131835196043595877) (作者 [@soareso](https://x.com/soareso))
+### 事例 564: [画面·Apps](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@soareso](https://x.com/soareso))
 
 [一覧に戻る](../../gallery/ja/astra-63-visual.md#case-564) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/soareso/status/2131835196043595877)
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 
@@ -17,22 +19,22 @@ The brief reimagines familiar apps as a series of interface designs.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEZbhjrfmUJ.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEZbhjrfmUJ.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-1-145c440fd76f51e353.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-1-145c440fd76f51e353.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-2-b3ba2615babb330dda.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-2-b3ba2615babb330dda.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-3-af09737081fbecda9d.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-3-af09737081fbecda9d.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-4-68351383ba08cbd6aa.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-4-68351383ba08cbd6aa.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-5-4a979da8aebec55dee.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-5-4a979da8aebec55dee.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-6-bd04970e4fd01db85c.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-6-bd04970e4fd01db85c.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-7-cba450d574e96f7b84.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-7-cba450d574e96f7b84.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-8-8eafe2cdb30e3fbd44.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-8-8eafe2cdb30e3fbd44.jpg" alt="画面·Apps"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-9-f155d302a34ed21580.jpg" alt="画面·Apps">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835196043595877-9-f155d302a34ed21580.jpg" alt="画面·Apps"></a>

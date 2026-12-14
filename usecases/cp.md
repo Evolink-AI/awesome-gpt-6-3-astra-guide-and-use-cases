@@ -1,7 +1,9 @@
 <a id="case-457"></a>
-### Case 457: [3D environment · Café](https://x.com/turingou/status/2131898800461816154) (by [@turingou](https://x.com/turingou))
+### Case 457: [3D environment · Café](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@turingou](https://x.com/turingou))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-457) · GPT-6.3 Astra
+
+[Original post](https://x.com/turingou/status/2131898800461816154)
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 
@@ -13,10 +15,10 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-fc38da4e20137fd480.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-fc38da4e20137fd480.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-poster-383a64ea98c0b09533.jpg" alt="3D environment · Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-poster-383a64ea98c0b09533.jpg" alt="3D environment · Café"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-1-5f634df55c57784465.jpg" alt="3D environment · Café">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-1-5f634df55c57784465.jpg" alt="3D environment · Café"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-2-186e6a1ba43c6cc4e6.jpg" alt="3D environment · Café">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-2-186e6a1ba43c6cc4e6.jpg" alt="3D environment · Café"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-3-e34ab294bd8d94b6b9.jpg" alt="3D environment · Café">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-3-e34ab294bd8d94b6b9.jpg" alt="3D environment · Café"></a>

@@ -1,7 +1,9 @@
 <a id="case-600"></a>
-### 사례 600: [공간·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (제작자 [@ivanfioravanti](https://x.com/ivanfioravanti))
+### 사례 600: [공간·Voxel × 8](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-600) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/ivanfioravanti/status/2131813836776771921)
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-65d8c8a790564e008f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-65d8c8a790564e008f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-poster-f9dd465325678e312c.jpg" alt="공간·Voxel × 8"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-poster-f9dd465325678e312c.jpg" alt="공간·Voxel × 8"></a>

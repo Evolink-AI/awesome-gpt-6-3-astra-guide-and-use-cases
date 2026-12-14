@@ -1,7 +1,9 @@
 <a id="case-967"></a>
-### 事例 967: [背景·Konark @deedydas](https://x.com/deedydas/status/2131683559375081789) (作者 [@deedydas](https://x.com/deedydas))
+### 事例 967: [背景·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@deedydas](https://x.com/deedydas))
 
 [一覧に戻る](../../README_ja.md#case-967) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/deedydas/status/2131683559375081789)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-813bbf4ceda83e5b61.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-813bbf4ceda83e5b61.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-poster-3c1db12b6788b72b8d.jpg" alt="背景·Konark @deedydas"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-poster-3c1db12b6788b72b8d.jpg" alt="背景·Konark"></a>

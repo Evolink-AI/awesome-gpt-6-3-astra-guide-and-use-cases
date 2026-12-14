@@ -1,7 +1,9 @@
 <a id="case-553"></a>
-### 事例 553: [音楽·Studio mix](https://x.com/maxescu/status/2131840036022665419) (作者 [@maxescu](https://x.com/maxescu))
+### 事例 553: [音楽·Studio mix](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@maxescu](https://x.com/maxescu))
 
 [一覧に戻る](../../README_ja.md#case-553) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/maxescu/status/2131840036022665419)
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-683625504994890077.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-683625504994890077.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-poster-91214528ddec7ffcf1.jpg" alt="音楽·Studio mix"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-poster-91214528ddec7ffcf1.jpg" alt="音楽·Studio mix"></a>

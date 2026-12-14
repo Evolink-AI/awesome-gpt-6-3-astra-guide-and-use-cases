@@ -1,7 +1,9 @@
 <a id="case-591"></a>
-### Пример 591: [Модель Photomatch](https://x.com/conpachi1/status/2131818493117125062) (автор [@conpachi1](https://x.com/conpachi1))
+### Пример 591: [Модель Photomatch](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@conpachi1](https://x.com/conpachi1))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-591) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/conpachi1/status/2131818493117125062)
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 
@@ -17,4 +19,4 @@ The author corrected a car model over several rounds of photo matching.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="Модель Photomatch">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="Модель Photomatch"></a>

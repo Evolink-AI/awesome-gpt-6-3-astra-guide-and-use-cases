@@ -1,7 +1,9 @@
 <a id="case-843"></a>
-### 사례 843: [단편·C++](https://x.com/LanzhiAI/status/2131728564194340971) (제작자 [@LanzhiAI](https://x.com/LanzhiAI))
+### 사례 843: [단편·C++](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@LanzhiAI](https://x.com/LanzhiAI))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-843) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/LanzhiAI/status/2131728564194340971)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-poster-094702ef537823fb11.jpg" alt="단편·C++"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-poster-094702ef537823fb11.jpg" alt="단편·C++"></a>

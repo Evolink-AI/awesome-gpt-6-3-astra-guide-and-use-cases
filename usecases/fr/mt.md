@@ -1,7 +1,9 @@
 <a id="case-821"></a>
-### Cas 821: [Film·Three.js @Dorianxxbt](https://x.com/Dorianxxbt/status/2131732938689524170) (par [@Dorianxxbt](https://x.com/Dorianxxbt))
+### Cas 821: [Film·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@Dorianxxbt](https://x.com/Dorianxxbt))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-821) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/Dorianxxbt/status/2131732938689524170)
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-8d9a962d1612f76bd6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-8d9a962d1612f76bd6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-poster-1ff67a18dd9a37ace7.jpg" alt="Film·Three.js @Dorianxxbt"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732938689524170-0-poster-1ff67a18dd9a37ace7.jpg" alt="Film·Three.js"></a>

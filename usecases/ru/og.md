@@ -1,7 +1,9 @@
 <a id="case-880"></a>
-### Пример 880: [Кино City](https://x.com/YxzRainy/status/2131715050457182567) (автор [@YxzRainy](https://x.com/YxzRainy))
+### Пример 880: [Кино City](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@YxzRainy](https://x.com/YxzRainy))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-880) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/YxzRainy/status/2131715050457182567)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-53430c8f27186b67c6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-53430c8f27186b67c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-poster-f2fc85a607e8ea0b22.jpg" alt="Кино City"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-poster-f2fc85a607e8ea0b22.jpg" alt="Кино City"></a>

@@ -1,7 +1,9 @@
 <a id="case-550"></a>
-### Caso 550: [Juego·Tower defense](https://x.com/alexcooldev/status/2131840938893087001) (por [@alexcooldev](https://x.com/alexcooldev))
+### Caso 550: [Juego·Tower defense](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@alexcooldev](https://x.com/alexcooldev))
 
 [Volver a la galería](../../gallery/es/astra-63-play.md#case-550) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/alexcooldev/status/2131840938893087001)
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-5cab5dcc2486bc72f0.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-5cab5dcc2486bc72f0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-poster-fcd66ba626246718a0.jpg" alt="Juego·Tower defense"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840938893087001-0-poster-fcd66ba626246718a0.jpg" alt="Juego·Tower defense"></a>

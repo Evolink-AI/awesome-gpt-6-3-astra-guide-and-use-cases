@@ -1,7 +1,9 @@
 <a id="case-748"></a>
-### 사례 748: [모델·iPhone](https://x.com/ukihiro41/status/2131752040527540347) (제작자 [@ukihiro41](https://x.com/ukihiro41))
+### 사례 748: [모델·iPhone](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@ukihiro41](https://x.com/ukihiro41))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-748) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/ukihiro41/status/2131752040527540347)
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-16d77f3014692a7070.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-16d77f3014692a7070.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-poster-b1d732481448368c9c.jpg" alt="모델·iPhone"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-poster-b1d732481448368c9c.jpg" alt="모델·iPhone"></a>

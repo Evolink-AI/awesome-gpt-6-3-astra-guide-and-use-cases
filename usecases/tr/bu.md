@@ -1,7 +1,9 @@
 <a id="case-426"></a>
-### Örnek 426: [3B model·Cybertruck](https://x.com/DirtyTesLa/status/2131922729628799118) (yazan [@DirtyTesLa](https://x.com/DirtyTesLa))
+### Örnek 426: [3B model·Cybertruck](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@DirtyTesLa](https://x.com/DirtyTesLa))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-426) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/DirtyTesLa/status/2131922729628799118)
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-d79396f5f75e7a249a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-d79396f5f75e7a249a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-poster-f54904e25a09cc0dba.jpg" alt="3B model·Cybertruck"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-poster-f54904e25a09cc0dba.jpg" alt="3B model·Cybertruck"></a>

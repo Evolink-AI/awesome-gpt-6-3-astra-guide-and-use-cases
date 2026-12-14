@@ -1,7 +1,9 @@
 <a id="case-682"></a>
-### 事例 682: [音楽映像·稻香](https://x.com/LanzhiAI/status/2131782281404506400) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
+### 事例 682: [音楽映像·稻香](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@LanzhiAI](https://x.com/LanzhiAI))
 
 [一覧に戻る](../../README_ja.md#case-682) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/LanzhiAI/status/2131782281404506400)
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-6b115ff7e49a207168.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-6b115ff7e49a207168.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-poster-788248927fa6d13b56.jpg" alt="音楽映像·稻香"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782281404506400-0-poster-788248927fa6d13b56.jpg" alt="音楽映像·稻香"></a>

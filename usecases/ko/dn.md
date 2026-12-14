@@ -1,7 +1,9 @@
 <a id="case-491"></a>
-### 사례 491: [실험·Mathematics @LuminaBench](https://x.com/LuminaBench/status/2131875616488042689) (제작자 [@LuminaBench](https://x.com/LuminaBench))
+### 사례 491: [실험·Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@LuminaBench](https://x.com/LuminaBench))
 
 [갤러리로 돌아가기](../../README_ko.md#case-491) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/LuminaBench/status/2131875616488042689)
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 
@@ -17,6 +19,6 @@ The author shows a mathematics research workflow and reports proposed solutions.
 
 Type: Evaluation | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="실험·Mathematics @LuminaBench">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="실험·Mathematics"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="실험·Mathematics @LuminaBench">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="실험·Mathematics"></a>

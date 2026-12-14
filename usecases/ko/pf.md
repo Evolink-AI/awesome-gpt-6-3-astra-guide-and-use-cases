@@ -1,7 +1,9 @@
 <a id="case-915"></a>
-### 사례 915: [뮤직비디오·ハートにBANG！](https://x.com/liliacyber/status/2131705013433204944) (제작자 [@liliacyber](https://x.com/liliacyber))
+### 사례 915: [뮤직비디오·ハートにBANG！](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@liliacyber](https://x.com/liliacyber))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-915) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/liliacyber/status/2131705013433204944)
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-0d2cbbef87b530941e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-0d2cbbef87b530941e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-poster-2b4b26d4348e8b3f62.jpg" alt="뮤직비디오·ハートにBANG！"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705013433204944-0-poster-2b4b26d4348e8b3f62.jpg" alt="뮤직비디오·ハートにBANG！"></a>

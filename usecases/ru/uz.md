@@ -1,7 +1,9 @@
 <a id="case-1115"></a>
-### Пример 1115: [Жест Catchlight](https://x.com/rickye55/status/2131609515237744753) (автор [@rickye55](https://x.com/rickye55))
+### Пример 1115: [Жест Catchlight](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@rickye55](https://x.com/rickye55))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-1115) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/rickye55/status/2131609515237744753)
 
 **Остановитесь на смене направления и сравните соседние позы.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-25f888a91b6c4443db.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-25f888a91b6c4443db.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-poster-2bf2f5148c2f737eb1.jpg" alt="Жест Catchlight"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-poster-2bf2f5148c2f737eb1.jpg" alt="Жест Catchlight"></a>

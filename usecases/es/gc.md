@@ -1,7 +1,9 @@
 <a id="case-588"></a>
-### Caso 588: [Corto·After Effects](https://x.com/krauio/status/2131819566443425887) (por [@krauio](https://x.com/krauio))
+### Caso 588: [Corto·After Effects](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@krauio](https://x.com/krauio))
 
 [Volver a la galería](../../README_es.md#case-588) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/krauio/status/2131819566443425887)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819566443425887-0-83151d2ee504d68f80.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819566443425887-0-83151d2ee504d68f80.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819566443425887-0-poster-50cbf66576fa8c975b.jpg" alt="Corto·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819566443425887-0-poster-50cbf66576fa8c975b.jpg" alt="Corto·After Effects"></a>

@@ -1,7 +1,9 @@
 <a id="case-417"></a>
-### Cas 417: [Jeu·Roguelike](https://x.com/KingBootoshi/status/2131933175576428966) (par [@KingBootoshi](https://x.com/KingBootoshi))
+### Cas 417: [Jeu·Roguelike](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@KingBootoshi](https://x.com/KingBootoshi))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-417) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/KingBootoshi/status/2131933175576428966)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131933175576428966-0-79b8d7bc5cb8c316c8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131933175576428966-0-79b8d7bc5cb8c316c8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131933175576428966-0-poster-f946a7211585f23fdf.jpg" alt="Jeu·Roguelike"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131933175576428966-0-poster-f946a7211585f23fdf.jpg" alt="Jeu·Roguelike"></a>

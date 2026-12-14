@@ -1,7 +1,9 @@
 <a id="case-767"></a>
-### Case 767: [Interface design · Ski](https://x.com/ianneo_ai/status/2131746500971827541) (by [@ianneo_ai](https://x.com/ianneo_ai))
+### Case 767: [Interface design · Ski](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@ianneo_ai](https://x.com/ianneo_ai))
 
 [Back to gallery](../gallery/en/astra-63-visual.md#case-767) · GPT-6.3 Astra
+
+[Original post](https://x.com/ianneo_ai/status/2131746500971827541)
 
 **Identify the first action the layout invites and check what competes for attention.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 2880 × 2160
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Interface design · Ski">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Interface design · Ski"></a>

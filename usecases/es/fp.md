@@ -1,7 +1,9 @@
 <a id="case-565"></a>
-### Caso 565: [Juego·Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (por [@Smallzero](https://x.com/Smallzero))
+### Caso 565: [Juego·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Smallzero](https://x.com/Smallzero))
 
 [Volver a la galería](../../gallery/es/astra-63-play.md#case-565) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/Smallzero/status/2131834082359468240)
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-8f23b1e387539495c6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-8f23b1e387539495c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-poster-78b960b90a56dd9a97.jpg" alt="Juego·Racing @Smallzero"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-poster-78b960b90a56dd9a97.jpg" alt="Juego·Racing"></a>

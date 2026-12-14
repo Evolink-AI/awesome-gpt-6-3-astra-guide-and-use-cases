@@ -1,7 +1,9 @@
 <a id="case-630"></a>
-### Пример 630: [Ноты Karuizawa](https://x.com/nekr28/status/2131798639400104144) (автор [@nekr28](https://x.com/nekr28))
+### Пример 630: [Ноты Karuizawa](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@nekr28](https://x.com/nekr28))
 
 [К галерее](../../gallery/ru/astra-63-audio.md#case-630) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/nekr28/status/2131798639400104144)
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-32e56d2eefb1434061.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-32e56d2eefb1434061.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-poster-aa2073b17621b83c26.jpg" alt="Ноты Karuizawa"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-poster-aa2073b17621b83c26.jpg" alt="Ноты Karuizawa"></a>

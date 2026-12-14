@@ -1,7 +1,9 @@
 <a id="case-1136"></a>
-### Fall 1136: [Kurzfilm·Milky Way](https://x.com/softpoo/status/2131603154680848591) (von [@softpoo](https://x.com/softpoo))
+### Fall 1136: [Kurzfilm·Milky Way](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@softpoo](https://x.com/softpoo))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-1136) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/softpoo/status/2131603154680848591)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-51dcb03bc361ea03ec.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-51dcb03bc361ea03ec.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-poster-4452db118bdbe02f90.jpg" alt="Kurzfilm·Milky Way"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603154680848591-0-poster-4452db118bdbe02f90.jpg" alt="Kurzfilm·Milky Way"></a>

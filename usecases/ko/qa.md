@@ -1,7 +1,9 @@
 <a id="case-946"></a>
-### 사례 946: [실험·Mathematics @gokayfem](https://x.com/gokayfem/status/2131692150463271202) (제작자 [@gokayfem](https://x.com/gokayfem))
+### 사례 946: [실험·Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@gokayfem](https://x.com/gokayfem))
 
 [갤러리로 돌아가기](../../README_ko.md#case-946) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/gokayfem/status/2131692150463271202)
 
 **시각적 결과와 제작자가 밝힌 구현 제약을 구분하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131692150463271202-0-cc27153ce042a2b443.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131692150463271202-0-cc27153ce042a2b443.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131692150463271202-0-poster-dd0ca95d07751b22cb.jpg" alt="실험·Mathematics @gokayfem"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131692150463271202-0-poster-dd0ca95d07751b22cb.jpg" alt="실험·Mathematics"></a>

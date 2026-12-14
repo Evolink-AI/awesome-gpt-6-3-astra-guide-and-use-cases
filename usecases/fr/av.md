@@ -1,7 +1,9 @@
 <a id="case-391"></a>
-### Cas 391: [Essai·Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (par [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+### Cas 391: [Essai·Gaia DR4](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
 [Retour à la galerie](../../gallery/fr/astra-63-build.md#case-391) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/1kartikkabadi1/status/2131962161081753977)
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 
@@ -17,4 +19,4 @@ The task was to investigate an existing hypothesis using Gaia data. The chart do
 
 Type: Evaluation | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Essai·Gaia DR4">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Essai·Gaia DR4"></a>

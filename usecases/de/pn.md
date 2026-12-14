@@ -1,7 +1,9 @@
 <a id="case-923"></a>
-### Fall 923: [Bildstudie·Layers](https://x.com/korodesign/status/2131700335127515530) (von [@korodesign](https://x.com/korodesign))
+### Fall 923: [Bildstudie·Layers](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@korodesign](https://x.com/korodesign))
 
 [Zur Galerie](../../gallery/de/astra-63-art.md#case-923) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/korodesign/status/2131700335127515530)
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700335127515530-0-68c2982c7955d56bc6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700335127515530-0-68c2982c7955d56bc6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700335127515530-0-poster-19f8f958051bbe5d46.jpg" alt="Bildstudie·Layers"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131700335127515530-0-poster-19f8f958051bbe5d46.jpg" alt="Bildstudie·Layers"></a>

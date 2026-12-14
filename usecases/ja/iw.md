@@ -1,7 +1,9 @@
 <a id="case-680"></a>
-### 事例 680: [作画·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (作者 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+### 事例 680: [作画·Poster](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
 [一覧に戻る](../../gallery/ja/astra-63-art.md#case-680) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Davidvsrlbi/status/2131782592563229027)
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 
@@ -17,4 +19,4 @@ The creator designed a character poster to mark the new edition.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="作画·Poster">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="作画·Poster"></a>

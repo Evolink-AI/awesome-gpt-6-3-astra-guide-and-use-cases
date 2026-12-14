@@ -1,7 +1,9 @@
 <a id="case-647"></a>
-### Пример 647: [Макет Airbnb](https://x.com/Jaytel/status/2131793906920738907) (автор [@Jaytel](https://x.com/Jaytel))
+### Пример 647: [Макет Airbnb](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Jaytel](https://x.com/Jaytel))
 
 [К галерее](../../README_ru.md#case-647) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/Jaytel/status/2131793906920738907)
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-18cd52b8174ad63804.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-18cd52b8174ad63804.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-poster-6193d4a2f90e6c8e89.jpg" alt="Макет Airbnb"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-poster-6193d4a2f90e6c8e89.jpg" alt="Макет Airbnb"></a>

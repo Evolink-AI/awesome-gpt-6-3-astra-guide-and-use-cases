@@ -1,7 +1,9 @@
 <a id="case-1138"></a>
-### 사례 1138: [분석·Mao Shimada](https://x.com/ishtarist/status/2131602779378766155) (제작자 [@ishtarist](https://x.com/ishtarist))
+### 사례 1138: [분석·Mao Shimada](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@ishtarist](https://x.com/ishtarist))
 
 [갤러리로 돌아가기](../../README_ko.md#case-1138) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/ishtarist/status/2131602779378766155)
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-8808d1faf091c55f88.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-8808d1faf091c55f88.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-poster-37e81371cf69264e85.jpg" alt="분석·Mao Shimada"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131602779378766155-0-poster-37e81371cf69264e85.jpg" alt="분석·Mao Shimada"></a>

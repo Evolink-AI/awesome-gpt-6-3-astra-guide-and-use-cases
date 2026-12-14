@@ -1,7 +1,9 @@
 <a id="case-1073"></a>
-### Пример 1073: [Мир Hawa Mahal](https://x.com/pragyamisra/status/2131619787025592683) (автор [@pragyamisra](https://x.com/pragyamisra))
+### Пример 1073: [Мир Hawa Mahal](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@pragyamisra](https://x.com/pragyamisra))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-1073) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/pragyamisra/status/2131619787025592683)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619787025592683-0-a3151126ee18db6831.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619787025592683-0-a3151126ee18db6831.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619787025592683-0-poster-b15f27a9b1d10044d6.jpg" alt="Мир Hawa Mahal"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619787025592683-0-poster-b15f27a9b1d10044d6.jpg" alt="Мир Hawa Mahal"></a>

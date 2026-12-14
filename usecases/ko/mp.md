@@ -1,7 +1,9 @@
 <a id="case-817"></a>
-### 사례 817: [화면·Website](https://x.com/SiftByte/status/2131734375377289498) (제작자 [@SiftByte](https://x.com/SiftByte))
+### 사례 817: [화면·Website](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@SiftByte](https://x.com/SiftByte))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-817) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/SiftByte/status/2131734375377289498)
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 
@@ -17,4 +19,4 @@ The designer tests the model on an existing website redesign.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aD27lW-vJ6m.png" alt="화면·Website">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aD27lW-vJ6m.png" alt="화면·Website"></a>

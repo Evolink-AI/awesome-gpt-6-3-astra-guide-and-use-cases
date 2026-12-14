@@ -1,7 +1,9 @@
 <a id="case-883"></a>
-### Örnek 883: [3B ortam·Zoo](https://x.com/Avenoxai/status/2131714153525985494) (yazan [@Avenoxai](https://x.com/Avenoxai))
+### Örnek 883: [3B ortam·Zoo](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Avenoxai](https://x.com/Avenoxai))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-883) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/Avenoxai/status/2131714153525985494)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="3B ortam·Zoo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="3B ortam·Zoo"></a>

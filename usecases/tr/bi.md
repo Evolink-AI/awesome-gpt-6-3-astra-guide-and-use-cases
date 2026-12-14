@@ -1,7 +1,9 @@
 <a id="case-414"></a>
-### Örnek 414: [Ses ve müzik·Chord analysis](https://x.com/kenjisuzuki_/status/2131936197815746962) (yazan [@kenjisuzuki_](https://x.com/kenjisuzuki_))
+### Örnek 414: [Ses ve müzik·Chord analysis](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@kenjisuzuki_](https://x.com/kenjisuzuki_))
 
 [Galeriye dön](../../README_tr.md#case-414) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/kenjisuzuki_/status/2131936197815746962)
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131936197815746962-0-98391413c61c78587f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131936197815746962-0-98391413c61c78587f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131936197815746962-0-poster-5730eee701bc8bfdb3.jpg" alt="Ses ve müzik·Chord analysis"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131936197815746962-0-poster-5730eee701bc8bfdb3.jpg" alt="Ses ve müzik·Chord analysis"></a>

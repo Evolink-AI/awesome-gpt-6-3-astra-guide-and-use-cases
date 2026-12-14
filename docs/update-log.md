@@ -2,6 +2,8 @@
 
 ## 2026-12-14
 
+The gallery now opens with a collapsible menu. Cards pair a 16∶9 preview with a title, creator and separate detail link. The seven categories with highlight videos have animated previews. [Credits](../CREDITS.md) lists the creators. All case numbers, individual pages and original media are preserved.
+
 Added 245 GPT-6.3 Astra demos (cases 1178–1422). The menu links to tools and all twelve collections. Each edition keeps its earlier case links. Each category shows up to 50 cards by X likes, with links to all remaining cards and individual case pages. Seven GPT-6.3 categories include video highlights.
 
 ## 2026-12-13

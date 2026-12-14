@@ -1,7 +1,9 @@
 <a id="case-1163"></a>
-### 事例 1163: [ゲーム·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (作者 [@misebo2001](https://x.com/misebo2001))
+### 事例 1163: [ゲーム·Social Democracy Congress](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@misebo2001](https://x.com/misebo2001))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-1163) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/misebo2001/status/2131720258503471555)
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-poster-92b66a2ac7b536410f.jpg" alt="ゲーム·Social Democracy Congress"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-poster-92b66a2ac7b536410f.jpg" alt="ゲーム·Social Democracy Congress"></a>

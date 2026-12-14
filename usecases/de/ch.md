@@ -1,7 +1,9 @@
 <a id="case-449"></a>
-### Fall 449: [3D-Umgebung·Monet](https://x.com/afrop_afr/status/2131907185756229668) (von [@afrop_afr](https://x.com/afrop_afr))
+### Fall 449: [3D-Umgebung·Monet](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@afrop_afr](https://x.com/afrop_afr))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-449) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/afrop_afr/status/2131907185756229668)
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="3D-Umgebung·Monet"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="3D-Umgebung·Monet"></a>

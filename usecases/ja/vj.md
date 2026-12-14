@@ -1,7 +1,9 @@
 <a id="case-1135"></a>
-### 事例 1135: [背景·Coco](https://x.com/Jessie19_0509/status/2131603250017354033) (作者 [@Jessie19_0509](https://x.com/Jessie19_0509))
+### 事例 1135: [背景·Coco](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Jessie19_0509](https://x.com/Jessie19_0509))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-1135) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Jessie19_0509/status/2131603250017354033)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-c6c9857a33927c0f3b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-c6c9857a33927c0f3b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-poster-6d29b0dbbf0946b147.jpg" alt="背景·Coco"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-poster-6d29b0dbbf0946b147.jpg" alt="背景·Coco"></a>

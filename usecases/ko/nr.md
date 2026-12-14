@@ -1,7 +1,9 @@
 <a id="case-855"></a>
-### 사례 855: [미술·Wisteria](https://x.com/tadaima_sagashi/status/2131723752744657226) (제작자 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
+### 사례 855: [미술·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
 [갤러리로 돌아가기](../../README_ko.md#case-855) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/tadaima_sagashi/status/2131723752744657226)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -17,4 +19,4 @@ The portrait frames a face in profile between hanging clusters of wisteria.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="미술·Wisteria">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="미술·Wisteria"></a>

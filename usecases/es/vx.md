@@ -1,7 +1,9 @@
 <a id="case-1149"></a>
-### Caso 1149: [Corto·If Whales Could Fly](https://x.com/TuyetloanP81840/status/2131968360615125440) (por [@TuyetloanP81840](https://x.com/TuyetloanP81840))
+### Caso 1149: [Corto·If Whales Could Fly](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@TuyetloanP81840](https://x.com/TuyetloanP81840))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-1149) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/TuyetloanP81840/status/2131968360615125440)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131968360615125440-0-756016aa9efe204e03.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131968360615125440-0-756016aa9efe204e03.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131968360615125440-0-poster-8154d6280877398b4c.jpg" alt="Corto·If Whales Could Fly"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131968360615125440-0-poster-8154d6280877398b4c.jpg" alt="Corto·If Whales Could Fly"></a>

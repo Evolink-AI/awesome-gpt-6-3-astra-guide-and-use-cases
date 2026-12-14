@@ -1,7 +1,9 @@
 <a id="case-556"></a>
-### Пример 556: [Ноты Mendelssohn](https://x.com/aug5thmusic/status/2131838663755801084) (автор [@aug5thmusic](https://x.com/aug5thmusic))
+### Пример 556: [Ноты Mendelssohn](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@aug5thmusic](https://x.com/aug5thmusic))
 
 [К галерее](../../gallery/ru/astra-63-audio.md#case-556) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/aug5thmusic/status/2131838663755801084)
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-3497b891a5c2bfadac.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-3497b891a5c2bfadac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-poster-98a7fd064b35f8ad20.jpg" alt="Ноты Mendelssohn"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-poster-98a7fd064b35f8ad20.jpg" alt="Ноты Mendelssohn"></a>

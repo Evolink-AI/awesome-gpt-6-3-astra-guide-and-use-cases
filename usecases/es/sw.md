@@ -1,7 +1,9 @@
 <a id="case-1040"></a>
-### Caso 1040: [Corto·Explainer](https://x.com/halu18/status/2131657072538521805) (por [@halu18](https://x.com/halu18))
+### Caso 1040: [Corto·Explainer](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@halu18](https://x.com/halu18))
 
 [Volver a la galería](../../README_es.md#case-1040) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/halu18/status/2131657072538521805)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131657072538521805-0-2ddfbd1692fa4e9518.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131657072538521805-0-2ddfbd1692fa4e9518.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131657072538521805-0-poster-7f1f4448ab2c9df495.jpg" alt="Corto·Explainer"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131657072538521805-0-poster-7f1f4448ab2c9df495.jpg" alt="Corto·Explainer"></a>

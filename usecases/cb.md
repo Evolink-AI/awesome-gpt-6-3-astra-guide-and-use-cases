@@ -1,7 +1,9 @@
 <a id="case-443"></a>
-### Case 443: [Game demo · Open world](https://x.com/AshizawaKamome/status/2131911246832419215) (by [@AshizawaKamome](https://x.com/AshizawaKamome))
+### Case 443: [Game demo · Open world](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@AshizawaKamome](https://x.com/AshizawaKamome))
 
 [Back to gallery](../gallery/en/astra-63-play.md#case-443) · GPT-6.3 Astra
+
+[Original post](https://x.com/AshizawaKamome/status/2131911246832419215)
 
 **Follow one player action and check how the scene signals its result.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-13
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-5fa6d7094196fdac04.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-5fa6d7094196fdac04.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-poster-0abf804200536c227c.jpg" alt="Game demo · Open world"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131911246832419215-0-poster-0abf804200536c227c.jpg" alt="Game demo · Open world"></a>

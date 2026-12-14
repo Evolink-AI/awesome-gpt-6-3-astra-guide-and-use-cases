@@ -1,7 +1,9 @@
 <a id="case-1150"></a>
-### Case 1150: [Short film · Subjective perception](https://x.com/creatine_cycle/status/2131916056247849321) (by [@creatine_cycle](https://x.com/creatine_cycle))
+### Case 1150: [Short film · Subjective perception](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@creatine_cycle](https://x.com/creatine_cycle))
 
 [Back to gallery](../README.md#case-1150) · GPT-6.3 Astra
+
+[Original post](https://x.com/creatine_cycle/status/2131916056247849321)
 
 **Track a foreground edge against the background to judge camera movement.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-13
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-c30f432448f3d29b89.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-c30f432448f3d29b89.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-poster-6e6cc07e5218164c53.jpg" alt="Short film · Subjective perception"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-poster-6e6cc07e5218164c53.jpg" alt="Short film · Subjective perception"></a>

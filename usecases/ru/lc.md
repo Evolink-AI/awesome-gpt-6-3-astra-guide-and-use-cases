@@ -1,7 +1,9 @@
 <a id="case-768"></a>
-### Пример 768: [Кино Humanity](https://x.com/ivanainai/status/2131746050108998072) (автор [@ivanainai](https://x.com/ivanainai))
+### Пример 768: [Кино Humanity](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ivanainai](https://x.com/ivanainai))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-768) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/ivanainai/status/2131746050108998072)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-457f980f9139a3ca5d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-457f980f9139a3ca5d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-poster-427c6247fbb112493d.jpg" alt="Кино Humanity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-poster-427c6247fbb112493d.jpg" alt="Кино Humanity"></a>

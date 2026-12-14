@@ -1,7 +1,9 @@
 <a id="case-842"></a>
-### Case 842: [Technical experiment · ミクロコスモス](https://x.com/DEGwer3456/status/2131729098930348386) (by [@DEGwer3456](https://x.com/DEGwer3456))
+### Case 842: [Technical experiment · ミクロコスモス](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@DEGwer3456](https://x.com/DEGwer3456))
 
 [Back to gallery](../README.md#case-842) · GPT-6.3 Astra
+
+[Original post](https://x.com/DEGwer3456/status/2131729098930348386)
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 941 × 882
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="Technical experiment · ミクロコスモス">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aXo4hi0oJRv.jpg" alt="Technical experiment · ミクロコスモス"></a>

@@ -1,7 +1,9 @@
 <a id="case-498"></a>
-### Пример 498: [Игра Spider-Man](https://x.com/earthtojake/status/2131870709098107222) (автор [@earthtojake](https://x.com/earthtojake))
+### Пример 498: [Игра Spider-Man](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@earthtojake](https://x.com/earthtojake))
 
 [К галерее](../../README_ru.md#case-498) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/earthtojake/status/2131870709098107222)
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-98a9d59afb79de9f1b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-98a9d59afb79de9f1b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-poster-a7731b9e9df3d52580.jpg" alt="Игра Spider-Man"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-poster-a7731b9e9df3d52580.jpg" alt="Игра Spider-Man"></a>

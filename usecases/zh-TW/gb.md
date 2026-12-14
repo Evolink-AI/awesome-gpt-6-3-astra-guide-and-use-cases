@@ -1,7 +1,9 @@
 <a id="case-587"></a>
-### 案例 587: [場景·Three.js @max7dev](https://x.com/max7dev/status/2131820088084906209) (作者 [@max7dev](https://x.com/max7dev))
+### 案例 587: [場景·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@max7dev](https://x.com/max7dev))
 
 [返回畫廊](../../README_zh-TW.md#case-587) · GPT-6.3 Astra
+
+[查看原文](https://x.com/max7dev/status/2131820088084906209)
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-30e443dcaa70470131.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-30e443dcaa70470131.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-poster-90d97ebcfe7a0205df.jpg" alt="場景·Three.js @max7dev"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131820088084906209-0-poster-90d97ebcfe7a0205df.jpg" alt="場景·Three.js"></a>

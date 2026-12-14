@@ -1,7 +1,9 @@
 <a id="case-1056"></a>
-### Пример 1056: [Кино 15 s](https://x.com/vincent_ddup/status/2131626576554987698) (автор [@vincent_ddup](https://x.com/vincent_ddup))
+### Пример 1056: [Кино 15 s](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@vincent_ddup](https://x.com/vincent_ddup))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-1056) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/vincent_ddup/status/2131626576554987698)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-89d71ac07597690844.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-89d71ac07597690844.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-poster-e05de2e14734ee0fc8.jpg" alt="Кино 15 s"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626576554987698-0-poster-e05de2e14734ee0fc8.jpg" alt="Кино 15 s"></a>

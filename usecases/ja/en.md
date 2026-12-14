@@ -1,7 +1,9 @@
 <a id="case-527"></a>
-### 事例 527: [短編·Three.js @chetaslua](https://x.com/chetaslua/status/2131852695753707870) (作者 [@chetaslua](https://x.com/chetaslua))
+### 事例 527: [短編·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@chetaslua](https://x.com/chetaslua))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-527) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/chetaslua/status/2131852695753707870)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-e783daedeba0b34282.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-e783daedeba0b34282.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-poster-5708810b2eacbe19d4.jpg" alt="短編·Three.js @chetaslua"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-poster-5708810b2eacbe19d4.jpg" alt="短編·Three.js"></a>

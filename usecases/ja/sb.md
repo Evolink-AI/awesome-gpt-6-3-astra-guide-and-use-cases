@@ -1,7 +1,9 @@
 <a id="case-1019"></a>
-### 事例 1019: [短編·SVG](https://x.com/op7418/status/2131667425284505865) (作者 [@op7418](https://x.com/op7418))
+### 事例 1019: [短編·SVG](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@op7418](https://x.com/op7418))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-1019) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/op7418/status/2131667425284505865)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-8631b3a0898691c2ac.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-8631b3a0898691c2ac.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-poster-e9a04eb493064222cc.jpg" alt="短編·SVG"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667425284505865-0-poster-e9a04eb493064222cc.jpg" alt="短編·SVG"></a>

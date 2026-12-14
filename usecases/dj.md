@@ -1,7 +1,9 @@
 <a id="case-487"></a>
-### Case 487: [Game demo · Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (by [@Rubzem](https://x.com/Rubzem))
+### Case 487: [Game demo · Open-world racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@Rubzem](https://x.com/Rubzem))
 
 [Back to gallery](../gallery/en/astra-63-play.md#case-487) · GPT-6.3 Astra
+
+[Original post](https://x.com/Rubzem/status/2131878649125343465)
 
 **Follow one player action and check how the scene signals its result.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-3620e2565758f5f470.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-3620e2565758f5f470.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-poster-6181b03f26938e09a5.jpg" alt="Game demo · Open-world racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-poster-6181b03f26938e09a5.jpg" alt="Game demo · Open-world racing"></a>

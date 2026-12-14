@@ -1,7 +1,9 @@
 <a id="case-712"></a>
-### Cas 712: [Jeu·Three.js @majidmanzarpour](https://x.com/majidmanzarpour/status/2131769885617221781) (par [@majidmanzarpour](https://x.com/majidmanzarpour))
+### Cas 712: [Jeu·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-712) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/majidmanzarpour/status/2131769885617221781)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131769885617221781-0-05a2b777e5300728a0.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131769885617221781-0-05a2b777e5300728a0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131769885617221781-0-poster-55ba5b7257a7f6bab7.jpg" alt="Jeu·Three.js @majidmanzarpour"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131769885617221781-0-poster-55ba5b7257a7f6bab7.jpg" alt="Jeu·Three.js"></a>

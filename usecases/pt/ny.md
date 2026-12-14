@@ -1,7 +1,9 @@
 <a id="case-862"></a>
-### Caso 862: [Movimento·Live2D @Canario19XX](https://x.com/Canario19XX/status/2131722002662826455) (por [@Canario19XX](https://x.com/Canario19XX))
+### Caso 862: [Movimento·Live2D](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Canario19XX](https://x.com/Canario19XX))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-862) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/Canario19XX/status/2131722002662826455)
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722002662826455-0-082ed6e646d5832a07.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722002662826455-0-082ed6e646d5832a07.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722002662826455-0-poster-a3d74b9c3fb8710f7a.jpg" alt="Movimento·Live2D @Canario19XX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722002662826455-0-poster-a3d74b9c3fb8710f7a.jpg" alt="Movimento·Live2D"></a>

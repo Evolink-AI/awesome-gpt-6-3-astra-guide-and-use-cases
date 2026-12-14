@@ -1,7 +1,9 @@
 <a id="case-803"></a>
-### Fall 803: [Technikversuch·Microfilm](https://x.com/HistoryGPT/status/2131737866803839245) (von [@HistoryGPT](https://x.com/HistoryGPT))
+### Fall 803: [Technikversuch·Microfilm](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@HistoryGPT](https://x.com/HistoryGPT))
 
 [Zur Galerie](../../README_de.md#case-803) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/HistoryGPT/status/2131737866803839245)
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 
@@ -17,4 +19,4 @@ The creator describes a digitization workflow for a physical microfilm collectio
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="Technikversuch·Microfilm">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="Technikversuch·Microfilm"></a>

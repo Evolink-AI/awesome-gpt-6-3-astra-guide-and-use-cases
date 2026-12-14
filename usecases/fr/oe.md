@@ -1,7 +1,9 @@
 <a id="case-878"></a>
-### Cas 878: [Décor·Koi](https://x.com/notjazii/status/2131715277297787129) (par [@notjazii](https://x.com/notjazii))
+### Cas 878: [Décor·Koi](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@notjazii](https://x.com/notjazii))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-878) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/notjazii/status/2131715277297787129)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-98b503ec7ce319e767.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-98b503ec7ce319e767.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-poster-868be1f92c12bcf72e.jpg" alt="Décor·Koi"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-poster-868be1f92c12bcf72e.jpg" alt="Décor·Koi"></a>

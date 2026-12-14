@@ -1,7 +1,9 @@
 <a id="case-932"></a>
-### 案例 932: [游戏·赛车 @Xiemaimai610](https://x.com/Xiemaimai610/status/2131695133464973673) (作者 [@Xiemaimai610](https://x.com/Xiemaimai610))
+### 案例 932: [游戏·赛车](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Xiemaimai610](https://x.com/Xiemaimai610))
 
 [返回画廊](../../gallery/zh-CN/astra-63-play.md#case-932) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/Xiemaimai610/status/2131695133464973673)
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-1878cf082faf5ac67f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-1878cf082faf5ac67f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-poster-059468d5ebb90e4e91.jpg" alt="游戏·赛车 @Xiemaimai610"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-poster-059468d5ebb90e4e91.jpg" alt="游戏·赛车"></a>

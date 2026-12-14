@@ -1,7 +1,9 @@
 <a id="case-673"></a>
-### Caso 673: [Curta·Mill Valley](https://x.com/dreamwieber/status/2131785301999976796) (por [@dreamwieber](https://x.com/dreamwieber))
+### Caso 673: [Curta·Mill Valley](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@dreamwieber](https://x.com/dreamwieber))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-673) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/dreamwieber/status/2131785301999976796)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785301999976796-0-db779eaffdf4937fe6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785301999976796-0-db779eaffdf4937fe6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785301999976796-0-poster-61689a03dca12bcc36.jpg" alt="Curta·Mill Valley"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785301999976796-0-poster-61689a03dca12bcc36.jpg" alt="Curta·Mill Valley"></a>

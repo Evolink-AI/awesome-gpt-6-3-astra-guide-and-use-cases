@@ -1,7 +1,9 @@
 <a id="case-633"></a>
-### Fall 633: [Technikversuch·Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (von [@1337isnot1337](https://x.com/1337isnot1337))
+### Fall 633: [Technikversuch·Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@1337isnot1337](https://x.com/1337isnot1337))
 
 [Zur Galerie](../../README_de.md#case-633) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/1337isnot1337/status/2131797120118116416)
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 
@@ -17,4 +19,4 @@ The author reports running a collection of Erdős problems overnight. The propos
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Technikversuch·Erdős">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="Technikversuch·Erdős"></a>

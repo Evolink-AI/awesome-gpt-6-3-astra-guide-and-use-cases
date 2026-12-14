@@ -1,7 +1,9 @@
 <a id="case-466"></a>
-### 案例 466: [乐谱·乐谱图像](https://x.com/aug5thmusic/status/2131891214815486186) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
+### 案例 466: [乐谱·乐谱图像](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
 
 [返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-466) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/aug5thmusic/status/2131891214815486186)
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 
@@ -17,10 +19,10 @@ The author uses old sheet music to test image enlargement. Look for broken staff
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awp3_8zZJ8z.png" alt="乐谱·乐谱图像">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awp3_8zZJ8z.png" alt="乐谱·乐谱图像"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-1-b64e8e444c6744a902.png" alt="乐谱·乐谱图像">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-1-b64e8e444c6744a902.png" alt="乐谱·乐谱图像"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-2-21500ef8952641bb86.png" alt="乐谱·乐谱图像">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-2-21500ef8952641bb86.png" alt="乐谱·乐谱图像"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-3-19f2aeb2acc714daec.png" alt="乐谱·乐谱图像">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-3-19f2aeb2acc714daec.png" alt="乐谱·乐谱图像"></a>

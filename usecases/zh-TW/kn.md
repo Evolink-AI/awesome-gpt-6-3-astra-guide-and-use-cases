@@ -1,7 +1,9 @@
 <a id="case-743"></a>
-### 案例 743: [建模·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (作者 [@hasky_yamagata](https://x.com/hasky_yamagata))
+### 案例 743: [建模·XML](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@hasky_yamagata](https://x.com/hasky_yamagata))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-743) · GPT-6.3 Astra
+
+[查看原文](https://x.com/hasky_yamagata/status/2131754629889437732)
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -17,6 +19,6 @@ The creator describes editing XML while revising the model of a vehicle.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="建模·XML">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="建模·XML"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="建模·XML">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="建模·XML"></a>

@@ -1,7 +1,9 @@
 <a id="case-486"></a>
-### Fall 486: [Kurzfilm·AI slop @justalexoki](https://x.com/justalexoki/status/2131879405341524323) (von [@justalexoki](https://x.com/justalexoki))
+### Fall 486: [Kurzfilm·AI slop](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@justalexoki](https://x.com/justalexoki))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-486) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/justalexoki/status/2131879405341524323)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-47fdca324a9c3af866.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-47fdca324a9c3af866.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-poster-c1e5b9d936fb913b13.jpg" alt="Kurzfilm·AI slop @justalexoki"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879405341524323-0-poster-c1e5b9d936fb913b13.jpg" alt="Kurzfilm·AI slop"></a>

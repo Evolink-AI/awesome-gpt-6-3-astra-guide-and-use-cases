@@ -1,7 +1,9 @@
 <a id="case-890"></a>
-### Caso 890: [Simulación·Ocean](https://x.com/painn_x/status/2131712900297289810) (por [@painn_x](https://x.com/painn_x))
+### Caso 890: [Simulación·Ocean](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@painn_x](https://x.com/painn_x))
 
 [Volver a la galería](../../gallery/es/astra-63-build.md#case-890) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/painn_x/status/2131712900297289810)
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-d6913c9b6342671c69.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-d6913c9b6342671c69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-poster-e3361e6abb1170ca5a.jpg" alt="Simulación·Ocean"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-poster-e3361e6abb1170ca5a.jpg" alt="Simulación·Ocean"></a>

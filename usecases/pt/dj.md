@@ -1,7 +1,9 @@
 <a id="case-487"></a>
-### Caso 487: [Jogo·Open-world racing](https://x.com/Rubzem/status/2131878649125343465) (por [@Rubzem](https://x.com/Rubzem))
+### Caso 487: [Jogo·Open-world racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Rubzem](https://x.com/Rubzem))
 
 [Voltar à galeria](../../gallery/pt/astra-63-play.md#case-487) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/Rubzem/status/2131878649125343465)
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-3620e2565758f5f470.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-3620e2565758f5f470.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-poster-6181b03f26938e09a5.jpg" alt="Jogo·Open-world racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878649125343465-0-poster-6181b03f26938e09a5.jpg" alt="Jogo·Open-world racing"></a>

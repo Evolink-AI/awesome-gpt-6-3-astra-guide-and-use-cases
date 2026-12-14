@@ -1,7 +1,9 @@
 <a id="case-766"></a>
-### Örnek 766: [Simülasyon·Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (yazan [@Jaenam97](https://x.com/Jaenam97))
+### Örnek 766: [Simülasyon·Ray tracing](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Jaenam97](https://x.com/Jaenam97))
 
 [Galeriye dön](../../gallery/tr/astra-63-build.md#case-766) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/Jaenam97/status/2131746511138480391)
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-82cfb2532aca42e571.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-82cfb2532aca42e571.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-poster-fc3d3b0fbc1ac54455.jpg" alt="Simülasyon·Ray tracing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-poster-fc3d3b0fbc1ac54455.jpg" alt="Simülasyon·Ray tracing"></a>

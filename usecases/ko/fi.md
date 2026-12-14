@@ -1,7 +1,9 @@
 <a id="case-558"></a>
-### 사례 558: [광고·Real estate](https://x.com/Eman_graphic/status/2131837626034360676) (제작자 [@Eman_graphic](https://x.com/Eman_graphic))
+### 사례 558: [광고·Real estate](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Eman_graphic](https://x.com/Eman_graphic))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-558) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Eman_graphic/status/2131837626034360676)
 
 **소리를 끄고 주제가 명확해지는 순간을 기록하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131837626034360676-0-eedf8e85adace58793.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131837626034360676-0-eedf8e85adace58793.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131837626034360676-0-poster-0d453ecf49abc77081.jpg" alt="광고·Real estate"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131837626034360676-0-poster-0d453ecf49abc77081.jpg" alt="광고·Real estate"></a>

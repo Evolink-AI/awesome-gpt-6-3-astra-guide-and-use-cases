@@ -1,7 +1,9 @@
 <a id="case-449"></a>
-### Пример 449: [Мир Monet](https://x.com/afrop_afr/status/2131907185756229668) (автор [@afrop_afr](https://x.com/afrop_afr))
+### Пример 449: [Мир Monet](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@afrop_afr](https://x.com/afrop_afr))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-449) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/afrop_afr/status/2131907185756229668)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="Мир Monet"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="Мир Monet"></a>

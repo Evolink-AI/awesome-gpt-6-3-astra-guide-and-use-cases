@@ -1,7 +1,9 @@
 <a id="case-816"></a>
-### 사례 816: [공간·Roblox](https://x.com/m_ferreira28/status/2131734441613828606) (제작자 [@m_ferreira28](https://x.com/m_ferreira28))
+### 사례 816: [공간·Roblox](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@m_ferreira28](https://x.com/m_ferreira28))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-816) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/m_ferreira28/status/2131734441613828606)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131734441613828606-0-ed34eb901f6121e822.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131734441613828606-0-ed34eb901f6121e822.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131734441613828606-0-poster-5d4ba0ee70455f61e6.jpg" alt="공간·Roblox"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131734441613828606-0-poster-5d4ba0ee70455f61e6.jpg" alt="공간·Roblox"></a>

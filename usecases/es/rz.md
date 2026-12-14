@@ -1,7 +1,9 @@
 <a id="case-1007"></a>
-### Caso 1007: [Ilustración·Timelapse @toyxyz3](https://x.com/toyxyz3/status/2131669576094249384) (por [@toyxyz3](https://x.com/toyxyz3))
+### Caso 1007: [Ilustración·Timelapse](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@toyxyz3](https://x.com/toyxyz3))
 
 [Volver a la galería](../../README_es.md#case-1007) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/toyxyz3/status/2131669576094249384)
 
 **Usa dos escalas para distinguir composición y textura.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669576094249384-0-24ed2654b6abae49a0.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669576094249384-0-24ed2654b6abae49a0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669576094249384-0-poster-8032d0cfd8174bed26.jpg" alt="Ilustración·Timelapse @toyxyz3"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669576094249384-0-poster-8032d0cfd8174bed26.jpg" alt="Ilustración·Timelapse"></a>

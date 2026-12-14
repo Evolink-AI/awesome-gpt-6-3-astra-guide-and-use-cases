@@ -1,7 +1,9 @@
 <a id="case-1079"></a>
-### 案例 1079: [建模·WebGPU](https://x.com/teddyaisi/status/2131618478054662339) (作者 [@teddyaisi](https://x.com/teddyaisi))
+### 案例 1079: [建模·WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@teddyaisi](https://x.com/teddyaisi))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1079) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/teddyaisi/status/2131618478054662339)
 
 **找出两个版本中的同一处细节，用相同尺度比较。**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-09a11d03c1626c6ef9.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-09a11d03c1626c6ef9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-poster-f56905466afd38088b.jpg" alt="建模·WebGPU"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-poster-f56905466afd38088b.jpg" alt="建模·WebGPU"></a>

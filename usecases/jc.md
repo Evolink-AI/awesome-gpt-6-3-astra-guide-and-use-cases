@@ -1,7 +1,9 @@
 <a id="case-696"></a>
-### Case 696: [Simulation · WebGPU](https://x.com/ivanfioravanti/status/2131777346210591154) (by [@ivanfioravanti](https://x.com/ivanfioravanti))
+### Case 696: [Simulation · WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [Back to gallery](../README.md#case-696) · GPT-6.3 Astra
+
+[Original post](https://x.com/ivanfioravanti/status/2131777346210591154)
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777346210591154-0-cd64d4748892519e82.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777346210591154-0-cd64d4748892519e82.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777346210591154-0-poster-c05df815d9f8599688.jpg" alt="Simulation · WebGPU"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777346210591154-0-poster-c05df815d9f8599688.jpg" alt="Simulation · WebGPU"></a>

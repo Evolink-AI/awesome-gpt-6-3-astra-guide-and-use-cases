@@ -1,7 +1,9 @@
 <a id="case-640"></a>
-### 사례 640: [미술·SECTOR 09](https://x.com/studio_yebisu/status/2131795727986966642) (제작자 [@studio_yebisu](https://x.com/studio_yebisu))
+### 사례 640: [미술·SECTOR 09](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@studio_yebisu](https://x.com/studio_yebisu))
 
 [갤러리로 돌아가기](../../README_ko.md#case-640) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/studio_yebisu/status/2131795727986966642)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795727986966642-0-0173c2c0526cd4c585.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795727986966642-0-0173c2c0526cd4c585.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795727986966642-0-poster-bb4e63aeb3542b6f6f.jpg" alt="미술·SECTOR 09"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795727986966642-0-poster-bb4e63aeb3542b6f6f.jpg" alt="미술·SECTOR 09"></a>

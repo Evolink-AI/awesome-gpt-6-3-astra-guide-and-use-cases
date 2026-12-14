@@ -1,7 +1,9 @@
 <a id="case-1137"></a>
-### Case 1137: [Music notation · Opera](https://x.com/_redpriest/status/2131603061902897422) (by [@_redpriest](https://x.com/_redpriest))
+### Case 1137: [Music notation · Opera](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@_redpriest](https://x.com/_redpriest))
 
 [Back to gallery](../gallery/en/astra-63-audio.md#case-1137) · GPT-6.3 Astra
+
+[Original post](https://x.com/_redpriest/status/2131603061902897422)
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-fb609fbe3c8387000f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-fb609fbe3c8387000f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-poster-98298a9edc16624710.jpg" alt="Music notation · Opera"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-poster-98298a9edc16624710.jpg" alt="Music notation · Opera"></a>

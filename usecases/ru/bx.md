@@ -1,7 +1,9 @@
 <a id="case-429"></a>
-### Пример 429: [Макет Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (автор [@Yanagi_1112](https://x.com/Yanagi_1112))
+### Пример 429: [Макет Kyoto](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Yanagi_1112](https://x.com/Yanagi_1112))
 
 [К галерее](../../gallery/ru/astra-63-visual.md#case-429) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/Yanagi_1112/status/2131920505813029177)
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -17,4 +19,4 @@ The author adapted a Kyoto exhibition website for phone screens.
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Макет Kyoto">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Макет Kyoto"></a>

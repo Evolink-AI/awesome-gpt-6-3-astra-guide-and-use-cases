@@ -1,7 +1,9 @@
 <a id="case-983"></a>
-### Fall 983: [Bildstudie·Paint @microdurian](https://x.com/microdurian/status/2131678000555164074) (von [@microdurian](https://x.com/microdurian))
+### Fall 983: [Bildstudie·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@microdurian](https://x.com/microdurian))
 
 [Zur Galerie](../../README_de.md#case-983) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/microdurian/status/2131678000555164074)
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-b0a4d07133bad94ed6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-b0a4d07133bad94ed6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-poster-e7e7c784da46202a51.jpg" alt="Bildstudie·Paint @microdurian"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-poster-e7e7c784da46202a51.jpg" alt="Bildstudie·Paint"></a>

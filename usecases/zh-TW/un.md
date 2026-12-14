@@ -1,7 +1,9 @@
 <a id="case-1103"></a>
-### 案例 1103: [短片·文學](https://x.com/CommunismHaruh1/status/2131612027617698261) (作者 [@CommunismHaruh1](https://x.com/CommunismHaruh1))
+### 案例 1103: [短片·文學](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1103) · GPT-6.3 Astra
+
+[查看原文](https://x.com/CommunismHaruh1/status/2131612027617698261)
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-d5796f56d17400507c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-d5796f56d17400507c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-poster-3bb396ec804e239634.jpg" alt="短片·文學"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-poster-3bb396ec804e239634.jpg" alt="短片·文學"></a>

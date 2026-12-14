@@ -1,7 +1,9 @@
 <a id="case-777"></a>
-### 事例 777: [編集·Osmo Pocket](https://x.com/miyayu_jp/status/2131744912022659543) (作者 [@miyayu_jp](https://x.com/miyayu_jp))
+### 事例 777: [編集·Osmo Pocket](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@miyayu_jp](https://x.com/miyayu_jp))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-777) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/miyayu_jp/status/2131744912022659543)
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744912022659543-0-506d2957fae74d9f72.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744912022659543-0-506d2957fae74d9f72.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744912022659543-0-poster-03658be385e3ba303d.jpg" alt="編集·Osmo Pocket"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744912022659543-0-poster-03658be385e3ba303d.jpg" alt="編集·Osmo Pocket"></a>

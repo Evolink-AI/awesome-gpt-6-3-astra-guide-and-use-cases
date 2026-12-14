@@ -1,7 +1,9 @@
 <a id="case-997"></a>
-### 案例 997: [短片·動漫 @gadi_neelesh](https://x.com/gadi_neelesh/status/2131672916047917237) (作者 [@gadi_neelesh](https://x.com/gadi_neelesh))
+### 案例 997: [短片·動漫](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@gadi_neelesh](https://x.com/gadi_neelesh))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-997) · GPT-6.3 Astra
+
+[查看原文](https://x.com/gadi_neelesh/status/2131672916047917237)
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-048d1ab91f84e88ce7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-048d1ab91f84e88ce7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-poster-f058707606de5187ed.jpg" alt="短片·動漫 @gadi_neelesh"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-poster-f058707606de5187ed.jpg" alt="短片·動漫"></a>

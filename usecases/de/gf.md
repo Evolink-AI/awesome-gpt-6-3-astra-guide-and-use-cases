@@ -1,7 +1,9 @@
 <a id="case-591"></a>
-### Fall 591: [3D-Modell·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (von [@conpachi1](https://x.com/conpachi1))
+### Fall 591: [3D-Modell·Photomatch](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@conpachi1](https://x.com/conpachi1))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-591) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/conpachi1/status/2131818493117125062)
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 
@@ -17,4 +19,4 @@ The author corrected a car model over several rounds of photo matching.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="3D-Modell·Photomatch">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="3D-Modell·Photomatch"></a>

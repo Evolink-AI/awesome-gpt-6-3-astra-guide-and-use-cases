@@ -1,7 +1,9 @@
 <a id="case-464"></a>
-### Caso 464: [Modelo·Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (por [@ForwardEditor](https://x.com/ForwardEditor))
+### Caso 464: [Modelo·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ForwardEditor](https://x.com/ForwardEditor))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-464) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/ForwardEditor/status/2131892101147132138)
 
 **Examine a silhueta e depois as junções das superfícies.**
 
@@ -17,4 +19,4 @@ The creator used their own cat as the subject for a Blender study. Compare the p
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="Modelo·Blender @ForwardEditor">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="Modelo·Blender"></a>

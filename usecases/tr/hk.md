@@ -1,7 +1,9 @@
 <a id="case-632"></a>
-### Örnek 632: [3B ortam·Aretuza](https://x.com/haydenbleasel/status/2131798038519967754) (yazan [@haydenbleasel](https://x.com/haydenbleasel))
+### Örnek 632: [3B ortam·Aretuza](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@haydenbleasel](https://x.com/haydenbleasel))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-632) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/haydenbleasel/status/2131798038519967754)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-0c3c8d6c4b40735de3.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-0c3c8d6c4b40735de3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-poster-a50512da59a189a0e7.jpg" alt="3B ortam·Aretuza"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798038519967754-0-poster-a50512da59a189a0e7.jpg" alt="3B ortam·Aretuza"></a>

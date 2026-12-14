@@ -1,7 +1,9 @@
 <a id="case-782"></a>
-### Örnek 782: [Simülasyon·Boat](https://x.com/KanaWorks_AI/status/2131743125647614228) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+### Örnek 782: [Simülasyon·Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 [Galeriye dön](../../gallery/tr/astra-63-build.md#case-782) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/KanaWorks_AI/status/2131743125647614228)
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-c7e103cef17f23d803.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-c7e103cef17f23d803.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-poster-9baa6b5c04d56d890d.jpg" alt="Simülasyon·Boat"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-poster-9baa6b5c04d56d890d.jpg" alt="Simülasyon·Boat"></a>

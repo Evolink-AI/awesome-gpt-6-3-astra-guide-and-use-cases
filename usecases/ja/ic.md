@@ -1,7 +1,9 @@
 <a id="case-660"></a>
-### 事例 660: [造形·CAD](https://x.com/GrantSlatton/status/2131788682478944436) (作者 [@GrantSlatton](https://x.com/GrantSlatton))
+### 事例 660: [造形·CAD](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@GrantSlatton](https://x.com/GrantSlatton))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-660) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/GrantSlatton/status/2131788682478944436)
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 
@@ -17,6 +19,6 @@ The author filmed a motor controller next to a coin to give a CAD reconstruction
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="造形·CAD">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="造形·CAD"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="造形·CAD">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="造形·CAD"></a>

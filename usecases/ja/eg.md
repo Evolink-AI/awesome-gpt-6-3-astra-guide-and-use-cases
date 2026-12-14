@@ -1,7 +1,9 @@
 <a id="case-520"></a>
-### 事例 520: [編集·Jensen](https://x.com/venturetwins/status/2131858940925448696) (作者 [@venturetwins](https://x.com/venturetwins))
+### 事例 520: [編集·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@venturetwins](https://x.com/venturetwins))
 
 [一覧に戻る](../../README_ja.md#case-520) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/venturetwins/status/2131858940925448696)
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-cc83285e23dda6ff8c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-cc83285e23dda6ff8c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-poster-cbf395143439490db5.jpg" alt="編集·Jensen"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-poster-cbf395143439490db5.jpg" alt="編集·Jensen"></a>

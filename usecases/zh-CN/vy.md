@@ -1,7 +1,9 @@
 <a id="case-1150"></a>
-### 案例 1150: [短片·Subjective perception](https://x.com/creatine_cycle/status/2131916056247849321) (作者 [@creatine_cycle](https://x.com/creatine_cycle))
+### 案例 1150: [短片·Subjective perception](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@creatine_cycle](https://x.com/creatine_cycle))
 
 [返回画廊](../../README_zh-CN.md#case-1150) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/creatine_cycle/status/2131916056247849321)
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-c30f432448f3d29b89.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-c30f432448f3d29b89.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-poster-6e6cc07e5218164c53.jpg" alt="短片·Subjective perception"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-poster-6e6cc07e5218164c53.jpg" alt="短片·Subjective perception"></a>

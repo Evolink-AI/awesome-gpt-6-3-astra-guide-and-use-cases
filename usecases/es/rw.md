@@ -1,7 +1,9 @@
 <a id="case-1004"></a>
-### Caso 1004: [Corto·Presentation](https://x.com/dougbotapp/status/2131670229734633810) (por [@dougbotapp](https://x.com/dougbotapp))
+### Caso 1004: [Corto·Presentation](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@dougbotapp](https://x.com/dougbotapp))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-1004) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/dougbotapp/status/2131670229734633810)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-255e3dfe5d881e53ca.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-255e3dfe5d881e53ca.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-poster-b8c3b86e902086e65d.jpg" alt="Corto·Presentation"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670229734633810-0-poster-b8c3b86e902086e65d.jpg" alt="Corto·Presentation"></a>

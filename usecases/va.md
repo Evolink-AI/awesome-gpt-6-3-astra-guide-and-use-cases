@@ -1,7 +1,9 @@
 <a id="case-1126"></a>
-### Case 1126: [Short film · Three.js @midori_tatsuta](https://x.com/midori_tatsuta/status/2131606258474188871) (by [@midori_tatsuta](https://x.com/midori_tatsuta))
+### Case 1126: [Short film · Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@midori_tatsuta](https://x.com/midori_tatsuta))
 
 [Back to gallery](../gallery/en/astra-63-film.md#case-1126) · GPT-6.3 Astra
+
+[Original post](https://x.com/midori_tatsuta/status/2131606258474188871)
 
 **Track a foreground edge against the background to judge camera movement.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-b53b2faed6908b2606.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-b53b2faed6908b2606.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-poster-35df875b0f7eb4719f.jpg" alt="Short film · Three.js @midori_tatsuta"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606258474188871-0-poster-35df875b0f7eb4719f.jpg" alt="Short film · Three.js"></a>

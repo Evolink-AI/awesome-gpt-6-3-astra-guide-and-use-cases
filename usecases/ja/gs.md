@@ -1,7 +1,9 @@
 <a id="case-604"></a>
-### 事例 604: [短編·Midjourney @SmokeAwayyy](https://x.com/SmokeAwayyy/status/2131811320097853617) (作者 [@SmokeAwayyy](https://x.com/SmokeAwayyy))
+### 事例 604: [短編·Midjourney](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@SmokeAwayyy](https://x.com/SmokeAwayyy))
 
 [一覧に戻る](../../README_ja.md#case-604) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/SmokeAwayyy/status/2131811320097853617)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="短編·Midjourney @SmokeAwayyy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="短編·Midjourney"></a>

@@ -1,7 +1,9 @@
 <a id="case-467"></a>
-### 事例 467: [ゲーム·RTS](https://x.com/condzxyz/status/2131890806285836466) (作者 [@condzxyz](https://x.com/condzxyz))
+### 事例 467: [ゲーム·RTS](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@condzxyz](https://x.com/condzxyz))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-467) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/condzxyz/status/2131890806285836466)
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-06b52db456139d562a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-06b52db456139d562a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-poster-0ec04f1a59a83dc00f.jpg" alt="ゲーム·RTS"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-poster-0ec04f1a59a83dc00f.jpg" alt="ゲーム·RTS"></a>

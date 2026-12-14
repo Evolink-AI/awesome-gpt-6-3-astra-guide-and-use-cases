@@ -1,7 +1,9 @@
 <a id="case-899"></a>
-### 사례 899: [구상·Robot RPG](https://x.com/jl19831113/status/2131710380787515518) (제작자 [@jl19831113](https://x.com/jl19831113))
+### 사례 899: [구상·Robot RPG](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@jl19831113](https://x.com/jl19831113))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-899) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/jl19831113/status/2131710380787515518)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710380787515518-0-35335803b06514f94f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710380787515518-0-35335803b06514f94f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710380787515518-0-poster-7033e5cfcf925ae827.jpg" alt="구상·Robot RPG"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710380787515518-0-poster-7033e5cfcf925ae827.jpg" alt="구상·Robot RPG"></a>

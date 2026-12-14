@@ -1,7 +1,9 @@
 <a id="case-1074"></a>
-### Caso 1074: [Videoclip·Suno @DokeiHi](https://x.com/DokeiHi/status/2131619761478086983) (por [@DokeiHi](https://x.com/DokeiHi))
+### Caso 1074: [Videoclip·Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@DokeiHi](https://x.com/DokeiHi))
 
 [Volver a la galería](../../gallery/es/astra-63-cut.md#case-1074) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/DokeiHi/status/2131619761478086983)
 
 **Repite una transición y observa qué une los dos planos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619761478086983-0-8d54eabe2d6d9f4fb7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619761478086983-0-8d54eabe2d6d9f4fb7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619761478086983-0-poster-cf004774e7e5482803.jpg" alt="Videoclip·Suno @DokeiHi"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619761478086983-0-poster-cf004774e7e5482803.jpg" alt="Videoclip·Suno"></a>

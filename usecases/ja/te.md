@@ -1,7 +1,9 @@
 <a id="case-1058"></a>
-### 事例 1058: [音楽·NumPy](https://x.com/nakasyou0/status/2131626280206717416) (作者 [@nakasyou0](https://x.com/nakasyou0))
+### 事例 1058: [音楽·NumPy](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nakasyou0](https://x.com/nakasyou0))
 
 [一覧に戻る](../../gallery/ja/astra-63-audio.md#case-1058) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/nakasyou0/status/2131626280206717416)
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-73225872f5cb006304.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-73225872f5cb006304.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-poster-45206e7ca5a9b1ae3c.jpg" alt="音楽·NumPy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-poster-45206e7ca5a9b1ae3c.jpg" alt="音楽·NumPy"></a>

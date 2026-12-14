@@ -1,7 +1,9 @@
 <a id="case-874"></a>
-### 사례 874: [분석·Tennis × 7](https://x.com/coolish/status/2131717019678712177) (제작자 [@coolish](https://x.com/coolish))
+### 사례 874: [분석·Tennis × 7](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@coolish](https://x.com/coolish))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-874) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/coolish/status/2131717019678712177)
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-491098bc8873c9d456.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-491098bc8873c9d456.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-poster-7d2105668859b2adcc.jpg" alt="분석·Tennis × 7"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-poster-7d2105668859b2adcc.jpg" alt="분석·Tennis × 7"></a>
 
 [전체 영상 보기 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-3b83bcac2f5dd55cd8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-3b83bcac2f5dd55cd8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-poster-702453b57d5d227e06.jpg" alt="분석·Tennis × 7"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-poster-702453b57d5d227e06.jpg" alt="분석·Tennis × 7"></a>

@@ -1,7 +1,9 @@
 <a id="case-592"></a>
-### 사례 592: [모델·Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (제작자 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
+### 사례 592: [모델·Gremlin](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-592) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/JaydenDavisNC/status/2131818457553330565)
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 
@@ -17,6 +19,6 @@ The left image is attributed to Astra and the right to Opus. Compare the same ch
 
 Type: Evaluation | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="모델·Gremlin">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="모델·Gremlin"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="모델·Gremlin">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="모델·Gremlin"></a>

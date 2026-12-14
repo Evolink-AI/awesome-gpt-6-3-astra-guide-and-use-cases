@@ -1,7 +1,9 @@
 <a id="case-562"></a>
-### 案例 562: [音樂·管弦樂](https://x.com/Freeeman_Gordon/status/2131835317531664892) (作者 [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
+### 案例 562: [音樂·管弦樂](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-562) · GPT-6.3 Astra
+
+[查看原文](https://x.com/Freeeman_Gordon/status/2131835317531664892)
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="音樂·管弦樂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="音樂·管弦樂"></a>

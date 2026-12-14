@@ -1,7 +1,9 @@
 <a id="case-930"></a>
-### 案例 930: [短片·抽卡 @haru_yanagi](https://x.com/haru_yanagi/status/2131695771280171098) (作者 [@haru_yanagi](https://x.com/haru_yanagi))
+### 案例 930: [短片·抽卡](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@haru_yanagi](https://x.com/haru_yanagi))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-930) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/haru_yanagi/status/2131695771280171098)
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-bb9b39277c22d58ab1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-bb9b39277c22d58ab1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-poster-7df15060643d119144.jpg" alt="短片·抽卡 @haru_yanagi"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695771280171098-0-poster-7df15060643d119144.jpg" alt="短片·抽卡"></a>

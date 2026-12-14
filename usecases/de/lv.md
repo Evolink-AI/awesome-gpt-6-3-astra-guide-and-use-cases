@@ -1,7 +1,9 @@
 <a id="case-787"></a>
-### Fall 787: [Oberflächendesign·Agents](https://x.com/wescld/status/2131742070947856746) (von [@wescld](https://x.com/wescld))
+### Fall 787: [Oberflächendesign·Agents](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@wescld](https://x.com/wescld))
 
 [Zur Galerie](../../gallery/de/astra-63-visual.md#case-787) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/wescld/status/2131742070947856746)
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 
@@ -17,4 +19,4 @@ The creator applied a round of improvements to an existing agent app.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Oberflächendesign·Agents">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Oberflächendesign·Agents"></a>

@@ -1,7 +1,9 @@
 <a id="case-962"></a>
-### Case 962: [Audiovisual analysis · Coaching](https://x.com/M777G777/status/2131685875834872216) (by [@M777G777](https://x.com/M777G777))
+### Case 962: [Audiovisual analysis · Coaching](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@M777G777](https://x.com/M777G777))
 
 [Back to gallery](../gallery/en/astra-63-audio.md#case-962) · GPT-6.3 Astra
+
+[Original post](https://x.com/M777G777/status/2131685875834872216)
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-5bf983b3b69662af69.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-5bf983b3b69662af69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-poster-dc270b4555d8c5aacd.jpg" alt="Audiovisual analysis · Coaching"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-poster-dc270b4555d8c5aacd.jpg" alt="Audiovisual analysis · Coaching"></a>

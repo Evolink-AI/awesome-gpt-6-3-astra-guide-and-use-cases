@@ -1,7 +1,9 @@
 <a id="case-963"></a>
-### Caso 963: [Videoclip·Character @neiro_suno05](https://x.com/neiro_suno05/status/2131685789813874816) (por [@neiro_suno05](https://x.com/neiro_suno05))
+### Caso 963: [Videoclip·Character](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@neiro_suno05](https://x.com/neiro_suno05))
 
 [Volver a la galería](../../gallery/es/astra-63-cut.md#case-963) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/neiro_suno05/status/2131685789813874816)
 
 **Repite una transición y observa qué une los dos planos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-37e62be5d95a4680ba.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-37e62be5d95a4680ba.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-poster-96a6b4336e0e7201d5.jpg" alt="Videoclip·Character @neiro_suno05"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-poster-96a6b4336e0e7201d5.jpg" alt="Videoclip·Character"></a>

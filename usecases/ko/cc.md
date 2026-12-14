@@ -1,7 +1,9 @@
 <a id="case-444"></a>
-### 사례 444: [공간·IMAX](https://x.com/IMAX_cinema/status/2131909783947280497) (제작자 [@IMAX_cinema](https://x.com/IMAX_cinema))
+### 사례 444: [공간·IMAX](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@IMAX_cinema](https://x.com/IMAX_cinema))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-444) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/IMAX_cinema/status/2131909783947280497)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-e00082630bd8d6bb6d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-e00082630bd8d6bb6d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-poster-35dd806497775ab3f0.jpg" alt="공간·IMAX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-0-poster-35dd806497775ab3f0.jpg" alt="공간·IMAX"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-1-41c12eb35ec4818e7f.jpg" alt="공간·IMAX">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-1-41c12eb35ec4818e7f.jpg" alt="공간·IMAX"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-2-a50e8cb8e8ff0378b4.jpg" alt="공간·IMAX">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131909783947280497-2-a50e8cb8e8ff0378b4.jpg" alt="공간·IMAX"></a>

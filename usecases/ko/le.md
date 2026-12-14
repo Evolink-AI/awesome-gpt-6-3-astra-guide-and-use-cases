@@ -1,7 +1,9 @@
 <a id="case-770"></a>
-### 사례 770: [분석·2015](https://x.com/YijiaHE1019/status/2131745854919004254) (제작자 [@YijiaHE1019](https://x.com/YijiaHE1019))
+### 사례 770: [분석·2015](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@YijiaHE1019](https://x.com/YijiaHE1019))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-770) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/YijiaHE1019/status/2131745854919004254)
 
 **핵심 동작에서 멈춰 해설이 화면과 맞는지 확인하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-13afa8fe9339780805.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-13afa8fe9339780805.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-poster-43293d8f466ea6d3ec.jpg" alt="분석·2015"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-poster-43293d8f466ea6d3ec.jpg" alt="분석·2015"></a>

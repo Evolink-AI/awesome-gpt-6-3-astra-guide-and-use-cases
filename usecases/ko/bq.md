@@ -1,7 +1,9 @@
 <a id="case-422"></a>
-### 사례 422: [공간·Konark @drishtadyumn](https://x.com/drishtadyumn/status/2131924902651507196) (제작자 [@drishtadyumn](https://x.com/drishtadyumn))
+### 사례 422: [공간·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@drishtadyumn](https://x.com/drishtadyumn))
 
 [갤러리로 돌아가기](../../README_ko.md#case-422) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/drishtadyumn/status/2131924902651507196)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-1be346d71f5ec1dcef.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-1be346d71f5ec1dcef.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-poster-f2d8f15782bf13d0fd.jpg" alt="공간·Konark @drishtadyumn"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-poster-f2d8f15782bf13d0fd.jpg" alt="공간·Konark"></a>

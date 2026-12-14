@@ -1,7 +1,9 @@
 <a id="case-1101"></a>
-### Caso 1101: [Ilustración·Branding @jiayuan_jy](https://x.com/jiayuan_jy/status/2131612796404302181) (por [@jiayuan_jy](https://x.com/jiayuan_jy))
+### Caso 1101: [Ilustración·Branding](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@jiayuan_jy](https://x.com/jiayuan_jy))
 
 [Volver a la galería](../../README_es.md#case-1101) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/jiayuan_jy/status/2131612796404302181)
 
 **Usa dos escalas para distinguir composición y textura.**
 
@@ -17,10 +19,10 @@ The designer compares alternative visual identities for the same branding task.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aS1ORoSwB-d.jpg" alt="Ilustración·Branding @jiayuan_jy">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aS1ORoSwB-d.jpg" alt="Ilustración·Branding"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-1-3057c5668dbdd0129b.png" alt="Ilustración·Branding @jiayuan_jy">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-1-3057c5668dbdd0129b.png" alt="Ilustración·Branding"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-2-1314610c3842daab30.jpg" alt="Ilustración·Branding @jiayuan_jy">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-2-1314610c3842daab30.jpg" alt="Ilustración·Branding"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-3-dbb375d3f06498a5f8.jpg" alt="Ilustración·Branding @jiayuan_jy">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612796404302181-3-dbb375d3f06498a5f8.jpg" alt="Ilustración·Branding"></a>

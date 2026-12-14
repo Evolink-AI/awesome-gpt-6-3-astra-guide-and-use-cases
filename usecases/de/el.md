@@ -1,7 +1,9 @@
 <a id="case-525"></a>
-### Fall 525: [Technikversuch·PCB @rameadows](https://x.com/rameadows/status/2131852975228473699) (von [@rameadows](https://x.com/rameadows))
+### Fall 525: [Technikversuch·PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@rameadows](https://x.com/rameadows))
 
 [Zur Galerie](../../gallery/de/astra-63-build.md#case-525) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/rameadows/status/2131852975228473699)
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 
@@ -17,10 +19,10 @@ The post illustrates a printed circuit board layout exercise.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/anIzKV8z44t.jpg" alt="Technikversuch·PCB @rameadows">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/anIzKV8z44t.jpg" alt="Technikversuch·PCB"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-1-9cb3e7062e06fd09ce.jpg" alt="Technikversuch·PCB @rameadows">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-1-9cb3e7062e06fd09ce.jpg" alt="Technikversuch·PCB"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-2-62e06c83ad20e1bd92.jpg" alt="Technikversuch·PCB @rameadows">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-2-62e06c83ad20e1bd92.jpg" alt="Technikversuch·PCB"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-3-c8d86f61b73bbe93ac.jpg" alt="Technikversuch·PCB @rameadows">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852975228473699-3-c8d86f61b73bbe93ac.jpg" alt="Technikversuch·PCB"></a>

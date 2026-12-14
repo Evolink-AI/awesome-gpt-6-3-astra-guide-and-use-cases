@@ -1,7 +1,9 @@
 <a id="case-846"></a>
-### Örnek 846: [Oyun demosu·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (yazan [@shub0414](https://x.com/shub0414))
+### Örnek 846: [Oyun demosu·GTA](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@shub0414](https://x.com/shub0414))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-846) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/shub0414/status/2131727201284571562)
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-de9f3be7625179a96f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-de9f3be7625179a96f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-poster-53a8edcf2f80a565e7.jpg" alt="Oyun demosu·GTA @shub0414"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-poster-53a8edcf2f80a565e7.jpg" alt="Oyun demosu·GTA"></a>

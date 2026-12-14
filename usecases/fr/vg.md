@@ -1,7 +1,9 @@
 <a id="case-1132"></a>
-### Cas 1132: [Film·武松打虎](https://x.com/nicekate8888/status/2131604155559268378) (par [@nicekate8888](https://x.com/nicekate8888))
+### Cas 1132: [Film·武松打虎](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@nicekate8888](https://x.com/nicekate8888))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1132) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/nicekate8888/status/2131604155559268378)
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604155559268378-0-2cb0beb0ef55a5c416.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604155559268378-0-2cb0beb0ef55a5c416.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604155559268378-0-poster-e3f1e5f3c8640b7017.jpg" alt="Film·武松打虎"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604155559268378-0-poster-e3f1e5f3c8640b7017.jpg" alt="Film·武松打虎"></a>

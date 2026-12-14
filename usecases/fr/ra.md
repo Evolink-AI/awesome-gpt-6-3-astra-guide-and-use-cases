@@ -1,7 +1,9 @@
 <a id="case-982"></a>
-### Cas 982: [Décor·圆明园](https://x.com/Delroy715/status/2131678339857625329) (par [@Delroy715](https://x.com/Delroy715))
+### Cas 982: [Décor·圆明园](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@Delroy715](https://x.com/Delroy715))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-982) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/Delroy715/status/2131678339857625329)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-089608ec377404f3fe.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-089608ec377404f3fe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-poster-603b3fbd7e1111aa9d.jpg" alt="Décor·圆明园"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678339857625329-0-poster-603b3fbd7e1111aa9d.jpg" alt="Décor·圆明园"></a>

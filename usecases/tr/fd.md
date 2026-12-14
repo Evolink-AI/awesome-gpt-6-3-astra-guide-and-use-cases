@@ -1,7 +1,9 @@
 <a id="case-553"></a>
-### Örnek 553: [Ses ve müzik·Studio mix](https://x.com/maxescu/status/2131840036022665419) (yazan [@maxescu](https://x.com/maxescu))
+### Örnek 553: [Ses ve müzik·Studio mix](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@maxescu](https://x.com/maxescu))
 
 [Galeriye dön](../../README_tr.md#case-553) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/maxescu/status/2131840036022665419)
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-683625504994890077.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-683625504994890077.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-poster-91214528ddec7ffcf1.jpg" alt="Ses ve müzik·Studio mix"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-poster-91214528ddec7ffcf1.jpg" alt="Ses ve müzik·Studio mix"></a>

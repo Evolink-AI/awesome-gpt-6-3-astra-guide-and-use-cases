@@ -1,7 +1,9 @@
 <a id="case-565"></a>
-### 사례 565: [게임·Racing @Smallzero](https://x.com/Smallzero/status/2131834082359468240) (제작자 [@Smallzero](https://x.com/Smallzero))
+### 사례 565: [게임·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Smallzero](https://x.com/Smallzero))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-565) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Smallzero/status/2131834082359468240)
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-8f23b1e387539495c6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-8f23b1e387539495c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-poster-78b960b90a56dd9a97.jpg" alt="게임·Racing @Smallzero"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131834082359468240-0-poster-78b960b90a56dd9a97.jpg" alt="게임·Racing"></a>

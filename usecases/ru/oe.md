@@ -1,7 +1,9 @@
 <a id="case-878"></a>
-### Пример 878: [Мир Koi](https://x.com/notjazii/status/2131715277297787129) (автор [@notjazii](https://x.com/notjazii))
+### Пример 878: [Мир Koi](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@notjazii](https://x.com/notjazii))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-878) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/notjazii/status/2131715277297787129)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-98b503ec7ce319e767.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-98b503ec7ce319e767.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-poster-868be1f92c12bcf72e.jpg" alt="Мир Koi"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715277297787129-0-poster-868be1f92c12bcf72e.jpg" alt="Мир Koi"></a>

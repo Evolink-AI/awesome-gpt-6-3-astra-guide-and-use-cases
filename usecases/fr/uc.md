@@ -1,7 +1,9 @@
 <a id="case-1092"></a>
-### Cas 1092: [Montage·Script](https://x.com/jamisafari/status/2131615258536235100) (par [@jamisafari](https://x.com/jamisafari))
+### Cas 1092: [Montage·Script](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@jamisafari](https://x.com/jamisafari))
 
 [Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-1092) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/jamisafari/status/2131615258536235100)
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-5f1cb0aa645ccf58bb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-5f1cb0aa645ccf58bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-poster-bc4a1fde00cca69461.jpg" alt="Montage·Script"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615258536235100-0-poster-bc4a1fde00cca69461.jpg" alt="Montage·Script"></a>

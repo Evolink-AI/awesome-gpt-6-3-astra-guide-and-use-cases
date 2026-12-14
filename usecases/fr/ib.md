@@ -1,7 +1,9 @@
 <a id="case-659"></a>
-### Cas 659: [Jeu·Browser @ryma_jp](https://x.com/ryma_jp/status/2131788700996812953) (par [@ryma_jp](https://x.com/ryma_jp))
+### Cas 659: [Jeu·Browser](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@ryma_jp](https://x.com/ryma_jp))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-659) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/ryma_jp/status/2131788700996812953)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-e64f01383fc55a789b.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-e64f01383fc55a789b.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-poster-b71cad2928d70b4ef2.jpg" alt="Jeu·Browser @ryma_jp"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788700996812953-0-poster-b71cad2928d70b4ef2.jpg" alt="Jeu·Browser"></a>

@@ -1,7 +1,9 @@
 <a id="case-485"></a>
-### Cas 485: [Musique·Radiohead](https://x.com/IronSteveZhou/status/2131879416968212689) (par [@IronSteveZhou](https://x.com/IronSteveZhou))
+### Cas 485: [Musique·Radiohead](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@IronSteveZhou](https://x.com/IronSteveZhou))
 
 [Retour à la galerie](../../README_fr.md#case-485) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/IronSteveZhou/status/2131879416968212689)
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-427b92342e90d6551e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-427b92342e90d6551e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-poster-0e20a7ed0058b6a1ff.jpg" alt="Musique·Radiohead"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879416968212689-0-poster-0e20a7ed0058b6a1ff.jpg" alt="Musique·Radiohead"></a>

@@ -1,7 +1,9 @@
 <a id="case-1032"></a>
-### Case 1032: [3D model · Photo @oran_ge](https://x.com/oran_ge/status/2131661361600155665) (by [@oran_ge](https://x.com/oran_ge))
+### Case 1032: [3D model · Photo](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@oran_ge](https://x.com/oran_ge))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-1032) · GPT-6.3 Astra
+
+[Original post](https://x.com/oran_ge/status/2131661361600155665)
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 3194 × 1954
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="3D model · Photo @oran_ge">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="3D model · Photo"></a>

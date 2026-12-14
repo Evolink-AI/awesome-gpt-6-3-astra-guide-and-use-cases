@@ -1,7 +1,9 @@
 <a id="case-429"></a>
-### Caso 429: [Interfaz·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (por [@Yanagi_1112](https://x.com/Yanagi_1112))
+### Caso 429: [Interfaz·Kyoto](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Yanagi_1112](https://x.com/Yanagi_1112))
 
 [Volver a la galería](../../gallery/es/astra-63-visual.md#case-429) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/Yanagi_1112/status/2131920505813029177)
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 
@@ -17,4 +19,4 @@ The author adapted a Kyoto exhibition website for phone screens.
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Interfaz·Kyoto">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Interfaz·Kyoto"></a>

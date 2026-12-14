@@ -1,7 +1,9 @@
 <a id="case-644"></a>
-### Örnek 644: [Hareket canlandırma·Mesh](https://x.com/Lumitri_x/status/2131794910550352199) (yazan [@Lumitri_x](https://x.com/Lumitri_x))
+### Örnek 644: [Hareket canlandırma·Mesh](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Lumitri_x](https://x.com/Lumitri_x))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-644) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/Lumitri_x/status/2131794910550352199)
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-e488a8378b5a952b0e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-e488a8378b5a952b0e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-poster-55e4c6ea2b6dab6efd.jpg" alt="Hareket canlandırma·Mesh"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-poster-55e4c6ea2b6dab6efd.jpg" alt="Hareket canlandırma·Mesh"></a>

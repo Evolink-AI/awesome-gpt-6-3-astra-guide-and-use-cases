@@ -1,7 +1,9 @@
 <a id="case-680"></a>
-### 案例 680: [插畫·海報](https://x.com/Davidvsrlbi/status/2131782592563229027) (作者 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+### 案例 680: [插畫·海報](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-680) · GPT-6.3 Astra
+
+[查看原文](https://x.com/Davidvsrlbi/status/2131782592563229027)
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 
@@ -17,4 +19,4 @@ The creator designed a character poster to mark the new edition.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="插畫·海報">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="插畫·海報"></a>

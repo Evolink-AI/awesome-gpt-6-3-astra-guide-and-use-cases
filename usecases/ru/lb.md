@@ -1,7 +1,9 @@
 <a id="case-767"></a>
-### Пример 767: [Макет Ski](https://x.com/ianneo_ai/status/2131746500971827541) (автор [@ianneo_ai](https://x.com/ianneo_ai))
+### Пример 767: [Макет Ski](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ianneo_ai](https://x.com/ianneo_ai))
 
 [К галерее](../../gallery/ru/astra-63-visual.md#case-767) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/ianneo_ai/status/2131746500971827541)
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -17,4 +19,4 @@ The design brief pairs a ski companion app with a Christmas snow scene.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Макет Ski">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Макет Ski"></a>

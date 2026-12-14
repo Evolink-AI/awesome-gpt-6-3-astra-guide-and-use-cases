@@ -1,7 +1,9 @@
 <a id="case-766"></a>
-### 事例 766: [模擬·Ray tracing](https://x.com/Jaenam97/status/2131746511138480391) (作者 [@Jaenam97](https://x.com/Jaenam97))
+### 事例 766: [模擬·Ray tracing](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Jaenam97](https://x.com/Jaenam97))
 
 [一覧に戻る](../../gallery/ja/astra-63-build.md#case-766) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Jaenam97/status/2131746511138480391)
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-82cfb2532aca42e571.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-82cfb2532aca42e571.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-poster-fc3d3b0fbc1ac54455.jpg" alt="模擬·Ray tracing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-poster-fc3d3b0fbc1ac54455.jpg" alt="模擬·Ray tracing"></a>

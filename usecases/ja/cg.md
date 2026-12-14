@@ -1,7 +1,9 @@
 <a id="case-448"></a>
-### 事例 448: [ゲーム·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (作者 [@dynamicwangs](https://x.com/dynamicwangs))
+### 事例 448: [ゲーム·墨刃](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@dynamicwangs](https://x.com/dynamicwangs))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-448) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/dynamicwangs/status/2131907466749448477)
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-20b32027aff57c39fd.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-20b32027aff57c39fd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-poster-f62d91bb94db4cf404.jpg" alt="ゲーム·墨刃"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-poster-f62d91bb94db4cf404.jpg" alt="ゲーム·墨刃"></a>

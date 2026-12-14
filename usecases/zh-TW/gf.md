@@ -1,7 +1,9 @@
 <a id="case-591"></a>
-### 案例 591: [建模·照片匹配](https://x.com/conpachi1/status/2131818493117125062) (作者 [@conpachi1](https://x.com/conpachi1))
+### 案例 591: [建模·照片匹配](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@conpachi1](https://x.com/conpachi1))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-591) · GPT-6.3 Astra
+
+[查看原文](https://x.com/conpachi1/status/2131818493117125062)
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -17,4 +19,4 @@ The author corrected a car model over several rounds of photo matching.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="建模·照片匹配">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="建模·照片匹配"></a>

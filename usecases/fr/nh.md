@@ -1,7 +1,9 @@
 <a id="case-845"></a>
-### Cas 845: [Décor·Engine](https://x.com/mosesbabychrist/status/2131727771646771258) (par [@mosesbabychrist](https://x.com/mosesbabychrist))
+### Cas 845: [Décor·Engine](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@mosesbabychrist](https://x.com/mosesbabychrist))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-845) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/mosesbabychrist/status/2131727771646771258)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-73753f02d571fb0a5a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-73753f02d571fb0a5a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="Décor·Engine"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="Décor·Engine"></a>

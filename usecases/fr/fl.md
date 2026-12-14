@@ -1,7 +1,9 @@
 <a id="case-561"></a>
-### Cas 561: [Analyse·Al Shabab](https://x.com/lospectra_/status/2131835373470773299) (par [@lospectra_](https://x.com/lospectra_))
+### Cas 561: [Analyse·Al Shabab](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@lospectra_](https://x.com/lospectra_))
 
 [Retour à la galerie](../../README_fr.md#case-561) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/lospectra_/status/2131835373470773299)
 
 **Arrêtez sur l’action clé et confrontez le commentaire à l’image.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-c59b895bce310ad84d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-c59b895bce310ad84d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-poster-b17f59448fcbfa2b4b.jpg" alt="Analyse·Al Shabab"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835373470773299-0-poster-b17f59448fcbfa2b4b.jpg" alt="Analyse·Al Shabab"></a>

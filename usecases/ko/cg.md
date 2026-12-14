@@ -1,7 +1,9 @@
 <a id="case-448"></a>
-### 사례 448: [게임·墨刃](https://x.com/dynamicwangs/status/2131907466749448477) (제작자 [@dynamicwangs](https://x.com/dynamicwangs))
+### 사례 448: [게임·墨刃](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@dynamicwangs](https://x.com/dynamicwangs))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-448) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/dynamicwangs/status/2131907466749448477)
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-20b32027aff57c39fd.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-20b32027aff57c39fd.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-poster-f62d91bb94db4cf404.jpg" alt="게임·墨刃"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907466749448477-0-poster-f62d91bb94db4cf404.jpg" alt="게임·墨刃"></a>

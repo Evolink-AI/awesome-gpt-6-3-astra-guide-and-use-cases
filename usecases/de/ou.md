@@ -1,7 +1,9 @@
 <a id="case-894"></a>
-### Fall 894: [3D-Modell·Dress-up](https://x.com/aruaru_outlaw/status/2131711146742907081) (von [@aruaru_outlaw](https://x.com/aruaru_outlaw))
+### Fall 894: [3D-Modell·Dress-up](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-894) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/aruaru_outlaw/status/2131711146742907081)
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 
@@ -17,4 +19,4 @@ The creator tested modeling through a character dress-up exercise.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEVTDFzEEQn.jpg" alt="3D-Modell·Dress-up">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEVTDFzEEQn.jpg" alt="3D-Modell·Dress-up"></a>

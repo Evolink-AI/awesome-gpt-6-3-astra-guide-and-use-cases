@@ -1,7 +1,9 @@
 <a id="case-743"></a>
-### Fall 743: [3D-Modell·XML](https://x.com/hasky_yamagata/status/2131754629889437732) (von [@hasky_yamagata](https://x.com/hasky_yamagata))
+### Fall 743: [3D-Modell·XML](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@hasky_yamagata](https://x.com/hasky_yamagata))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-743) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/hasky_yamagata/status/2131754629889437732)
 
 **Prüfe erst die Silhouette und dann die Übergänge an kleinen Details.**
 
@@ -17,6 +19,6 @@ The creator describes editing XML while revising the model of a vehicle.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="3D-Modell·XML">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a35F_MqnqsU.jpg" alt="3D-Modell·XML"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="3D-Modell·XML">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131754629889437732-1-89b6a56493cdabc5de.jpg" alt="3D-Modell·XML"></a>

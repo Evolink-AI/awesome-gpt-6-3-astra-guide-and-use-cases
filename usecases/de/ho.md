@@ -1,7 +1,9 @@
 <a id="case-636"></a>
-### Fall 636: [Oberflächendesign·Landing page](https://x.com/emanueledpt/status/2131796498530861217) (von [@emanueledpt](https://x.com/emanueledpt))
+### Fall 636: [Oberflächendesign·Landing page](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@emanueledpt](https://x.com/emanueledpt))
 
 [Zur Galerie](../../README_de.md#case-636) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/emanueledpt/status/2131796498530861217)
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 
@@ -17,4 +19,4 @@ The designer shares a landing page created from a single brief.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Oberflächendesign·Landing page">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Oberflächendesign·Landing page"></a>

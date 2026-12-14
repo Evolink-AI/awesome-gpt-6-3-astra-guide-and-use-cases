@@ -1,7 +1,9 @@
 <a id="case-522"></a>
-### 사례 522: [모델·Three.js @alexgilev](https://x.com/alexgilev/status/2131854452650914257) (제작자 [@alexgilev](https://x.com/alexgilev))
+### 사례 522: [모델·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@alexgilev](https://x.com/alexgilev))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-522) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/alexgilev/status/2131854452650914257)
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-6110248119a4a54d35.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-6110248119a4a54d35.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-poster-18e4ca54c25fb2db39.jpg" alt="모델·Three.js @alexgilev"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-poster-18e4ca54c25fb2db39.jpg" alt="모델·Three.js"></a>

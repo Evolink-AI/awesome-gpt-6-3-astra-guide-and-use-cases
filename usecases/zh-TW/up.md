@@ -1,7 +1,9 @@
 <a id="case-1105"></a>
-### 案例 1105: [剪輯·Monid](https://x.com/gengdaJ/status/2131611509314752754) (作者 [@gengdaJ](https://x.com/gengdaJ))
+### 案例 1105: [剪輯·Monid](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@gengdaJ](https://x.com/gengdaJ))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1105) · GPT-6.3 Astra
+
+[查看原文](https://x.com/gengdaJ/status/2131611509314752754)
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 
@@ -19,10 +21,10 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-0-8af53e4031ebd8de54.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-0-8af53e4031ebd8de54.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-0-poster-8cf19ba9dc1cc8d017.jpg" alt="剪輯·Monid"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-0-poster-8cf19ba9dc1cc8d017.jpg" alt="剪輯·Monid"></a>
 
 [觀看完整視頻 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-1-87df743e2e5b1e7949.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-1-87df743e2e5b1e7949.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-1-poster-1013510a5fb075f93c.jpg" alt="剪輯·Monid"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-1-poster-1013510a5fb075f93c.jpg" alt="剪輯·Monid"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-2-ab4951cb0caa215f41.jpg" alt="剪輯·Monid">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131611509314752754-2-ab4951cb0caa215f41.jpg" alt="剪輯·Monid"></a>

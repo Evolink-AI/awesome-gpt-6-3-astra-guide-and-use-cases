@@ -1,7 +1,9 @@
 <a id="case-952"></a>
-### 사례 952: [단편·Three.js @manxlab](https://x.com/manxlab/status/2131690517624971515) (제작자 [@manxlab](https://x.com/manxlab))
+### 사례 952: [단편·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@manxlab](https://x.com/manxlab))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-952) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/manxlab/status/2131690517624971515)
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-04978806bcab73fa7c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-04978806bcab73fa7c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-poster-febf1f74efd22b9b92.jpg" alt="단편·Three.js @manxlab"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690517624971515-0-poster-febf1f74efd22b9b92.jpg" alt="단편·Three.js"></a>

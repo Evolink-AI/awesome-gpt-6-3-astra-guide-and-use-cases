@@ -1,7 +1,9 @@
 <a id="case-858"></a>
-### Caso 858: [Edição·VALORANT](https://x.com/Aonox3/status/2131723243753034021) (por [@Aonox3](https://x.com/Aonox3))
+### Caso 858: [Edição·VALORANT](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Aonox3](https://x.com/Aonox3))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-858) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/Aonox3/status/2131723243753034021)
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723243753034021-0-d759e128caa33cb517.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723243753034021-0-d759e128caa33cb517.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723243753034021-0-poster-5005b8a49dd941dc6e.jpg" alt="Edição·VALORANT"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723243753034021-0-poster-5005b8a49dd941dc6e.jpg" alt="Edição·VALORANT"></a>

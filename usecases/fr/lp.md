@@ -1,7 +1,9 @@
 <a id="case-781"></a>
-### Cas 781: [Essai·WebFS](https://x.com/zebassembly/status/2131743309995426277) (par [@zebassembly](https://x.com/zebassembly))
+### Cas 781: [Essai·WebFS](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@zebassembly](https://x.com/zebassembly))
 
 [Retour à la galerie](../../README_fr.md#case-781) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/zebassembly/status/2131743309995426277)
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 
@@ -17,4 +19,4 @@ The developer used browser file access to read an installed copy of CS2 for a de
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aPLrBwh0JtV.jpg" alt="Essai·WebFS">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aPLrBwh0JtV.jpg" alt="Essai·WebFS"></a>

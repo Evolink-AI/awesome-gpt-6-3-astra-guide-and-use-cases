@@ -1,7 +1,9 @@
 <a id="case-418"></a>
-### 事例 418: [画面·Web @takekapp](https://x.com/takekapp/status/2131927078069272621) (作者 [@takekapp](https://x.com/takekapp))
+### 事例 418: [画面·Web](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@takekapp](https://x.com/takekapp))
 
 [一覧に戻る](../../gallery/ja/astra-63-visual.md#case-418) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/takekapp/status/2131927078069272621)
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131927078069272621-0-dadfd53d7b79fdd498.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131927078069272621-0-dadfd53d7b79fdd498.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131927078069272621-0-poster-cd4414ede03f73deab.jpg" alt="画面·Web @takekapp"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131927078069272621-0-poster-cd4414ede03f73deab.jpg" alt="画面·Web"></a>

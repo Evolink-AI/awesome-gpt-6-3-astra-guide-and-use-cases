@@ -1,7 +1,9 @@
 <a id="case-847"></a>
-### 案例 847: [游戏·赛车 @fekdaoui](https://x.com/fekdaoui/status/2131727164479361045) (作者 [@fekdaoui](https://x.com/fekdaoui))
+### 案例 847: [游戏·赛车](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@fekdaoui](https://x.com/fekdaoui))
 
 [返回画廊](../../gallery/zh-CN/astra-63-play.md#case-847) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/fekdaoui/status/2131727164479361045)
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-bf9030956f52c40524.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-bf9030956f52c40524.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-poster-c8846211f7fb065edc.jpg" alt="游戏·赛车 @fekdaoui"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-poster-c8846211f7fb065edc.jpg" alt="游戏·赛车"></a>

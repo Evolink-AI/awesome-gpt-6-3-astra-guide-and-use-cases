@@ -1,7 +1,9 @@
 <a id="case-918"></a>
-### Caso 918: [Partitura·Piano @tirthaexe](https://x.com/tirthaexe/status/2131703883894526025) (por [@tirthaexe](https://x.com/tirthaexe))
+### Caso 918: [Partitura·Piano](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@tirthaexe](https://x.com/tirthaexe))
 
 [Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-918) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/tirthaexe/status/2131703883894526025)
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-716ef720046d6dee91.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-716ef720046d6dee91.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-poster-fb43f1b8ab8d3e3660.jpg" alt="Partitura·Piano @tirthaexe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-poster-fb43f1b8ab8d3e3660.jpg" alt="Partitura·Piano"></a>

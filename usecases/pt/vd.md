@@ -1,7 +1,9 @@
 <a id="case-1129"></a>
-### Caso 1129: [Cena·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (por [@nicekate8888](https://x.com/nicekate8888))
+### Caso 1129: [Cena·海晏堂](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@nicekate8888](https://x.com/nicekate8888))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1129) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/nicekate8888/status/2131605609774793036)
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="Cena·海晏堂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="Cena·海晏堂"></a>

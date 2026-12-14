@@ -1,7 +1,9 @@
 <a id="case-886"></a>
-### 사례 886: [공간·Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (제작자 [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
+### 사례 886: [공간·Brooklyn](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-886) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Coquelicots_WoT/status/2131713606878392732)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -17,4 +19,4 @@ The requested interior takes its references from a Brooklyn loft.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ar10CFmh3FS.png" alt="공간·Brooklyn">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ar10CFmh3FS.png" alt="공간·Brooklyn"></a>

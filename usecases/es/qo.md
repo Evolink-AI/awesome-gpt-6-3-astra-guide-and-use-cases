@@ -1,7 +1,9 @@
 <a id="case-960"></a>
-### Caso 960: [Corto·Pelican @YxzRainy](https://x.com/YxzRainy/status/2131686999731953836) (por [@YxzRainy](https://x.com/YxzRainy))
+### Caso 960: [Corto·Pelican](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@YxzRainy](https://x.com/YxzRainy))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-960) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/YxzRainy/status/2131686999731953836)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686999731953836-0-83316fe20909310520.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686999731953836-0-83316fe20909310520.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686999731953836-0-poster-5039b987590a84510e.jpg" alt="Corto·Pelican @YxzRainy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686999731953836-0-poster-5039b987590a84510e.jpg" alt="Corto·Pelican"></a>

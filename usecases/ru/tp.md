@@ -1,7 +1,9 @@
 <a id="case-1069"></a>
-### Пример 1069: [Макет AETHER](https://x.com/ivanfioravanti/status/2131621317094875325) (автор [@ivanfioravanti](https://x.com/ivanfioravanti))
+### Пример 1069: [Макет AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [К галерее](../../README_ru.md#case-1069) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/ivanfioravanti/status/2131621317094875325)
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-c8311e552cee47b435.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-c8311e552cee47b435.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-poster-1627c3a0f767b5ed16.jpg" alt="Макет AETHER"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-poster-1627c3a0f767b5ed16.jpg" alt="Макет AETHER"></a>
 
 [Смотреть полное видео 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-58f0fd26ecaf58cca9.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-58f0fd26ecaf58cca9.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-poster-51d439e18a35da2d60.jpg" alt="Макет AETHER"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-poster-51d439e18a35da2d60.jpg" alt="Макет AETHER"></a>

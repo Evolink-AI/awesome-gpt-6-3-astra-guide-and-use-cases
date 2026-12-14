@@ -1,7 +1,9 @@
 <a id="case-421"></a>
-### 案例 421: [实验·PoE](https://x.com/bherbruckx/status/2131925035610931322) (作者 [@bherbruckx](https://x.com/bherbruckx))
+### 案例 421: [实验·PoE](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@bherbruckx](https://x.com/bherbruckx))
 
 [返回画廊](../../gallery/zh-CN/astra-63-build.md#case-421) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/bherbruckx/status/2131925035610931322)
 
 **分别记录画面效果和作者说明的实现限制。**
 
@@ -17,6 +19,6 @@ The design combines power over Ethernet with a vision processor in a tscircuit b
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="实验·PoE">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="实验·PoE"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="实验·PoE">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="实验·PoE"></a>

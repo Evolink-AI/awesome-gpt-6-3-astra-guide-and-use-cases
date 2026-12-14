@@ -1,7 +1,9 @@
 <a id="case-536"></a>
-### Пример 536: [Игра Dota × Counter-Strike](https://x.com/petergostev/status/2131849657462456730) (автор [@petergostev](https://x.com/petergostev))
+### Пример 536: [Игра Dota × Counter-Strike](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@petergostev](https://x.com/petergostev))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-536) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/petergostev/status/2131849657462456730)
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Игра Dota × Counter-Strike"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Игра Dota × Counter-Strike"></a>

@@ -1,7 +1,9 @@
 <a id="case-629"></a>
-### 事例 629: [背景·Tokyo Station](https://x.com/danikkk_wqs/status/2131799712676127208) (作者 [@danikkk_wqs](https://x.com/danikkk_wqs))
+### 事例 629: [背景·Tokyo Station](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@danikkk_wqs](https://x.com/danikkk_wqs))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-629) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/danikkk_wqs/status/2131799712676127208)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-f355767e61beb0b790.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-f355767e61beb0b790.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-poster-0aee79c407f3ede927.jpg" alt="背景·Tokyo Station"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-poster-0aee79c407f3ede927.jpg" alt="背景·Tokyo Station"></a>

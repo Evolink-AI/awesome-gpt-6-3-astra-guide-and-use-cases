@@ -1,7 +1,9 @@
 <a id="case-806"></a>
-### 案例 806: [游戏·鹈鹕](https://x.com/MacArray/status/2131737379740496167) (作者 [@MacArray](https://x.com/MacArray))
+### 案例 806: [游戏·鹈鹕](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@MacArray](https://x.com/MacArray))
 
 [返回画廊](../../gallery/zh-CN/astra-63-play.md#case-806) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/MacArray/status/2131737379740496167)
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-004d77f6d08b929bc7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-004d77f6d08b929bc7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-poster-dcc2aff8e3e8dfa5c1.jpg" alt="游戏·鹈鹕"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-poster-dcc2aff8e3e8dfa5c1.jpg" alt="游戏·鹈鹕"></a>

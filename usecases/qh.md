@@ -1,7 +1,9 @@
 <a id="case-953"></a>
-### Case 953: [Music video · Happy Wan](https://x.com/midori_tatsuta/status/2131689961577721911) (by [@midori_tatsuta](https://x.com/midori_tatsuta))
+### Case 953: [Music video · Happy Wan](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@midori_tatsuta](https://x.com/midori_tatsuta))
 
 [Back to gallery](../gallery/en/astra-63-cut.md#case-953) · GPT-6.3 Astra
+
+[Original post](https://x.com/midori_tatsuta/status/2131689961577721911)
 
 **Replay a transition and check what carries the viewer into the next shot.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-d04c106afeddcbd6b1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-d04c106afeddcbd6b1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-poster-de71a1ac96666f2bb1.jpg" alt="Music video · Happy Wan"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-poster-de71a1ac96666f2bb1.jpg" alt="Music video · Happy Wan"></a>

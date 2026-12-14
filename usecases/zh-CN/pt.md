@@ -1,7 +1,9 @@
 <a id="case-929"></a>
-### 案例 929: [短片·哪吒闹海](https://x.com/ddny09/status/2131696993705890298) (作者 [@ddny09](https://x.com/ddny09))
+### 案例 929: [短片·哪吒闹海](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ddny09](https://x.com/ddny09))
 
 [返回画廊](../../README_zh-CN.md#case-929) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/ddny09/status/2131696993705890298)
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131696993705890298-0-bef0d8160a61adf050.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131696993705890298-0-bef0d8160a61adf050.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131696993705890298-0-poster-cf3e8f4687e88cf1dd.jpg" alt="短片·哪吒闹海"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131696993705890298-0-poster-cf3e8f4687e88cf1dd.jpg" alt="短片·哪吒闹海"></a>

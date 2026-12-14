@@ -1,7 +1,9 @@
 <a id="case-1169"></a>
-### 事例 1169: [作画·Manga storyboard](https://x.com/yuuri_aimanga/status/2131666058763497692) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### 事例 1169: [作画·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [一覧に戻る](../../README_ja.md#case-1169) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/yuuri_aimanga/status/2131666058763497692)
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 
@@ -17,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="作画·Manga storyboard">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="作画·Manga storyboard"></a>

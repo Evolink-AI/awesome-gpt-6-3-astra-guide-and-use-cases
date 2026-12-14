@@ -1,7 +1,9 @@
 <a id="case-592"></a>
-### Пример 592: [Модель Gremlin](https://x.com/JaydenDavisNC/status/2131818457553330565) (автор [@JaydenDavisNC](https://x.com/JaydenDavisNC))
+### Пример 592: [Модель Gremlin](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-592) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/JaydenDavisNC/status/2131818457553330565)
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 
@@ -17,6 +19,6 @@ The left image is attributed to Astra and the right to Opus. Compare the same ch
 
 Type: Evaluation | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="Модель Gremlin">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="Модель Gremlin"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="Модель Gremlin">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="Модель Gremlin"></a>

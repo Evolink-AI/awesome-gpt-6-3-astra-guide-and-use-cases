@@ -1,7 +1,9 @@
 <a id="case-1090"></a>
-### Caso 1090: [Simulação·Three.js](https://x.com/SamGCoder/status/2131615865103876527) (por [@SamGCoder](https://x.com/SamGCoder))
+### Caso 1090: [Simulação·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@SamGCoder](https://x.com/SamGCoder))
 
 [Voltar à galeria](../../gallery/pt/astra-63-build.md#case-1090) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/SamGCoder/status/2131615865103876527)
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-df1b70f1b5347bd791.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-df1b70f1b5347bd791.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-poster-479e852582314a1a7a.jpg" alt="Simulação·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615865103876527-0-poster-479e852582314a1a7a.jpg" alt="Simulação·Three.js"></a>

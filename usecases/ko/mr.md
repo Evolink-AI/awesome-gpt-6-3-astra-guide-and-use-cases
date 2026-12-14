@@ -1,7 +1,9 @@
 <a id="case-819"></a>
-### 사례 819: [모델·Capybara](https://x.com/AIMind_Ai/status/2131733074140377093) (제작자 [@AIMind_Ai](https://x.com/AIMind_Ai))
+### 사례 819: [모델·Capybara](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@AIMind_Ai](https://x.com/AIMind_Ai))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-819) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/AIMind_Ai/status/2131733074140377093)
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-b0c42d91f1b72ab866.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-b0c42d91f1b72ab866.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-poster-750e52a056e2cb819f.jpg" alt="모델·Capybara"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-poster-750e52a056e2cb819f.jpg" alt="모델·Capybara"></a>

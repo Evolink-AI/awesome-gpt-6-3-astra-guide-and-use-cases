@@ -1,7 +1,9 @@
 <a id="case-891"></a>
-### Caso 891: [Análise·Football @jgsestier](https://x.com/jgsestier/status/2131712399447036183) (por [@jgsestier](https://x.com/jgsestier))
+### Caso 891: [Análise·Football](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@jgsestier](https://x.com/jgsestier))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-891) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/jgsestier/status/2131712399447036183)
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-502fcbad8e07813099.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-502fcbad8e07813099.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-poster-fef7743a2788fde867.jpg" alt="Análise·Football @jgsestier"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-poster-fef7743a2788fde867.jpg" alt="Análise·Football"></a>

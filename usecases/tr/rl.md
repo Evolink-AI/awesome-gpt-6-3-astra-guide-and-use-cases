@@ -1,7 +1,9 @@
 <a id="case-993"></a>
-### Örnek 993: [3B model·Airbus × Ferrari](https://x.com/ErenAILab/status/2131674534839308481) (yazan [@ErenAILab](https://x.com/ErenAILab))
+### Örnek 993: [3B model·Airbus × Ferrari](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@ErenAILab](https://x.com/ErenAILab))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-993) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/ErenAILab/status/2131674534839308481)
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-70f6c02ae5e3c5bf13.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-70f6c02ae5e3c5bf13.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-poster-c48c3274b43eb73726.jpg" alt="3B model·Airbus × Ferrari"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-poster-c48c3274b43eb73726.jpg" alt="3B model·Airbus × Ferrari"></a>

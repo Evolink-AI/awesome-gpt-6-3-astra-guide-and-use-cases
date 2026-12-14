@@ -1,7 +1,9 @@
 <a id="case-408"></a>
-### Caso 408: [Corto·explainer-video](https://x.com/studio_yebisu/status/2131948631620309423) (por [@studio_yebisu](https://x.com/studio_yebisu))
+### Caso 408: [Corto·explainer-video](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@studio_yebisu](https://x.com/studio_yebisu))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-408) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/studio_yebisu/status/2131948631620309423)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-ee0888c81374849160.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-ee0888c81374849160.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-poster-53aae9c961c61d669e.jpg" alt="Corto·explainer-video"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131948631620309423-0-poster-53aae9c961c61d669e.jpg" alt="Corto·explainer-video"></a>

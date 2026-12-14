@@ -1,7 +1,9 @@
 <a id="case-658"></a>
-### Case 658: [Visual study · Rain](https://x.com/argofowl/status/2131788938046246978) (by [@argofowl](https://x.com/argofowl))
+### Case 658: [Visual study · Rain](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@argofowl](https://x.com/argofowl))
 
 [Back to gallery](../gallery/en/astra-63-art.md#case-658) · GPT-6.3 Astra
+
+[Original post](https://x.com/argofowl/status/2131788938046246978)
 
 **Inspect the image at two scales to separate composition from surface detail.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-poster-3388d6efe3e2ffb8fb.jpg" alt="Visual study · Rain"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-poster-3388d6efe3e2ffb8fb.jpg" alt="Visual study · Rain"></a>

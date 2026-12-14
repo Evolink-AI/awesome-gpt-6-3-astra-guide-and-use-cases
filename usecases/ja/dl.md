@@ -1,7 +1,9 @@
 <a id="case-489"></a>
-### 事例 489: [ゲーム·Three.js @EternalLink3D](https://x.com/EternalLink3D/status/2131878045426548948) (作者 [@EternalLink3D](https://x.com/EternalLink3D))
+### 事例 489: [ゲーム·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@EternalLink3D](https://x.com/EternalLink3D))
 
 [一覧に戻る](../../README_ja.md#case-489) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/EternalLink3D/status/2131878045426548948)
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-46ffd3b665778a3abf.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-46ffd3b665778a3abf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-poster-a3dbc69c502c3aa585.jpg" alt="ゲーム·Three.js @EternalLink3D"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-poster-a3dbc69c502c3aa585.jpg" alt="ゲーム·Three.js"></a>

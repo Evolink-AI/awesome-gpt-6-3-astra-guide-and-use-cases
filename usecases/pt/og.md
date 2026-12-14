@@ -1,7 +1,9 @@
 <a id="case-880"></a>
-### Caso 880: [Curta·City](https://x.com/YxzRainy/status/2131715050457182567) (por [@YxzRainy](https://x.com/YxzRainy))
+### Caso 880: [Curta·City](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@YxzRainy](https://x.com/YxzRainy))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-880) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/YxzRainy/status/2131715050457182567)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-53430c8f27186b67c6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-53430c8f27186b67c6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-poster-f2fc85a607e8ea0b22.jpg" alt="Curta·City"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715050457182567-0-poster-f2fc85a607e8ea0b22.jpg" alt="Curta·City"></a>

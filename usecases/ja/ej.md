@@ -1,7 +1,9 @@
 <a id="case-523"></a>
-### 事例 523: [広告·Launch video](https://x.com/backnotprop/status/2131854235465912698) (作者 [@backnotprop](https://x.com/backnotprop))
+### 事例 523: [広告·Launch video](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@backnotprop](https://x.com/backnotprop))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-523) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/backnotprop/status/2131854235465912698)
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-238693ca6e4bc27c69.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-238693ca6e4bc27c69.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-poster-2c0fd4d828610082dc.jpg" alt="広告·Launch video"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-poster-2c0fd4d828610082dc.jpg" alt="広告·Launch video"></a>

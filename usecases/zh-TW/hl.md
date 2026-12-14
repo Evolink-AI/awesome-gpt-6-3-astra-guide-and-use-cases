@@ -1,7 +1,9 @@
 <a id="case-633"></a>
-### 案例 633: [實驗·Erdős](https://x.com/1337isnot1337/status/2131797120118116416) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
+### 案例 633: [實驗·Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
 
 [返回畫廊](../../README_zh-TW.md#case-633) · GPT-6.3 Astra
+
+[查看原文](https://x.com/1337isnot1337/status/2131797120118116416)
 
 **分別記錄畫面效果和作者說明的實現限制。**
 
@@ -17,4 +19,4 @@ The author reports running a collection of Erdős problems overnight. The propos
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="實驗·Erdős">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="實驗·Erdős"></a>

@@ -1,7 +1,9 @@
 <a id="case-602"></a>
-### Caso 602: [Interfaz·Snow](https://x.com/jmwind/status/2131812335635386509) (por [@jmwind](https://x.com/jmwind))
+### Caso 602: [Interfaz·Snow](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@jmwind](https://x.com/jmwind))
 
 [Volver a la galería](../../README_es.md#case-602) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/jmwind/status/2131812335635386509)
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812335635386509-0-2828a385df65c04d82.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812335635386509-0-2828a385df65c04d82.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812335635386509-0-poster-57de9950de12100bc1.jpg" alt="Interfaz·Snow"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812335635386509-0-poster-57de9950de12100bc1.jpg" alt="Interfaz·Snow"></a>

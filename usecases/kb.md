@@ -1,7 +1,9 @@
 <a id="case-731"></a>
-### Case 731: [Motion recreation · VRM](https://x.com/hajimetwi3/status/2131760961291981154) (by [@hajimetwi3](https://x.com/hajimetwi3))
+### Case 731: [Motion recreation · VRM](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@hajimetwi3](https://x.com/hajimetwi3))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-731) · GPT-6.3 Astra
+
+[Original post](https://x.com/hajimetwi3/status/2131760961291981154)
 
 **Pause at a change in direction and compare the poses on either side.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-caaed5eb38092f98b8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-caaed5eb38092f98b8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-poster-2dcf6ac4737df472eb.jpg" alt="Motion recreation · VRM"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-poster-2dcf6ac4737df472eb.jpg" alt="Motion recreation · VRM"></a>

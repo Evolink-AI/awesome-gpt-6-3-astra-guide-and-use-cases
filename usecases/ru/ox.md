@@ -1,7 +1,9 @@
 <a id="case-897"></a>
-### Пример 897: [Мир Architecture @OiiOii_AI](https://x.com/OiiOii_AI/status/2131710497494053253) (автор [@OiiOii_AI](https://x.com/OiiOii_AI))
+### Пример 897: [Мир Architecture](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@OiiOii_AI](https://x.com/OiiOii_AI))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-897) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/OiiOii_AI/status/2131710497494053253)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710497494053253-0-4f5cc4507e3179dfc7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710497494053253-0-4f5cc4507e3179dfc7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710497494053253-0-poster-aeef62e36b475cf052.jpg" alt="Мир Architecture @OiiOii_AI"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710497494053253-0-poster-aeef62e36b475cf052.jpg" alt="Мир Architecture"></a>

@@ -1,7 +1,9 @@
 <a id="case-1147"></a>
-### Cas 1147: [Jeu·Zelda](https://x.com/intheworldofai/status/2131619101118193714) (par [@intheworldofai](https://x.com/intheworldofai))
+### Cas 1147: [Jeu·Zelda](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@intheworldofai](https://x.com/intheworldofai))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-1147) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/intheworldofai/status/2131619101118193714)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619101118193714-0-7dc81c3d8f67188be1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619101118193714-0-7dc81c3d8f67188be1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619101118193714-0-poster-7e5fe662a3343fbe83.jpg" alt="Jeu·Zelda"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131619101118193714-0-poster-7e5fe662a3343fbe83.jpg" alt="Jeu·Zelda"></a>

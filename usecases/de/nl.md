@@ -1,7 +1,9 @@
 <a id="case-849"></a>
-### Fall 849: [Kurzfilm·Anime @nnanchi_uma](https://x.com/nnanchi_uma/status/2131725749719871500) (von [@nnanchi_uma](https://x.com/nnanchi_uma))
+### Fall 849: [Kurzfilm·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@nnanchi_uma](https://x.com/nnanchi_uma))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-849) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/nnanchi_uma/status/2131725749719871500)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725749719871500-0-4a492005b1e5688d25.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725749719871500-0-4a492005b1e5688d25.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725749719871500-0-poster-7bbd72c4ed3f129077.jpg" alt="Kurzfilm·Anime @nnanchi_uma"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725749719871500-0-poster-7bbd72c4ed3f129077.jpg" alt="Kurzfilm·Anime"></a>

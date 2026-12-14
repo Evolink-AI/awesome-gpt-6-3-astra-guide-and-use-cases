@@ -1,7 +1,9 @@
 <a id="case-495"></a>
-### 事例 495: [短編·Horror · Blender](https://x.com/chrisfirst/status/2131873946400079959) (作者 [@chrisfirst](https://x.com/chrisfirst))
+### 事例 495: [短編·Horror · Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@chrisfirst](https://x.com/chrisfirst))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-495) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/chrisfirst/status/2131873946400079959)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-0c22fb7a71f7c73120.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-0c22fb7a71f7c73120.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-poster-ec03ea331fbe6e4951.jpg" alt="短編·Horror · Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-poster-ec03ea331fbe6e4951.jpg" alt="短編·Horror · Blender"></a>

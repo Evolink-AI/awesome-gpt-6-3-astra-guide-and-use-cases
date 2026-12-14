@@ -1,7 +1,9 @@
 <a id="case-875"></a>
-### 案例 875: [建模·Blender @hectorVFX](https://x.com/hectorVFX/status/2131715816248807451) (作者 [@hectorVFX](https://x.com/hectorVFX))
+### 案例 875: [建模·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@hectorVFX](https://x.com/hectorVFX))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-875) · GPT-6.3 Astra
+
+[查看原文](https://x.com/hectorVFX/status/2131715816248807451)
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-0-61aaf6d30b7d797b5e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-0-61aaf6d30b7d797b5e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-0-poster-3ce9288e985f602784.jpg" alt="建模·Blender @hectorVFX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-0-poster-3ce9288e985f602784.jpg" alt="建模·Blender"></a>
 
 [觀看完整視頻 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-1-8e8f18dff82a0330aa.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-1-8e8f18dff82a0330aa.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-1-poster-4e5dfc63ca9fd2be46.jpg" alt="建模·Blender @hectorVFX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715816248807451-1-poster-4e5dfc63ca9fd2be46.jpg" alt="建模·Blender"></a>

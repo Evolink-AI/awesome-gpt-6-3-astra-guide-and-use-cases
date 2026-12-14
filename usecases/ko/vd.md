@@ -1,7 +1,9 @@
 <a id="case-1129"></a>
-### 사례 1129: [공간·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (제작자 [@nicekate8888](https://x.com/nicekate8888))
+### 사례 1129: [공간·海晏堂](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@nicekate8888](https://x.com/nicekate8888))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1129) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/nicekate8888/status/2131605609774793036)
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="공간·海晏堂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="공간·海晏堂"></a>

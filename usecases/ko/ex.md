@@ -1,7 +1,9 @@
 <a id="case-537"></a>
-### 사례 537: [분석·Football @Ali_Shobeiri](https://x.com/Ali_Shobeiri/status/2131849111016284399) (제작자 [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
+### 사례 537: [분석·Football](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Ali_Shobeiri](https://x.com/Ali_Shobeiri))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-537) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Ali_Shobeiri/status/2131849111016284399)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -17,6 +19,6 @@ The player submitted footage from local football matches for review.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="분석·Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aTevxv8uXyG.jpg" alt="분석·Football"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="분석·Football @Ali_Shobeiri">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849111016284399-1-20664652cc7ce87403.jpg" alt="분석·Football"></a>

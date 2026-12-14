@@ -1,7 +1,9 @@
 <a id="case-1070"></a>
-### Caso 1070: [Escena·Python](https://x.com/Leviwoyun/status/2131620077044994372) (por [@Leviwoyun](https://x.com/Leviwoyun))
+### Caso 1070: [Escena·Python](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Leviwoyun](https://x.com/Leviwoyun))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-1070) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/Leviwoyun/status/2131620077044994372)
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-ae5fdacf869fe967db.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-ae5fdacf869fe967db.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="Escena·Python"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="Escena·Python"></a>

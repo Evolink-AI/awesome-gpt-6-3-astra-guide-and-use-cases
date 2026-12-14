@@ -1,7 +1,9 @@
 <a id="case-755"></a>
-### 案例 755: [場景·風待ちの旅人](https://x.com/sepianote/status/2131749164241596854) (作者 [@sepianote](https://x.com/sepianote))
+### 案例 755: [場景·風待ちの旅人](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@sepianote](https://x.com/sepianote))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-755) · GPT-6.3 Astra
+
+[查看原文](https://x.com/sepianote/status/2131749164241596854)
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-ac06ebfb27580125b2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-ac06ebfb27580125b2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-poster-0aba55703c768098b7.jpg" alt="場景·風待ちの旅人"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-poster-0aba55703c768098b7.jpg" alt="場景·風待ちの旅人"></a>

@@ -1,7 +1,9 @@
 <a id="case-604"></a>
-### 사례 604: [단편·Midjourney @SmokeAwayyy](https://x.com/SmokeAwayyy/status/2131811320097853617) (제작자 [@SmokeAwayyy](https://x.com/SmokeAwayyy))
+### 사례 604: [단편·Midjourney](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@SmokeAwayyy](https://x.com/SmokeAwayyy))
 
 [갤러리로 돌아가기](../../README_ko.md#case-604) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/SmokeAwayyy/status/2131811320097853617)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="단편·Midjourney @SmokeAwayyy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="단편·Midjourney"></a>

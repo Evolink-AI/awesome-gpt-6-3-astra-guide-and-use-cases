@@ -1,7 +1,9 @@
 <a id="case-636"></a>
-### Caso 636: [Interface·Landing page](https://x.com/emanueledpt/status/2131796498530861217) (por [@emanueledpt](https://x.com/emanueledpt))
+### Caso 636: [Interface·Landing page](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@emanueledpt](https://x.com/emanueledpt))
 
 [Voltar à galeria](../../README_pt.md#case-636) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/emanueledpt/status/2131796498530861217)
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 
@@ -17,4 +19,4 @@ The designer shares a landing page created from a single brief.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Interface·Landing page">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Interface·Landing page"></a>

@@ -1,7 +1,9 @@
 <a id="case-818"></a>
-### 事例 818: [編集·xQc @soontiago](https://x.com/soontiago/status/2131733614270480783) (作者 [@soontiago](https://x.com/soontiago))
+### 事例 818: [編集·xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@soontiago](https://x.com/soontiago))
 
 [一覧に戻る](../../README_ja.md#case-818) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/soontiago/status/2131733614270480783)
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-19dcd09a9adf49b63f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-19dcd09a9adf49b63f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-poster-bb98b8c62123505b9d.jpg" alt="編集·xQc @soontiago"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-poster-bb98b8c62123505b9d.jpg" alt="編集·xQc"></a>

@@ -1,7 +1,9 @@
 <a id="case-644"></a>
-### 案例 644: [動作·網格](https://x.com/Lumitri_x/status/2131794910550352199) (作者 [@Lumitri_x](https://x.com/Lumitri_x))
+### 案例 644: [動作·網格](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Lumitri_x](https://x.com/Lumitri_x))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-644) · GPT-6.3 Astra
+
+[查看原文](https://x.com/Lumitri_x/status/2131794910550352199)
 
 **在方向變化處暫停，對照前後的形態。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-e488a8378b5a952b0e.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-e488a8378b5a952b0e.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-poster-55e4c6ea2b6dab6efd.jpg" alt="動作·網格"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794910550352199-0-poster-55e4c6ea2b6dab6efd.jpg" alt="動作·網格"></a>

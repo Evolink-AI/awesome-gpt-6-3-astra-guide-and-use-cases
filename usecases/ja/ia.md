@@ -1,7 +1,9 @@
 <a id="case-658"></a>
-### 事例 658: [作画·Rain](https://x.com/argofowl/status/2131788938046246978) (作者 [@argofowl](https://x.com/argofowl))
+### 事例 658: [作画·Rain](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@argofowl](https://x.com/argofowl))
 
 [一覧に戻る](../../gallery/ja/astra-63-art.md#case-658) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/argofowl/status/2131788938046246978)
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-79abd76d255ef3e574.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-poster-3388d6efe3e2ffb8fb.jpg" alt="作画·Rain"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788938046246978-0-poster-3388d6efe3e2ffb8fb.jpg" alt="作画·Rain"></a>

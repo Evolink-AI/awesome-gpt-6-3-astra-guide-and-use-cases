@@ -1,7 +1,9 @@
 <a id="case-803"></a>
-### Пример 803: [Тест Microfilm](https://x.com/HistoryGPT/status/2131737866803839245) (автор [@HistoryGPT](https://x.com/HistoryGPT))
+### Пример 803: [Тест Microfilm](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@HistoryGPT](https://x.com/HistoryGPT))
 
 [К галерее](../../README_ru.md#case-803) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/HistoryGPT/status/2131737866803839245)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -17,4 +19,4 @@ The creator describes a digitization workflow for a physical microfilm collectio
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="Тест Microfilm">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="Тест Microfilm"></a>

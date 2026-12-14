@@ -1,7 +1,9 @@
 <a id="case-683"></a>
-### 사례 683: [단편·Chair](https://x.com/Zyphorrl/status/2131781987471921551) (제작자 [@Zyphorrl](https://x.com/Zyphorrl))
+### 사례 683: [단편·Chair](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Zyphorrl](https://x.com/Zyphorrl))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-683) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Zyphorrl/status/2131781987471921551)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-poster-3ef3ca175f967aa4b4.jpg" alt="단편·Chair"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-poster-3ef3ca175f967aa4b4.jpg" alt="단편·Chair"></a>

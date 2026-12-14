@@ -1,7 +1,9 @@
 <a id="case-464"></a>
-### Пример 464: [Модель Blender @ForwardEditor](https://x.com/ForwardEditor/status/2131892101147132138) (автор [@ForwardEditor](https://x.com/ForwardEditor))
+### Пример 464: [Модель Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ForwardEditor](https://x.com/ForwardEditor))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-464) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/ForwardEditor/status/2131892101147132138)
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 
@@ -17,4 +19,4 @@ The creator used their own cat as the subject for a Blender study. Compare the p
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="Модель Blender @ForwardEditor">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="Модель Blender"></a>

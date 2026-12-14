@@ -1,7 +1,9 @@
 <a id="case-933"></a>
-### Case 933: [Music notation · おとわっか](https://x.com/ANAg2bGOD/status/2131695018566201701) (by [@ANAg2bGOD](https://x.com/ANAg2bGOD))
+### Case 933: [Music notation · おとわっか](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@ANAg2bGOD](https://x.com/ANAg2bGOD))
 
 [Back to gallery](../README.md#case-933) · GPT-6.3 Astra
+
+[Original post](https://x.com/ANAg2bGOD/status/2131695018566201701)
 
 **Follow one musical phrase and mark where its timing or emphasis changes.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-1530f37253a86ec747.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-1530f37253a86ec747.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-poster-2b7badde9a5b4222e0.jpg" alt="Music notation · おとわっか"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695018566201701-0-poster-2b7badde9a5b4222e0.jpg" alt="Music notation · おとわっか"></a>

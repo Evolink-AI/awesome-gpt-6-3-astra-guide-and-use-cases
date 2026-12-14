@@ -1,7 +1,9 @@
 <a id="case-779"></a>
-### Пример 779: [Обзор PUBG](https://x.com/abaranche/status/2131743890059477141) (автор [@abaranche](https://x.com/abaranche))
+### Пример 779: [Обзор PUBG](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@abaranche](https://x.com/abaranche))
 
 [К галерее](../../gallery/ru/astra-63-cut.md#case-779) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/abaranche/status/2131743890059477141)
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="Обзор PUBG"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="Обзор PUBG"></a>

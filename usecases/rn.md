@@ -1,7 +1,9 @@
 <a id="case-995"></a>
-### Case 995: [Video editing · Grok @zaramentic](https://x.com/zaramentic/status/2131673268151300293) (by [@zaramentic](https://x.com/zaramentic))
+### Case 995: [Video editing · Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@zaramentic](https://x.com/zaramentic))
 
 [Back to gallery](../README.md#case-995) · GPT-6.3 Astra
+
+[Original post](https://x.com/zaramentic/status/2131673268151300293)
 
 **Replay a transition and check what carries the viewer into the next shot.**
 
@@ -13,6 +15,6 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-c634163559cacc3255.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-c634163559cacc3255.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-poster-720add2012300eae42.jpg" alt="Video editing · Grok @zaramentic"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-poster-720add2012300eae42.jpg" alt="Video editing · Grok"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-1-23f558b2a16f475b5f.jpg" alt="Video editing · Grok @zaramentic">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-1-23f558b2a16f475b5f.jpg" alt="Video editing · Grok"></a>

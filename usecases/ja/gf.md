@@ -1,7 +1,9 @@
 <a id="case-591"></a>
-### 事例 591: [造形·Photomatch](https://x.com/conpachi1/status/2131818493117125062) (作者 [@conpachi1](https://x.com/conpachi1))
+### 事例 591: [造形·Photomatch](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@conpachi1](https://x.com/conpachi1))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-591) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/conpachi1/status/2131818493117125062)
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 
@@ -17,4 +19,4 @@ The author corrected a car model over several rounds of photo matching.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="造形·Photomatch">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="造形·Photomatch"></a>

@@ -1,7 +1,9 @@
 <a id="case-928"></a>
-### 案例 928: [場景·Blender @ann_nnng](https://x.com/ann_nnng/status/2131697001763148184) (作者 [@ann_nnng](https://x.com/ann_nnng))
+### 案例 928: [場景·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ann_nnng](https://x.com/ann_nnng))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-928) · GPT-6.3 Astra
+
+[查看原文](https://x.com/ann_nnng/status/2131697001763148184)
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-542ada4d02a80266de.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-542ada4d02a80266de.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-poster-2d12c23fdd3e1f735a.jpg" alt="場景·Blender @ann_nnng"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131697001763148184-0-poster-2d12c23fdd3e1f735a.jpg" alt="場景·Blender"></a>

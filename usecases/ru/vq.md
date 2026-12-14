@@ -1,7 +1,9 @@
 <a id="case-1142"></a>
-### Пример 1142: [Кино はやぶさ](https://x.com/EARL_med_tw/status/2131600370992611769) (автор [@EARL_med_tw](https://x.com/EARL_med_tw))
+### Пример 1142: [Кино はやぶさ](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@EARL_med_tw](https://x.com/EARL_med_tw))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-1142) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/EARL_med_tw/status/2131600370992611769)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-365d48ecdb84d77cfe.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-365d48ecdb84d77cfe.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-poster-58cc5097be46417825.jpg" alt="Кино はやぶさ"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600370992611769-0-poster-58cc5097be46417825.jpg" alt="Кино はやぶさ"></a>

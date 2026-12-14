@@ -1,7 +1,9 @@
 <a id="case-949"></a>
-### Fall 949: [Musikvideo·Original](https://x.com/COU194982032450/status/2131690775645741126) (von [@COU194982032450](https://x.com/COU194982032450))
+### Fall 949: [Musikvideo·Original](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@COU194982032450](https://x.com/COU194982032450))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-949) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/COU194982032450/status/2131690775645741126)
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-d0b0e16d8e7d7ed608.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-d0b0e16d8e7d7ed608.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-poster-6ef1fbcc47eb20785c.jpg" alt="Musikvideo·Original"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-0-poster-6ef1fbcc47eb20785c.jpg" alt="Musikvideo·Original"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-1-9ebd0679db48de0572.jpg" alt="Musikvideo·Original">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-1-9ebd0679db48de0572.jpg" alt="Musikvideo·Original"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-2-699057ffe4bb8c29f2.jpg" alt="Musikvideo·Original">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131690775645741126-2-699057ffe4bb8c29f2.jpg" alt="Musikvideo·Original"></a>

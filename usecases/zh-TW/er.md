@@ -1,7 +1,9 @@
 <a id="case-531"></a>
-### 案例 531: [游戲·多人合作](https://x.com/RezAIT00/status/2131851593683468638) (作者 [@RezAIT00](https://x.com/RezAIT00))
+### 案例 531: [游戲·多人合作](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-531) · GPT-6.3 Astra
+
+[查看原文](https://x.com/RezAIT00/status/2131851593683468638)
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-3e940ce2c71dbea461.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-3e940ce2c71dbea461.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-poster-5d3bf3841185542ca4.jpg" alt="游戲·多人合作"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-poster-5d3bf3841185542ca4.jpg" alt="游戲·多人合作"></a>
 
 [觀看完整視頻 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-7eb5a455d82d85c9a6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-7eb5a455d82d85c9a6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-poster-6f6783c69b11724a96.jpg" alt="游戲·多人合作"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-poster-6f6783c69b11724a96.jpg" alt="游戲·多人合作"></a>

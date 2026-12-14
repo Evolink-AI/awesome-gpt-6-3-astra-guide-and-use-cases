@@ -1,7 +1,9 @@
 <a id="case-387"></a>
-### Caso 387: [Teste·FFmpeg](https://x.com/0xfflock/status/2131967448530510223) (por [@0xfflock](https://x.com/0xfflock))
+### Caso 387: [Teste·FFmpeg](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@0xfflock](https://x.com/0xfflock))
 
 [Voltar à galeria](../../gallery/pt/astra-63-build.md#case-387) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/0xfflock/status/2131967448530510223)
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 
@@ -17,4 +19,4 @@ A video decoder developer asked Astra to review FFmpeg assembly routines. The sc
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a0sCAhGIHye.jpg" alt="Teste·FFmpeg">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a0sCAhGIHye.jpg" alt="Teste·FFmpeg"></a>

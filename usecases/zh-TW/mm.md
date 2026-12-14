@@ -1,7 +1,9 @@
 <a id="case-814"></a>
-### 案例 814: [界面·Bento](https://x.com/emanueledpt/status/2131736092382826542) (作者 [@emanueledpt](https://x.com/emanueledpt))
+### 案例 814: [界面·Bento](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@emanueledpt](https://x.com/emanueledpt))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-814) · GPT-6.3 Astra
+
+[查看原文](https://x.com/emanueledpt/status/2131736092382826542)
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 
@@ -17,4 +19,4 @@ The designer arranged announcement material in a grid of differently sized cards
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="界面·Bento">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="界面·Bento"></a>

@@ -1,7 +1,9 @@
 <a id="case-881"></a>
-### 事例 881: [ゲーム·Tank](https://x.com/tf_makimaki/status/2131714711020556753) (作者 [@tf_makimaki](https://x.com/tf_makimaki))
+### 事例 881: [ゲーム·Tank](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tf_makimaki](https://x.com/tf_makimaki))
 
 [一覧に戻る](../../README_ja.md#case-881) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/tf_makimaki/status/2131714711020556753)
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-d20ca8d2d88432c5bb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-d20ca8d2d88432c5bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-poster-5beda00f4dbc81bcfd.jpg" alt="ゲーム·Tank"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-poster-5beda00f4dbc81bcfd.jpg" alt="ゲーム·Tank"></a>

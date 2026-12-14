@@ -1,7 +1,9 @@
 <a id="case-1060"></a>
-### Case 1060: [Interface design · Slides](https://x.com/uchita_success/status/2131624860703154478) (by [@uchita_success](https://x.com/uchita_success))
+### Case 1060: [Interface design · Slides](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@uchita_success](https://x.com/uchita_success))
 
 [Back to gallery](../README.md#case-1060) · GPT-6.3 Astra
+
+[Original post](https://x.com/uchita_success/status/2131624860703154478)
 
 **Identify the first action the layout invites and check what competes for attention.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-559504a07fd2b3de61.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-559504a07fd2b3de61.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-poster-a132978860d372da9e.jpg" alt="Interface design · Slides"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-poster-a132978860d372da9e.jpg" alt="Interface design · Slides"></a>

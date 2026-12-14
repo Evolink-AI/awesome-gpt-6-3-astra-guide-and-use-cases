@@ -1,7 +1,9 @@
 <a id="case-1005"></a>
-### Fall 1005: [Oberflächendesign·File library](https://x.com/davis7/status/2131669907888832810) (von [@davis7](https://x.com/davis7))
+### Fall 1005: [Oberflächendesign·File library](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@davis7](https://x.com/davis7))
 
 [Zur Galerie](../../README_de.md#case-1005) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/davis7/status/2131669907888832810)
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-367d19b737b68685f0.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-367d19b737b68685f0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-poster-f29fdfae98397aaed2.jpg" alt="Oberflächendesign·File library"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-poster-f29fdfae98397aaed2.jpg" alt="Oberflächendesign·File library"></a>

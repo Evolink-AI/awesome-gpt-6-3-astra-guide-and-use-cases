@@ -1,7 +1,9 @@
 <a id="case-661"></a>
-### Cas 661: [Décor·大稻埕](https://x.com/pirrer/status/2131788345491784027) (par [@pirrer](https://x.com/pirrer))
+### Cas 661: [Décor·大稻埕](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@pirrer](https://x.com/pirrer))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-661) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/pirrer/status/2131788345491784027)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788345491784027-0-739bbfe7f4aa2645bb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788345491784027-0-739bbfe7f4aa2645bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788345491784027-0-poster-9753a5b72c64d2c5b1.jpg" alt="Décor·大稻埕"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788345491784027-0-poster-9753a5b72c64d2c5b1.jpg" alt="Décor·大稻埕"></a>

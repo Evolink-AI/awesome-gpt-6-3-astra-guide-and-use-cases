@@ -1,7 +1,9 @@
 <a id="case-1172"></a>
-### Пример 1172: [Кино Ballpoint pen and ice cellar](https://x.com/xiaoyuboi/status/2131655290156417501) (автор [@xiaoyuboi](https://x.com/xiaoyuboi))
+### Пример 1172: [Кино Ballpoint pen and ice cellar](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@xiaoyuboi](https://x.com/xiaoyuboi))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-1172) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/xiaoyuboi/status/2131655290156417501)
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-6675dbd063543af0b3.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-6675dbd063543af0b3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-poster-c2c309ef3e544206d4.jpg" alt="Кино Ballpoint pen and ice cellar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-poster-c2c309ef3e544206d4.jpg" alt="Кино Ballpoint pen and ice cellar"></a>
 
 [Смотреть полное видео 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-bf3a27ac4f9fd661ef.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-bf3a27ac4f9fd661ef.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-poster-849a17099f030cf46b.jpg" alt="Кино Ballpoint pen and ice cellar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-poster-849a17099f030cf46b.jpg" alt="Кино Ballpoint pen and ice cellar"></a>

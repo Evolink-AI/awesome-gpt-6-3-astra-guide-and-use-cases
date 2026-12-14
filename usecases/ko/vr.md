@@ -1,7 +1,9 @@
 <a id="case-1143"></a>
-### 사례 1143: [모델·Lamp](https://x.com/csodafactory/status/2131600344660717881) (제작자 [@csodafactory](https://x.com/csodafactory))
+### 사례 1143: [모델·Lamp](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@csodafactory](https://x.com/csodafactory))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1143) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/csodafactory/status/2131600344660717881)
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-d22f8cdf20882c4d68.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-d22f8cdf20882c4d68.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-poster-db8fbfb342c5a47687.jpg" alt="모델·Lamp"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600344660717881-0-poster-db8fbfb342c5a47687.jpg" alt="모델·Lamp"></a>

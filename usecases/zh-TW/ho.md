@@ -1,7 +1,9 @@
 <a id="case-636"></a>
-### 案例 636: [界面·落地頁](https://x.com/emanueledpt/status/2131796498530861217) (作者 [@emanueledpt](https://x.com/emanueledpt))
+### 案例 636: [界面·落地頁](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@emanueledpt](https://x.com/emanueledpt))
 
 [返回畫廊](../../README_zh-TW.md#case-636) · GPT-6.3 Astra
+
+[查看原文](https://x.com/emanueledpt/status/2131796498530861217)
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 
@@ -17,4 +19,4 @@ The designer shares a landing page created from a single brief.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="界面·落地頁">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="界面·落地頁"></a>

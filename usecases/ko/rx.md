@@ -1,7 +1,9 @@
 <a id="case-1005"></a>
-### 사례 1005: [화면·File library](https://x.com/davis7/status/2131669907888832810) (제작자 [@davis7](https://x.com/davis7))
+### 사례 1005: [화면·File library](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@davis7](https://x.com/davis7))
 
 [갤러리로 돌아가기](../../README_ko.md#case-1005) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/davis7/status/2131669907888832810)
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-367d19b737b68685f0.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-367d19b737b68685f0.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-poster-f29fdfae98397aaed2.jpg" alt="화면·File library"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-poster-f29fdfae98397aaed2.jpg" alt="화면·File library"></a>

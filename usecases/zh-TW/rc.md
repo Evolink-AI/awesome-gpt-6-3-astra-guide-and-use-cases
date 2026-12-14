@@ -1,7 +1,9 @@
 <a id="case-984"></a>
-### 案例 984: [短片·龍 @0xTanlang](https://x.com/0xTanlang/status/2131677747907031503) (作者 [@0xTanlang](https://x.com/0xTanlang))
+### 案例 984: [短片·龍](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@0xTanlang](https://x.com/0xTanlang))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-984) · GPT-6.3 Astra
+
+[查看原文](https://x.com/0xTanlang/status/2131677747907031503)
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677747907031503-0-1ce7bc91443f5f17e8.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677747907031503-0-1ce7bc91443f5f17e8.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677747907031503-0-poster-4dd97d21b000332b2d.jpg" alt="短片·龍 @0xTanlang"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677747907031503-0-poster-4dd97d21b000332b2d.jpg" alt="短片·龍"></a>

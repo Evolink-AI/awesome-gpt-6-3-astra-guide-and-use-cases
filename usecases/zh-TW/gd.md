@@ -1,7 +1,9 @@
 <a id="case-589"></a>
-### 案例 589: [插畫·Before the Paw Comes Down](https://x.com/aliceisplaying/status/2131819362105671917) (作者 [@aliceisplaying](https://x.com/aliceisplaying))
+### 案例 589: [插畫·Before the Paw Comes Down](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@aliceisplaying](https://x.com/aliceisplaying))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-589) · GPT-6.3 Astra
+
+[查看原文](https://x.com/aliceisplaying/status/2131819362105671917)
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 
@@ -17,4 +19,4 @@ The artist explores simulated oil texture in Before the Paw Comes Down.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajITJk8YIbt.png" alt="插畫·Before the Paw Comes Down">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajITJk8YIbt.png" alt="插畫·Before the Paw Comes Down"></a>

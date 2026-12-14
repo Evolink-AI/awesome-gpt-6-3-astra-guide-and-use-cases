@@ -1,7 +1,9 @@
 <a id="case-491"></a>
-### Пример 491: [Тест Mathematics @LuminaBench](https://x.com/LuminaBench/status/2131875616488042689) (автор [@LuminaBench](https://x.com/LuminaBench))
+### Пример 491: [Тест Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@LuminaBench](https://x.com/LuminaBench))
 
 [К галерее](../../README_ru.md#case-491) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/LuminaBench/status/2131875616488042689)
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -17,6 +19,6 @@ The author shows a mathematics research workflow and reports proposed solutions.
 
 Type: Evaluation | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="Тест Mathematics @LuminaBench">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="Тест Mathematics"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="Тест Mathematics @LuminaBench">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="Тест Mathematics"></a>

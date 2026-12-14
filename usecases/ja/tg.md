@@ -1,7 +1,9 @@
 <a id="case-1060"></a>
-### 事例 1060: [画面·Slides](https://x.com/uchita_success/status/2131624860703154478) (作者 [@uchita_success](https://x.com/uchita_success))
+### 事例 1060: [画面·Slides](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@uchita_success](https://x.com/uchita_success))
 
 [一覧に戻る](../../README_ja.md#case-1060) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/uchita_success/status/2131624860703154478)
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-559504a07fd2b3de61.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-559504a07fd2b3de61.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-poster-a132978860d372da9e.jpg" alt="画面·Slides"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624860703154478-0-poster-a132978860d372da9e.jpg" alt="画面·Slides"></a>

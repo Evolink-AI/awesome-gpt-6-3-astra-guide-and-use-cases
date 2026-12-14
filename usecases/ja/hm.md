@@ -1,7 +1,9 @@
 <a id="case-634"></a>
-### 事例 634: [短編·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (作者 [@reach_vb](https://x.com/reach_vb))
+### 事例 634: [短編·Pelican](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@reach_vb](https://x.com/reach_vb))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-634) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/reach_vb/status/2131796916425933283)
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="短編·Pelican @reach_vb"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="短編·Pelican"></a>

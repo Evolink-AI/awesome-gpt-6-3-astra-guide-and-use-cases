@@ -1,7 +1,9 @@
 <a id="case-882"></a>
-### 案例 882: [建模·Charlotte](https://x.com/hayushuu1ft/status/2131714470850527335) (作者 [@hayushuu1ft](https://x.com/hayushuu1ft))
+### 案例 882: [建模·Charlotte](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@hayushuu1ft](https://x.com/hayushuu1ft))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-882) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/hayushuu1ft/status/2131714470850527335)
 
 **先看轮廓，再检查细节处的表面衔接。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-1734cb663e9aa96606.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-1734cb663e9aa96606.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-poster-01bd4d714ccf87db2a.jpg" alt="建模·Charlotte"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-poster-01bd4d714ccf87db2a.jpg" alt="建模·Charlotte"></a>

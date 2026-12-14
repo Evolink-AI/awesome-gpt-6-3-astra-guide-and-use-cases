@@ -1,7 +1,9 @@
 <a id="case-966"></a>
-### Caso 966: [Corto·Anime @athrix_codes](https://x.com/athrix_codes/status/2131683667215090076) (por [@athrix_codes](https://x.com/athrix_codes))
+### Caso 966: [Corto·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@athrix_codes](https://x.com/athrix_codes))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-966) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/athrix_codes/status/2131683667215090076)
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683667215090076-0-0a8529a19385478231.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683667215090076-0-0a8529a19385478231.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683667215090076-0-poster-151416bde62dd88e68.jpg" alt="Corto·Anime @athrix_codes"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683667215090076-0-poster-151416bde62dd88e68.jpg" alt="Corto·Anime"></a>

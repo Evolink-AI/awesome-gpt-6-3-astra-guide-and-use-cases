@@ -1,7 +1,9 @@
 <a id="case-826"></a>
-### Caso 826: [Curta·武蔵小山](https://x.com/musashi_koyama/status/2131731625939816725) (por [@musashi_koyama](https://x.com/musashi_koyama))
+### Caso 826: [Curta·武蔵小山](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@musashi_koyama](https://x.com/musashi_koyama))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-826) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/musashi_koyama/status/2131731625939816725)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731625939816725-0-95bb1db2e8fcf7a448.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731625939816725-0-95bb1db2e8fcf7a448.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731625939816725-0-poster-d527df5fca33509b4c.jpg" alt="Curta·武蔵小山"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131731625939816725-0-poster-d527df5fca33509b4c.jpg" alt="Curta·武蔵小山"></a>

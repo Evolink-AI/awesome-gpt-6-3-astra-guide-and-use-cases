@@ -1,7 +1,9 @@
 <a id="case-823"></a>
-### Caso 823: [Escena·Euston](https://x.com/chandraiyengar9/status/2131732308453454296) (por [@chandraiyengar9](https://x.com/chandraiyengar9))
+### Caso 823: [Escena·Euston](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@chandraiyengar9](https://x.com/chandraiyengar9))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-823) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/chandraiyengar9/status/2131732308453454296)
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732308453454296-0-8df141df9f080b0c29.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732308453454296-0-8df141df9f080b0c29.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732308453454296-0-poster-598ed9a9d2c9016105.jpg" alt="Escena·Euston"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131732308453454296-0-poster-598ed9a9d2c9016105.jpg" alt="Escena·Euston"></a>

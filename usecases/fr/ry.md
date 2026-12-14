@@ -1,7 +1,9 @@
 <a id="case-1006"></a>
-### Cas 1006: [Jeu·Racing @mylifcc](https://x.com/mylifcc/status/2131669635221041653) (par [@mylifcc](https://x.com/mylifcc))
+### Cas 1006: [Jeu·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@mylifcc](https://x.com/mylifcc))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-1006) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/mylifcc/status/2131669635221041653)
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669635221041653-0-6cff5b0371f0f95ce6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669635221041653-0-6cff5b0371f0f95ce6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669635221041653-0-poster-3bb43d5ce9f976a6b6.jpg" alt="Jeu·Racing @mylifcc"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669635221041653-0-poster-3bb43d5ce9f976a6b6.jpg" alt="Jeu·Racing"></a>

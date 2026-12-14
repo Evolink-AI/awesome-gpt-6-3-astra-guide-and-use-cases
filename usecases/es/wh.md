@@ -1,7 +1,9 @@
 <a id="case-1169"></a>
-### Caso 1169: [Ilustración·Manga storyboard](https://x.com/yuuri_aimanga/status/2131666058763497692) (por [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### Caso 1169: [Ilustración·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [Volver a la galería](../../README_es.md#case-1169) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/yuuri_aimanga/status/2131666058763497692)
 
 **Usa dos escalas para distinguir composición y textura.**
 
@@ -17,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Ilustración·Manga storyboard">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Ilustración·Manga storyboard"></a>

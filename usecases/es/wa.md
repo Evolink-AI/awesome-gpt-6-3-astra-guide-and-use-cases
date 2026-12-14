@@ -1,7 +1,9 @@
 <a id="case-1162"></a>
-### Caso 1162: [Prueba·C++ renderer](https://x.com/petergostev/status/2131720868820656458) (por [@petergostev](https://x.com/petergostev))
+### Caso 1162: [Prueba·C++ renderer](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@petergostev](https://x.com/petergostev))
 
 [Volver a la galería](../../README_es.md#case-1162) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/petergostev/status/2131720868820656458)
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-fa5e49cb096d0e6f92.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-fa5e49cb096d0e6f92.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-poster-2286ae85380b6a70eb.jpg" alt="Prueba·C++ renderer"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720868820656458-0-poster-2286ae85380b6a70eb.jpg" alt="Prueba·C++ renderer"></a>

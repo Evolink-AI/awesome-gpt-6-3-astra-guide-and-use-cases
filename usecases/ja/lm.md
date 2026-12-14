@@ -1,7 +1,9 @@
 <a id="case-778"></a>
-### 事例 778: [背景·Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (作者 [@teddyaisi](https://x.com/teddyaisi))
+### 事例 778: [背景·Cathedral](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@teddyaisi](https://x.com/teddyaisi))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-778) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/teddyaisi/status/2131744766681653569)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-9a97dcb1af973d50d4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-9a97dcb1af973d50d4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-poster-11fd24779ca0895cec.jpg" alt="背景·Cathedral"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-poster-11fd24779ca0895cec.jpg" alt="背景·Cathedral"></a>

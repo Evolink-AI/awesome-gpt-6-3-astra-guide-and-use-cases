@@ -1,7 +1,9 @@
 <a id="case-814"></a>
-### Caso 814: [Interface·Bento](https://x.com/emanueledpt/status/2131736092382826542) (por [@emanueledpt](https://x.com/emanueledpt))
+### Caso 814: [Interface·Bento](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@emanueledpt](https://x.com/emanueledpt))
 
 [Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-814) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/emanueledpt/status/2131736092382826542)
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 
@@ -17,4 +19,4 @@ The designer arranged announcement material in a grid of differently sized cards
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="Interface·Bento">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="Interface·Bento"></a>

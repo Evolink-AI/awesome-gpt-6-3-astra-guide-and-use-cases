@@ -1,7 +1,9 @@
 <a id="case-1093"></a>
-### Пример 1093: [Модель Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (автор [@Justin1219666](https://x.com/Justin1219666))
+### Пример 1093: [Модель Spacecraft](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Justin1219666](https://x.com/Justin1219666))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-1093) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/Justin1219666/status/2131615137572491426)
 
 **Оцените силуэт, затем проверьте стыки поверхностей.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-c403795ce9ed6fbfbf.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-c403795ce9ed6fbfbf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-poster-3aed924102034d2f20.jpg" alt="Модель Spacecraft"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-poster-3aed924102034d2f20.jpg" alt="Модель Spacecraft"></a>

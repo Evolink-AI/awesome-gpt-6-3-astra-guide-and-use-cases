@@ -1,7 +1,9 @@
 <a id="case-713"></a>
-### Caso 713: [Análise·Baseball @newnanew253797](https://x.com/newnanew253797/status/2131768711820538351) (por [@newnanew253797](https://x.com/newnanew253797))
+### Caso 713: [Análise·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@newnanew253797](https://x.com/newnanew253797))
 
 [Voltar à galeria](../../README_pt.md#case-713) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/newnanew253797/status/2131768711820538351)
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-6e90197ab1e678986a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-6e90197ab1e678986a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-poster-874c218c576f411c3a.jpg" alt="Análise·Baseball @newnanew253797"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131768711820538351-0-poster-874c218c576f411c3a.jpg" alt="Análise·Baseball"></a>

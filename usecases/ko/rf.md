@@ -1,7 +1,9 @@
 <a id="case-987"></a>
-### 사례 987: [화면·OpenUsage](https://x.com/robinebers/status/2131677313012220390) (제작자 [@robinebers](https://x.com/robinebers))
+### 사례 987: [화면·OpenUsage](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@robinebers](https://x.com/robinebers))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-987) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/robinebers/status/2131677313012220390)
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 
@@ -17,4 +19,4 @@ The creator shared a redesign of the OpenUsage interface.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="화면·OpenUsage">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="화면·OpenUsage"></a>

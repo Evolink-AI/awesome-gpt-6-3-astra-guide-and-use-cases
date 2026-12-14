@@ -1,7 +1,9 @@
 <a id="case-406"></a>
-### Caso 406: [Prueba·Meta Muse](https://x.com/AgentMsgr/status/2131949496934314048) (por [@AgentMsgr](https://x.com/AgentMsgr))
+### Caso 406: [Prueba·Meta Muse](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@AgentMsgr](https://x.com/AgentMsgr))
 
 [Volver a la galería](../../gallery/es/astra-63-build.md#case-406) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/AgentMsgr/status/2131949496934314048)
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131949496934314048-0-b11e4409783c957652.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131949496934314048-0-b11e4409783c957652.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131949496934314048-0-poster-89c0ce1aad2a166cc6.jpg" alt="Prueba·Meta Muse"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131949496934314048-0-poster-89c0ce1aad2a166cc6.jpg" alt="Prueba·Meta Muse"></a>

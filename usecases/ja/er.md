@@ -1,7 +1,9 @@
 <a id="case-531"></a>
-### 事例 531: [ゲーム·Co-op](https://x.com/RezAIT00/status/2131851593683468638) (作者 [@RezAIT00](https://x.com/RezAIT00))
+### 事例 531: [ゲーム·Co-op](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-531) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/RezAIT00/status/2131851593683468638)
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -19,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-3e940ce2c71dbea461.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-3e940ce2c71dbea461.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-poster-5d3bf3841185542ca4.jpg" alt="ゲーム·Co-op"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-0-poster-5d3bf3841185542ca4.jpg" alt="ゲーム·Co-op"></a>
 
 [動画全編を見る 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-7eb5a455d82d85c9a6.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-7eb5a455d82d85c9a6.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-poster-6f6783c69b11724a96.jpg" alt="ゲーム·Co-op"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851593683468638-1-poster-6f6783c69b11724a96.jpg" alt="ゲーム·Co-op"></a>

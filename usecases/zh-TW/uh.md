@@ -1,7 +1,9 @@
 <a id="case-1097"></a>
-### 案例 1097: [場景·水晶宮 @Dimillian](https://x.com/Dimillian/status/2131613610514501701) (作者 [@Dimillian](https://x.com/Dimillian))
+### 案例 1097: [場景·水晶宮](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Dimillian](https://x.com/Dimillian))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1097) · GPT-6.3 Astra
+
+[查看原文](https://x.com/Dimillian/status/2131613610514501701)
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -17,12 +19,12 @@ The creator shares stills of a Crystal Palace scene constructed in Blender.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alF8MaYv_q2.jpg" alt="場景·水晶宮 @Dimillian">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alF8MaYv_q2.jpg" alt="場景·水晶宮"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-1-e1cd22e3ede24dcc0a.jpg" alt="場景·水晶宮 @Dimillian">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-1-e1cd22e3ede24dcc0a.jpg" alt="場景·水晶宮"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-2-88df8303e0bc2926dc.jpg" alt="場景·水晶宮 @Dimillian">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-2-88df8303e0bc2926dc.jpg" alt="場景·水晶宮"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-3-0cd209436a64a3c42d.jpg" alt="場景·水晶宮 @Dimillian">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-3-0cd209436a64a3c42d.jpg" alt="場景·水晶宮"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-4-2336818693c46163d3.jpg" alt="場景·水晶宮 @Dimillian">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613610514501701-4-2336818693c46163d3.jpg" alt="場景·水晶宮"></a>

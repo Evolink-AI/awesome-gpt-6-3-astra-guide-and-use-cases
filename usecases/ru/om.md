@@ -1,7 +1,9 @@
 <a id="case-886"></a>
-### Пример 886: [Мир Brooklyn](https://x.com/Coquelicots_WoT/status/2131713606878392732) (автор [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
+### Пример 886: [Мир Brooklyn](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Coquelicots_WoT](https://x.com/Coquelicots_WoT))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-886) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/Coquelicots_WoT/status/2131713606878392732)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -17,4 +19,4 @@ The requested interior takes its references from a Brooklyn loft.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ar10CFmh3FS.png" alt="Мир Brooklyn">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ar10CFmh3FS.png" alt="Мир Brooklyn"></a>

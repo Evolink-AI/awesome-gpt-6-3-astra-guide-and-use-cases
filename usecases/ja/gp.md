@@ -1,7 +1,9 @@
 <a id="case-601"></a>
-### 事例 601: [広告·Startup @tkisrage](https://x.com/tkisrage/status/2131812858925297919) (作者 [@tkisrage](https://x.com/tkisrage))
+### 事例 601: [広告·Startup](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tkisrage](https://x.com/tkisrage))
 
 [一覧に戻る](../../README_ja.md#case-601) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/tkisrage/status/2131812858925297919)
 
 **無音で見て、主題が伝わる瞬間を記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-0020cc2efb26cf356d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-0020cc2efb26cf356d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-poster-b42283a9745dbf5554.jpg" alt="広告·Startup @tkisrage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131812858925297919-0-poster-b42283a9745dbf5554.jpg" alt="広告·Startup"></a>

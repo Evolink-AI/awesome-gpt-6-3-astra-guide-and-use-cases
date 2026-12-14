@@ -1,7 +1,9 @@
 <a id="case-839"></a>
-### 案例 839: [短片·人體結構](https://x.com/omercoskun_tech/status/2131729888453312619) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
+### 案例 839: [短片·人體結構](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@omercoskun_tech](https://x.com/omercoskun_tech))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-839) · GPT-6.3 Astra
+
+[查看原文](https://x.com/omercoskun_tech/status/2131729888453312619)
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-37e4472bfa498244dc.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-37e4472bfa498244dc.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-poster-34ddf99157e9d74697.jpg" alt="短片·人體結構"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131729888453312619-0-poster-34ddf99157e9d74697.jpg" alt="短片·人體結構"></a>

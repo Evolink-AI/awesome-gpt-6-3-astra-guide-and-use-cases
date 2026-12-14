@@ -1,7 +1,9 @@
 <a id="case-429"></a>
-### 사례 429: [화면·Kyoto](https://x.com/Yanagi_1112/status/2131920505813029177) (제작자 [@Yanagi_1112](https://x.com/Yanagi_1112))
+### 사례 429: [화면·Kyoto](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Yanagi_1112](https://x.com/Yanagi_1112))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-429) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/Yanagi_1112/status/2131920505813029177)
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 
@@ -17,4 +19,4 @@ The author adapted a Kyoto exhibition website for phone screens.
 
 Type: Demo | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="화면·Kyoto">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="화면·Kyoto"></a>

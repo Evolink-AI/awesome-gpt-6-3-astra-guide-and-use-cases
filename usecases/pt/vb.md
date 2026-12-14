@@ -1,7 +1,9 @@
 <a id="case-1127"></a>
-### Caso 1127: [Análise·Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (por [@cedric_chee](https://x.com/cedric_chee))
+### Caso 1127: [Análise·Replay](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@cedric_chee](https://x.com/cedric_chee))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1127) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/cedric_chee/status/2131605984246436302)
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-b3eb46cf3943cffc4c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-b3eb46cf3943cffc4c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-poster-f6d8bb18616c1144fc.jpg" alt="Análise·Replay @cedric_chee"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-poster-f6d8bb18616c1144fc.jpg" alt="Análise·Replay"></a>

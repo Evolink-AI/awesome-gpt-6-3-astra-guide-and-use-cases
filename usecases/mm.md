@@ -1,7 +1,9 @@
 <a id="case-814"></a>
-### Case 814: [Interface design · Bento](https://x.com/emanueledpt/status/2131736092382826542) (by [@emanueledpt](https://x.com/emanueledpt))
+### Case 814: [Interface design · Bento](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@emanueledpt](https://x.com/emanueledpt))
 
 [Back to gallery](../gallery/en/astra-63-visual.md#case-814) · GPT-6.3 Astra
+
+[Original post](https://x.com/emanueledpt/status/2131736092382826542)
 
 **Identify the first action the layout invites and check what competes for attention.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 1600 × 900
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="Interface design · Bento">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/alwUkPfQotO.jpg" alt="Interface design · Bento"></a>

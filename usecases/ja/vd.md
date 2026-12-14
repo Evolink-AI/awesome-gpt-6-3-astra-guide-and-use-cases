@@ -1,7 +1,9 @@
 <a id="case-1129"></a>
-### 事例 1129: [背景·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (作者 [@nicekate8888](https://x.com/nicekate8888))
+### 事例 1129: [背景·海晏堂](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-1129) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/nicekate8888/status/2131605609774793036)
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="背景·海晏堂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="背景·海晏堂"></a>

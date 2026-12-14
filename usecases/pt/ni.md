@@ -1,7 +1,9 @@
 <a id="case-846"></a>
-### Caso 846: [Jogo·GTA @shub0414](https://x.com/shub0414/status/2131727201284571562) (por [@shub0414](https://x.com/shub0414))
+### Caso 846: [Jogo·GTA](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@shub0414](https://x.com/shub0414))
 
 [Voltar à galeria](../../gallery/pt/astra-63-play.md#case-846) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/shub0414/status/2131727201284571562)
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-de9f3be7625179a96f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-de9f3be7625179a96f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-poster-53a8edcf2f80a565e7.jpg" alt="Jogo·GTA @shub0414"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727201284571562-0-poster-53a8edcf2f80a565e7.jpg" alt="Jogo·GTA"></a>

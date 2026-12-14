@@ -1,7 +1,9 @@
 <a id="case-634"></a>
-### 사례 634: [단편·Pelican @reach_vb](https://x.com/reach_vb/status/2131796916425933283) (제작자 [@reach_vb](https://x.com/reach_vb))
+### 사례 634: [단편·Pelican](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@reach_vb](https://x.com/reach_vb))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-634) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/reach_vb/status/2131796916425933283)
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="단편·Pelican @reach_vb"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="단편·Pelican"></a>

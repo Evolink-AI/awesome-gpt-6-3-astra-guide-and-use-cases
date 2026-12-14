@@ -1,7 +1,9 @@
 <a id="case-967"></a>
-### Пример 967: [Мир Konark @deedydas](https://x.com/deedydas/status/2131683559375081789) (автор [@deedydas](https://x.com/deedydas))
+### Пример 967: [Мир Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@deedydas](https://x.com/deedydas))
 
 [К галерее](../../README_ru.md#case-967) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/deedydas/status/2131683559375081789)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-813bbf4ceda83e5b61.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-813bbf4ceda83e5b61.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-poster-3c1db12b6788b72b8d.jpg" alt="Мир Konark @deedydas"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683559375081789-0-poster-3c1db12b6788b72b8d.jpg" alt="Мир Konark"></a>

@@ -1,7 +1,9 @@
 <a id="case-707"></a>
-### Örnek 707: [3B ortam·Christmas](https://x.com/princess414141/status/2131771811931238722) (yazan [@princess414141](https://x.com/princess414141))
+### Örnek 707: [3B ortam·Christmas](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@princess414141](https://x.com/princess414141))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-707) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/princess414141/status/2131771811931238722)
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-9c240aad038b562413.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-9c240aad038b562413.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-poster-bcf25dd48f59bca606.jpg" alt="3B ortam·Christmas"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771811931238722-0-poster-bcf25dd48f59bca606.jpg" alt="3B ortam·Christmas"></a>

@@ -1,7 +1,9 @@
 <a id="case-881"></a>
-### Örnek 881: [Oyun demosu·Tank](https://x.com/tf_makimaki/status/2131714711020556753) (yazan [@tf_makimaki](https://x.com/tf_makimaki))
+### Örnek 881: [Oyun demosu·Tank](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@tf_makimaki](https://x.com/tf_makimaki))
 
 [Galeriye dön](../../README_tr.md#case-881) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/tf_makimaki/status/2131714711020556753)
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-d20ca8d2d88432c5bb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-d20ca8d2d88432c5bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-poster-5beda00f4dbc81bcfd.jpg" alt="Oyun demosu·Tank"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-poster-5beda00f4dbc81bcfd.jpg" alt="Oyun demosu·Tank"></a>

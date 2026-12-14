@@ -1,7 +1,9 @@
 <a id="case-1140"></a>
-### 案例 1140: [短片·抽卡 @gigabit_million](https://x.com/gigabit_million/status/2131601732006486331) (作者 [@gigabit_million](https://x.com/gigabit_million))
+### 案例 1140: [短片·抽卡](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@gigabit_million](https://x.com/gigabit_million))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1140) · GPT-6.3 Astra
+
+[查看原文](https://x.com/gigabit_million/status/2131601732006486331)
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-aef005336f413f350d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-aef005336f413f350d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-poster-ac0b87eda011d9fbb8.jpg" alt="短片·抽卡 @gigabit_million"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131601732006486331-0-poster-ac0b87eda011d9fbb8.jpg" alt="短片·抽卡"></a>

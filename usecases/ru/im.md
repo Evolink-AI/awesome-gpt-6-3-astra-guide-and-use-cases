@@ -1,7 +1,9 @@
 <a id="case-670"></a>
-### Пример 670: [Мир Three.js @thtbee_](https://x.com/thtbee_/status/2131785765676016084) (автор [@thtbee_](https://x.com/thtbee_))
+### Пример 670: [Мир Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@thtbee_](https://x.com/thtbee_))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-670) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/thtbee_/status/2131785765676016084)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-a4939d84a6974e0295.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-a4939d84a6974e0295.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-poster-badd027b74b2a1a054.jpg" alt="Мир Three.js @thtbee_"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-poster-badd027b74b2a1a054.jpg" alt="Мир Three.js"></a>

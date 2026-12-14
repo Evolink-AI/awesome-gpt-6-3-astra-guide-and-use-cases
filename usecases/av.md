@@ -1,7 +1,9 @@
 <a id="case-391"></a>
-### Case 391: [Technical experiment · Gaia DR4](https://x.com/1kartikkabadi1/status/2131962161081753977) (by [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+### Case 391: [Technical experiment · Gaia DR4](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
 [Back to gallery](../gallery/en/astra-63-build.md#case-391) · GPT-6.3 Astra
+
+[Original post](https://x.com/1kartikkabadi1/status/2131962161081753977)
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -11,4 +13,4 @@ Published media · ▧ 1488 × 768
 
 Type: Evaluation | Date: 2026-12-13
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Technical experiment · Gaia DR4">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Technical experiment · Gaia DR4"></a>

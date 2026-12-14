@@ -1,7 +1,9 @@
 <a id="case-455"></a>
-### Caso 455: [Juego·Chrome Dino](https://x.com/anatoli_o/status/2131902565675884678) (por [@anatoli_o](https://x.com/anatoli_o))
+### Caso 455: [Juego·Chrome Dino](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@anatoli_o](https://x.com/anatoli_o))
 
 [Volver a la galería](../../README_es.md#case-455) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/anatoli_o/status/2131902565675884678)
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131902565675884678-0-badbe96b1fd4fa646d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131902565675884678-0-badbe96b1fd4fa646d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131902565675884678-0-poster-141acd1d71ca6eeea9.jpg" alt="Juego·Chrome Dino"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131902565675884678-0-poster-141acd1d71ca6eeea9.jpg" alt="Juego·Chrome Dino"></a>

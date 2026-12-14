@@ -1,7 +1,9 @@
 <a id="case-631"></a>
-### 事例 631: [解析·Dance](https://x.com/mouri45/status/2131798534005596387) (作者 [@mouri45](https://x.com/mouri45))
+### 事例 631: [解析·Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@mouri45](https://x.com/mouri45))
 
 [一覧に戻る](../../README_ja.md#case-631) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/mouri45/status/2131798534005596387)
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798534005596387-0-3addedf431e8b90ff3.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798534005596387-0-3addedf431e8b90ff3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798534005596387-0-poster-1b989d0398bdb38df6.jpg" alt="解析·Dance"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798534005596387-0-poster-1b989d0398bdb38df6.jpg" alt="解析·Dance"></a>

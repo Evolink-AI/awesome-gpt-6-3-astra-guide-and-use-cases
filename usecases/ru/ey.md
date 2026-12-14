@@ -1,7 +1,9 @@
 <a id="case-538"></a>
-### Пример 538: [Мир Babylon](https://x.com/ARTiV3RSE/status/2131848350781620703) (автор [@ARTiV3RSE](https://x.com/ARTiV3RSE))
+### Пример 538: [Мир Babylon](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ARTiV3RSE](https://x.com/ARTiV3RSE))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-538) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/ARTiV3RSE/status/2131848350781620703)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131848350781620703-0-bb88d526e8d684b8c3.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131848350781620703-0-bb88d526e8d684b8c3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131848350781620703-0-poster-f1a3a533fe3aba1c47.jpg" alt="Мир Babylon"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131848350781620703-0-poster-f1a3a533fe3aba1c47.jpg" alt="Мир Babylon"></a>

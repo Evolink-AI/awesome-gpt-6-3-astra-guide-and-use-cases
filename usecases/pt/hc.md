@@ -1,7 +1,9 @@
 <a id="case-624"></a>
-### Caso 624: [Curta·Backrooms](https://x.com/goodside/status/2131802429859750027) (por [@goodside](https://x.com/goodside))
+### Caso 624: [Curta·Backrooms](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@goodside](https://x.com/goodside))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-624) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/goodside/status/2131802429859750027)
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-bbc58654f5c6517684.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-bbc58654f5c6517684.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-poster-663902ae21323d48b6.jpg" alt="Curta·Backrooms"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802429859750027-0-poster-663902ae21323d48b6.jpg" alt="Curta·Backrooms"></a>

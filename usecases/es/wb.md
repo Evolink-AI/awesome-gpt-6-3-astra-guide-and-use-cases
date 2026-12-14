@@ -1,7 +1,9 @@
 <a id="case-1163"></a>
-### Caso 1163: [Juego·Social Democracy Congress](https://x.com/misebo2001/status/2131720258503471555) (por [@misebo2001](https://x.com/misebo2001))
+### Caso 1163: [Juego·Social Democracy Congress](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@misebo2001](https://x.com/misebo2001))
 
 [Volver a la galería](../../gallery/es/astra-63-play.md#case-1163) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/misebo2001/status/2131720258503471555)
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-ae37a2758ab1ec2856.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-poster-92b66a2ac7b536410f.jpg" alt="Juego·Social Democracy Congress"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131720258503471555-0-poster-92b66a2ac7b536410f.jpg" alt="Juego·Social Democracy Congress"></a>

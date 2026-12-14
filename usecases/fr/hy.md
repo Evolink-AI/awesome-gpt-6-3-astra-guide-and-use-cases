@@ -1,7 +1,9 @@
 <a id="case-646"></a>
-### Cas 646: [Décor·Perplexity](https://x.com/AravSrinivas/status/2131794295946686700) (par [@AravSrinivas](https://x.com/AravSrinivas))
+### Cas 646: [Décor·Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@AravSrinivas](https://x.com/AravSrinivas))
 
 [Retour à la galerie](../../README_fr.md#case-646) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/AravSrinivas/status/2131794295946686700)
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794295946686700-0-f884e73ae7b443904c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794295946686700-0-f884e73ae7b443904c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794295946686700-0-poster-bce0916776c8dfa188.jpg" alt="Décor·Perplexity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794295946686700-0-poster-bce0916776c8dfa188.jpg" alt="Décor·Perplexity"></a>

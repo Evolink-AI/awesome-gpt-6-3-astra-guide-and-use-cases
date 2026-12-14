@@ -1,7 +1,9 @@
 <a id="case-1127"></a>
-### Örnek 1127: [Tekrar analizi·Replay @cedric_chee](https://x.com/cedric_chee/status/2131605984246436302) (yazan [@cedric_chee](https://x.com/cedric_chee))
+### Örnek 1127: [Tekrar analizi·Replay](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@cedric_chee](https://x.com/cedric_chee))
 
 [Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1127) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/cedric_chee/status/2131605984246436302)
 
 **Kritik anda durdurup anlatımı görüntüyle karşılaştırın.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-b3eb46cf3943cffc4c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-b3eb46cf3943cffc4c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-poster-f6d8bb18616c1144fc.jpg" alt="Tekrar analizi·Replay @cedric_chee"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605984246436302-0-poster-f6d8bb18616c1144fc.jpg" alt="Tekrar analizi·Replay"></a>

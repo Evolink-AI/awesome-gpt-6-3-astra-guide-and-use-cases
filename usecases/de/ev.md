@@ -1,7 +1,9 @@
 <a id="case-535"></a>
-### Fall 535: [Spieldemo·Indie](https://x.com/angelbrodin/status/2131849794754908369) (von [@angelbrodin](https://x.com/angelbrodin))
+### Fall 535: [Spieldemo·Indie](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@angelbrodin](https://x.com/angelbrodin))
 
 [Zur Galerie](../../gallery/de/astra-63-play.md#case-535) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/angelbrodin/status/2131849794754908369)
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="Spieldemo·Indie"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="Spieldemo·Indie"></a>

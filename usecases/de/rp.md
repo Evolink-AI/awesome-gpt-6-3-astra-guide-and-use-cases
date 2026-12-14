@@ -1,7 +1,9 @@
 <a id="case-997"></a>
-### Fall 997: [Kurzfilm·Anime @gadi_neelesh](https://x.com/gadi_neelesh/status/2131672916047917237) (von [@gadi_neelesh](https://x.com/gadi_neelesh))
+### Fall 997: [Kurzfilm·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@gadi_neelesh](https://x.com/gadi_neelesh))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-997) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/gadi_neelesh/status/2131672916047917237)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-048d1ab91f84e88ce7.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-048d1ab91f84e88ce7.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-poster-f058707606de5187ed.jpg" alt="Kurzfilm·Anime @gadi_neelesh"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-poster-f058707606de5187ed.jpg" alt="Kurzfilm·Anime"></a>

@@ -1,7 +1,9 @@
 <a id="case-641"></a>
-### Caso 641: [Cena·D&amp;D](https://x.com/theLazyLuigi/status/2131795643161252294) (por [@theLazyLuigi](https://x.com/theLazyLuigi))
+### Caso 641: [Cena·D&amp;D](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@theLazyLuigi](https://x.com/theLazyLuigi))
 
 [Voltar à galeria](../../README_pt.md#case-641) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/theLazyLuigi/status/2131795643161252294)
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-9e9075ad1d5a247c43.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-9e9075ad1d5a247c43.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-poster-3c8f1da1766002919f.jpg" alt="Cena·D&amp;D"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131795643161252294-0-poster-3c8f1da1766002919f.jpg" alt="Cena·D&amp;D"></a>

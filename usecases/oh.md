@@ -1,7 +1,9 @@
 <a id="case-881"></a>
-### Case 881: [Game demo · Tank](https://x.com/tf_makimaki/status/2131714711020556753) (by [@tf_makimaki](https://x.com/tf_makimaki))
+### Case 881: [Game demo · Tank](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@tf_makimaki](https://x.com/tf_makimaki))
 
 [Back to gallery](../README.md#case-881) · GPT-6.3 Astra
+
+[Original post](https://x.com/tf_makimaki/status/2131714711020556753)
 
 **Choose one matching feature in both versions and compare it at the same scale.**
 
@@ -13,4 +15,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-d20ca8d2d88432c5bb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-d20ca8d2d88432c5bb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-poster-5beda00f4dbc81bcfd.jpg" alt="Game demo · Tank"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714711020556753-0-poster-5beda00f4dbc81bcfd.jpg" alt="Game demo · Tank"></a>

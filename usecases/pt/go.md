@@ -1,7 +1,9 @@
 <a id="case-600"></a>
-### Caso 600: [Cena·Voxel × 8](https://x.com/ivanfioravanti/status/2131813836776771921) (por [@ivanfioravanti](https://x.com/ivanfioravanti))
+### Caso 600: [Cena·Voxel × 8](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-600) · GPT-6.3 Astra
+
+[Publicação original](https://x.com/ivanfioravanti/status/2131813836776771921)
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 
@@ -19,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-65d8c8a790564e008f.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-65d8c8a790564e008f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-poster-f9dd465325678e312c.jpg" alt="Cena·Voxel × 8"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131813836776771921-0-poster-f9dd465325678e312c.jpg" alt="Cena·Voxel × 8"></a>

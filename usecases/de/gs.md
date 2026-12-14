@@ -1,7 +1,9 @@
 <a id="case-604"></a>
-### Fall 604: [Kurzfilm·Midjourney @SmokeAwayyy](https://x.com/SmokeAwayyy/status/2131811320097853617) (von [@SmokeAwayyy](https://x.com/SmokeAwayyy))
+### Fall 604: [Kurzfilm·Midjourney](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@SmokeAwayyy](https://x.com/SmokeAwayyy))
 
 [Zur Galerie](../../README_de.md#case-604) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/SmokeAwayyy/status/2131811320097853617)
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="Kurzfilm·Midjourney @SmokeAwayyy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="Kurzfilm·Midjourney"></a>

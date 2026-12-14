@@ -1,7 +1,9 @@
 <a id="case-1099"></a>
-### 사례 1099: [미술·Pixel art @KentonVarda](https://x.com/KentonVarda/status/2131613144229314738) (제작자 [@KentonVarda](https://x.com/KentonVarda))
+### 사례 1099: [미술·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@KentonVarda](https://x.com/KentonVarda))
 
 [갤러리로 돌아가기](../../README_ko.md#case-1099) · GPT-6.3 Astra
+
+[원본 게시물](https://x.com/KentonVarda/status/2131613144229314738)
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -17,4 +19,4 @@ The creator tests pixel-level drawing and presents still examples for comparison
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="미술·Pixel art @KentonVarda">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="미술·Pixel art"></a>

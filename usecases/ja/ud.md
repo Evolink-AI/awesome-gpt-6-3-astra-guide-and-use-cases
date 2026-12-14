@@ -1,7 +1,9 @@
 <a id="case-1093"></a>
-### 事例 1093: [造形·Spacecraft](https://x.com/Justin1219666/status/2131615137572491426) (作者 [@Justin1219666](https://x.com/Justin1219666))
+### 事例 1093: [造形·Spacecraft](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Justin1219666](https://x.com/Justin1219666))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-1093) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/Justin1219666/status/2131615137572491426)
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-c403795ce9ed6fbfbf.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-c403795ce9ed6fbfbf.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-poster-3aed924102034d2f20.jpg" alt="造形·Spacecraft"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131615137572491426-0-poster-3aed924102034d2f20.jpg" alt="造形·Spacecraft"></a>

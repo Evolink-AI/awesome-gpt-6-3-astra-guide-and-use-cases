@@ -1,7 +1,9 @@
 <a id="case-680"></a>
-### Fall 680: [Bildstudie·Poster](https://x.com/Davidvsrlbi/status/2131782592563229027) (von [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+### Fall 680: [Bildstudie·Poster](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
 [Zur Galerie](../../gallery/de/astra-63-art.md#case-680) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/Davidvsrlbi/status/2131782592563229027)
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -17,4 +19,4 @@ The creator designed a character poster to mark the new edition.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="Bildstudie·Poster">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="Bildstudie·Poster"></a>

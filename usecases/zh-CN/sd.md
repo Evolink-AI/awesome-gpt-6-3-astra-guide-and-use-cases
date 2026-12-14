@@ -1,7 +1,9 @@
 <a id="case-1021"></a>
-### 案例 1021: [短片·创造力](https://x.com/alightinastorm/status/2131667152197583020) (作者 [@alightinastorm](https://x.com/alightinastorm))
+### 案例 1021: [短片·创造力](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@alightinastorm](https://x.com/alightinastorm))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1021) · GPT-6.3 Astra
+
+[查看原帖](https://x.com/alightinastorm/status/2131667152197583020)
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667152197583020-0-a09c574c0e1e19c3de.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667152197583020-0-a09c574c0e1e19c3de.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667152197583020-0-poster-99df35d731c36d9dc9.jpg" alt="短片·创造力"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667152197583020-0-poster-99df35d731c36d9dc9.jpg" alt="短片·创造力"></a>

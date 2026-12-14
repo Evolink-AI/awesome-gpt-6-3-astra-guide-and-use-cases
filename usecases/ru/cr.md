@@ -1,7 +1,9 @@
 <a id="case-459"></a>
-### Пример 459: [Обзор Virtual-On](https://x.com/TypeNora/status/2131894368760140118) (автор [@TypeNora](https://x.com/TypeNora))
+### Пример 459: [Обзор Virtual-On](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@TypeNora](https://x.com/TypeNora))
 
 [К галерее](../../gallery/ru/astra-63-cut.md#case-459) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/TypeNora/status/2131894368760140118)
 
 **Остановите ключевой момент и сверьте комментарий с изображением.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894368760140118-0-7fcbb3d175fb8b2dc2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894368760140118-0-7fcbb3d175fb8b2dc2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894368760140118-0-poster-8ba02aba74e527e624.jpg" alt="Обзор Virtual-On"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894368760140118-0-poster-8ba02aba74e527e624.jpg" alt="Обзор Virtual-On"></a>

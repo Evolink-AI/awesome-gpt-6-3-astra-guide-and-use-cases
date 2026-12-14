@@ -1,7 +1,9 @@
 <a id="case-856"></a>
-### Case 856: [Game demo · Pilgrim’s Progress](https://x.com/BerithPress/status/2131723723451387944) (by [@BerithPress](https://x.com/BerithPress))
+### Case 856: [Game demo · Pilgrim’s Progress](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@BerithPress](https://x.com/BerithPress))
 
 [Back to gallery](../gallery/en/astra-63-play.md#case-856) · GPT-6.3 Astra
+
+[Original post](https://x.com/BerithPress/status/2131723723451387944)
 
 **Follow one player action and check how the scene signals its result.**
 
@@ -13,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-40603d7aee3927dc1a.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-40603d7aee3927dc1a.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-poster-195a5d102ddd9e3e91.jpg" alt="Game demo · Pilgrim’s Progress"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-poster-195a5d102ddd9e3e91.jpg" alt="Game demo · Pilgrim’s Progress"></a>

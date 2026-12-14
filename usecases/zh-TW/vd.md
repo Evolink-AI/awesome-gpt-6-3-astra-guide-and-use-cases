@@ -1,7 +1,9 @@
 <a id="case-1129"></a>
-### 案例 1129: [場景·海晏堂](https://x.com/nicekate8888/status/2131605609774793036) (作者 [@nicekate8888](https://x.com/nicekate8888))
+### 案例 1129: [場景·海晏堂](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1129) · GPT-6.3 Astra
+
+[查看原文](https://x.com/nicekate8888/status/2131605609774793036)
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-39598fee3aca311f26.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="場景·海晏堂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605609774793036-0-poster-45f9538e6173b83919.jpg" alt="場景·海晏堂"></a>

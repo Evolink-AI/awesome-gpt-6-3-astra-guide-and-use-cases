@@ -1,7 +1,9 @@
 <a id="case-778"></a>
-### Пример 778: [Мир Cathedral](https://x.com/teddyaisi/status/2131744766681653569) (автор [@teddyaisi](https://x.com/teddyaisi))
+### Пример 778: [Мир Cathedral](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@teddyaisi](https://x.com/teddyaisi))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-778) · GPT-6.3 Astra
+
+[Исходная публикация](https://x.com/teddyaisi/status/2131744766681653569)
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-9a97dcb1af973d50d4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-9a97dcb1af973d50d4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-poster-11fd24779ca0895cec.jpg" alt="Мир Cathedral"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744766681653569-0-poster-11fd24779ca0895cec.jpg" alt="Мир Cathedral"></a>

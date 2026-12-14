@@ -1,7 +1,9 @@
 <a id="case-386"></a>
-### Caso 386: [Movimiento·Cat · Three.js](https://x.com/KanaWorks_AI/status/2131971943192772865) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+### Caso 386: [Movimiento·Cat · Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-386) · GPT-6.3 Astra
+
+[Publicación original](https://x.com/KanaWorks_AI/status/2131971943192772865)
 
 **Pausa en un cambio de dirección y compara las posturas contiguas.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="Movimiento·Cat · Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="Movimiento·Cat · Three.js"></a>

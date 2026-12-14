@@ -1,7 +1,9 @@
 <a id="case-853"></a>
-### Fall 853: [Spieldemo·EV racing](https://x.com/DistinctLee/status/2131724303699730654) (von [@DistinctLee](https://x.com/DistinctLee))
+### Fall 853: [Spieldemo·EV racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@DistinctLee](https://x.com/DistinctLee))
 
 [Zur Galerie](../../gallery/de/astra-63-play.md#case-853) · GPT-6.3 Astra
+
+[Originalbeitrag](https://x.com/DistinctLee/status/2131724303699730654)
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724303699730654-0-3ffdcf489583b3a2fb.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724303699730654-0-3ffdcf489583b3a2fb.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724303699730654-0-poster-fa5ad8e5393abc04fb.jpg" alt="Spieldemo·EV racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131724303699730654-0-poster-fa5ad8e5393abc04fb.jpg" alt="Spieldemo·EV racing"></a>

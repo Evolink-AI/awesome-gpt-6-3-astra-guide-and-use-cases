@@ -1,7 +1,9 @@
 <a id="case-466"></a>
-### 事例 466: [楽譜·Sheet music](https://x.com/aug5thmusic/status/2131891214815486186) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
+### 事例 466: [楽譜·Sheet music](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@aug5thmusic](https://x.com/aug5thmusic))
 
 [一覧に戻る](../../gallery/ja/astra-63-audio.md#case-466) · GPT-6.3 Astra
+
+[元の投稿](https://x.com/aug5thmusic/status/2131891214815486186)
 
 **倍率を変えて構図と表面の細部を見分けましょう。**
 
@@ -17,10 +19,10 @@ The author uses old sheet music to test image enlargement. Look for broken staff
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awp3_8zZJ8z.png" alt="楽譜·Sheet music">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awp3_8zZJ8z.png" alt="楽譜·Sheet music"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-1-b64e8e444c6744a902.png" alt="楽譜·Sheet music">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-1-b64e8e444c6744a902.png" alt="楽譜·Sheet music"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-2-21500ef8952641bb86.png" alt="楽譜·Sheet music">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-2-21500ef8952641bb86.png" alt="楽譜·Sheet music"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-3-19f2aeb2acc714daec.png" alt="楽譜·Sheet music">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131891214815486186-3-19f2aeb2acc714daec.png" alt="楽譜·Sheet music"></a>

@@ -1,7 +1,9 @@
 <a id="case-674"></a>
-### Cas 674: [Partition·Chords](https://x.com/marekl/status/2131784734069932418) (par [@marekl](https://x.com/marekl))
+### Cas 674: [Partition·Chords](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@marekl](https://x.com/marekl))
 
 [Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-674) · GPT-6.3 Astra
+
+[Publication originale](https://x.com/marekl/status/2131784734069932418)
 
 **Examinez deux échelles pour distinguer composition et texture.**
 
@@ -17,8 +19,8 @@ The musician used recordings as the basis for identifying notes and chords.
 
 Type: Demo | Date: 2026-12-12
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="Partition·Chords">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="Partition·Chords"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="Partition·Chords">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="Partition·Chords"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="Partition·Chords">
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="Partition·Chords"></a>

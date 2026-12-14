@@ -1,7 +1,9 @@
 <a id="case-1096"></a>
-### Örnek 1096: [Kısa film·三体](https://x.com/FiniYang/status/2131614281733185743) (yazan [@FiniYang](https://x.com/FiniYang))
+### Örnek 1096: [Kısa film·三体](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@FiniYang](https://x.com/FiniYang))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-1096) · GPT-6.3 Astra
+
+[Orijinal gönderi](https://x.com/FiniYang/status/2131614281733185743)
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -19,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-3462fe5f48e28d056d.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-3462fe5f48e28d056d.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-poster-7df87b7c0082fae3b9.jpg" alt="Kısa film·三体"></a>
+<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614281733185743-0-poster-7df87b7c0082fae3b9.jpg" alt="Kısa film·三体"></a>
