@@ -43,9 +43,7 @@
 <a id="menu"></a>
 ## 📑 目次
 
-[🆕 最新の事例](#latest) (245) · [🛠 ツール別に探す](#astra-63-tools)
-
-[#1178 ゲーム·Godspeed](usecases/ja/astra-63-1178.md) · [#1179 短編·Space elevator](usecases/ja/astra-63-1179.md) · [#1180 造形·Product rendering](usecases/ja/astra-63-1180.md)
+[🛠 ツール別に探す](#astra-63-tools)
 
 **GPT-6.3 Astra · 1281**
 
@@ -66,68 +64,10 @@ X のいいね数順 · Top 50 · 2026-12-14
 - [🎬 6.2 · イラスト](#astra-62-illustration) (20)
 - [🎬 6.2 · ゲームとシーン](#astra-62-games-scenes) (35)
 - [🎬 6.2 · フロントエンドとモーション](#astra-62-front-end-motion) (31)
+
 - [関連リポジトリ](#related-repositories)
 - [クイックスタート](#quick-start)
 - [謝辞](#acknowledge)
-
-<a id="latest"></a>
-## 🆕 最新の事例 · 2026-12-14
-
-<details><summary>🎵 6.3 · 音楽制作と映像・音声の理解 · 18</summary>
-
-[#1181](usecases/ja/astra-63-1181.md) 音楽·Sound effects · [#1184](usecases/ja/astra-63-1184.md) 音楽·Beethoven’s Fifth · [#1195](usecases/ja/astra-63-1195.md) 解析·Car sounds · [#1198](usecases/ja/astra-63-1198.md) 解析·Writing and typing · [#1226](usecases/ja/astra-63-1226.md) 音楽·Bach light show · [#1231](usecases/ja/astra-63-1231.md) 音楽·Remastering · [#1251](usecases/ja/astra-63-1251.md) 音楽·Sound of Math · [#1267](usecases/ja/astra-63-1267.md) 音楽·Single beep · [#1273](usecases/ja/astra-63-1273.md) 音楽·Light and music · [#1283](usecases/ja/astra-63-1283.md) 音楽·Augmented guitar · [#1330](usecases/ja/astra-63-1330.md) 音楽·Around the World · [#1351](usecases/ja/astra-63-1351.md) 音楽·DJ transitions · [#1357](usecases/ja/astra-63-1357.md) 楽譜·Performance tablature · [#1375](usecases/ja/astra-63-1375.md) 楽譜·Guitar lesson · [#1396](usecases/ja/astra-63-1396.md) 解析·Writing sounds · [#1409](usecases/ja/astra-63-1409.md) 音楽·Math rock drums · [#1413](usecases/ja/astra-63-1413.md) 解析·Pen trajectory · [#1415](usecases/ja/astra-63-1415.md) 解析·Typing sounds
-
-</details>
-
-
-<details><summary>🎬 6.3 · コードによる映像制作とアニメーション · 39</summary>
-
-[#1179](usecases/ja/astra-63-1179.md) 短編·Space elevator · [#1189](usecases/ja/astra-63-1189.md) 広告·Single-prompt ad · [#1190](usecases/ja/astra-63-1190.md) 短編·Maricha · [#1197](usecases/ja/astra-63-1197.md) 短編·Theo · [#1206](usecases/ja/astra-63-1206.md) 短編·Subjective perspective · [#1215](usecases/ja/astra-63-1215.md) 広告·Google Photos · [#1216](usecases/ja/astra-63-1216.md) 短編·One-minute short · [#1221](usecases/ja/astra-63-1221.md) 短編·Istanbul timeline · [#1240](usecases/ja/astra-63-1240.md) 短編·Saudi Arabia · [#1241](usecases/ja/astra-63-1241.md) 短編·Seven cities · [#1254](usecases/ja/astra-63-1254.md) 広告·Apple concept · [#1258](usecases/ja/astra-63-1258.md) 短編·Two intelligences · [#1262](usecases/ja/astra-63-1262.md) 短編·The Body Remembers · [#1272](usecases/ja/astra-63-1272.md) 短編·Blender and score · [#1274](usecases/ja/astra-63-1274.md) 短編·Protagoras · [#1276](usecases/ja/astra-63-1276.md) 短編·Timun Mas · [#1279](usecases/ja/astra-63-1279.md) 短編·Ensemble tracking shot · [#1282](usecases/ja/astra-63-1282.md) 短編·Berlin timeline · [#1295](usecases/ja/astra-63-1295.md) 短編·Raw cut · [#1296](usecases/ja/astra-63-1296.md) 短編·Grandma · [#1304](usecases/ja/astra-63-1304.md) 短編·Football sequence · [#1306](usecases/ja/astra-63-1306.md) 短編·İki Kişilik Dünya · [#1307](usecases/ja/astra-63-1307.md) 短編·Machine perspective · [#1311](usecases/ja/astra-63-1311.md) 短編·Repeated brief · [#1317](usecases/ja/astra-63-1317.md) 広告·Launch concept · [#1334](usecases/ja/astra-63-1334.md) 短編·Starfish · [#1336](usecases/ja/astra-63-1336.md) 短編·Voice-over · [#1338](usecases/ja/astra-63-1338.md) 短編·One-turn comparison · [#1339](usecases/ja/astra-63-1339.md) 広告·Go · [#1355](usecases/ja/astra-63-1355.md) 短編·Acheron · [#1356](usecases/ja/astra-63-1356.md) 短編·Falcon flight · [#1363](usecases/ja/astra-63-1363.md) 短編·Refraction · [#1368](usecases/ja/astra-63-1368.md) 広告·Cornix · [#1386](usecases/ja/astra-63-1386.md) 短編·Style study · [#1390](usecases/ja/astra-63-1390.md) 短編·Narrated comic · [#1395](usecases/ja/astra-63-1395.md) 短編·Catalan parliament · [#1398](usecases/ja/astra-63-1398.md) 短編·Terminal animation · [#1406](usecases/ja/astra-63-1406.md) 短編·AI at work · [#1408](usecases/ja/astra-63-1408.md) 短編·Comic storyboard
-
-</details>
-
-
-<details><summary>✂ 6.3 · 動画編集と映像解析 · 21</summary>
-
-[#1187](usecases/ja/astra-63-1187.md) 編集·Touchdown · [#1193](usecases/ja/astra-63-1193.md) 編集·Monday dance · [#1204](usecases/ja/astra-63-1204.md) 編集·Frame continuity · [#1220](usecases/ja/astra-63-1220.md) 音楽映像·Trade Secrets · [#1224](usecases/ja/astra-63-1224.md) 解説·Tennis serve · [#1225](usecases/ja/astra-63-1225.md) 編集·Agent editing · [#1242](usecases/ja/astra-63-1242.md) 編集·Company montage · [#1259](usecases/ja/astra-63-1259.md) 解説·Pitch Replay · [#1286](usecases/ja/astra-63-1286.md) 編集·Opening sequence · [#1291](usecases/ja/astra-63-1291.md) 編集·Live-action effects · [#1303](usecases/ja/astra-63-1303.md) 編集·Visual understanding · [#1314](usecases/ja/astra-63-1314.md) 編集·Clip remix · [#1316](usecases/ja/astra-63-1316.md) 編集·Premiere workflow · [#1333](usecases/ja/astra-63-1333.md) 音楽映像·Code editing · [#1344](usecases/ja/astra-63-1344.md) 編集·Music montage · [#1360](usecases/ja/astra-63-1360.md) 編集·Project handoff · [#1376](usecases/ja/astra-63-1376.md) 解説·SoccerTrack V2 · [#1384](usecases/ja/astra-63-1384.md) 音楽映像·Song finishing · [#1402](usecases/ja/astra-63-1402.md) 解説·Paris 1993 · [#1407](usecases/ja/astra-63-1407.md) 編集·Timeline control · [#1418](usecases/ja/astra-63-1418.md) 編集·Opening credits
-
-</details>
-
-
-<details><summary>🧊 6.3 · 3Dモデリングと動きの再現 · 77</summary>
-
-[#1180](usecases/ja/astra-63-1180.md) 造形·Product rendering · [#1182](usecases/ja/astra-63-1182.md) 背景·Neo’s room · [#1183](usecases/ja/astra-63-1183.md) 背景·Underground garden · [#1185](usecases/ja/astra-63-1185.md) 動作·Illustration layers · [#1186](usecases/ja/astra-63-1186.md) 背景·Taj Mahal · [#1191](usecases/ja/astra-63-1191.md) 背景·Japanese temple · [#1192](usecases/ja/astra-63-1192.md) 造形·Ultramock · [#1199](usecases/ja/astra-63-1199.md) 動作·Game animation · [#1200](usecases/ja/astra-63-1200.md) 背景·Floor plan · [#1201](usecases/ja/astra-63-1201.md) 動作·Tennis rally · [#1208](usecases/ja/astra-63-1208.md) 背景·Open Water · [#1212](usecases/ja/astra-63-1212.md) 背景·Gaussian splats · [#1213](usecases/ja/astra-63-1213.md) 背景·San Francisco circuit · [#1218](usecases/ja/astra-63-1218.md) 造形·Shader test · [#1223](usecases/ja/astra-63-1223.md) 背景·Tropical island · [#1228](usecases/ja/astra-63-1228.md) 背景·VR movie set · [#1233](usecases/ja/astra-63-1233.md) 背景·Cincinnati 1848 · [#1234](usecases/ja/astra-63-1234.md) 背景·Village redesign · [#1238](usecases/ja/astra-63-1238.md) 造形·Elven ranger · [#1239](usecases/ja/astra-63-1239.md) 造形·Colosseum · [#1243](usecases/ja/astra-63-1243.md) 背景·Blender draft · [#1249](usecases/ja/astra-63-1249.md) 背景·Cyberpunk · [#1250](usecases/ja/astra-63-1250.md) 動作·Clip Studio Paint · [#1253](usecases/ja/astra-63-1253.md) 背景·Environment mockup · [#1255](usecases/ja/astra-63-1255.md) 背景·Paris Metro · [#1260](usecases/ja/astra-63-1260.md) 背景·Quest 3 · [#1263](usecases/ja/astra-63-1263.md) 動作·Handwriting · [#1264](usecases/ja/astra-63-1264.md) 背景·Property tour · [#1268](usecases/ja/astra-63-1268.md) 背景·Unreal and Blender · [#1269](usecases/ja/astra-63-1269.md) 造形·Game character · [#1270](usecases/ja/astra-63-1270.md) 背景·Volumetric clouds · [#1275](usecases/ja/astra-63-1275.md) 背景·Martand Sun Temple · [#1277](usecases/ja/astra-63-1277.md) 背景·Mar del Plata · [#1281](usecases/ja/astra-63-1281.md) 背景·Garden walkthrough · [#1284](usecases/ja/astra-63-1284.md) 造形·Unity study · [#1285](usecases/ja/astra-63-1285.md) 背景·Unreal production · [#1293](usecases/ja/astra-63-1293.md) 背景·Clouds · [#1297](usecases/ja/astra-63-1297.md) 背景·Orbital city · [#1301](usecases/ja/astra-63-1301.md) 造形·Rolex Daytona · [#1308](usecases/ja/astra-63-1308.md) 背景·Extended Blender render · [#1309](usecases/ja/astra-63-1309.md) 背景·Castle flythrough · [#1310](usecases/ja/astra-63-1310.md) 背景·Parallax · [#1313](usecases/ja/astra-63-1313.md) 造形·Apartment scan · [#1315](usecases/ja/astra-63-1315.md) 造形·Terrain materials · [#1318](usecases/ja/astra-63-1318.md) 造形·Character face · [#1321](usecases/ja/astra-63-1321.md) 造形·Character reference · [#1323](usecases/ja/astra-63-1323.md) 動作·Catch · [#1324](usecases/ja/astra-63-1324.md) 動作·Hand anatomy · [#1325](usecases/ja/astra-63-1325.md) 造形·Chibi character · [#1329](usecases/ja/astra-63-1329.md) 背景·Mixed reality · [#1331](usecases/ja/astra-63-1331.md) 動作·Pencil doodle · [#1337](usecases/ja/astra-63-1337.md) 造形·1995 computer · [#1341](usecases/ja/astra-63-1341.md) 造形·Muse avatar · [#1345](usecases/ja/astra-63-1345.md) 動作·Air writing · [#1347](usecases/ja/astra-63-1347.md) 造形·Femme sœur · [#1348](usecases/ja/astra-63-1348.md) 背景·Web panorama · [#1353](usecases/ja/astra-63-1353.md) 背景·Exhibition · [#1354](usecases/ja/astra-63-1354.md) 背景·Indirect light · [#1359](usecases/ja/astra-63-1359.md) 背景·Walkable space · [#1369](usecases/ja/astra-63-1369.md) 背景·Yuanmingyuan · [#1370](usecases/ja/astra-63-1370.md) 造形·Character turnarounds · [#1371](usecases/ja/astra-63-1371.md) 背景·Procedural buildings · [#1372](usecases/ja/astra-63-1372.md) 背景·Morocco map · [#1373](usecases/ja/astra-63-1373.md) 動作·Dance skeleton · [#1374](usecases/ja/astra-63-1374.md) 背景·One-photo Blender · [#1378](usecases/ja/astra-63-1378.md) 背景·Shinjuku Station · [#1379](usecases/ja/astra-63-1379.md) 背景·Brihadeeswara Temple · [#1385](usecases/ja/astra-63-1385.md) 動作·Canvas tracing · [#1388](usecases/ja/astra-63-1388.md) 背景·Solana Galleria · [#1389](usecases/ja/astra-63-1389.md) 動作·K-pop · [#1392](usecases/ja/astra-63-1392.md) 背景·Shenzhen · [#1393](usecases/ja/astra-63-1393.md) 動作·Stage positions · [#1401](usecases/ja/astra-63-1401.md) 動作·Moving illustration · [#1403](usecases/ja/astra-63-1403.md) 造形·Painted character · [#1414](usecases/ja/astra-63-1414.md) 動作·Bear expression · [#1420](usecases/ja/astra-63-1420.md) 造形·Curved surfaces · [#1422](usecases/ja/astra-63-1422.md) 背景·Grass
-
-</details>
-
-
-<details><summary>🎮 6.3 · ゲームとインタラクティブな世界 · 40</summary>
-
-[#1178](usecases/ja/astra-63-1178.md) ゲーム·Godspeed · [#1188](usecases/ja/astra-63-1188.md) ゲーム·Spawn iteration · [#1194](usecases/ja/astra-63-1194.md) ゲーム·Mobile game pair · [#1205](usecases/ja/astra-63-1205.md) ゲーム·Superhero flight · [#1207](usecases/ja/astra-63-1207.md) ゲーム·Action RPG · [#1209](usecases/ja/astra-63-1209.md) ゲーム·Pension satire · [#1210](usecases/ja/astra-63-1210.md) ゲーム·Marseille · [#1211](usecases/ja/astra-63-1211.md) ゲーム·Supermarket training · [#1214](usecases/ja/astra-63-1214.md) ゲーム·In-game footage · [#1217](usecases/ja/astra-63-1217.md) ゲーム·City layout · [#1219](usecases/ja/astra-63-1219.md) ゲーム·Third-person strategy · [#1222](usecases/ja/astra-63-1222.md) ゲーム·Agent comparison · [#1230](usecases/ja/astra-63-1230.md) ゲーム·Persistent mode · [#1232](usecases/ja/astra-63-1232.md) ゲーム·Rapid prototype · [#1235](usecases/ja/astra-63-1235.md) ゲーム·C++ recreation · [#1236](usecases/ja/astra-63-1236.md) ゲーム·Pro wrestling · [#1248](usecases/ja/astra-63-1248.md) ゲーム·Overnight game · [#1252](usecases/ja/astra-63-1252.md) ゲーム·Linux motion drivers · [#1256](usecases/ja/astra-63-1256.md) ゲーム·Snowboarding · [#1257](usecases/ja/astra-63-1257.md) ゲーム·Offline campaign · [#1271](usecases/ja/astra-63-1271.md) 構想·Arcade sequel · [#1287](usecases/ja/astra-63-1287.md) ゲーム·Short session · [#1288](usecases/ja/astra-63-1288.md) ゲーム·Parkour · [#1289](usecases/ja/astra-63-1289.md) ゲーム·Expeditions · [#1298](usecases/ja/astra-63-1298.md) ゲーム·Half-hour prototype · [#1299](usecases/ja/astra-63-1299.md) ゲーム·Overnight build · [#1319](usecases/ja/astra-63-1319.md) ゲーム·TNT Run · [#1322](usecases/ja/astra-63-1322.md) ゲーム·Coordinated agents · [#1328](usecases/ja/astra-63-1328.md) ゲーム·Cozy world · [#1343](usecases/ja/astra-63-1343.md) ゲーム·Mecha flight · [#1349](usecases/ja/astra-63-1349.md) ゲーム·Motion seat test · [#1358](usecases/ja/astra-63-1358.md) ゲーム·Open world · [#1361](usecases/ja/astra-63-1361.md) ゲーム·Music-led prototype · [#1364](usecases/ja/astra-63-1364.md) ゲーム·Single-file 3D · [#1387](usecases/ja/astra-63-1387.md) ゲーム·Mini-games · [#1391](usecases/ja/astra-63-1391.md) ゲーム·Space docking · [#1394](usecases/ja/astra-63-1394.md) ゲーム·Unity prototype · [#1397](usecases/ja/astra-63-1397.md) ゲーム·Reference screenshot · [#1404](usecases/ja/astra-63-1404.md) ゲーム·Quest system · [#1419](usecases/ja/astra-63-1419.md) ゲーム·Fighting demo
-
-</details>
-
-
-<details><summary>💻 6.3 · プログラミングと専門シミュレーション · 18</summary>
-
-[#1202](usecases/ja/astra-63-1202.md) 検証·Industry atlas · [#1227](usecases/ja/astra-63-1227.md) 模擬·Soft bodies · [#1245](usecases/ja/astra-63-1245.md) 検証·Arithmetic progressions · [#1261](usecases/ja/astra-63-1261.md) 検証·Agent coordination · [#1265](usecases/ja/astra-63-1265.md) 検証·GLSL collection · [#1280](usecases/ja/astra-63-1280.md) 検証·TidyBot · [#1305](usecases/ja/astra-63-1305.md) 検証·XQCBench · [#1312](usecases/ja/astra-63-1312.md) 検証·Dexterous hands · [#1320](usecases/ja/astra-63-1320.md) 検証·Rubik’s Cube · [#1342](usecases/ja/astra-63-1342.md) 模擬·Siege · [#1346](usecases/ja/astra-63-1346.md) 検証·Foliage palette · [#1350](usecases/ja/astra-63-1350.md) 模擬·Browser water · [#1365](usecases/ja/astra-63-1365.md) 模擬·Eight-string guitar · [#1366](usecases/ja/astra-63-1366.md) 検証·ESP32 · [#1400](usecases/ja/astra-63-1400.md) 検証·Parallel effects · [#1411](usecases/ja/astra-63-1411.md) 検証·Machine code · [#1417](usecases/ja/astra-63-1417.md) 模擬·Robot pianist · [#1421](usecases/ja/astra-63-1421.md) 模擬·Path tracing
-
-</details>
-
-
-<details><summary>📱 6.3 · UIとプロダクトデザイン · 13</summary>
-
-[#1196](usecases/ja/astra-63-1196.md) 画面·iPhone walkthrough · [#1244](usecases/ja/astra-63-1244.md) 画面·Typography brushes · [#1247](usecases/ja/astra-63-1247.md) 画面·Mobile screen · [#1300](usecases/ja/astra-63-1300.md) 画面·Hamido · [#1302](usecases/ja/astra-63-1302.md) 画面·Omarchy · [#1326](usecases/ja/astra-63-1326.md) 画面·Cape · [#1327](usecases/ja/astra-63-1327.md) 画面·Radar viewer · [#1340](usecases/ja/astra-63-1340.md) 画面·Draw in 3D · [#1352](usecases/ja/astra-63-1352.md) 画面·Character editor · [#1362](usecases/ja/astra-63-1362.md) 画面·Cosmic interface · [#1377](usecases/ja/astra-63-1377.md) 画面·Real estate hero · [#1380](usecases/ja/astra-63-1380.md) 画面·Kitchen dashboard · [#1412](usecases/ja/astra-63-1412.md) 画面·Rhythm chart
-
-</details>
-
-
-<details><summary>🎨 6.3 · イラストとビジュアルアート · 19</summary>
-
-[#1203](usecases/ja/astra-63-1203.md) 作画·Drawing timelapse · [#1229](usecases/ja/astra-63-1229.md) 作画·Mona Lisa · [#1237](usecases/ja/astra-63-1237.md) 作画·Drawing reconstruction · [#1246](usecases/ja/astra-63-1246.md) 作画·Design comparison · [#1266](usecases/ja/astra-63-1266.md) 作画·Particle motion · [#1278](usecases/ja/astra-63-1278.md) 作画·Quantum branding · [#1290](usecases/ja/astra-63-1290.md) 作画·Abstract visualization · [#1292](usecases/ja/astra-63-1292.md) 作画·Campaign concepts · [#1294](usecases/ja/astra-63-1294.md) 作画·Process comparison · [#1332](usecases/ja/astra-63-1332.md) 作画·Clip Studio drawing · [#1335](usecases/ja/astra-63-1335.md) 作画·Bead patterns · [#1367](usecases/ja/astra-63-1367.md) 作画·SRAM · [#1381](usecases/ja/astra-63-1381.md) 作画·Research diagram · [#1382](usecases/ja/astra-63-1382.md) 作画·Drawing study · [#1383](usecases/ja/astra-63-1383.md) 作画·Banquet · [#1399](usecases/ja/astra-63-1399.md) 作画·Video thumbnail · [#1405](usecases/ja/astra-63-1405.md) 作画·Character sketch · [#1410](usecases/ja/astra-63-1410.md) 作画·Ambigrams · [#1416](usecases/ja/astra-63-1416.md) 作画·Horse mosaic
-
-</details>
-
 
 <a id="astra-63-tools"></a>
 <details>

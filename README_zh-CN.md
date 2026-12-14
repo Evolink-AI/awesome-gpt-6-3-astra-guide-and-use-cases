@@ -43,9 +43,7 @@
 <a id="menu"></a>
 ## 📑 目录
 
-[🆕 最新案例](#latest) (245) · [🛠 按工具找案例](#astra-63-tools)
-
-[#1178 游戏·Godspeed](usecases/zh-CN/astra-63-1178.md) · [#1179 短片·太空电梯](usecases/zh-CN/astra-63-1179.md) · [#1180 建模·产品渲染](usecases/zh-CN/astra-63-1180.md)
+[🛠 按工具找案例](#astra-63-tools)
 
 **GPT-6.3 Astra · 1281**
 
@@ -66,68 +64,10 @@
 - [🎬 6.2 · 插画](#astra-62-illustration) (20)
 - [🎬 6.2 · 游戏与场景](#astra-62-games-scenes) (35)
 - [🎬 6.2 · 前端与动态设计](#astra-62-front-end-motion) (31)
+
 - [相关仓库](#related-repositories)
 - [快速开始](#quick-start)
 - [致谢](#acknowledge)
-
-<a id="latest"></a>
-## 🆕 最新案例 · 2026-12-14
-
-<details><summary>🎵 6.3 · 音乐创作与视听理解 · 18</summary>
-
-[#1181](usecases/zh-CN/astra-63-1181.md) 音乐·合成音效 · [#1184](usecases/zh-CN/astra-63-1184.md) 音乐·贝多芬第五交响曲 · [#1195](usecases/zh-CN/astra-63-1195.md) 视听·汽车音效 · [#1198](usecases/zh-CN/astra-63-1198.md) 视听·书写与打字 · [#1226](usecases/zh-CN/astra-63-1226.md) 音乐·巴赫灯光秀 · [#1231](usecases/zh-CN/astra-63-1231.md) 音乐·重制 · [#1251](usecases/zh-CN/astra-63-1251.md) 音乐·数学之声 · [#1267](usecases/zh-CN/astra-63-1267.md) 音乐·单个提示音 · [#1273](usecases/zh-CN/astra-63-1273.md) 音乐·音乐与灯光 · [#1283](usecases/zh-CN/astra-63-1283.md) 音乐·吉他伴奏 · [#1330](usecases/zh-CN/astra-63-1330.md) 音乐·Around the World · [#1351](usecases/zh-CN/astra-63-1351.md) 音乐·DJ转场 · [#1357](usecases/zh-CN/astra-63-1357.md) 乐谱·演奏转六线谱 · [#1375](usecases/zh-CN/astra-63-1375.md) 乐谱·吉他教学 · [#1396](usecases/zh-CN/astra-63-1396.md) 视听·书写声音 · [#1409](usecases/zh-CN/astra-63-1409.md) 音乐·数学摇滚鼓点 · [#1413](usecases/zh-CN/astra-63-1413.md) 视听·笔杆轨迹 · [#1415](usecases/zh-CN/astra-63-1415.md) 视听·键盘敲击声
-
-</details>
-
-
-<details><summary>🎬 6.3 · 代码渲染与动画制作 · 39</summary>
-
-[#1179](usecases/zh-CN/astra-63-1179.md) 短片·太空电梯 · [#1189](usecases/zh-CN/astra-63-1189.md) 宣传片·单条提示词广告 · [#1190](usecases/zh-CN/astra-63-1190.md) 短片·Maricha · [#1197](usecases/zh-CN/astra-63-1197.md) 短片·Theo · [#1206](usecases/zh-CN/astra-63-1206.md) 短片·第一视角 · [#1215](usecases/zh-CN/astra-63-1215.md) 宣传片·Google Photos · [#1216](usecases/zh-CN/astra-63-1216.md) 短片·一分钟短片 · [#1221](usecases/zh-CN/astra-63-1221.md) 短片·伊斯坦布尔变迁 · [#1240](usecases/zh-CN/astra-63-1240.md) 短片·沙特阿拉伯 · [#1241](usecases/zh-CN/astra-63-1241.md) 短片·七座城市 · [#1254](usecases/zh-CN/astra-63-1254.md) 宣传片·苹果产品概念 · [#1258](usecases/zh-CN/astra-63-1258.md) 短片·两种智能 · [#1262](usecases/zh-CN/astra-63-1262.md) 短片·The Body Remembers · [#1272](usecases/zh-CN/astra-63-1272.md) 短片·Blender与配乐 · [#1274](usecases/zh-CN/astra-63-1274.md) 短片·Protagoras · [#1276](usecases/zh-CN/astra-63-1276.md) 短片·Timun Mas · [#1279](usecases/zh-CN/astra-63-1279.md) 短片·群像跟拍 · [#1282](usecases/zh-CN/astra-63-1282.md) 短片·柏林变迁 · [#1295](usecases/zh-CN/astra-63-1295.md) 短片·粗剪 · [#1296](usecases/zh-CN/astra-63-1296.md) 短片·奶奶 · [#1304](usecases/zh-CN/astra-63-1304.md) 短片·足球片段 · [#1306](usecases/zh-CN/astra-63-1306.md) 短片·İki Kişilik Dünya · [#1307](usecases/zh-CN/astra-63-1307.md) 短片·机器视角 · [#1311](usecases/zh-CN/astra-63-1311.md) 短片·相同任务复测 · [#1317](usecases/zh-CN/astra-63-1317.md) 宣传片·发布创意 · [#1334](usecases/zh-CN/astra-63-1334.md) 短片·海星 · [#1336](usecases/zh-CN/astra-63-1336.md) 短片·旁白配音 · [#1338](usecases/zh-CN/astra-63-1338.md) 短片·单轮结果对比 · [#1339](usecases/zh-CN/astra-63-1339.md) 宣传片·围棋宣传片 · [#1355](usecases/zh-CN/astra-63-1355.md) 短片·黄泉 · [#1356](usecases/zh-CN/astra-63-1356.md) 短片·猎鹰视角 · [#1363](usecases/zh-CN/astra-63-1363.md) 短片·Refraction · [#1368](usecases/zh-CN/astra-63-1368.md) 宣传片·Cornix · [#1386](usecases/zh-CN/astra-63-1386.md) 短片·风格实验 · [#1390](usecases/zh-CN/astra-63-1390.md) 短片·有声漫画 · [#1395](usecases/zh-CN/astra-63-1395.md) 短片·加泰罗尼亚议会 · [#1398](usecases/zh-CN/astra-63-1398.md) 短片·终端动画 · [#1406](usecases/zh-CN/astra-63-1406.md) 短片·当AI走进办公室 · [#1408](usecases/zh-CN/astra-63-1408.md) 短片·漫画分镜
-
-</details>
-
-
-<details><summary>✂ 6.3 · 视频剪辑与理解 · 21</summary>
-
-[#1187](usecases/zh-CN/astra-63-1187.md) 剪辑·橄榄球达阵 · [#1193](usecases/zh-CN/astra-63-1193.md) 剪辑·周一舞曲 · [#1204](usecases/zh-CN/astra-63-1204.md) 剪辑·帧间连续性 · [#1220](usecases/zh-CN/astra-63-1220.md) MV剪辑·Trade Secrets · [#1224](usecases/zh-CN/astra-63-1224.md) 复盘·网球发球 · [#1225](usecases/zh-CN/astra-63-1225.md) 剪辑·智能体剪辑 · [#1242](usecases/zh-CN/astra-63-1242.md) 剪辑·企业混剪 · [#1259](usecases/zh-CN/astra-63-1259.md) 复盘·投球回放 · [#1286](usecases/zh-CN/astra-63-1286.md) 剪辑·开场段落 · [#1291](usecases/zh-CN/astra-63-1291.md) 剪辑·实拍特效 · [#1303](usecases/zh-CN/astra-63-1303.md) 剪辑·视觉理解 · [#1314](usecases/zh-CN/astra-63-1314.md) 剪辑·片段混剪 · [#1316](usecases/zh-CN/astra-63-1316.md) 剪辑·Premiere剪辑流程 · [#1333](usecases/zh-CN/astra-63-1333.md) MV剪辑·用代码剪辑 · [#1344](usecases/zh-CN/astra-63-1344.md) 剪辑·音乐混剪 · [#1360](usecases/zh-CN/astra-63-1360.md) 剪辑·可编辑工程 · [#1376](usecases/zh-CN/astra-63-1376.md) 复盘·SoccerTrack V2 · [#1384](usecases/zh-CN/astra-63-1384.md) MV剪辑·歌曲后期 · [#1402](usecases/zh-CN/astra-63-1402.md) 复盘·巴黎1993 · [#1407](usecases/zh-CN/astra-63-1407.md) 剪辑·时间轴控制 · [#1418](usecases/zh-CN/astra-63-1418.md) 剪辑·片头字幕
-
-</details>
-
-
-<details><summary>🧊 6.3 · 3D 建模与动作复刻 · 77</summary>
-
-[#1180](usecases/zh-CN/astra-63-1180.md) 建模·产品渲染 · [#1182](usecases/zh-CN/astra-63-1182.md) 场景·尼奥的房间 · [#1183](usecases/zh-CN/astra-63-1183.md) 场景·地下花园 · [#1185](usecases/zh-CN/astra-63-1185.md) 动作·插画分层 · [#1186](usecases/zh-CN/astra-63-1186.md) 场景·泰姬陵 · [#1191](usecases/zh-CN/astra-63-1191.md) 场景·日本寺院 · [#1192](usecases/zh-CN/astra-63-1192.md) 建模·Ultramock · [#1199](usecases/zh-CN/astra-63-1199.md) 动作·游戏动画 · [#1200](usecases/zh-CN/astra-63-1200.md) 场景·从平面图到室内漫游 · [#1201](usecases/zh-CN/astra-63-1201.md) 动作·网球对拉 · [#1208](usecases/zh-CN/astra-63-1208.md) 场景·Open Water · [#1212](usecases/zh-CN/astra-63-1212.md) 场景·高斯泼溅 · [#1213](usecases/zh-CN/astra-63-1213.md) 场景·旧金山赛道 · [#1218](usecases/zh-CN/astra-63-1218.md) 建模·着色器实验 · [#1223](usecases/zh-CN/astra-63-1223.md) 场景·热带岛屿 · [#1228](usecases/zh-CN/astra-63-1228.md) 场景·用VR走进电影 · [#1233](usecases/zh-CN/astra-63-1233.md) 场景·辛辛那提1848 · [#1234](usecases/zh-CN/astra-63-1234.md) 场景·村庄改造 · [#1238](usecases/zh-CN/astra-63-1238.md) 建模·精灵游侠 · [#1239](usecases/zh-CN/astra-63-1239.md) 建模·古罗马斗兽场 · [#1243](usecases/zh-CN/astra-63-1243.md) 场景·Blender初稿 · [#1249](usecases/zh-CN/astra-63-1249.md) 场景·赛博朋克 · [#1250](usecases/zh-CN/astra-63-1250.md) 动作·Clip Studio Paint · [#1253](usecases/zh-CN/astra-63-1253.md) 场景·环境原型 · [#1255](usecases/zh-CN/astra-63-1255.md) 场景·巴黎地铁 · [#1260](usecases/zh-CN/astra-63-1260.md) 场景·Quest 3 · [#1263](usecases/zh-CN/astra-63-1263.md) 动作·笔迹还原 · [#1264](usecases/zh-CN/astra-63-1264.md) 场景·房屋导览 · [#1268](usecases/zh-CN/astra-63-1268.md) 场景·虚幻引擎与Blender · [#1269](usecases/zh-CN/astra-63-1269.md) 建模·游戏角色 · [#1270](usecases/zh-CN/astra-63-1270.md) 场景·体积云 · [#1275](usecases/zh-CN/astra-63-1275.md) 场景·马尔坦德太阳神庙 · [#1277](usecases/zh-CN/astra-63-1277.md) 场景·马德普拉塔 · [#1281](usecases/zh-CN/astra-63-1281.md) 场景·花园漫游 · [#1284](usecases/zh-CN/astra-63-1284.md) 建模·Unity实验 · [#1285](usecases/zh-CN/astra-63-1285.md) 场景·虚幻引擎制作 · [#1293](usecases/zh-CN/astra-63-1293.md) 场景·云海 · [#1297](usecases/zh-CN/astra-63-1297.md) 场景·轨道城市 · [#1301](usecases/zh-CN/astra-63-1301.md) 建模·劳力士迪通拿 · [#1308](usecases/zh-CN/astra-63-1308.md) 场景·Blender长时渲染 · [#1309](usecases/zh-CN/astra-63-1309.md) 场景·飞越城堡 · [#1310](usecases/zh-CN/astra-63-1310.md) 场景·视差效果 · [#1313](usecases/zh-CN/astra-63-1313.md) 建模·公寓扫描 · [#1315](usecases/zh-CN/astra-63-1315.md) 建模·地形材质 · [#1318](usecases/zh-CN/astra-63-1318.md) 建模·角色面部 · [#1321](usecases/zh-CN/astra-63-1321.md) 建模·角色参考 · [#1323](usecases/zh-CN/astra-63-1323.md) 动作·小狗接球 · [#1324](usecases/zh-CN/astra-63-1324.md) 动作·手部结构 · [#1325](usecases/zh-CN/astra-63-1325.md) 建模·迷你角色 · [#1329](usecases/zh-CN/astra-63-1329.md) 场景·混合现实 · [#1331](usecases/zh-CN/astra-63-1331.md) 动作·铅笔涂鸦 · [#1337](usecases/zh-CN/astra-63-1337.md) 建模·复古电脑 · [#1341](usecases/zh-CN/astra-63-1341.md) 建模·Muse虚拟形象 · [#1345](usecases/zh-CN/astra-63-1345.md) 动作·凌空书写 · [#1347](usecases/zh-CN/astra-63-1347.md) 建模·Femme sœur · [#1348](usecases/zh-CN/astra-63-1348.md) 场景·网页全景 · [#1353](usecases/zh-CN/astra-63-1353.md) 场景·展览复原 · [#1354](usecases/zh-CN/astra-63-1354.md) 场景·间接光照 · [#1359](usecases/zh-CN/astra-63-1359.md) 场景·自由漫游 · [#1369](usecases/zh-CN/astra-63-1369.md) 场景·圆明园 · [#1370](usecases/zh-CN/astra-63-1370.md) 建模·角色多视图 · [#1371](usecases/zh-CN/astra-63-1371.md) 场景·程序化建筑 · [#1372](usecases/zh-CN/astra-63-1372.md) 场景·摩洛哥地图 · [#1373](usecases/zh-CN/astra-63-1373.md) 动作·舞蹈骨骼 · [#1374](usecases/zh-CN/astra-63-1374.md) 场景·单图还原场景 · [#1378](usecases/zh-CN/astra-63-1378.md) 场景·新宿站 · [#1379](usecases/zh-CN/astra-63-1379.md) 场景·布里哈迪斯瓦拉神庙 · [#1385](usecases/zh-CN/astra-63-1385.md) 动作·画布描摹 · [#1388](usecases/zh-CN/astra-63-1388.md) 场景·Solana Galleria · [#1389](usecases/zh-CN/astra-63-1389.md) 动作·韩舞动作 · [#1392](usecases/zh-CN/astra-63-1392.md) 场景·深圳 · [#1393](usecases/zh-CN/astra-63-1393.md) 动作·舞台走位 · [#1401](usecases/zh-CN/astra-63-1401.md) 动作·动态插画 · [#1403](usecases/zh-CN/astra-63-1403.md) 建模·手绘风角色 · [#1414](usecases/zh-CN/astra-63-1414.md) 动作·小熊表情 · [#1420](usecases/zh-CN/astra-63-1420.md) 建模·曲面建模 · [#1422](usecases/zh-CN/astra-63-1422.md) 场景·草地
-
-</details>
-
-
-<details><summary>🎮 6.3 · 游戏与交互世界 · 40</summary>
-
-[#1178](usecases/zh-CN/astra-63-1178.md) 游戏·Godspeed · [#1188](usecases/zh-CN/astra-63-1188.md) 游戏·Spawn迭代 · [#1194](usecases/zh-CN/astra-63-1194.md) 游戏·两款手机游戏 · [#1205](usecases/zh-CN/astra-63-1205.md) 游戏·超级英雄飞行 · [#1207](usecases/zh-CN/astra-63-1207.md) 游戏·动作角色扮演 · [#1209](usecases/zh-CN/astra-63-1209.md) 游戏·养老金讽刺短片 · [#1210](usecases/zh-CN/astra-63-1210.md) 游戏·马赛 · [#1211](usecases/zh-CN/astra-63-1211.md) 游戏·超市购物练习 · [#1214](usecases/zh-CN/astra-63-1214.md) 游戏·游戏实录 · [#1217](usecases/zh-CN/astra-63-1217.md) 游戏·城市布局 · [#1219](usecases/zh-CN/astra-63-1219.md) 游戏·第三人称策略 · [#1222](usecases/zh-CN/astra-63-1222.md) 游戏·智能体对比 · [#1230](usecases/zh-CN/astra-63-1230.md) 游戏·持续模式 · [#1232](usecases/zh-CN/astra-63-1232.md) 游戏·快速原型 · [#1235](usecases/zh-CN/astra-63-1235.md) 游戏·C++复现 · [#1236](usecases/zh-CN/astra-63-1236.md) 游戏·职业摔角 · [#1248](usecases/zh-CN/astra-63-1248.md) 游戏·一夜完成的游戏 · [#1252](usecases/zh-CN/astra-63-1252.md) 游戏·Linux动感座椅驱动 · [#1256](usecases/zh-CN/astra-63-1256.md) 游戏·单板滑雪 · [#1257](usecases/zh-CN/astra-63-1257.md) 游戏·离线战役 · [#1271](usecases/zh-CN/astra-63-1271.md) 概念片·街机续作设想 · [#1287](usecases/zh-CN/astra-63-1287.md) 游戏·短时创作 · [#1288](usecases/zh-CN/astra-63-1288.md) 游戏·跑酷 · [#1289](usecases/zh-CN/astra-63-1289.md) 游戏·探险 · [#1298](usecases/zh-CN/astra-63-1298.md) 游戏·半小时原型 · [#1299](usecases/zh-CN/astra-63-1299.md) 游戏·通宵开发 · [#1319](usecases/zh-CN/astra-63-1319.md) 游戏·TNT Run · [#1322](usecases/zh-CN/astra-63-1322.md) 游戏·多智能体协同 · [#1328](usecases/zh-CN/astra-63-1328.md) 游戏·温馨世界 · [#1343](usecases/zh-CN/astra-63-1343.md) 游戏·机甲飞行 · [#1349](usecases/zh-CN/astra-63-1349.md) 游戏·动感座椅实测 · [#1358](usecases/zh-CN/astra-63-1358.md) 游戏·开放世界 · [#1361](usecases/zh-CN/astra-63-1361.md) 游戏·配乐驱动的原型 · [#1364](usecases/zh-CN/astra-63-1364.md) 游戏·单文件三维游戏 · [#1387](usecases/zh-CN/astra-63-1387.md) 游戏·小游戏合集 · [#1391](usecases/zh-CN/astra-63-1391.md) 游戏·太空对接 · [#1394](usecases/zh-CN/astra-63-1394.md) 游戏·Unity原型 · [#1397](usecases/zh-CN/astra-63-1397.md) 游戏·截图参考 · [#1404](usecases/zh-CN/astra-63-1404.md) 游戏·任务系统 · [#1419](usecases/zh-CN/astra-63-1419.md) 游戏·格斗演示
-
-</details>
-
-
-<details><summary>💻 6.3 · 编程与专业模拟 · 18</summary>
-
-[#1202](usecases/zh-CN/astra-63-1202.md) 实验·产业地图 · [#1227](usecases/zh-CN/astra-63-1227.md) 模拟·软体形变 · [#1245](usecases/zh-CN/astra-63-1245.md) 实验·等差数列 · [#1261](usecases/zh-CN/astra-63-1261.md) 实验·智能体协作 · [#1265](usecases/zh-CN/astra-63-1265.md) 实验·GLSL合集 · [#1280](usecases/zh-CN/astra-63-1280.md) 实验·TidyBot · [#1305](usecases/zh-CN/astra-63-1305.md) 实验·XQCBench · [#1312](usecases/zh-CN/astra-63-1312.md) 实验·灵巧手 · [#1320](usecases/zh-CN/astra-63-1320.md) 实验·魔方 · [#1342](usecases/zh-CN/astra-63-1342.md) 模拟·攻城场景 · [#1346](usecases/zh-CN/astra-63-1346.md) 实验·植被笔刷 · [#1350](usecases/zh-CN/astra-63-1350.md) 模拟·浏览器水面 · [#1365](usecases/zh-CN/astra-63-1365.md) 模拟·八弦吉他 · [#1366](usecases/zh-CN/astra-63-1366.md) 实验·ESP32 · [#1400](usecases/zh-CN/astra-63-1400.md) 实验·并行生成特效 · [#1411](usecases/zh-CN/astra-63-1411.md) 实验·机器码 · [#1417](usecases/zh-CN/astra-63-1417.md) 模拟·机器人钢琴家 · [#1421](usecases/zh-CN/astra-63-1421.md) 模拟·路径追踪
-
-</details>
-
-
-<details><summary>📱 6.3 · UI 与产品设计 · 13</summary>
-
-[#1196](usecases/zh-CN/astra-63-1196.md) 界面·iPhone操作演示 · [#1244](usecases/zh-CN/astra-63-1244.md) 界面·字体笔刷 · [#1247](usecases/zh-CN/astra-63-1247.md) 界面·手机界面 · [#1300](usecases/zh-CN/astra-63-1300.md) 界面·Hamido · [#1302](usecases/zh-CN/astra-63-1302.md) 界面·Omarchy · [#1326](usecases/zh-CN/astra-63-1326.md) 界面·Cape · [#1327](usecases/zh-CN/astra-63-1327.md) 界面·雷达查看器 · [#1340](usecases/zh-CN/astra-63-1340.md) 界面·三维绘图 · [#1352](usecases/zh-CN/astra-63-1352.md) 界面·角色编辑器 · [#1362](usecases/zh-CN/astra-63-1362.md) 界面·宇宙主题界面 · [#1377](usecases/zh-CN/astra-63-1377.md) 界面·地产网站首屏 · [#1380](usecases/zh-CN/astra-63-1380.md) 界面·厨房智能家居面板 · [#1412](usecases/zh-CN/astra-63-1412.md) 界面·节奏谱面
-
-</details>
-
-
-<details><summary>🎨 6.3 · 插画与视觉创作 · 19</summary>
-
-[#1203](usecases/zh-CN/astra-63-1203.md) 插画·绘画延时记录 · [#1229](usecases/zh-CN/astra-63-1229.md) 插画·蒙娜丽莎 · [#1237](usecases/zh-CN/astra-63-1237.md) 插画·绘画过程还原 · [#1246](usecases/zh-CN/astra-63-1246.md) 插画·设计对照 · [#1266](usecases/zh-CN/astra-63-1266.md) 插画·粒子运动 · [#1278](usecases/zh-CN/astra-63-1278.md) 插画·量子品牌设计 · [#1290](usecases/zh-CN/astra-63-1290.md) 插画·抽象可视化 · [#1292](usecases/zh-CN/astra-63-1292.md) 插画·营销创意 · [#1294](usecases/zh-CN/astra-63-1294.md) 插画·创作流程对比 · [#1332](usecases/zh-CN/astra-63-1332.md) 插画·Clip·Studio绘画 · [#1335](usecases/zh-CN/astra-63-1335.md) 插画·拼豆图纸 · [#1367](usecases/zh-CN/astra-63-1367.md) 插画·SRAM · [#1381](usecases/zh-CN/astra-63-1381.md) 插画·论文流程图 · [#1382](usecases/zh-CN/astra-63-1382.md) 插画·绘画练习 · [#1383](usecases/zh-CN/astra-63-1383.md) 插画·宴会 · [#1399](usecases/zh-CN/astra-63-1399.md) 插画·视频封面 · [#1405](usecases/zh-CN/astra-63-1405.md) 插画·角色速写 · [#1410](usecases/zh-CN/astra-63-1410.md) 插画·双向文字 · [#1416](usecases/zh-CN/astra-63-1416.md) 插画·万马拼图
-
-</details>
-
 
 <a id="astra-63-tools"></a>
 <details>

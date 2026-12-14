@@ -2,7 +2,7 @@
 
 ## 2026-12-14
 
-Added 245 GPT-6.3 Astra demos (cases 1178–1422). The menu links to recent additions, tools and all twelve collections. Each edition keeps its earlier case links. Each category shows up to 50 cards by X likes, with links to all remaining cards and individual case pages. Seven GPT-6.3 categories include video highlights.
+Added 245 GPT-6.3 Astra demos (cases 1178–1422). The menu links to tools and all twelve collections. Each edition keeps its earlier case links. Each category shows up to 50 cards by X likes, with links to all remaining cards and individual case pages. Seven GPT-6.3 categories include video highlights.
 
 ## 2026-12-13
 
