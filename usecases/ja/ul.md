@@ -1,7 +1,7 @@
 <a id="case-1101"></a>
 ### 事例 1101: [作画·Branding](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@jiayuan_jy](https://x.com/jiayuan_jy))
 
-[一覧に戻る](../../README_ja.md#case-1101) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-1101) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/jiayuan_jy/status/2131612796404302181)
 

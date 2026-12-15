@@ -1,7 +1,7 @@
 <a id="case-455"></a>
 ### Пример 455: [Игра Chrome Dino](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@anatoli_o](https://x.com/anatoli_o))
 
-[К галерее](../../README_ru.md#case-455) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-455) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/anatoli_o/status/2131902565675884678)
 

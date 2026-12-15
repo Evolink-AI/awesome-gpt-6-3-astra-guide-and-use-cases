@@ -1,7 +1,7 @@
 <a id="case-1069"></a>
 ### Пример 1069: [Макет AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[К галерее](../../README_ru.md#case-1069) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-1069) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/ivanfioravanti/status/2131621317094875325)
 

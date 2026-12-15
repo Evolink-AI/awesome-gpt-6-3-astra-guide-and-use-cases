@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### Пример 855: [Этюд Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[К галерее](../../README_ru.md#case-855) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

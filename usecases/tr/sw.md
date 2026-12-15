@@ -1,7 +1,7 @@
 <a id="case-1040"></a>
 ### Örnek 1040: [Kısa film·Explainer](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@halu18](https://x.com/halu18))
 
-[Galeriye dön](../../README_tr.md#case-1040) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-1040) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/halu18/status/2131657072538521805)
 

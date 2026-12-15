@@ -1,7 +1,7 @@
 <a id="case-1101"></a>
 ### 案例 1101: [插畫·品牌視覺](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@jiayuan_jy](https://x.com/jiayuan_jy))
 
-[返回畫廊](../../README_zh-TW.md#case-1101) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-1101) · GPT-6.3 Astra
 
 [查看原文](https://x.com/jiayuan_jy/status/2131612796404302181)
 

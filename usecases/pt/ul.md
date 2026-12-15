@@ -1,7 +1,7 @@
 <a id="case-1101"></a>
 ### Caso 1101: [Ilustração·Branding](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@jiayuan_jy](https://x.com/jiayuan_jy))
 
-[Voltar à galeria](../../README_pt.md#case-1101) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-art.md#case-1101) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/jiayuan_jy/status/2131612796404302181)
 

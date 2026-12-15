@@ -1,7 +1,7 @@
 <a id="case-1027"></a>
 ### Пример 1027: [Макет Micrographics](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@jshguo](https://x.com/jshguo))
 
-[К галерее](../../README_ru.md#case-1027) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-1027) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/jshguo/status/2131664817752559923)
 

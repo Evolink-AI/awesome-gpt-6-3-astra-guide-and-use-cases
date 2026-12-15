@@ -1,7 +1,7 @@
 <a id="case-1036"></a>
 ### 案例 1036: [視聽·聲音分離](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@op7418](https://x.com/op7418))
 
-[返回畫廊](../../README_zh-TW.md#case-1036) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-1036) · GPT-6.3 Astra
 
 [查看原文](https://x.com/op7418/status/2131659779194180060)
 

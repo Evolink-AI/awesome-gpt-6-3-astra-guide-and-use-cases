@@ -1,7 +1,7 @@
 <a id="case-646"></a>
 ### 事例 646: [背景·Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[一覧に戻る](../../README_ja.md#case-646) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-646) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/AravSrinivas/status/2131794295946686700)
 

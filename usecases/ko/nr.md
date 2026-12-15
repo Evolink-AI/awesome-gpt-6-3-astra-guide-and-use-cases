@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### 사례 855: [미술·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[갤러리로 돌아가기](../../README_ko.md#case-855) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

@@ -1,7 +1,7 @@
 <a id="case-1069"></a>
 ### Örnek 1069: [Arayüz tasarımı·AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Galeriye dön](../../README_tr.md#case-1069) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-1069) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/ivanfioravanti/status/2131621317094875325)
 

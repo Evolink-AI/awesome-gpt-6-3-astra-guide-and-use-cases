@@ -1,7 +1,7 @@
 <a id="case-1027"></a>
 ### Caso 1027: [Interface·Micrographics](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@jshguo](https://x.com/jshguo))
 
-[Voltar à galeria](../../README_pt.md#case-1027) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-1027) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/jshguo/status/2131664817752559923)
 

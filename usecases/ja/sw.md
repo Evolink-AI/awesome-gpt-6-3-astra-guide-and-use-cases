@@ -1,7 +1,7 @@
 <a id="case-1040"></a>
 ### 事例 1040: [短編·Explainer](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@halu18](https://x.com/halu18))
 
-[一覧に戻る](../../README_ja.md#case-1040) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-1040) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/halu18/status/2131657072538521805)
 

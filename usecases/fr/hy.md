@@ -1,7 +1,7 @@
 <a id="case-646"></a>
 ### Cas 646: [Décor·Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Retour à la galerie](../../README_fr.md#case-646) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-646) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/AravSrinivas/status/2131794295946686700)
 

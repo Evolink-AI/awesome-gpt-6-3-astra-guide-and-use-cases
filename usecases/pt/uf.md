@@ -1,7 +1,7 @@
 <a id="case-1095"></a>
 ### Caso 1095: [Movimento·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@creatine_cycle](https://x.com/creatine_cycle))
 
-[Voltar à galeria](../../README_pt.md#case-1095) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/creatine_cycle/status/2131614872106610947)
 

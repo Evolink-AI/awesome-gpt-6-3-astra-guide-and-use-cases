@@ -1,7 +1,7 @@
 <a id="case-1095"></a>
 ### Пример 1095: [Жест Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@creatine_cycle](https://x.com/creatine_cycle))
 
-[К галерее](../../README_ru.md#case-1095) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/creatine_cycle/status/2131614872106610947)
 

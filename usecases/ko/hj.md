@@ -1,7 +1,7 @@
 <a id="case-631"></a>
 ### 사례 631: [시청각·Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@mouri45](https://x.com/mouri45))
 
-[갤러리로 돌아가기](../../README_ko.md#case-631) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-631) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/mouri45/status/2131798534005596387)
 

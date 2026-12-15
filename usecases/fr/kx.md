@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### Cas 753: [Interface·Fortune](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[Retour à la galerie](../../README_fr.md#case-753) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/nezumi_uranai/status/2131749275210309844)
 

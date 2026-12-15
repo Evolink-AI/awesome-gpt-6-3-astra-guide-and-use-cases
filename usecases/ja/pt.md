@@ -1,7 +1,7 @@
 <a id="case-929"></a>
 ### 事例 929: [短編·哪吒闹海](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ddny09](https://x.com/ddny09))
 
-[一覧に戻る](../../README_ja.md#case-929) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-929) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/ddny09/status/2131696993705890298)
 

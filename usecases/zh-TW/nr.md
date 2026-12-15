@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### 案例 855: [插畫·紫藤](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[返回畫廊](../../README_zh-TW.md#case-855) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [查看原文](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

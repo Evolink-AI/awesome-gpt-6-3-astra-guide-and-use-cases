@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### Пример 753: [Макет Fortune](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[К галерее](../../README_ru.md#case-753) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/nezumi_uranai/status/2131749275210309844)
 

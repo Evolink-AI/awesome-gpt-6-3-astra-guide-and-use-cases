@@ -1,7 +1,7 @@
 <a id="case-1167"></a>
 ### Örnek 1167: [Simülasyon·Ashen 3D](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[Galeriye dön](../../README_tr.md#case-1167) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1167) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/mansfieldrv6/status/2131684293877313854)
 

@@ -1,7 +1,7 @@
 <a id="case-717"></a>
 ### Cas 717: [Dessin·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@The_Alex](https://x.com/The_Alex))
 
-[Retour à la galerie](../../README_fr.md#case-717) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-717) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/The_Alex/status/2131766039201394882)
 

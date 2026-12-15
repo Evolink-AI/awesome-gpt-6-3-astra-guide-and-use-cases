@@ -1,7 +1,7 @@
 <a id="case-1069"></a>
 ### 事例 1069: [画面·AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[一覧に戻る](../../README_ja.md#case-1069) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-1069) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/ivanfioravanti/status/2131621317094875325)
 

@@ -1,7 +1,7 @@
 <a id="case-717"></a>
 ### 사례 717: [미술·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@The_Alex](https://x.com/The_Alex))
 
-[갤러리로 돌아가기](../../README_ko.md#case-717) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-717) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/The_Alex/status/2131766039201394882)
 

@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### Örnek 855: [Görsel çalışma·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[Galeriye dön](../../README_tr.md#case-855) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

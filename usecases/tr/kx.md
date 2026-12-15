@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### Örnek 753: [Arayüz tasarımı·Fortune](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[Galeriye dön](../../README_tr.md#case-753) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/nezumi_uranai/status/2131749275210309844)
 

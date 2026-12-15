@@ -1,7 +1,7 @@
 <a id="case-713"></a>
 ### Пример 713: [Обзор Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@newnanew253797](https://x.com/newnanew253797))
 
-[К галерее](../../README_ru.md#case-713) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-713) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/newnanew253797/status/2131768711820538351)
 

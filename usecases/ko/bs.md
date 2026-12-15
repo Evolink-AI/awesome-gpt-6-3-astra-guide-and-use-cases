@@ -1,7 +1,7 @@
 <a id="case-424"></a>
 ### 사례 424: [화면·Lo-fi](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Web3Niels](https://x.com/Web3Niels))
 
-[갤러리로 돌아가기](../../README_ko.md#case-424) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-424) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/Web3Niels/status/2131924022531133711)
 

@@ -1,7 +1,7 @@
 <a id="case-631"></a>
 ### Örnek 631: [Görsel ve işitsel analiz·Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@mouri45](https://x.com/mouri45))
 
-[Galeriye dön](../../README_tr.md#case-631) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-631) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/mouri45/status/2131798534005596387)
 

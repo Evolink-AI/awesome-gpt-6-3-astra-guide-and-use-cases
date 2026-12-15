@@ -1,7 +1,7 @@
 <a id="case-646"></a>
 ### Caso 646: [Cena·Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Voltar à galeria](../../README_pt.md#case-646) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-646) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/AravSrinivas/status/2131794295946686700)
 

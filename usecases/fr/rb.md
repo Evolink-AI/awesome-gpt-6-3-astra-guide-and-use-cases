@@ -1,7 +1,7 @@
 <a id="case-983"></a>
 ### Cas 983: [Dessin·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@microdurian](https://x.com/microdurian))
 
-[Retour à la galerie](../../README_fr.md#case-983) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-983) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/microdurian/status/2131678000555164074)
 

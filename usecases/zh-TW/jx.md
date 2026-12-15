@@ -1,7 +1,7 @@
 <a id="case-717"></a>
 ### 案例 717: [插畫·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@The_Alex](https://x.com/The_Alex))
 
-[返回畫廊](../../README_zh-TW.md#case-717) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-717) · GPT-6.3 Astra
 
 [查看原文](https://x.com/The_Alex/status/2131766039201394882)
 

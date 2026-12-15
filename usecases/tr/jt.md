@@ -1,7 +1,7 @@
 <a id="case-713"></a>
 ### Örnek 713: [Tekrar analizi·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@newnanew253797](https://x.com/newnanew253797))
 
-[Galeriye dön](../../README_tr.md#case-713) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-713) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/newnanew253797/status/2131768711820538351)
 

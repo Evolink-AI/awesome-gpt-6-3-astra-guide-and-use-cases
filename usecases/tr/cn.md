@@ -1,7 +1,7 @@
 <a id="case-455"></a>
 ### Örnek 455: [Oyun demosu·Chrome Dino](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@anatoli_o](https://x.com/anatoli_o))
 
-[Galeriye dön](../../README_tr.md#case-455) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-455) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/anatoli_o/status/2131902565675884678)
 

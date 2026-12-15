@@ -1,7 +1,7 @@
 <a id="case-1095"></a>
 ### Örnek 1095: [Hareket canlandırma·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@creatine_cycle](https://x.com/creatine_cycle))
 
-[Galeriye dön](../../README_tr.md#case-1095) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/creatine_cycle/status/2131614872106610947)
 

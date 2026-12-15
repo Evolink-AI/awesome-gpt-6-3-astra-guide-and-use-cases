@@ -1,7 +1,7 @@
 <a id="case-646"></a>
 ### 案例 646: [场景·Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AravSrinivas](https://x.com/AravSrinivas))
 
-[返回画廊](../../README_zh-CN.md#case-646) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-646) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/AravSrinivas/status/2131794295946686700)
 

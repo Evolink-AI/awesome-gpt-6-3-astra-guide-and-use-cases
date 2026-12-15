@@ -1,5 +1,11 @@
 # Case updates
 
+## 2026-12-15
+
+Added 177 GPT-6.3 Astra examples (cases 1423–1599) from 168 creators, with 169 videos and 47 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The rest are linked from its case index and continuation page.
+
+The December 15 ranking keeps the last recorded counts for #231, #387, #397, #432, #450, #455, #761, #860. Items without a recorded count follow ranked items. Case numbers break ties.
+
 ## 2026-12-14
 
 Added the [City Arc Montage skill](../skills/city-arc-montage/SKILL.md) at the top of every README. Give an agent one city and it researches 36–40 sourced local items, generates each shot in one composition, adds AI music and cuts a 20-second 1080p film. One command installs it in Claude Code or Codex.

@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### 事例 753: [画面·Fortune](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[一覧に戻る](../../README_ja.md#case-753) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/nezumi_uranai/status/2131749275210309844)
 

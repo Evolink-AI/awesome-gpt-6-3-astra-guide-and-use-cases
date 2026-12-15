@@ -1,7 +1,7 @@
 <a id="case-1167"></a>
 ### Caso 1167: [Simulação·Ashen 3D](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@mansfieldrv6](https://x.com/mansfieldrv6))
 
-[Voltar à galeria](../../README_pt.md#case-1167) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-1167) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/mansfieldrv6/status/2131684293877313854)
 

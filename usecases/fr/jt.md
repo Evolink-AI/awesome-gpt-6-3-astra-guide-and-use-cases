@@ -1,7 +1,7 @@
 <a id="case-713"></a>
 ### Cas 713: [Analyse·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@newnanew253797](https://x.com/newnanew253797))
 
-[Retour à la galerie](../../README_fr.md#case-713) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-713) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/newnanew253797/status/2131768711820538351)
 

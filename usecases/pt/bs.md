@@ -1,7 +1,7 @@
 <a id="case-424"></a>
 ### Caso 424: [Interface·Lo-fi](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Web3Niels](https://x.com/Web3Niels))
 
-[Voltar à galeria](../../README_pt.md#case-424) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-424) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/Web3Niels/status/2131924022531133711)
 

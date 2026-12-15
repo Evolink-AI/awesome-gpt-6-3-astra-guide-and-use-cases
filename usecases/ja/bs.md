@@ -1,7 +1,7 @@
 <a id="case-424"></a>
 ### 事例 424: [画面·Lo-fi](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Web3Niels](https://x.com/Web3Niels))
 
-[一覧に戻る](../../README_ja.md#case-424) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-424) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/Web3Niels/status/2131924022531133711)
 

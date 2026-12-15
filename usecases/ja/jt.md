@@ -1,7 +1,7 @@
 <a id="case-713"></a>
 ### 事例 713: [解説·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@newnanew253797](https://x.com/newnanew253797))
 
-[一覧に戻る](../../README_ja.md#case-713) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-713) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/newnanew253797/status/2131768711820538351)
 

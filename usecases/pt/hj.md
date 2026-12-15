@@ -1,7 +1,7 @@
 <a id="case-631"></a>
 ### Caso 631: [Audiovisual·Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@mouri45](https://x.com/mouri45))
 
-[Voltar à galeria](../../README_pt.md#case-631) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-631) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/mouri45/status/2131798534005596387)
 

@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### Fall 855: [Bildstudie·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[Zur Galerie](../../README_de.md#case-855) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

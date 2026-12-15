@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### 事例 855: [作画·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[一覧に戻る](../../README_ja.md#case-855) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

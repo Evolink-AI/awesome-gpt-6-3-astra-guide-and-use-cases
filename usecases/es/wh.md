@@ -1,7 +1,7 @@
 <a id="case-1169"></a>
 ### Caso 1169: [Ilustración·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
-[Volver a la galería](../../README_es.md#case-1169) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/yuuri_aimanga/status/2131666058763497692)
 

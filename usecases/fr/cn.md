@@ -1,7 +1,7 @@
 <a id="case-455"></a>
 ### Cas 455: [Jeu·Chrome Dino](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@anatoli_o](https://x.com/anatoli_o))
 
-[Retour à la galerie](../../README_fr.md#case-455) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-455) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/anatoli_o/status/2131902565675884678)
 

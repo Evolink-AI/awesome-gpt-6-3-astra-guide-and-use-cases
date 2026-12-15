@@ -1,7 +1,7 @@
 <a id="case-455"></a>
 ### Case 455: [Game demo · Chrome Dino](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@anatoli_o](https://x.com/anatoli_o))
 
-[Back to gallery](../README.md#case-455) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-455) · GPT-6.3 Astra
 
 [Original post](https://x.com/anatoli_o/status/2131902565675884678)
 

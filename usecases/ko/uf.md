@@ -1,7 +1,7 @@
 <a id="case-1095"></a>
 ### 사례 1095: [동작·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@creatine_cycle](https://x.com/creatine_cycle))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1095) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/creatine_cycle/status/2131614872106610947)
 

@@ -1,7 +1,7 @@
 <a id="case-1036"></a>
 ### 사례 1036: [시청각·Audio](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@op7418](https://x.com/op7418))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1036) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-1036) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/op7418/status/2131659779194180060)
 

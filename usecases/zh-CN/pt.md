@@ -1,7 +1,7 @@
 <a id="case-929"></a>
 ### 案例 929: [短片·哪吒闹海](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ddny09](https://x.com/ddny09))
 
-[返回画廊](../../README_zh-CN.md#case-929) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-film.md#case-929) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/ddny09/status/2131696993705890298)
 

@@ -1,7 +1,7 @@
 <a id="case-646"></a>
 ### Пример 646: [Мир Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@AravSrinivas](https://x.com/AravSrinivas))
 
-[К галерее](../../README_ru.md#case-646) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-646) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/AravSrinivas/status/2131794295946686700)
 

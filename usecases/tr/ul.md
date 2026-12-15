@@ -1,7 +1,7 @@
 <a id="case-1101"></a>
 ### Örnek 1101: [Görsel çalışma·Branding](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@jiayuan_jy](https://x.com/jiayuan_jy))
 
-[Galeriye dön](../../README_tr.md#case-1101) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-1101) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/jiayuan_jy/status/2131612796404302181)
 

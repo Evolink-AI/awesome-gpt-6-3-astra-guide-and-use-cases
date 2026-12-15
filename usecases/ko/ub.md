@@ -1,7 +1,7 @@
 <a id="case-1091"></a>
 ### 사례 1091: [미술·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@shaunralston](https://x.com/shaunralston))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1091) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-1091) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/shaunralston/status/2131615412878189024)
 

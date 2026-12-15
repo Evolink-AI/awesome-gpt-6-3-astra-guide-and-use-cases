@@ -1,7 +1,7 @@
 <a id="case-1069"></a>
 ### 사례 1069: [화면·AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1069) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-1069) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/ivanfioravanti/status/2131621317094875325)
 

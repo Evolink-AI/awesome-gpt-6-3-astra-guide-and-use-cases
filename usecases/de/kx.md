@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### Fall 753: [Oberflächendesign·Fortune](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[Zur Galerie](../../README_de.md#case-753) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/nezumi_uranai/status/2131749275210309844)
 

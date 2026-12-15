@@ -1,7 +1,7 @@
 <a id="case-424"></a>
 ### Пример 424: [Макет Lo-fi](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Web3Niels](https://x.com/Web3Niels))
 
-[К галерее](../../README_ru.md#case-424) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-424) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/Web3Niels/status/2131924022531133711)
 

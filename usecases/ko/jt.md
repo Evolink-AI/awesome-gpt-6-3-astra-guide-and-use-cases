@@ -1,7 +1,7 @@
 <a id="case-713"></a>
 ### 사례 713: [분석·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@newnanew253797](https://x.com/newnanew253797))
 
-[갤러리로 돌아가기](../../README_ko.md#case-713) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-713) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/newnanew253797/status/2131768711820538351)
 

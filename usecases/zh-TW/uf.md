@@ -1,7 +1,7 @@
 <a id="case-1095"></a>
 ### 案例 1095: [動作·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@creatine_cycle](https://x.com/creatine_cycle))
 
-[返回畫廊](../../README_zh-TW.md#case-1095) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
 [查看原文](https://x.com/creatine_cycle/status/2131614872106610947)
 

@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### 案例 753: [界面·占卜](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[返回画廊](../../README_zh-CN.md#case-753) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/nezumi_uranai/status/2131749275210309844)
 

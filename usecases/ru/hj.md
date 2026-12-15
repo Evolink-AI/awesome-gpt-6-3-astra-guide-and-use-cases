@@ -1,7 +1,7 @@
 <a id="case-631"></a>
 ### Пример 631: [Анализ Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@mouri45](https://x.com/mouri45))
 
-[К галерее](../../README_ru.md#case-631) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-631) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/mouri45/status/2131798534005596387)
 

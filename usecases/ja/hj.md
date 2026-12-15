@@ -1,7 +1,7 @@
 <a id="case-631"></a>
 ### 事例 631: [解析·Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@mouri45](https://x.com/mouri45))
 
-[一覧に戻る](../../README_ja.md#case-631) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-audio.md#case-631) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/mouri45/status/2131798534005596387)
 

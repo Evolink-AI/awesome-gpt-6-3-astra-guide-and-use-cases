@@ -1,7 +1,7 @@
 <a id="case-1169"></a>
 ### 案例 1169: [插畫·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
-[返回畫廊](../../README_zh-TW.md#case-1169) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
 [查看原文](https://x.com/yuuri_aimanga/status/2131666058763497692)
 

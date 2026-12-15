@@ -1,7 +1,7 @@
 <a id="case-424"></a>
 ### Örnek 424: [Arayüz tasarımı·Lo-fi](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Web3Niels](https://x.com/Web3Niels))
 
-[Galeriye dön](../../README_tr.md#case-424) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-424) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/Web3Niels/status/2131924022531133711)
 

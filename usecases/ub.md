@@ -1,7 +1,7 @@
 <a id="case-1091"></a>
 ### Case 1091: [Visual study · Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@shaunralston](https://x.com/shaunralston))
 
-[Back to gallery](../README.md#case-1091) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-1091) · GPT-6.3 Astra
 
 [Original post](https://x.com/shaunralston/status/2131615412878189024)
 

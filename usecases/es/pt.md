@@ -1,7 +1,7 @@
 <a id="case-929"></a>
 ### Caso 929: [Corto·哪吒闹海](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ddny09](https://x.com/ddny09))
 
-[Volver a la galería](../../README_es.md#case-929) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-929) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/ddny09/status/2131696993705890298)
 

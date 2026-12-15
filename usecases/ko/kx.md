@@ -1,7 +1,7 @@
 <a id="case-753"></a>
 ### 사례 753: [화면·Fortune](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@nezumi_uranai](https://x.com/nezumi_uranai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-753) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-753) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/nezumi_uranai/status/2131749275210309844)
 

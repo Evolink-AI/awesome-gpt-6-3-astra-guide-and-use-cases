@@ -1,7 +1,7 @@
 <a id="case-1091"></a>
 ### 案例 1091: [插畫·像素畫](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@shaunralston](https://x.com/shaunralston))
 
-[返回畫廊](../../README_zh-TW.md#case-1091) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-1091) · GPT-6.3 Astra
 
 [查看原文](https://x.com/shaunralston/status/2131615412878189024)
 

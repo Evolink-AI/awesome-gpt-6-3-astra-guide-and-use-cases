@@ -1,7 +1,7 @@
 <a id="case-1069"></a>
 ### Caso 1069: [Interface·AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Voltar à galeria](../../README_pt.md#case-1069) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-1069) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/ivanfioravanti/status/2131621317094875325)
 

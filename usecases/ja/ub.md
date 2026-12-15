@@ -1,7 +1,7 @@
 <a id="case-1091"></a>
 ### 事例 1091: [作画·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@shaunralston](https://x.com/shaunralston))
 
-[一覧に戻る](../../README_ja.md#case-1091) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-1091) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/shaunralston/status/2131615412878189024)
 

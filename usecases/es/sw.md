@@ -1,7 +1,7 @@
 <a id="case-1040"></a>
 ### Caso 1040: [Corto·Explainer](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@halu18](https://x.com/halu18))
 
-[Volver a la galería](../../README_es.md#case-1040) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-film.md#case-1040) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/halu18/status/2131657072538521805)
 

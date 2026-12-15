@@ -1,7 +1,7 @@
 <a id="case-1027"></a>
 ### Fall 1027: [Oberflächendesign·Micrographics](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@jshguo](https://x.com/jshguo))
 
-[Zur Galerie](../../README_de.md#case-1027) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-1027) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/jshguo/status/2131664817752559923)
 

@@ -1,7 +1,7 @@
 <a id="case-855"></a>
 ### Cas 855: [Dessin·Wisteria](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
-[Retour à la galerie](../../README_fr.md#case-855) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-855) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/tadaima_sagashi/status/2131723752744657226)
 

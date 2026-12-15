@@ -1,7 +1,7 @@
 <a id="case-1101"></a>
 ### 사례 1101: [미술·Branding](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@jiayuan_jy](https://x.com/jiayuan_jy))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1101) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-1101) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/jiayuan_jy/status/2131612796404302181)
 

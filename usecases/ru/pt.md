@@ -1,7 +1,7 @@
 <a id="case-929"></a>
 ### Пример 929: [Кино 哪吒闹海](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ddny09](https://x.com/ddny09))
 
-[К галерее](../../README_ru.md#case-929) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-929) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/ddny09/status/2131696993705890298)
 

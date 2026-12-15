@@ -1,7 +1,7 @@
 <a id="case-983"></a>
 ### 案例 983: [插画·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@microdurian](https://x.com/microdurian))
 
-[返回画廊](../../README_zh-CN.md#case-983) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-983) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/microdurian/status/2131678000555164074)
 

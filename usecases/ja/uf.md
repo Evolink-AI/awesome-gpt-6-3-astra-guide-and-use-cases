@@ -1,7 +1,7 @@
 <a id="case-1095"></a>
 ### 事例 1095: [動作·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@creatine_cycle](https://x.com/creatine_cycle))
 
-[一覧に戻る](../../README_ja.md#case-1095) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/creatine_cycle/status/2131614872106610947)
 

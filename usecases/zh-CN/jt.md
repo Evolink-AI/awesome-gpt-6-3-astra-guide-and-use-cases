@@ -1,7 +1,7 @@
 <a id="case-713"></a>
 ### 案例 713: [复盘·棒球](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@newnanew253797](https://x.com/newnanew253797))
 
-[返回画廊](../../README_zh-CN.md#case-713) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-713) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/newnanew253797/status/2131768711820538351)
 

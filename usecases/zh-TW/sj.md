@@ -1,7 +1,7 @@
 <a id="case-1027"></a>
 ### 案例 1027: [界面·微型圖形](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@jshguo](https://x.com/jshguo))
 
-[返回畫廊](../../README_zh-TW.md#case-1027) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-1027) · GPT-6.3 Astra
 
 [查看原文](https://x.com/jshguo/status/2131664817752559923)
 

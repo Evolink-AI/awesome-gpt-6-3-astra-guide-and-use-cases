@@ -1,7 +1,7 @@
 <a id="case-1036"></a>
 ### Пример 1036: [Анализ Audio](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@op7418](https://x.com/op7418))
 
-[К галерее](../../README_ru.md#case-1036) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-1036) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/op7418/status/2131659779194180060)
 

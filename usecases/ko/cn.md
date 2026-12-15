@@ -1,7 +1,7 @@
 <a id="case-455"></a>
 ### 사례 455: [게임·Chrome Dino](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@anatoli_o](https://x.com/anatoli_o))
 
-[갤러리로 돌아가기](../../README_ko.md#case-455) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-455) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/anatoli_o/status/2131902565675884678)
 

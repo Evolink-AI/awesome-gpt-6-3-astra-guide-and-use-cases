@@ -1,7 +1,7 @@
 <a id="case-1169"></a>
 ### 사례 1169: [미술·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1169) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/yuuri_aimanga/status/2131666058763497692)
 

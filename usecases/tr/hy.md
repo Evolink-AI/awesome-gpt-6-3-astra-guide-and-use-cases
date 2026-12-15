@@ -1,7 +1,7 @@
 <a id="case-646"></a>
 ### Örnek 646: [3B ortam·Perplexity](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@AravSrinivas](https://x.com/AravSrinivas))
 
-[Galeriye dön](../../README_tr.md#case-646) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-646) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/AravSrinivas/status/2131794295946686700)
 

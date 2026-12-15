@@ -1,7 +1,7 @@
 <a id="case-1036"></a>
 ### Caso 1036: [Audiovisual·Audio](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@op7418](https://x.com/op7418))
 
-[Voltar à galeria](../../README_pt.md#case-1036) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-1036) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/op7418/status/2131659779194180060)
 

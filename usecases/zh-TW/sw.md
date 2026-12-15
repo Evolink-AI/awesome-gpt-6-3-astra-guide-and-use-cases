@@ -1,7 +1,7 @@
 <a id="case-1040"></a>
 ### 案例 1040: [短片·講解](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@halu18](https://x.com/halu18))
 
-[返回畫廊](../../README_zh-TW.md#case-1040) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1040) · GPT-6.3 Astra
 
 [查看原文](https://x.com/halu18/status/2131657072538521805)
 
