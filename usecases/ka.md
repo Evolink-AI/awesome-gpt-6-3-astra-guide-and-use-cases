@@ -1,7 +1,7 @@
 <a id="case-730"></a>
 ### Case 730: [Visual study · Arknights](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@Zichan_AIart](https://x.com/Zichan_AIart))
 
-[Back to gallery](../README.md#case-730) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-art.md#case-730) · GPT-6.3 Astra
 
 [Original post](https://x.com/Zichan_AIart/status/2131761166871564581)
 

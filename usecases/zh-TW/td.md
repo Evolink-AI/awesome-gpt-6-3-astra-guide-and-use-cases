@@ -1,7 +1,7 @@
 <a id="case-1057"></a>
 ### 案例 1057: [實驗·神經網絡](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@bebuu_ai](https://x.com/bebuu_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-1057) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
 [查看原文](https://x.com/bebuu_ai/status/2131626560931410431)
 

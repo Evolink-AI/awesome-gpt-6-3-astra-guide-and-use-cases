@@ -1,7 +1,7 @@
 <a id="case-1057"></a>
 ### Пример 1057: [Тест Neural network](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@bebuu_ai](https://x.com/bebuu_ai))
 
-[К галерее](../../README_ru.md#case-1057) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/bebuu_ai/status/2131626560931410431)
 

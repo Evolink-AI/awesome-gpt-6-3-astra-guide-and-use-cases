@@ -1,7 +1,7 @@
 <a id="case-964"></a>
 ### 案例 964: [MV剪輯·ACE Music](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tokimeki3mg2](https://x.com/tokimeki3mg2))
 
-[返回畫廊](../../README_zh-TW.md#case-964) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-964) · GPT-6.3 Astra
 
 [查看原文](https://x.com/tokimeki3mg2/status/2131685305292112370)
 

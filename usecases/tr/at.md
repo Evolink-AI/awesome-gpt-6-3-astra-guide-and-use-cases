@@ -1,7 +1,7 @@
 <a id="case-389"></a>
 ### Örnek 389: [Oyun demosu·Character movement](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@daniel_nguyenx](https://x.com/daniel_nguyenx))
 
-[Galeriye dön](../../README_tr.md#case-389) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-389) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/daniel_nguyenx/status/2131966397328843036)
 

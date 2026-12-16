@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### 事例 446: [背景·Peach Blossom Spring](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@dotey](https://x.com/dotey))
 
-[一覧に戻る](../../README_ja.md#case-446) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/dotey/status/2131909617349480880)
 

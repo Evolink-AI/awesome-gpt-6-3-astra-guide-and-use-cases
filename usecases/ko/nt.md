@@ -1,7 +1,7 @@
 <a id="case-857"></a>
 ### 사례 857: [실험·Openbot](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@norbertbodziony](https://x.com/norbertbodziony))
 
-[갤러리로 돌아가기](../../README_ko.md#case-857) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-857) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/norbertbodziony/status/2131723262782492961)
 

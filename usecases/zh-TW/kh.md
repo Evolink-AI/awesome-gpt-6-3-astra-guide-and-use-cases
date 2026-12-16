@@ -1,7 +1,7 @@
 <a id="case-737"></a>
 ### 案例 737: [剪輯·Alpöge](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Avenoxai](https://x.com/Avenoxai))
 
-[返回畫廊](../../README_zh-TW.md#case-737) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-737) · GPT-6.3 Astra
 
 [查看原文](https://x.com/Avenoxai/status/2131757795011911973)
 

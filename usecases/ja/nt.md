@@ -1,7 +1,7 @@
 <a id="case-857"></a>
 ### 事例 857: [検証·Openbot](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@norbertbodziony](https://x.com/norbertbodziony))
 
-[一覧に戻る](../../README_ja.md#case-857) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-857) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/norbertbodziony/status/2131723262782492961)
 

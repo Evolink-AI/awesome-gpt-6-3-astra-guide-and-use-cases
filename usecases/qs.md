@@ -1,7 +1,7 @@
 <a id="case-964"></a>
 ### Case 964: [Music video · ACE Music](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@tokimeki3mg2](https://x.com/tokimeki3mg2))
 
-[Back to gallery](../README.md#case-964) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-964) · GPT-6.3 Astra
 
 [Original post](https://x.com/tokimeki3mg2/status/2131685305292112370)
 

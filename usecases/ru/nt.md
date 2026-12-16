@@ -1,7 +1,7 @@
 <a id="case-857"></a>
 ### Пример 857: [Тест Openbot](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@norbertbodziony](https://x.com/norbertbodziony))
 
-[К галерее](../../README_ru.md#case-857) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-857) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/norbertbodziony/status/2131723262782492961)
 

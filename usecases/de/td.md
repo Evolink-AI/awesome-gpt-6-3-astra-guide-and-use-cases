@@ -1,7 +1,7 @@
 <a id="case-1057"></a>
 ### Fall 1057: [Technikversuch·Neural network](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@bebuu_ai](https://x.com/bebuu_ai))
 
-[Zur Galerie](../../README_de.md#case-1057) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/bebuu_ai/status/2131626560931410431)
 

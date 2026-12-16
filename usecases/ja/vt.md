@@ -1,7 +1,7 @@
 <a id="case-1145"></a>
 ### 事例 1145: [音楽映像·Lyrics](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nayuengin](https://x.com/nayuengin))
 
-[一覧に戻る](../../README_ja.md#case-1145) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/nayuengin/status/2131599928623341618)
 

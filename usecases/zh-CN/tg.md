@@ -1,7 +1,7 @@
 <a id="case-1060"></a>
 ### 案例 1060: [界面·幻灯片](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@uchita_success](https://x.com/uchita_success))
 
-[返回画廊](../../README_zh-CN.md#case-1060) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-1060) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/uchita_success/status/2131624860703154478)
 

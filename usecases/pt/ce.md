@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### Caso 446: [Cena·Peach Blossom Spring](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@dotey](https://x.com/dotey))
 
-[Voltar à galeria](../../README_pt.md#case-446) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/dotey/status/2131909617349480880)
 

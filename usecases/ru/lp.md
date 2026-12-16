@@ -1,7 +1,7 @@
 <a id="case-781"></a>
 ### Пример 781: [Тест WebFS](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@zebassembly](https://x.com/zebassembly))
 
-[К галерее](../../README_ru.md#case-781) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-781) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/zebassembly/status/2131743309995426277)
 

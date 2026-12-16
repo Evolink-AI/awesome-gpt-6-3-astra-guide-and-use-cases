@@ -1,7 +1,7 @@
 <a id="case-696"></a>
 ### Fall 696: [Simulationsversuch·WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Zur Galerie](../../README_de.md#case-696) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-696) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/ivanfioravanti/status/2131777346210591154)
 

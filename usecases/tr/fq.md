@@ -1,7 +1,7 @@
 <a id="case-566"></a>
 ### Örnek 566: [Arayüz tasarımı·Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
-[Galeriye dön](../../README_tr.md#case-566) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-566) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 

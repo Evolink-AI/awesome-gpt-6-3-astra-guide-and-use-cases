@@ -1,7 +1,7 @@
 <a id="case-730"></a>
 ### 案例 730: [插画·Arknights](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Zichan_AIart](https://x.com/Zichan_AIart))
 
-[返回画廊](../../README_zh-CN.md#case-730) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-730) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/Zichan_AIart/status/2131761166871564581)
 

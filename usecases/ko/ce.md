@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### 사례 446: [공간·Peach Blossom Spring](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@dotey](https://x.com/dotey))
 
-[갤러리로 돌아가기](../../README_ko.md#case-446) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/dotey/status/2131909617349480880)
 

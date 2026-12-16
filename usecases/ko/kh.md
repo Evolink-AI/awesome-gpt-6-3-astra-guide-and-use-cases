@@ -1,7 +1,7 @@
 <a id="case-737"></a>
 ### 사례 737: [편집·Alpöge](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Avenoxai](https://x.com/Avenoxai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-737) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-737) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/Avenoxai/status/2131757795011911973)
 

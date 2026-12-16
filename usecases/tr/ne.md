@@ -1,7 +1,7 @@
 <a id="case-842"></a>
 ### Örnek 842: [Teknik deney·ミクロコスモス](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@DEGwer3456](https://x.com/DEGwer3456))
 
-[Galeriye dön](../../README_tr.md#case-842) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-842) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/DEGwer3456/status/2131729098930348386)
 

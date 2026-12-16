@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### 案例 446: [场景·桃花源记](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@dotey](https://x.com/dotey))
 
-[返回画廊](../../README_zh-CN.md#case-446) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/dotey/status/2131909617349480880)
 

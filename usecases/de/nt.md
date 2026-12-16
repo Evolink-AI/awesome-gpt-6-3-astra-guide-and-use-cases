@@ -1,7 +1,7 @@
 <a id="case-857"></a>
 ### Fall 857: [Technikversuch·Openbot](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@norbertbodziony](https://x.com/norbertbodziony))
 
-[Zur Galerie](../../README_de.md#case-857) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-857) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/norbertbodziony/status/2131723262782492961)
 

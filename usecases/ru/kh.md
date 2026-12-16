@@ -1,7 +1,7 @@
 <a id="case-737"></a>
 ### Пример 737: [Монтаж Alpöge](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Avenoxai](https://x.com/Avenoxai))
 
-[К галерее](../../README_ru.md#case-737) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-737) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/Avenoxai/status/2131757795011911973)
 

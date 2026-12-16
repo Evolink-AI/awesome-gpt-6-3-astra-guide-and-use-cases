@@ -1,7 +1,7 @@
 <a id="case-781"></a>
 ### 사례 781: [실험·WebFS](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@zebassembly](https://x.com/zebassembly))
 
-[갤러리로 돌아가기](../../README_ko.md#case-781) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-781) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/zebassembly/status/2131743309995426277)
 

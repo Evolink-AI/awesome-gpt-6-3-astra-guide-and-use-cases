@@ -1,7 +1,7 @@
 <a id="case-636"></a>
 ### 案例 636: [界面·落地頁](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@emanueledpt](https://x.com/emanueledpt))
 
-[返回畫廊](../../README_zh-TW.md#case-636) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-636) · GPT-6.3 Astra
 
 [查看原文](https://x.com/emanueledpt/status/2131796498530861217)
 

@@ -1,7 +1,7 @@
 <a id="case-1060"></a>
 ### Case 1060: [Interface design · Slides](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@uchita_success](https://x.com/uchita_success))
 
-[Back to gallery](../README.md#case-1060) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-visual.md#case-1060) · GPT-6.3 Astra
 
 [Original post](https://x.com/uchita_success/status/2131624860703154478)
 

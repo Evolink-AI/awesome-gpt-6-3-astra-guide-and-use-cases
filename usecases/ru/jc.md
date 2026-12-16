@@ -1,7 +1,7 @@
 <a id="case-696"></a>
 ### Пример 696: [Опыт WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[К галерее](../../README_ru.md#case-696) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-696) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/ivanfioravanti/status/2131777346210591154)
 

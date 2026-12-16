@@ -1,7 +1,7 @@
 <a id="case-566"></a>
 ### Пример 566: [Макет Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
-[К галерее](../../README_ru.md#case-566) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-566) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 

@@ -1,7 +1,7 @@
 <a id="case-842"></a>
 ### Caso 842: [Prueba·ミクロコスモス](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@DEGwer3456](https://x.com/DEGwer3456))
 
-[Volver a la galería](../../README_es.md#case-842) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-842) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/DEGwer3456/status/2131729098930348386)
 

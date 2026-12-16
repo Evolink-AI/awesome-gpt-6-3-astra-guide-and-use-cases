@@ -1,7 +1,7 @@
 <a id="case-964"></a>
 ### Örnek 964: [Müzik klibi·ACE Music](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@tokimeki3mg2](https://x.com/tokimeki3mg2))
 
-[Galeriye dön](../../README_tr.md#case-964) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-964) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/tokimeki3mg2/status/2131685305292112370)
 

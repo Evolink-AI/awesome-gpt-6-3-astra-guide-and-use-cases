@@ -1,7 +1,7 @@
 <a id="case-1057"></a>
 ### 사례 1057: [실험·Neural network](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@bebuu_ai](https://x.com/bebuu_ai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1057) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/bebuu_ai/status/2131626560931410431)
 

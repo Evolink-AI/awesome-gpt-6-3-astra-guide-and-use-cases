@@ -1,7 +1,7 @@
 <a id="case-389"></a>
 ### Caso 389: [Jogo·Character movement](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@daniel_nguyenx](https://x.com/daniel_nguyenx))
 
-[Voltar à galeria](../../README_pt.md#case-389) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-play.md#case-389) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/daniel_nguyenx/status/2131966397328843036)
 

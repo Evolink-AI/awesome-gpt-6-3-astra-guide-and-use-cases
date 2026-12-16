@@ -1,7 +1,7 @@
 <a id="case-389"></a>
 ### 案例 389: [游戲·角色移動](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@daniel_nguyenx](https://x.com/daniel_nguyenx))
 
-[返回畫廊](../../README_zh-TW.md#case-389) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-389) · GPT-6.3 Astra
 
 [查看原文](https://x.com/daniel_nguyenx/status/2131966397328843036)
 

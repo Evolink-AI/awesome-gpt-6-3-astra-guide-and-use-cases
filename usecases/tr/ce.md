@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### Örnek 446: [3B ortam·Peach Blossom Spring](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@dotey](https://x.com/dotey))
 
-[Galeriye dön](../../README_tr.md#case-446) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/dotey/status/2131909617349480880)
 

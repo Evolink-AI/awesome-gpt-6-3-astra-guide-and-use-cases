@@ -1,7 +1,7 @@
 <a id="case-964"></a>
 ### Пример 964: [Клип ACE Music](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@tokimeki3mg2](https://x.com/tokimeki3mg2))
 
-[К галерее](../../README_ru.md#case-964) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-964) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/tokimeki3mg2/status/2131685305292112370)
 

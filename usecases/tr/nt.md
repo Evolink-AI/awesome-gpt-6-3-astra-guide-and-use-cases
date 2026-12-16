@@ -1,7 +1,7 @@
 <a id="case-857"></a>
 ### Örnek 857: [Teknik deney·Openbot](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@norbertbodziony](https://x.com/norbertbodziony))
 
-[Galeriye dön](../../README_tr.md#case-857) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-857) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/norbertbodziony/status/2131723262782492961)
 

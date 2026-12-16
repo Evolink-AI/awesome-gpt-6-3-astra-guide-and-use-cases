@@ -1,7 +1,7 @@
 <a id="case-696"></a>
 ### 事例 696: [模擬·WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[一覧に戻る](../../README_ja.md#case-696) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-696) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/ivanfioravanti/status/2131777346210591154)
 

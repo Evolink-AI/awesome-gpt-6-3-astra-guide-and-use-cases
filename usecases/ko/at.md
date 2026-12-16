@@ -1,7 +1,7 @@
 <a id="case-389"></a>
 ### 사례 389: [게임·Character movement](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@daniel_nguyenx](https://x.com/daniel_nguyenx))
 
-[갤러리로 돌아가기](../../README_ko.md#case-389) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-389) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/daniel_nguyenx/status/2131966397328843036)
 

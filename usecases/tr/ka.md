@@ -1,7 +1,7 @@
 <a id="case-730"></a>
 ### Örnek 730: [Görsel çalışma·Arknights](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Zichan_AIart](https://x.com/Zichan_AIart))
 
-[Galeriye dön](../../README_tr.md#case-730) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-art.md#case-730) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/Zichan_AIart/status/2131761166871564581)
 

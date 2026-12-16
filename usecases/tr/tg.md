@@ -1,7 +1,7 @@
 <a id="case-1060"></a>
 ### Örnek 1060: [Arayüz tasarımı·Slides](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@uchita_success](https://x.com/uchita_success))
 
-[Galeriye dön](../../README_tr.md#case-1060) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-1060) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/uchita_success/status/2131624860703154478)
 

@@ -1,7 +1,7 @@
 <a id="case-566"></a>
 ### 事例 566: [画面·Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
-[一覧に戻る](../../README_ja.md#case-566) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-566) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 

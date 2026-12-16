@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### Cas 446: [Décor·Peach Blossom Spring](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@dotey](https://x.com/dotey))
 
-[Retour à la galerie](../../README_fr.md#case-446) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/dotey/status/2131909617349480880)
 

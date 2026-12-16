@@ -1,7 +1,7 @@
 <a id="case-781"></a>
 ### 案例 781: [實驗·WebFS](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@zebassembly](https://x.com/zebassembly))
 
-[返回畫廊](../../README_zh-TW.md#case-781) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-781) · GPT-6.3 Astra
 
 [查看原文](https://x.com/zebassembly/status/2131743309995426277)
 

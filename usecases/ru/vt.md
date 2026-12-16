@@ -1,7 +1,7 @@
 <a id="case-1145"></a>
 ### Пример 1145: [Клип Lyrics](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@nayuengin](https://x.com/nayuengin))
 
-[К галерее](../../README_ru.md#case-1145) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/nayuengin/status/2131599928623341618)
 

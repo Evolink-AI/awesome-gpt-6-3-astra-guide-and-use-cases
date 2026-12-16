@@ -1,7 +1,7 @@
 <a id="case-446"></a>
 ### Пример 446: [Мир Peach Blossom Spring](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@dotey](https://x.com/dotey))
 
-[К галерее](../../README_ru.md#case-446) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-446) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/dotey/status/2131909617349480880)
 

@@ -1,7 +1,7 @@
 <a id="case-636"></a>
 ### Örnek 636: [Arayüz tasarımı·Landing page](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@emanueledpt](https://x.com/emanueledpt))
 
-[Galeriye dön](../../README_tr.md#case-636) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-636) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/emanueledpt/status/2131796498530861217)
 

@@ -1,7 +1,7 @@
 <a id="case-1060"></a>
 ### Пример 1060: [Макет Slides](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@uchita_success](https://x.com/uchita_success))
 
-[К галерее](../../README_ru.md#case-1060) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-1060) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/uchita_success/status/2131624860703154478)
 

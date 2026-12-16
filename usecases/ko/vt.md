@@ -1,7 +1,7 @@
 <a id="case-1145"></a>
 ### 사례 1145: [뮤직비디오·Lyrics](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@nayuengin](https://x.com/nayuengin))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1145) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/nayuengin/status/2131599928623341618)
 

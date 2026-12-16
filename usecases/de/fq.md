@@ -1,7 +1,7 @@
 <a id="case-566"></a>
 ### Fall 566: [Oberflächendesign·Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
-[Zur Galerie](../../README_de.md#case-566) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-566) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 

@@ -1,7 +1,7 @@
 <a id="case-1060"></a>
 ### Fall 1060: [Oberflächendesign·Slides](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@uchita_success](https://x.com/uchita_success))
 
-[Zur Galerie](../../README_de.md#case-1060) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-1060) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/uchita_success/status/2131624860703154478)
 

@@ -1,7 +1,7 @@
 <a id="case-1057"></a>
 ### Örnek 1057: [Teknik deney·Neural network](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@bebuu_ai](https://x.com/bebuu_ai))
 
-[Galeriye dön](../../README_tr.md#case-1057) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/bebuu_ai/status/2131626560931410431)
 

@@ -1,7 +1,7 @@
 <a id="case-781"></a>
 ### Caso 781: [Prueba·WebFS](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@zebassembly](https://x.com/zebassembly))
 
-[Volver a la galería](../../README_es.md#case-781) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-781) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/zebassembly/status/2131743309995426277)
 

@@ -1,7 +1,7 @@
 <a id="case-857"></a>
 ### 案例 857: [实验·Openbot](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@norbertbodziony](https://x.com/norbertbodziony))
 
-[返回画廊](../../README_zh-CN.md#case-857) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-857) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/norbertbodziony/status/2131723262782492961)
 

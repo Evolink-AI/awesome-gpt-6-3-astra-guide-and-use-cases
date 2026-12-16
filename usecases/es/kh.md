@@ -1,7 +1,7 @@
 <a id="case-737"></a>
 ### Caso 737: [Montaje·Alpöge](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Avenoxai](https://x.com/Avenoxai))
 
-[Volver a la galería](../../README_es.md#case-737) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-737) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/Avenoxai/status/2131757795011911973)
 

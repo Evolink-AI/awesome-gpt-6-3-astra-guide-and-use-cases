@@ -1,7 +1,7 @@
 <a id="case-1145"></a>
 ### Caso 1145: [Videoclipe·Lyrics](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@nayuengin](https://x.com/nayuengin))
 
-[Voltar à galeria](../../README_pt.md#case-1145) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/nayuengin/status/2131599928623341618)
 

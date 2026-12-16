@@ -1,7 +1,7 @@
 <a id="case-696"></a>
 ### Örnek 696: [Simülasyon·WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@ivanfioravanti](https://x.com/ivanfioravanti))
 
-[Galeriye dön](../../README_tr.md#case-696) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-696) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/ivanfioravanti/status/2131777346210591154)
 

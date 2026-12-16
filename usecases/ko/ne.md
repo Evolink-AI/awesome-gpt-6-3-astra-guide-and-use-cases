@@ -1,7 +1,7 @@
 <a id="case-842"></a>
 ### 사례 842: [실험·ミクロコスモス](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@DEGwer3456](https://x.com/DEGwer3456))
 
-[갤러리로 돌아가기](../../README_ko.md#case-842) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-842) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/DEGwer3456/status/2131729098930348386)
 

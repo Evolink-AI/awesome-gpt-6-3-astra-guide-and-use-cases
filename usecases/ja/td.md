@@ -1,7 +1,7 @@
 <a id="case-1057"></a>
 ### 事例 1057: [検証·Neural network](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@bebuu_ai](https://x.com/bebuu_ai))
 
-[一覧に戻る](../../README_ja.md#case-1057) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/bebuu_ai/status/2131626560931410431)
 

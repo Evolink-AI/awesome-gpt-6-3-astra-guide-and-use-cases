@@ -1,7 +1,7 @@
 <a id="case-1145"></a>
 ### Örnek 1145: [Müzik klibi·Lyrics](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@nayuengin](https://x.com/nayuengin))
 
-[Galeriye dön](../../README_tr.md#case-1145) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/nayuengin/status/2131599928623341618)
 

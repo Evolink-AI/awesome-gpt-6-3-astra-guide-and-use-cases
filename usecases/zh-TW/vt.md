@@ -1,7 +1,7 @@
 <a id="case-1145"></a>
 ### 案例 1145: [MV剪輯·歌詞](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nayuengin](https://x.com/nayuengin))
 
-[返回畫廊](../../README_zh-TW.md#case-1145) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
 [查看原文](https://x.com/nayuengin/status/2131599928623341618)
 

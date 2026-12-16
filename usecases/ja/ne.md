@@ -1,7 +1,7 @@
 <a id="case-842"></a>
 ### 事例 842: [検証·ミクロコスモス](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@DEGwer3456](https://x.com/DEGwer3456))
 
-[一覧に戻る](../../README_ja.md#case-842) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-842) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/DEGwer3456/status/2131729098930348386)
 

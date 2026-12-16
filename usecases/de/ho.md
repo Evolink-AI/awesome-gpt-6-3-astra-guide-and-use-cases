@@ -1,7 +1,7 @@
 <a id="case-636"></a>
 ### Fall 636: [Oberflächendesign·Landing page](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@emanueledpt](https://x.com/emanueledpt))
 
-[Zur Galerie](../../README_de.md#case-636) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-636) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/emanueledpt/status/2131796498530861217)
 

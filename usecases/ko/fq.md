@@ -1,7 +1,7 @@
 <a id="case-566"></a>
 ### 사례 566: [화면·Widgets](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@rahulbhadoriiya](https://x.com/rahulbhadoriiya))
 
-[갤러리로 돌아가기](../../README_ko.md#case-566) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-566) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/rahulbhadoriiya/status/2131833957394305249)
 
