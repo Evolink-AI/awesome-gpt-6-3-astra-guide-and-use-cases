@@ -1,9 +1,9 @@
 <a id="case-736"></a>
-### Cas 736: [Dessin·Mosaic](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@roach998664](https://x.com/roach998664))
+### [Dessin·Mosaic](https://evolink.ai/gpt-6-3-astra-prompts) (par [@roach998664](https://x.com/roach998664))
 
 [Retour à la galerie](../../README_fr.md#case-736) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/roach998664/status/2131758099224789274)
+[Publication originale](https://x.com/roach998664/status/2131758099224789274) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Examinez deux échelles pour distinguer composition et texture.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758099224789274-0-8ac09efc8de517e504.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758099224789274-0-poster-9d6c2f7807011d427f.jpg" alt="Dessin·Mosaic"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758099224789274-0-poster-9d6c2f7807011d427f.jpg" alt="Dessin·Mosaic"></a>

@@ -1,9 +1,9 @@
 <a id="case-1171"></a>
-### 案例 1171: [建模·Railway carriage](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@watayuki_334BM](https://x.com/watayuki_334BM))
+### [建模·Railway carriage](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@watayuki_334BM](https://x.com/watayuki_334BM))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1171) · GPT-6.3 Astra
 
-[查看原文](https://x.com/watayuki_334BM/status/2131655523133218898)
+[查看原文](https://x.com/watayuki_334BM/status/2131655523133218898) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -19,12 +19,12 @@ The author ran Python directly in Blender to model a railway vehicle without the
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ayD-ExEncEV.jpg" alt="建模·Railway carriage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ayD-ExEncEV.jpg" alt="建模·Railway carriage"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-1-9d44559dd3b57dfc0f.jpg" alt="建模·Railway carriage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-1-9d44559dd3b57dfc0f.jpg" alt="建模·Railway carriage"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-2-dc04811743d7dd87c1.jpg" alt="建模·Railway carriage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-2-dc04811743d7dd87c1.jpg" alt="建模·Railway carriage"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-3-345a874d5791f604a4.jpg" alt="建模·Railway carriage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-3-345a874d5791f604a4.jpg" alt="建模·Railway carriage"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-4-a85aa3f0ea84e3fb31.jpg" alt="建模·Railway carriage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655523133218898-4-a85aa3f0ea84e3fb31.jpg" alt="建模·Railway carriage"></a>

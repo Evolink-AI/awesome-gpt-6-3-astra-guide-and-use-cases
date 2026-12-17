@@ -1,9 +1,9 @@
 <a id="case-850"></a>
-### Пример 850: [Жест Mixar](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@mixie3D](https://x.com/mixie3D))
+### [Жест Mixar](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@mixie3D](https://x.com/mixie3D))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-850) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/mixie3D/status/2131725636045779023)
+[Исходная публикация](https://x.com/mixie3D/status/2131725636045779023) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Остановитесь на смене направления и сравните соседние позы.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-1bf2f4fc5d838480ac.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-poster-c3ab26e925b3c4188e.jpg" alt="Жест Mixar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-poster-c3ab26e925b3c4188e.jpg" alt="Жест Mixar"></a>

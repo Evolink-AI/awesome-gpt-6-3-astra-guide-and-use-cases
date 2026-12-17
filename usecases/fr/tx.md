@@ -1,9 +1,9 @@
 <a id="case-1077"></a>
-### Cas 1077: [Mouvement·Doomsday](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@udiWertheimer](https://x.com/udiWertheimer))
+### [Mouvement·Doomsday](https://evolink.ai/gpt-6-3-astra-prompts) (par [@udiWertheimer](https://x.com/udiWertheimer))
 
 [Retour à la galerie](../../README_fr.md#case-1077) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/udiWertheimer/status/2131618575257346511)
+[Publication originale](https://x.com/udiWertheimer/status/2131618575257346511) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-2d6fa8c080eb359286.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-poster-d3d4bb3f50141a13f5.jpg" alt="Mouvement·Doomsday"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-poster-d3d4bb3f50141a13f5.jpg" alt="Mouvement·Doomsday"></a>

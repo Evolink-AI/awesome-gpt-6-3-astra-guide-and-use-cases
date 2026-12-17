@@ -1,9 +1,9 @@
 <a id="case-1095"></a>
-### Örnek 1095: [Hareket canlandırma·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@creatine_cycle](https://x.com/creatine_cycle))
+### [Hareket canlandırma·Blender](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@creatine_cycle](https://x.com/creatine_cycle))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/creatine_cycle/status/2131614872106610947)
+[Orijinal gönderi](https://x.com/creatine_cycle/status/2131614872106610947) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614872106610947-0-ed6a54c45777abbf88.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614872106610947-0-poster-b3edf7ec0cb4d7cc11.jpg" alt="Hareket canlandırma·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614872106610947-0-poster-b3edf7ec0cb4d7cc11.jpg" alt="Hareket canlandırma·Blender"></a>

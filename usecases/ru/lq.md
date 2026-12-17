@@ -1,9 +1,9 @@
 <a id="case-782"></a>
-### Пример 782: [Опыт Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+### [Опыт Boat](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 [К галерее](../../gallery/ru/astra-63-build.md#case-782) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/KanaWorks_AI/status/2131743125647614228)
+[Исходная публикация](https://x.com/KanaWorks_AI/status/2131743125647614228) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-c7e103cef17f23d803.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-poster-9baa6b5c04d56d890d.jpg" alt="Опыт Boat"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743125647614228-0-poster-9baa6b5c04d56d890d.jpg" alt="Опыт Boat"></a>

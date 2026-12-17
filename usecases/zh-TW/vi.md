@@ -1,9 +1,9 @@
 <a id="case-1134"></a>
-### 案例 1134: [插畫·兰亭序](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@nicekate8888](https://x.com/nicekate8888))
+### [插畫·兰亭序](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
 [返回畫廊](../../README_zh-TW.md#case-1134) · GPT-6.3 Astra
 
-[查看原文](https://x.com/nicekate8888/status/2131603301489864815)
+[查看原文](https://x.com/nicekate8888/status/2131603301489864815) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **找出兩個版本中的同一處細節，用相同尺度比較。**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603301489864815-0-1569b2d2bb9038c678.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603301489864815-0-poster-4aecbb50d10ed24988.jpg" alt="插畫·兰亭序"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603301489864815-0-poster-4aecbb50d10ed24988.jpg" alt="插畫·兰亭序"></a>

@@ -1,9 +1,9 @@
 <a id="case-876"></a>
-### Cas 876: [Jeu·Six chapters](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@chongdashu](https://x.com/chongdashu))
+### [Jeu·Six chapters](https://evolink.ai/gpt-6-3-astra-prompts) (par [@chongdashu](https://x.com/chongdashu))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-876) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/chongdashu/status/2131715650477584773)
+[Publication originale](https://x.com/chongdashu/status/2131715650477584773) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715650477584773-0-c200fe0e861bef8ae8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715650477584773-0-poster-1885c1d449a4b303db.jpg" alt="Jeu·Six chapters"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715650477584773-0-poster-1885c1d449a4b303db.jpg" alt="Jeu·Six chapters"></a>

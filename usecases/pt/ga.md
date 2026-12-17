@@ -1,9 +1,9 @@
 <a id="case-586"></a>
-### Caso 586: [Jogo·Twisted Together 2](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@GameDevMicah](https://x.com/GameDevMicah))
+### [Jogo·Twisted Together 2](https://evolink.ai/gpt-6-3-astra-prompts) (por [@GameDevMicah](https://x.com/GameDevMicah))
 
 [Voltar à galeria](../../gallery/pt/astra-63-play.md#case-586) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/GameDevMicah/status/2131821298028552269)
+[Publicação original](https://x.com/GameDevMicah/status/2131821298028552269) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131821298028552269-0-942b754f03e275f1a4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131821298028552269-0-poster-4104b0c1e46b0ccd7e.jpg" alt="Jogo·Twisted Together 2"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131821298028552269-0-poster-4104b0c1e46b0ccd7e.jpg" alt="Jogo·Twisted Together 2"></a>

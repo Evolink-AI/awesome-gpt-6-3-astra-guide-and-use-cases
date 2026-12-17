@@ -1,9 +1,9 @@
 <a id="case-449"></a>
-### 事例 449: [背景·Monet](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@afrop_afr](https://x.com/afrop_afr))
+### [背景·Monet](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@afrop_afr](https://x.com/afrop_afr))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-449) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/afrop_afr/status/2131907185756229668)
+[元の投稿](https://x.com/afrop_afr/status/2131907185756229668) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="背景·Monet"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="背景·Monet"></a>

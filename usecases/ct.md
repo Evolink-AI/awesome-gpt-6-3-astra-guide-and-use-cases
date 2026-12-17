@@ -1,9 +1,9 @@
 <a id="case-461"></a>
-### Case 461: [Simulation · Robotics](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@IsaacSin12](https://x.com/IsaacSin12))
+### [Simulation · Robotics](https://evolink.ai/gpt-6-3-astra-prompts) (by [@IsaacSin12](https://x.com/IsaacSin12))
 
 [Back to gallery](../README.md#case-461) · GPT-6.3 Astra
 
-[Original post](https://x.com/IsaacSin12/status/2131894276992971261)
+[Original post](https://x.com/IsaacSin12/status/2131894276992971261) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894276992971261-0-d6b90e5518c59c10a7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894276992971261-0-poster-b6c5b09ca83135d17d.jpg" alt="Simulation · Robotics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894276992971261-0-poster-b6c5b09ca83135d17d.jpg" alt="Simulation · Robotics"></a>

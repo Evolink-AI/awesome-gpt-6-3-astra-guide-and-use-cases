@@ -1,9 +1,9 @@
 <a id="case-683"></a>
-### Fall 683: [Kurzfilm·Chair](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Zyphorrl](https://x.com/Zyphorrl))
+### [Kurzfilm·Chair](https://evolink.ai/gpt-6-3-astra-prompts) (von [@Zyphorrl](https://x.com/Zyphorrl))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-683) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/Zyphorrl/status/2131781987471921551)
+[Originalbeitrag](https://x.com/Zyphorrl/status/2131781987471921551) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-2457972dfa414344d6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-poster-3ef3ca175f967aa4b4.jpg" alt="Kurzfilm·Chair"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131781987471921551-0-poster-3ef3ca175f967aa4b4.jpg" alt="Kurzfilm·Chair"></a>

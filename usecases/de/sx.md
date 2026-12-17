@@ -1,9 +1,9 @@
 <a id="case-1041"></a>
-### Fall 1041: [Werbefilm·5000 years](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@miomm0766](https://x.com/miomm0766))
+### [Werbefilm·5000 years](https://evolink.ai/gpt-6-3-astra-prompts) (von [@miomm0766](https://x.com/miomm0766))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-1041) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/miomm0766/status/2131656787577475471)
+[Originalbeitrag](https://x.com/miomm0766/status/2131656787577475471) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656787577475471-0-e0f94ded7a2470a318.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656787577475471-0-poster-d121d172c777ca8465.jpg" alt="Werbefilm·5000 years"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131656787577475471-0-poster-d121d172c777ca8465.jpg" alt="Werbefilm·5000 years"></a>

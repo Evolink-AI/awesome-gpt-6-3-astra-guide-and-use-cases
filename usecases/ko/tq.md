@@ -1,9 +1,9 @@
 <a id="case-1070"></a>
-### 사례 1070: [공간·Python](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Leviwoyun](https://x.com/Leviwoyun))
+### [공간·Python](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@Leviwoyun](https://x.com/Leviwoyun))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/Leviwoyun/status/2131620077044994372)
+[원본 게시물](https://x.com/Leviwoyun/status/2131620077044994372) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **기준점을 고르고 주변 사물로 크기를 가늠하세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-ae5fdacf869fe967db.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="공간·Python"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="공간·Python"></a>

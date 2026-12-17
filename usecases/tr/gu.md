@@ -1,9 +1,9 @@
 <a id="case-606"></a>
-### Örnek 606: [Kısa film·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@fuckscales](https://x.com/fuckscales))
+### [Kısa film·Blender](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@fuckscales](https://x.com/fuckscales))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-606) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/fuckscales/status/2131810880660840745)
+[Orijinal gönderi](https://x.com/fuckscales/status/2131810880660840745) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810880660840745-0-e1a0049561697a438e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810880660840745-0-poster-2a3a563dadc78a4f18.jpg" alt="Kısa film·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810880660840745-0-poster-2a3a563dadc78a4f18.jpg" alt="Kısa film·Blender"></a>

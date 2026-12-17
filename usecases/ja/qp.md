@@ -1,9 +1,9 @@
 <a id="case-961"></a>
-### 事例 961: [編集·China](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Elleelledu](https://x.com/Elleelledu))
+### [編集·China](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Elleelledu](https://x.com/Elleelledu))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/Elleelledu/status/2131686799483548040)
+[元の投稿](https://x.com/Elleelledu/status/2131686799483548040) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-99f471ef95bc5579b9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-poster-fe78dae92d5b74c4d9.jpg" alt="編集·China"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-poster-fe78dae92d5b74c4d9.jpg" alt="編集·China"></a>

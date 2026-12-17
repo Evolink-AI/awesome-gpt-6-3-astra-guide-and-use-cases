@@ -1,9 +1,9 @@
 <a id="case-1169"></a>
-### Пример 1169: [Этюд Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### [Этюд Manga storyboard](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [К галерее](../../gallery/ru/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/yuuri_aimanga/status/2131666058763497692)
+[Исходная публикация](https://x.com/yuuri_aimanga/status/2131666058763497692) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 
@@ -19,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Этюд Manga storyboard"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Этюд Manga storyboard"></a>

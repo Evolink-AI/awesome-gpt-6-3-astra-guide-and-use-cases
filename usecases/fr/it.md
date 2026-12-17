@@ -1,9 +1,9 @@
 <a id="case-677"></a>
-### Cas 677: [Jeu·Pod racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@MelihKarakelle](https://x.com/MelihKarakelle))
+### [Jeu·Pod racing](https://evolink.ai/gpt-6-3-astra-prompts) (par [@MelihKarakelle](https://x.com/MelihKarakelle))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-677) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/MelihKarakelle/status/2131783967187890384)
+[Publication originale](https://x.com/MelihKarakelle/status/2131783967187890384) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131783967187890384-0-a633eacee6fdab6011.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131783967187890384-0-poster-8a7bd2ba6921c73177.jpg" alt="Jeu·Pod racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131783967187890384-0-poster-8a7bd2ba6921c73177.jpg" alt="Jeu·Pod racing"></a>

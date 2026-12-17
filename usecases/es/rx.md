@@ -1,9 +1,9 @@
 <a id="case-1005"></a>
-### Caso 1005: [Interfaz·File library](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@davis7](https://x.com/davis7))
+### [Interfaz·File library](https://evolink.ai/gpt-6-3-astra-prompts) (por [@davis7](https://x.com/davis7))
 
 [Volver a la galería](../../README_es.md#case-1005) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/davis7/status/2131669907888832810)
+[Publicación original](https://x.com/davis7/status/2131669907888832810) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-367d19b737b68685f0.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-poster-f29fdfae98397aaed2.jpg" alt="Interfaz·File library"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131669907888832810-0-poster-f29fdfae98397aaed2.jpg" alt="Interfaz·File library"></a>

@@ -1,9 +1,9 @@
 <a id="case-1029"></a>
-### 事例 1029: [解説·Tennis × 3](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@coolish](https://x.com/coolish))
+### [解説·Tennis × 3](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@coolish](https://x.com/coolish))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/coolish/status/2131664006205341734)
+[元の投稿](https://x.com/coolish/status/2131664006205341734) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-ba9c925e0a5bd26136.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-poster-611c0ba1120e6192c3.jpg" alt="解説·Tennis × 3"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-poster-611c0ba1120e6192c3.jpg" alt="解説·Tennis × 3"></a>

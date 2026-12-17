@@ -1,9 +1,9 @@
 <a id="case-597"></a>
-### 案例 597: [短片·風暴](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@prasenx](https://x.com/prasenx))
+### [短片·風暴](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@prasenx](https://x.com/prasenx))
 
 [返回畫廊](../../README_zh-TW.md#case-597) · GPT-6.3 Astra
 
-[查看原文](https://x.com/prasenx/status/2131815679796052441)
+[查看原文](https://x.com/prasenx/status/2131815679796052441) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131815679796052441-0-d31ce2f1f80946f5b8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131815679796052441-0-poster-730c6b58a03de7d8be.jpg" alt="短片·風暴"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131815679796052441-0-poster-730c6b58a03de7d8be.jpg" alt="短片·風暴"></a>

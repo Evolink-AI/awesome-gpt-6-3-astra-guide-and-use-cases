@@ -1,9 +1,9 @@
 <a id="case-701"></a>
-### 案例 701: [MV剪辑·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@starlight_ueno](https://x.com/starlight_ueno))
+### [MV剪辑·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@starlight_ueno](https://x.com/starlight_ueno))
 
 [返回画廊](../../README_zh-CN.md#case-701) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/starlight_ueno/status/2131775890766127299)
+[查看原帖](https://x.com/starlight_ueno/status/2131775890766127299) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-d66a1e4d73dc86665a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-poster-c70d2a1a980b5fae5c.jpg" alt="MV剪辑·KAMINAKAZA"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-poster-c70d2a1a980b5fae5c.jpg" alt="MV剪辑·KAMINAKAZA"></a>

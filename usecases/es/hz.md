@@ -1,9 +1,9 @@
 <a id="case-647"></a>
-### Caso 647: [Interfaz·Airbnb](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Jaytel](https://x.com/Jaytel))
+### [Interfaz·Airbnb](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Jaytel](https://x.com/Jaytel))
 
 [Volver a la galería](../../README_es.md#case-647) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/Jaytel/status/2131793906920738907)
+[Publicación original](https://x.com/Jaytel/status/2131793906920738907) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-18cd52b8174ad63804.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-poster-6193d4a2f90e6c8e89.jpg" alt="Interfaz·Airbnb"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131793906920738907-0-poster-6193d4a2f90e6c8e89.jpg" alt="Interfaz·Airbnb"></a>

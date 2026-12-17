@@ -1,9 +1,9 @@
 <a id="case-524"></a>
-### Cas 524: [Film·LEGO](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@cshapiro](https://x.com/cshapiro))
+### [Film·LEGO](https://evolink.ai/gpt-6-3-astra-prompts) (par [@cshapiro](https://x.com/cshapiro))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-524) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/cshapiro/status/2131853995526504647)
+[Publication originale](https://x.com/cshapiro/status/2131853995526504647) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-7aaeef8d7b2d92f4a8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-poster-da57d6e67eee0ee265.jpg" alt="Film·LEGO"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131853995526504647-0-poster-da57d6e67eee0ee265.jpg" alt="Film·LEGO"></a>

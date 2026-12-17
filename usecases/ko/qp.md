@@ -1,9 +1,9 @@
 <a id="case-961"></a>
-### 사례 961: [편집·China](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Elleelledu](https://x.com/Elleelledu))
+### [편집·China](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@Elleelledu](https://x.com/Elleelledu))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-961) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/Elleelledu/status/2131686799483548040)
+[원본 게시물](https://x.com/Elleelledu/status/2131686799483548040) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-99f471ef95bc5579b9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-poster-fe78dae92d5b74c4d9.jpg" alt="편집·China"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131686799483548040-0-poster-fe78dae92d5b74c4d9.jpg" alt="편집·China"></a>

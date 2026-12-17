@@ -1,9 +1,9 @@
 <a id="case-636"></a>
-### Örnek 636: [Arayüz tasarımı·Landing page](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@emanueledpt](https://x.com/emanueledpt))
+### [Arayüz tasarımı·Landing page](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@emanueledpt](https://x.com/emanueledpt))
 
 [Galeriye dön](../../gallery/tr/astra-63-visual.md#case-636) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/emanueledpt/status/2131796498530861217)
+[Orijinal gönderi](https://x.com/emanueledpt/status/2131796498530861217) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 
@@ -19,4 +19,4 @@ The designer shares a landing page created from a single brief.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Arayüz tasarımı·Landing page"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/auqbYUyaCsD.jpg" alt="Arayüz tasarımı·Landing page"></a>

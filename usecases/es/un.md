@@ -1,9 +1,9 @@
 <a id="case-1103"></a>
-### Caso 1103: [Corto·Literature](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@CommunismHaruh1](https://x.com/CommunismHaruh1))
+### [Corto·Literature](https://evolink.ai/gpt-6-3-astra-prompts) (por [@CommunismHaruh1](https://x.com/CommunismHaruh1))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-1103) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/CommunismHaruh1/status/2131612027617698261)
+[Publicación original](https://x.com/CommunismHaruh1/status/2131612027617698261) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-d5796f56d17400507c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-poster-3bb396ec804e239634.jpg" alt="Corto·Literature"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612027617698261-0-poster-3bb396ec804e239634.jpg" alt="Corto·Literature"></a>

@@ -1,9 +1,9 @@
 <a id="case-680"></a>
-### Caso 680: [Ilustração·Poster](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+### [Ilustração·Poster](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
 [Voltar à galeria](../../gallery/pt/astra-63-art.md#case-680) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/Davidvsrlbi/status/2131782592563229027)
+[Publicação original](https://x.com/Davidvsrlbi/status/2131782592563229027) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Use duas escalas para distinguir composição e textura.**
 
@@ -19,4 +19,4 @@ The creator designed a character poster to mark the new edition.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="Ilustração·Poster"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="Ilustração·Poster"></a>

@@ -1,9 +1,9 @@
 <a id="case-412"></a>
-### 案例 412: [場景·西湖](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Nutllwhy](https://x.com/Nutllwhy))
+### [場景·西湖](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Nutllwhy](https://x.com/Nutllwhy))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-412) · GPT-6.3 Astra
 
-[查看原文](https://x.com/Nutllwhy/status/2131940822765695319)
+[查看原文](https://x.com/Nutllwhy/status/2131940822765695319) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-82fe46ca540ee2ed9b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-poster-36347558badf2efe35.jpg" alt="場景·西湖"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131940822765695319-0-poster-36347558badf2efe35.jpg" alt="場景·西湖"></a>

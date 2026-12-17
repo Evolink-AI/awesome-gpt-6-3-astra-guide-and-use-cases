@@ -1,9 +1,9 @@
 <a id="case-1065"></a>
-### 事例 1065: [解説·Baseball](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@masahirochaen](https://x.com/masahirochaen))
+### [解説·Baseball](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@masahirochaen](https://x.com/masahirochaen))
 
 [一覧に戻る](../../README_ja.md#case-1065) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/masahirochaen/status/2131623524951605535)
+[元の投稿](https://x.com/masahirochaen/status/2131623524951605535) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **決定的な場面で止め、解説が動きと合うか確かめましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131623524951605535-0-749ad731400524754b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131623524951605535-0-poster-617beee714502b7e9f.jpg" alt="解説·Baseball"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131623524951605535-0-poster-617beee714502b7e9f.jpg" alt="解説·Baseball"></a>

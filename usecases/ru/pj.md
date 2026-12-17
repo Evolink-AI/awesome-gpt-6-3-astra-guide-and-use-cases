@@ -1,9 +1,9 @@
 <a id="case-919"></a>
-### Пример 919: [Опыт Town](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@AnikaCodes](https://x.com/AnikaCodes))
+### [Опыт Town](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@AnikaCodes](https://x.com/AnikaCodes))
 
 [К галерее](../../gallery/ru/astra-63-build.md#case-919) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/AnikaCodes/status/2131702614626812082)
+[Исходная публикация](https://x.com/AnikaCodes/status/2131702614626812082) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131702614626812082-0-c3d961f35a5d59ff79.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131702614626812082-0-poster-821bcd3b6bcdf9f9fd.jpg" alt="Опыт Town"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131702614626812082-0-poster-821bcd3b6bcdf9f9fd.jpg" alt="Опыт Town"></a>

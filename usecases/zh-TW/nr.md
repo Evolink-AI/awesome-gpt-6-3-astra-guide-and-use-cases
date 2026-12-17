@@ -1,9 +1,9 @@
 <a id="case-855"></a>
-### 案例 855: [插畫·紫藤](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
+### [插畫·紫藤](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@tadaima_sagashi](https://x.com/tadaima_sagashi))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-855) · GPT-6.3 Astra
 
-[查看原文](https://x.com/tadaima_sagashi/status/2131723752744657226)
+[查看原文](https://x.com/tadaima_sagashi/status/2131723752744657226) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 
@@ -19,4 +19,4 @@ The portrait frames a face in profile between hanging clusters of wisteria.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="插畫·紫藤"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aBjcFMf-Eeb.jpg" alt="插畫·紫藤"></a>

@@ -1,9 +1,9 @@
 <a id="case-591"></a>
-### Örnek 591: [3B model·Photomatch](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@conpachi1](https://x.com/conpachi1))
+### [3B model·Photomatch](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@conpachi1](https://x.com/conpachi1))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-591) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/conpachi1/status/2131818493117125062)
+[Orijinal gönderi](https://x.com/conpachi1/status/2131818493117125062) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 
@@ -19,4 +19,4 @@ The author corrected a car model over several rounds of photo matching.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="3B model·Photomatch"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9zulxswIDx.jpg" alt="3B model·Photomatch"></a>

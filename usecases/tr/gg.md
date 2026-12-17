@@ -1,9 +1,9 @@
 <a id="case-592"></a>
-### Örnek 592: [3B model·Gremlin](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@JaydenDavisNC](https://x.com/JaydenDavisNC))
+### [3B model·Gremlin](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-592) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/JaydenDavisNC/status/2131818457553330565)
+[Orijinal gönderi](https://x.com/JaydenDavisNC/status/2131818457553330565) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 
@@ -19,6 +19,6 @@ The left image is attributed to Astra and the right to Opus. Compare the same ch
 
 Type: Evaluation | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="3B model·Gremlin"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/av5T2S1lxqC.jpg" alt="3B model·Gremlin"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="3B model·Gremlin"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131818457553330565-1-9343faedbcb2a35e0c.jpg" alt="3B model·Gremlin"></a>

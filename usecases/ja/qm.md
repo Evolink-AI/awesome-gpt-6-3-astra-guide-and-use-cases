@@ -1,9 +1,9 @@
 <a id="case-958"></a>
-### 事例 958: [短編·Sky](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
+### [短編·Sky](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@m_ferreira28](https://x.com/m_ferreira28))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-958) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/m_ferreira28/status/2131687256788545581)
+[元の投稿](https://x.com/m_ferreira28/status/2131687256788545581) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687256788545581-0-2eb9eb7d6376012d51.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687256788545581-0-poster-9088f59e44af98388e.jpg" alt="短編·Sky"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687256788545581-0-poster-9088f59e44af98388e.jpg" alt="短編·Sky"></a>

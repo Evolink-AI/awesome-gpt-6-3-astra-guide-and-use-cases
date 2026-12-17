@@ -1,9 +1,9 @@
 <a id="case-429"></a>
-### 案例 429: [界面·京都](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Yanagi_1112](https://x.com/Yanagi_1112))
+### [界面·京都](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Yanagi_1112](https://x.com/Yanagi_1112))
 
 [返回画廊](../../gallery/zh-CN/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/Yanagi_1112/status/2131920505813029177)
+[查看原帖](https://x.com/Yanagi_1112/status/2131920505813029177) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **找出界面引导的第一个操作，观察还有哪些元素在争夺注意力。**
 
@@ -19,4 +19,4 @@ The author adapted a Kyoto exhibition website for phone screens.
 
 Type: Demo | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="界面·京都"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="界面·京都"></a>

@@ -1,9 +1,9 @@
 <a id="case-681"></a>
-### Fall 681: [Simulationsversuch·RL](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Angaisb_](https://x.com/Angaisb_))
+### [Simulationsversuch·RL](https://evolink.ai/gpt-6-3-astra-prompts) (von [@Angaisb_](https://x.com/Angaisb_))
 
 [Zur Galerie](../../gallery/de/astra-63-build.md#case-681) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/Angaisb_/status/2131782398870217077)
+[Originalbeitrag](https://x.com/Angaisb_/status/2131782398870217077) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782398870217077-0-7f3640e28667106246.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782398870217077-0-poster-6954f69d13f49d06d9.jpg" alt="Simulationsversuch·RL"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131782398870217077-0-poster-6954f69d13f49d06d9.jpg" alt="Simulationsversuch·RL"></a>

@@ -1,9 +1,9 @@
 <a id="case-638"></a>
-### Caso 638: [Audiovisual·Song](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Nostroah](https://x.com/Nostroah))
+### [Audiovisual·Song](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Nostroah](https://x.com/Nostroah))
 
 [Volver a la galería](../../README_es.md#case-638) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/Nostroah/status/2131796004521603208)
+[Publicación original](https://x.com/Nostroah/status/2131796004521603208) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Distingue el resultado visual de las restricciones técnicas declaradas.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796004521603208-0-deab9643087c27668a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796004521603208-0-poster-866e419c7e2b44e556.jpg" alt="Audiovisual·Song"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796004521603208-0-poster-866e419c7e2b44e556.jpg" alt="Audiovisual·Song"></a>

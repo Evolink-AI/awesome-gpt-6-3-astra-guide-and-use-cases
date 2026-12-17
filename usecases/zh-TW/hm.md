@@ -1,9 +1,9 @@
 <a id="case-634"></a>
-### 案例 634: [短片·鵜鶘](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@reach_vb](https://x.com/reach_vb))
+### [短片·鵜鶘](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@reach_vb](https://x.com/reach_vb))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-634) · GPT-6.3 Astra
 
-[查看原文](https://x.com/reach_vb/status/2131796916425933283)
+[查看原文](https://x.com/reach_vb/status/2131796916425933283) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="短片·鵜鶘"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="短片·鵜鶘"></a>

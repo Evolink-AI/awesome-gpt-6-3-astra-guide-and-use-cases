@@ -1,9 +1,9 @@
 <a id="case-838"></a>
-### 案例 838: [短片·KİRALIK](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@oguzhankocakli](https://x.com/oguzhankocakli))
+### [短片·KİRALIK](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@oguzhankocakli](https://x.com/oguzhankocakli))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-838) · GPT-6.3 Astra
 
-[查看原文](https://x.com/oguzhankocakli/status/2131730391631380871)
+[查看原文](https://x.com/oguzhankocakli/status/2131730391631380871) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131730391631380871-0-758590e82468b0b90d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131730391631380871-0-poster-53ed709867af3447bb.jpg" alt="短片·KİRALIK"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131730391631380871-0-poster-53ed709867af3447bb.jpg" alt="短片·KİRALIK"></a>

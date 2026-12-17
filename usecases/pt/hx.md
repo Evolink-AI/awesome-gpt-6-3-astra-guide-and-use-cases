@@ -1,9 +1,9 @@
 <a id="case-645"></a>
-### Caso 645: [Cena·Alcatraz](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@VeniceAI](https://x.com/VeniceAI))
+### [Cena·Alcatraz](https://evolink.ai/gpt-6-3-astra-prompts) (por [@VeniceAI](https://x.com/VeniceAI))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-645) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/VeniceAI/status/2131794296324145282)
+[Publicação original](https://x.com/VeniceAI/status/2131794296324145282) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-5f6aa55c23eb2b70b7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-poster-1463db80e5e8170c6b.jpg" alt="Cena·Alcatraz"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131794296324145282-0-poster-1463db80e5e8170c6b.jpg" alt="Cena·Alcatraz"></a>

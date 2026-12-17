@@ -1,9 +1,9 @@
 <a id="case-495"></a>
-### Case 495: [Short film · Horror · Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@chrisfirst](https://x.com/chrisfirst))
+### [Short film · Horror · Blender](https://evolink.ai/gpt-6-3-astra-prompts) (by [@chrisfirst](https://x.com/chrisfirst))
 
 [Back to gallery](../gallery/en/astra-63-film.md#case-495) · GPT-6.3 Astra
 
-[Original post](https://x.com/chrisfirst/status/2131873946400079959)
+[Original post](https://x.com/chrisfirst/status/2131873946400079959) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Track a foreground edge against the background to judge camera movement.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-0c22fb7a71f7c73120.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-poster-ec03ea331fbe6e4951.jpg" alt="Short film · Horror · Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131873946400079959-0-poster-ec03ea331fbe6e4951.jpg" alt="Short film · Horror · Blender"></a>

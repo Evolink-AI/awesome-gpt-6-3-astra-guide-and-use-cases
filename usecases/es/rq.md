@@ -1,9 +1,9 @@
 <a id="case-998"></a>
-### Caso 998: [Ilustración·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@yygqdkqk](https://x.com/yygqdkqk))
+### [Ilustración·Anime](https://evolink.ai/gpt-6-3-astra-prompts) (por [@yygqdkqk](https://x.com/yygqdkqk))
 
 [Volver a la galería](../../gallery/es/astra-63-art.md#case-998) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/yygqdkqk/status/2131672577596924182)
+[Publicación original](https://x.com/yygqdkqk/status/2131672577596924182) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Usa dos escalas para distinguir composición y textura.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672577596924182-0-6993c3ff83dfe1962b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672577596924182-0-poster-09ee35d2257eacaec9.jpg" alt="Ilustración·Anime"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672577596924182-0-poster-09ee35d2257eacaec9.jpg" alt="Ilustración·Anime"></a>

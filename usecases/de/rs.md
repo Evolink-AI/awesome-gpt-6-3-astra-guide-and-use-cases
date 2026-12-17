@@ -1,9 +1,9 @@
 <a id="case-1000"></a>
-### Fall 1000: [Kurzfilm·BMX](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@SahilPanhotra](https://x.com/SahilPanhotra))
+### [Kurzfilm·BMX](https://evolink.ai/gpt-6-3-astra-prompts) (von [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-1000) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/SahilPanhotra/status/2131670940987818235)
+[Originalbeitrag](https://x.com/SahilPanhotra/status/2131670940987818235) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670940987818235-0-84d1dcbbe9ee093ef0.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670940987818235-0-poster-a29eab68fe3b8e9c42.jpg" alt="Kurzfilm·BMX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670940987818235-0-poster-a29eab68fe3b8e9c42.jpg" alt="Kurzfilm·BMX"></a>

@@ -1,9 +1,9 @@
 <a id="case-714"></a>
-### Пример 714: [Игра Alien invasion](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Lummox_eth](https://x.com/Lummox_eth))
+### [Игра Alien invasion](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@Lummox_eth](https://x.com/Lummox_eth))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-714) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/Lummox_eth/status/2131767529282376074)
+[Исходная публикация](https://x.com/Lummox_eth/status/2131767529282376074) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767529282376074-0-9063737c5d07355729.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767529282376074-0-poster-ad719f7da038acc823.jpg" alt="Игра Alien invasion"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767529282376074-0-poster-ad719f7da038acc823.jpg" alt="Игра Alien invasion"></a>

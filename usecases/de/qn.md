@@ -1,9 +1,9 @@
 <a id="case-959"></a>
-### Fall 959: [Musikvideo·Guitar](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@brandyrs0802](https://x.com/brandyrs0802))
+### [Musikvideo·Guitar](https://evolink.ai/gpt-6-3-astra-prompts) (von [@brandyrs0802](https://x.com/brandyrs0802))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-959) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/brandyrs0802/status/2131687197820723502)
+[Originalbeitrag](https://x.com/brandyrs0802/status/2131687197820723502) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-51c1d0c701fbb43564.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-poster-8b2c2ccf4c2f8a408f.jpg" alt="Musikvideo·Guitar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687197820723502-0-poster-8b2c2ccf4c2f8a408f.jpg" alt="Musikvideo·Guitar"></a>

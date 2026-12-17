@@ -1,9 +1,9 @@
 <a id="case-1063"></a>
-### Caso 1063: [Ilustração·Brush](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@yygqdkqk](https://x.com/yygqdkqk))
+### [Ilustração·Brush](https://evolink.ai/gpt-6-3-astra-prompts) (por [@yygqdkqk](https://x.com/yygqdkqk))
 
 [Voltar à galeria](../../README_pt.md#case-1063) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/yygqdkqk/status/2131624025097203743)
+[Publicação original](https://x.com/yygqdkqk/status/2131624025097203743) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Use duas escalas para distinguir composição e textura.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624025097203743-0-fd6f19d0555cfe0962.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624025097203743-0-poster-16bbbb348b973ecf7f.jpg" alt="Ilustração·Brush"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624025097203743-0-poster-16bbbb348b973ecf7f.jpg" alt="Ilustração·Brush"></a>

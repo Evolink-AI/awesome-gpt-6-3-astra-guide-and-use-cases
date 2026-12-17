@@ -1,9 +1,9 @@
 <a id="case-516"></a>
-### Case 516: [Short film · Marienplatz](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@flowersslop](https://x.com/flowersslop))
+### [Short film · Marienplatz](https://evolink.ai/gpt-6-3-astra-prompts) (by [@flowersslop](https://x.com/flowersslop))
 
 [Back to gallery](../gallery/en/astra-63-film.md#case-516) · GPT-6.3 Astra
 
-[Original post](https://x.com/flowersslop/status/2131860973388484806)
+[Original post](https://x.com/flowersslop/status/2131860973388484806) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Track a foreground edge against the background to judge camera movement.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131860973388484806-0-be126efdebaa48f0d7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131860973388484806-0-poster-3b902f0c0b9890f70e.jpg" alt="Short film · Marienplatz"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131860973388484806-0-poster-3b902f0c0b9890f70e.jpg" alt="Short film · Marienplatz"></a>

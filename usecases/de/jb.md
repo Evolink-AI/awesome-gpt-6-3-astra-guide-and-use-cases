@@ -1,9 +1,9 @@
 <a id="case-695"></a>
-### Fall 695: [Musiknotation·MIDI](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@danniepicks](https://x.com/danniepicks))
+### [Musiknotation·MIDI](https://evolink.ai/gpt-6-3-astra-prompts) (von [@danniepicks](https://x.com/danniepicks))
 
 [Zur Galerie](../../gallery/de/astra-63-audio.md#case-695) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/danniepicks/status/2131777772129251669)
+[Originalbeitrag](https://x.com/danniepicks/status/2131777772129251669) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777772129251669-0-64d406e49e347c8c03.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777772129251669-0-poster-d8c5d869a636a2e477.jpg" alt="Musiknotation·MIDI"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131777772129251669-0-poster-d8c5d869a636a2e477.jpg" alt="Musiknotation·MIDI"></a>

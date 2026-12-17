@@ -1,9 +1,9 @@
 <a id="case-1029"></a>
-### Örnek 1029: [Tekrar analizi·Tennis × 3](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@coolish](https://x.com/coolish))
+### [Tekrar analizi·Tennis × 3](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@coolish](https://x.com/coolish))
 
 [Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/coolish/status/2131664006205341734)
+[Orijinal gönderi](https://x.com/coolish/status/2131664006205341734) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kritik anda durdurup anlatımı görüntüyle karşılaştırın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-ba9c925e0a5bd26136.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-poster-611c0ba1120e6192c3.jpg" alt="Tekrar analizi·Tennis × 3"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-poster-611c0ba1120e6192c3.jpg" alt="Tekrar analizi·Tennis × 3"></a>

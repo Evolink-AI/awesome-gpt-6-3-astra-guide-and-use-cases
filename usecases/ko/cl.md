@@ -1,9 +1,9 @@
 <a id="case-453"></a>
-### 사례 453: [모델·SVG &amp; 3D Design](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Kiratchi0328](https://x.com/Kiratchi0328))
+### [모델·SVG &amp; 3D Design](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@Kiratchi0328](https://x.com/Kiratchi0328))
 
 [갤러리로 돌아가기](../../README_ko.md#case-453) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/Kiratchi0328/status/2131903887515038140)
+[원본 게시물](https://x.com/Kiratchi0328/status/2131903887515038140) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903887515038140-0-c3664e2b040240c2b6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903887515038140-0-poster-f7328bd751d94b5cd0.jpg" alt="모델·SVG &amp; 3D Design"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903887515038140-0-poster-f7328bd751d94b5cd0.jpg" alt="모델·SVG &amp; 3D Design"></a>

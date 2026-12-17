@@ -1,9 +1,9 @@
 <a id="case-860"></a>
-### 사례 860: [편집·After Effects](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@qinghuanchi](https://x.com/qinghuanchi))
+### [편집·After Effects](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@qinghuanchi](https://x.com/qinghuanchi))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/qinghuanchi/status/2131722764444934160)
+[원본 게시물](https://x.com/qinghuanchi/status/2131722764444934160) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-57bc6b0330bcdb0aa4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="편집·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="편집·After Effects"></a>
 
 [전체 영상 보기 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-816e9afc4cb7ece6be.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="편집·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="편집·After Effects"></a>

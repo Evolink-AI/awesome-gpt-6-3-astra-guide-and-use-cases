@@ -1,9 +1,9 @@
 <a id="case-1032"></a>
-### Caso 1032: [Modelo·Photo](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@oran_ge](https://x.com/oran_ge))
+### [Modelo·Photo](https://evolink.ai/gpt-6-3-astra-prompts) (por [@oran_ge](https://x.com/oran_ge))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/oran_ge/status/2131661361600155665)
+[Publicación original](https://x.com/oran_ge/status/2131661361600155665) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Revisa la silueta y después las uniones entre superficies.**
 
@@ -19,4 +19,4 @@ A single photograph supplied the reference for this modeling exercise.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="Modelo·Photo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="Modelo·Photo"></a>

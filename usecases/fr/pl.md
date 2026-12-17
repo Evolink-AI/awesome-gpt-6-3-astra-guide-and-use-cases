@@ -1,9 +1,9 @@
 <a id="case-921"></a>
-### Cas 921: [Décor·Bosch](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@odin_free](https://x.com/odin_free))
+### [Décor·Bosch](https://evolink.ai/gpt-6-3-astra-prompts) (par [@odin_free](https://x.com/odin_free))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-921) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/odin_free/status/2131701352963137971)
+[Publication originale](https://x.com/odin_free/status/2131701352963137971) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-3d8b560d759f24a3f2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-poster-abe161d7882c3ac48f.jpg" alt="Décor·Bosch"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-poster-abe161d7882c3ac48f.jpg" alt="Décor·Bosch"></a>

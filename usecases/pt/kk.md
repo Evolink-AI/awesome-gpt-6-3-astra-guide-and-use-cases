@@ -1,9 +1,9 @@
 <a id="case-740"></a>
-### Caso 740: [Cena·Belur](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@umesh_ai](https://x.com/umesh_ai))
+### [Cena·Belur](https://evolink.ai/gpt-6-3-astra-prompts) (por [@umesh_ai](https://x.com/umesh_ai))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-740) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/umesh_ai/status/2131756326116114736)
+[Publicação original](https://x.com/umesh_ai/status/2131756326116114736) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756326116114736-0-dedbee08cfad5aadea.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756326116114736-0-poster-4143439a937f478408.jpg" alt="Cena·Belur"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756326116114736-0-poster-4143439a937f478408.jpg" alt="Cena·Belur"></a>

@@ -1,9 +1,9 @@
 <a id="case-781"></a>
-### 案例 781: [實驗·WebFS](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@zebassembly](https://x.com/zebassembly))
+### [實驗·WebFS](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@zebassembly](https://x.com/zebassembly))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-781) · GPT-6.3 Astra
 
-[查看原文](https://x.com/zebassembly/status/2131743309995426277)
+[查看原文](https://x.com/zebassembly/status/2131743309995426277) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **分別記錄畫面效果和作者說明的實現限制。**
 
@@ -19,4 +19,4 @@ The developer used browser file access to read an installed copy of CS2 for a de
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aPLrBwh0JtV.jpg" alt="實驗·WebFS"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aPLrBwh0JtV.jpg" alt="實驗·WebFS"></a>

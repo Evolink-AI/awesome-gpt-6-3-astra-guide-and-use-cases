@@ -1,9 +1,9 @@
 <a id="case-386"></a>
-### Örnek 386: [Hareket canlandırma·Cat · Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+### [Hareket canlandırma·Cat · Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-386) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/KanaWorks_AI/status/2131971943192772865)
+[Orijinal gönderi](https://x.com/KanaWorks_AI/status/2131971943192772865) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-f75dcfa87649b33478.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="Hareket canlandırma·Cat · Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131971943192772865-0-poster-3c131fd44c3f3fc7a1.jpg" alt="Hareket canlandırma·Cat · Three.js"></a>

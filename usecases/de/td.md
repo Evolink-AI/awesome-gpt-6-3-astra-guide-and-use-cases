@@ -1,9 +1,9 @@
 <a id="case-1057"></a>
-### Fall 1057: [Technikversuch·Neural network](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@bebuu_ai](https://x.com/bebuu_ai))
+### [Technikversuch·Neural network](https://evolink.ai/gpt-6-3-astra-prompts) (von [@bebuu_ai](https://x.com/bebuu_ai))
 
 [Zur Galerie](../../gallery/de/astra-63-build.md#case-1057) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/bebuu_ai/status/2131626560931410431)
+[Originalbeitrag](https://x.com/bebuu_ai/status/2131626560931410431) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Vergleiche dasselbe Detail beider Versionen im gleichen Maßstab.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626560931410431-0-c129c9d85ca681eed5.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626560931410431-0-poster-d52c101a6e0afe8f5d.jpg" alt="Technikversuch·Neural network"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626560931410431-0-poster-d52c101a6e0afe8f5d.jpg" alt="Technikversuch·Neural network"></a>

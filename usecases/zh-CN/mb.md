@@ -1,9 +1,9 @@
 <a id="case-803"></a>
-### 案例 803: [实验·缩微胶片](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@HistoryGPT](https://x.com/HistoryGPT))
+### [实验·缩微胶片](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@HistoryGPT](https://x.com/HistoryGPT))
 
 [返回画廊](../../gallery/zh-CN/astra-63-build.md#case-803) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/HistoryGPT/status/2131737866803839245)
+[查看原帖](https://x.com/HistoryGPT/status/2131737866803839245) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **分别记录画面效果和作者说明的实现限制。**
 
@@ -19,4 +19,4 @@ The creator describes a digitization workflow for a physical microfilm collectio
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="实验·缩微胶片"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7EGFpbGXYy.jpg" alt="实验·缩微胶片"></a>

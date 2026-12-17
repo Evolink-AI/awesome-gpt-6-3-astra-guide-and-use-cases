@@ -1,9 +1,9 @@
 <a id="case-589"></a>
-### Cas 589: [Dessin·Before the Paw Comes Down](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@aliceisplaying](https://x.com/aliceisplaying))
+### [Dessin·Before the Paw Comes Down](https://evolink.ai/gpt-6-3-astra-prompts) (par [@aliceisplaying](https://x.com/aliceisplaying))
 
 [Retour à la galerie](../../gallery/fr/astra-63-art.md#case-589) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/aliceisplaying/status/2131819362105671917)
+[Publication originale](https://x.com/aliceisplaying/status/2131819362105671917) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Examinez deux échelles pour distinguer composition et texture.**
 
@@ -19,4 +19,4 @@ The artist explores simulated oil texture in Before the Paw Comes Down.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajITJk8YIbt.png" alt="Dessin·Before the Paw Comes Down"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajITJk8YIbt.png" alt="Dessin·Before the Paw Comes Down"></a>

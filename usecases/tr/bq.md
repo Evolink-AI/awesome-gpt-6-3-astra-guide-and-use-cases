@@ -1,9 +1,9 @@
 <a id="case-422"></a>
-### Örnek 422: [3B ortam·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@drishtadyumn](https://x.com/drishtadyumn))
+### [3B ortam·Konark](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@drishtadyumn](https://x.com/drishtadyumn))
 
 [Galeriye dön](../../README_tr.md#case-422) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/drishtadyumn/status/2131924902651507196)
+[Orijinal gönderi](https://x.com/drishtadyumn/status/2131924902651507196) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-1be346d71f5ec1dcef.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-poster-f2d8f15782bf13d0fd.jpg" alt="3B ortam·Konark"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-poster-f2d8f15782bf13d0fd.jpg" alt="3B ortam·Konark"></a>

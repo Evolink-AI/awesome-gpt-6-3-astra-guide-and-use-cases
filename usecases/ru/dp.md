@@ -1,9 +1,9 @@
 <a id="case-493"></a>
-### Пример 493: [Кино Domain Expansion](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@filicroval](https://x.com/filicroval))
+### [Кино Domain Expansion](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@filicroval](https://x.com/filicroval))
 
 [К галерее](../../README_ru.md#case-493) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/filicroval/status/2131874346406920609)
+[Исходная публикация](https://x.com/filicroval/status/2131874346406920609) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131874346406920609-0-69a538567d179f58b1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131874346406920609-0-poster-c3bbafa901f5dff538.jpg" alt="Кино Domain Expansion"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131874346406920609-0-poster-c3bbafa901f5dff538.jpg" alt="Кино Domain Expansion"></a>

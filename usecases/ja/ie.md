@@ -1,9 +1,9 @@
 <a id="case-662"></a>
-### 事例 662: [背景·Dining room](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@notjazii](https://x.com/notjazii))
+### [背景·Dining room](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@notjazii](https://x.com/notjazii))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-662) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/notjazii/status/2131788331474399324)
+[元の投稿](https://x.com/notjazii/status/2131788331474399324) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="背景·Dining room"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="背景·Dining room"></a>

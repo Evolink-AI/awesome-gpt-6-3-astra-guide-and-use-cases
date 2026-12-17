@@ -1,9 +1,9 @@
 <a id="case-1078"></a>
-### Пример 1078: [Мир Banff](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@tokifyi](https://x.com/tokifyi))
+### [Мир Banff](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@tokifyi](https://x.com/tokifyi))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-1078) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/tokifyi/status/2131618510321385852)
+[Исходная публикация](https://x.com/tokifyi/status/2131618510321385852) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618510321385852-0-bb4c6e431db07fbb64.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618510321385852-0-poster-b65762375200723238.jpg" alt="Мир Banff"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618510321385852-0-poster-b65762375200723238.jpg" alt="Мир Banff"></a>

@@ -1,9 +1,9 @@
 <a id="case-1177"></a>
-### 事例 1177: [ゲーム·Daytona USA](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@CHAPTER0423](https://x.com/CHAPTER0423))
+### [ゲーム·Daytona USA](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@CHAPTER0423](https://x.com/CHAPTER0423))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-1177) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/CHAPTER0423/status/2131605217292783840)
+[元の投稿](https://x.com/CHAPTER0423/status/2131605217292783840) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-4903a5760d21e2146c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-poster-c39616419c396da1fe.jpg" alt="ゲーム·Daytona USA"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605217292783840-0-poster-c39616419c396da1fe.jpg" alt="ゲーム·Daytona USA"></a>

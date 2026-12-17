@@ -1,9 +1,9 @@
 <a id="case-389"></a>
-### 사례 389: [게임·Character movement](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@daniel_nguyenx](https://x.com/daniel_nguyenx))
+### [게임·Character movement](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@daniel_nguyenx](https://x.com/daniel_nguyenx))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-389) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/daniel_nguyenx/status/2131966397328843036)
+[원본 게시물](https://x.com/daniel_nguyenx/status/2131966397328843036) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-706486e4b824092ce8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-poster-b7281d425a6c7043af.jpg" alt="게임·Character movement"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131966397328843036-0-poster-b7281d425a6c7043af.jpg" alt="게임·Character movement"></a>

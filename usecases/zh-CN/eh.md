@@ -1,9 +1,9 @@
 <a id="case-521"></a>
-### 案例 521: [音乐·Daft Punk](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@bomberfish77](https://x.com/bomberfish77))
+### [音乐·Daft Punk](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@bomberfish77](https://x.com/bomberfish77))
 
 [返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/bomberfish77/status/2131856248303706163)
+[查看原帖](https://x.com/bomberfish77/status/2131856248303706163) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟随一个乐句，记录节奏或重音变化的位置。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-f9ed8a763e59aef34a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="音乐·Daft Punk"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="音乐·Daft Punk"></a>

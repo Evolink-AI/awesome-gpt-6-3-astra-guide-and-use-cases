@@ -1,9 +1,9 @@
 <a id="case-489"></a>
-### Cas 489: [Jeu·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@EternalLink3D](https://x.com/EternalLink3D))
+### [Jeu·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (par [@EternalLink3D](https://x.com/EternalLink3D))
 
 [Retour à la galerie](../../README_fr.md#case-489) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/EternalLink3D/status/2131878045426548948)
+[Publication originale](https://x.com/EternalLink3D/status/2131878045426548948) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-46ffd3b665778a3abf.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-poster-a3dbc69c502c3aa585.jpg" alt="Jeu·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878045426548948-0-poster-a3dbc69c502c3aa585.jpg" alt="Jeu·Three.js"></a>

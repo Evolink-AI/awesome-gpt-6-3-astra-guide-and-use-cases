@@ -1,9 +1,9 @@
 <a id="case-948"></a>
-### Cas 948: [Clip·Nai](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
+### [Clip·Nai](https://evolink.ai/gpt-6-3-astra-prompts) (par [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai))
 
 [Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-948) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/Multi_Serio_Ai/status/2131691223463416013)
+[Publication originale](https://x.com/Multi_Serio_Ai/status/2131691223463416013) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-e48c4a8f769177c926.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-poster-61e69eeffc1d3cecf0.jpg" alt="Clip·Nai"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131691223463416013-0-poster-61e69eeffc1d3cecf0.jpg" alt="Clip·Nai"></a>

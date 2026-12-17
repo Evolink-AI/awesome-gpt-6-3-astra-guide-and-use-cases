@@ -1,9 +1,9 @@
 <a id="case-456"></a>
-### Örnek 456: [Oyun demosu·Monster Smash](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
+### [Oyun demosu·Monster Smash](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@MinistryOvTrvth](https://x.com/MinistryOvTrvth))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-456) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/MinistryOvTrvth/status/2131900230790775258)
+[Orijinal gönderi](https://x.com/MinistryOvTrvth/status/2131900230790775258) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131900230790775258-0-77b9b4c2e91c137caa.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131900230790775258-0-poster-e3591e1469d7517833.jpg" alt="Oyun demosu·Monster Smash"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131900230790775258-0-poster-e3591e1469d7517833.jpg" alt="Oyun demosu·Monster Smash"></a>

@@ -1,9 +1,9 @@
 <a id="case-737"></a>
-### Caso 737: [Edição·Alpöge](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Avenoxai](https://x.com/Avenoxai))
+### [Edição·Alpöge](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Avenoxai](https://x.com/Avenoxai))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-737) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/Avenoxai/status/2131757795011911973)
+[Publicação original](https://x.com/Avenoxai/status/2131757795011911973) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131757795011911973-0-1406e86d6f5185819b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131757795011911973-0-poster-891626b74c5c5d2959.jpg" alt="Edição·Alpöge"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131757795011911973-0-poster-891626b74c5c5d2959.jpg" alt="Edição·Alpöge"></a>

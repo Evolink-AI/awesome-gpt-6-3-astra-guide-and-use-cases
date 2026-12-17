@@ -1,9 +1,9 @@
 <a id="case-527"></a>
-### Пример 527: [Кино Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@chetaslua](https://x.com/chetaslua))
+### [Кино Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@chetaslua](https://x.com/chetaslua))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-527) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/chetaslua/status/2131852695753707870)
+[Исходная публикация](https://x.com/chetaslua/status/2131852695753707870) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-e783daedeba0b34282.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-poster-5708810b2eacbe19d4.jpg" alt="Кино Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-poster-5708810b2eacbe19d4.jpg" alt="Кино Three.js"></a>

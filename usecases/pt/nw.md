@@ -1,9 +1,9 @@
 <a id="case-860"></a>
-### Caso 860: [Edição·After Effects](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@qinghuanchi](https://x.com/qinghuanchi))
+### [Edição·After Effects](https://evolink.ai/gpt-6-3-astra-prompts) (por [@qinghuanchi](https://x.com/qinghuanchi))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/qinghuanchi/status/2131722764444934160)
+[Publicação original](https://x.com/qinghuanchi/status/2131722764444934160) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-57bc6b0330bcdb0aa4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="Edição·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="Edição·After Effects"></a>
 
 [Ver vídeo completo 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-816e9afc4cb7ece6be.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="Edição·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="Edição·After Effects"></a>

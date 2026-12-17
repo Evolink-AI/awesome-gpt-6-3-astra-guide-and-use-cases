@@ -1,9 +1,9 @@
 <a id="case-914"></a>
-### Örnek 914: [Kısa film·Türkiye](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@ozansihay](https://x.com/ozansihay))
+### [Kısa film·Türkiye](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@ozansihay](https://x.com/ozansihay))
 
 [Galeriye dön](../../README_tr.md#case-914) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/ozansihay/status/2131705089270100352)
+[Orijinal gönderi](https://x.com/ozansihay/status/2131705089270100352) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705089270100352-0-b1d7891ff9fec926ad.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705089270100352-0-poster-0a29de5e2a195f44c1.jpg" alt="Kısa film·Türkiye"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705089270100352-0-poster-0a29de5e2a195f44c1.jpg" alt="Kısa film·Türkiye"></a>

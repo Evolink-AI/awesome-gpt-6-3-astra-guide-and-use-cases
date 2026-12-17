@@ -1,9 +1,9 @@
 <a id="case-630"></a>
-### Cas 630: [Partition·Karuizawa](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@nekr28](https://x.com/nekr28))
+### [Partition·Karuizawa](https://evolink.ai/gpt-6-3-astra-prompts) (par [@nekr28](https://x.com/nekr28))
 
 [Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-630) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/nekr28/status/2131798639400104144)
+[Publication originale](https://x.com/nekr28/status/2131798639400104144) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-32e56d2eefb1434061.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-poster-aa2073b17621b83c26.jpg" alt="Partition·Karuizawa"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131798639400104144-0-poster-aa2073b17621b83c26.jpg" alt="Partition·Karuizawa"></a>

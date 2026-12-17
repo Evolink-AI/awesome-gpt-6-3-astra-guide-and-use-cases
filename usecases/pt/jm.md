@@ -1,9 +1,9 @@
 <a id="case-706"></a>
-### Caso 706: [Curta·Hydroelectricity](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@omercoskun_tech](https://x.com/omercoskun_tech))
+### [Curta·Hydroelectricity](https://evolink.ai/gpt-6-3-astra-prompts) (por [@omercoskun_tech](https://x.com/omercoskun_tech))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-706) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/omercoskun_tech/status/2131771869099417608)
+[Publicação original](https://x.com/omercoskun_tech/status/2131771869099417608) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-663f18653a22ba00c6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-poster-64bce92b77345c4552.jpg" alt="Curta·Hydroelectricity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771869099417608-0-poster-64bce92b77345c4552.jpg" alt="Curta·Hydroelectricity"></a>

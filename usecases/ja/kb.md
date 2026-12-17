@@ -1,9 +1,9 @@
 <a id="case-731"></a>
-### 事例 731: [動作·VRM](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@hajimetwi3](https://x.com/hajimetwi3))
+### [動作·VRM](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@hajimetwi3](https://x.com/hajimetwi3))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-731) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/hajimetwi3/status/2131760961291981154)
+[元の投稿](https://x.com/hajimetwi3/status/2131760961291981154) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **向きが変わる瞬間に止めて前後の形を比べましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-caaed5eb38092f98b8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-poster-2dcf6ac4737df472eb.jpg" alt="動作·VRM"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131760961291981154-0-poster-2dcf6ac4737df472eb.jpg" alt="動作·VRM"></a>

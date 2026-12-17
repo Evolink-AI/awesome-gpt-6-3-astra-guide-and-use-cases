@@ -1,9 +1,9 @@
 <a id="case-672"></a>
-### Case 672: [Promotional film · Minimalism](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@jaesmail](https://x.com/jaesmail))
+### [Promotional film · Minimalism](https://evolink.ai/gpt-6-3-astra-prompts) (by [@jaesmail](https://x.com/jaesmail))
 
 [Back to gallery](../gallery/en/astra-63-film.md#case-672) · GPT-6.3 Astra
 
-[Original post](https://x.com/jaesmail/status/2131785325962035277)
+[Original post](https://x.com/jaesmail/status/2131785325962035277) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Watch once without sound and mark when the subject becomes clear.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-735ad09284c776033e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-poster-d23a65879ac28930a2.jpg" alt="Promotional film · Minimalism"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-poster-d23a65879ac28930a2.jpg" alt="Promotional film · Minimalism"></a>

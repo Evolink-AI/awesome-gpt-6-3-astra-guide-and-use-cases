@@ -1,9 +1,9 @@
 <a id="case-893"></a>
-### Cas 893: [Décor·Voxel reef](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@ivanfioravanti](https://x.com/ivanfioravanti))
+### [Décor·Voxel reef](https://evolink.ai/gpt-6-3-astra-prompts) (par [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-893) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/ivanfioravanti/status/2131711914095100017)
+[Publication originale](https://x.com/ivanfioravanti/status/2131711914095100017) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-f21690ca22b90f1ab8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-poster-58e4efdf07e1b876dd.jpg" alt="Décor·Voxel reef"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131711914095100017-0-poster-58e4efdf07e1b876dd.jpg" alt="Décor·Voxel reef"></a>

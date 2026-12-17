@@ -1,9 +1,9 @@
 <a id="case-385"></a>
-### Caso 385: [Jogo·Dungeon RPG](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@jaredpalmer](https://x.com/jaredpalmer))
+### [Jogo·Dungeon RPG](https://evolink.ai/gpt-6-3-astra-prompts) (por [@jaredpalmer](https://x.com/jaredpalmer))
 
 [Voltar à galeria](../../README_pt.md#case-385) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/jaredpalmer/status/2131972126441959773)
+[Publicação original](https://x.com/jaredpalmer/status/2131972126441959773) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131972126441959773-0-e2c5d499814bd98f8c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131972126441959773-0-poster-5f41476172bfa33f4c.jpg" alt="Jogo·Dungeon RPG"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131972126441959773-0-poster-5f41476172bfa33f4c.jpg" alt="Jogo·Dungeon RPG"></a>

@@ -1,9 +1,9 @@
 <a id="case-819"></a>
-### 案例 819: [建模·水豚](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
+### [建模·水豚](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@AIMind_Ai](https://x.com/AIMind_Ai))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-819) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/AIMind_Ai/status/2131733074140377093)
+[查看原帖](https://x.com/AIMind_Ai/status/2131733074140377093) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看轮廓，再检查细节处的表面衔接。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-b0c42d91f1b72ab866.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-poster-750e52a056e2cb819f.jpg" alt="建模·水豚"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733074140377093-0-poster-750e52a056e2cb819f.jpg" alt="建模·水豚"></a>

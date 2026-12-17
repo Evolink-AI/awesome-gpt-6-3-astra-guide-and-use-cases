@@ -1,9 +1,9 @@
 <a id="case-503"></a>
-### Пример 503: [Клип Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
+### [Клип Suno](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
 [К галерее](../../gallery/ru/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795)
+[Исходная публикация](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Пересмотрите переход и найдите связь между кадрами.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-142d4db4a86a154b51.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="Клип Suno"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="Клип Suno"></a>

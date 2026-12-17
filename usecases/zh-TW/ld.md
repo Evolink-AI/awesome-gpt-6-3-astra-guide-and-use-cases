@@ -1,9 +1,9 @@
 <a id="case-769"></a>
-### 案例 769: [MV剪輯·洛天依](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@lionman888888](https://x.com/lionman888888))
+### [MV剪輯·洛天依](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@lionman888888](https://x.com/lionman888888))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-769) · GPT-6.3 Astra
 
-[查看原文](https://x.com/lionman888888/status/2131745889836552693)
+[查看原文](https://x.com/lionman888888/status/2131745889836552693) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **回放一次轉場，觀察觀眾如何被帶入下一鏡頭。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745889836552693-0-c5bbf18d05777b9c05.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745889836552693-0-poster-d30b454a1515c1de71.jpg" alt="MV剪輯·洛天依"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745889836552693-0-poster-d30b454a1515c1de71.jpg" alt="MV剪輯·洛天依"></a>

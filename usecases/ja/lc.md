@@ -1,9 +1,9 @@
 <a id="case-768"></a>
-### 事例 768: [短編·Humanity](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ivanainai](https://x.com/ivanainai))
+### [短編·Humanity](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@ivanainai](https://x.com/ivanainai))
 
 [一覧に戻る](../../gallery/ja/astra-63-film.md#case-768) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/ivanainai/status/2131746050108998072)
+[元の投稿](https://x.com/ivanainai/status/2131746050108998072) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-457f980f9139a3ca5d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-poster-427c6247fbb112493d.jpg" alt="短編·Humanity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746050108998072-0-poster-427c6247fbb112493d.jpg" alt="短編·Humanity"></a>

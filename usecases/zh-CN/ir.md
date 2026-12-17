@@ -1,9 +1,9 @@
 <a id="case-675"></a>
-### 案例 675: [宣传片·播客](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@stalman](https://x.com/stalman))
+### [宣传片·播客](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@stalman](https://x.com/stalman))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-675) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/stalman/status/2131784187539787913)
+[查看原帖](https://x.com/stalman/status/2131784187539787913) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先静音观看，记录第一次看清主题的时间。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784187539787913-0-4a55c214d7312e3107.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784187539787913-0-poster-7fc185761bc55de87c.jpg" alt="宣传片·播客"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784187539787913-0-poster-7fc185761bc55de87c.jpg" alt="宣传片·播客"></a>

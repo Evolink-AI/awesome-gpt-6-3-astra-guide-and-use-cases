@@ -1,9 +1,9 @@
 <a id="case-634"></a>
-### Пример 634: [Кино Pelican](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@reach_vb](https://x.com/reach_vb))
+### [Кино Pelican](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@reach_vb](https://x.com/reach_vb))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-634) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/reach_vb/status/2131796916425933283)
+[Исходная публикация](https://x.com/reach_vb/status/2131796916425933283) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-a59e9aef3a7a045f0d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="Кино Pelican"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131796916425933283-0-poster-1b92b83491f6a6f4fb.jpg" alt="Кино Pelican"></a>

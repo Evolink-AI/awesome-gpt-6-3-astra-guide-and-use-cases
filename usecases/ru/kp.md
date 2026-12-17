@@ -1,9 +1,9 @@
 <a id="case-745"></a>
-### Пример 745: [Игра Map](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@LumenGameDev](https://x.com/LumenGameDev))
+### [Игра Map](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@LumenGameDev](https://x.com/LumenGameDev))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-745) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/LumenGameDev/status/2131753865142022325)
+[Исходная публикация](https://x.com/LumenGameDev/status/2131753865142022325) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-85370b630a857759a4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-poster-f183b364e88e8c0ba5.jpg" alt="Игра Map"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-poster-f183b364e88e8c0ba5.jpg" alt="Игра Map"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-1-d525606be494dfd7c8.jpg" alt="Игра Map"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-1-d525606be494dfd7c8.jpg" alt="Игра Map"></a>

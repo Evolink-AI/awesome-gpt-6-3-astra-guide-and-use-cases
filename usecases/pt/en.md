@@ -1,9 +1,9 @@
 <a id="case-527"></a>
-### Caso 527: [Curta·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@chetaslua](https://x.com/chetaslua))
+### [Curta·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (por [@chetaslua](https://x.com/chetaslua))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-527) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/chetaslua/status/2131852695753707870)
+[Publicação original](https://x.com/chetaslua/status/2131852695753707870) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-e783daedeba0b34282.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-poster-5708810b2eacbe19d4.jpg" alt="Curta·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852695753707870-0-poster-5708810b2eacbe19d4.jpg" alt="Curta·Three.js"></a>

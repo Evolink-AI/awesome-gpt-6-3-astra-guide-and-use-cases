@@ -1,9 +1,9 @@
 <a id="case-490"></a>
-### Caso 490: [Corto·Sagrada Família](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@krishnerkar](https://x.com/krishnerkar))
+### [Corto·Sagrada Família](https://evolink.ai/gpt-6-3-astra-prompts) (por [@krishnerkar](https://x.com/krishnerkar))
 
 [Volver a la galería](../../README_es.md#case-490) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/krishnerkar/status/2131877531280347304)
+[Publicación original](https://x.com/krishnerkar/status/2131877531280347304) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131877531280347304-0-27ebeab1b42ec7d861.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131877531280347304-0-poster-e5f22162ab55c0c400.jpg" alt="Corto·Sagrada Família"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131877531280347304-0-poster-e5f22162ab55c0c400.jpg" alt="Corto·Sagrada Família"></a>

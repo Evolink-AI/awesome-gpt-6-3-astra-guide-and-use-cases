@@ -1,9 +1,9 @@
 <a id="case-1069"></a>
-### 事例 1069: [画面·AETHER](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
+### [画面·AETHER](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@ivanfioravanti](https://x.com/ivanfioravanti))
 
 [一覧に戻る](../../gallery/ja/astra-63-visual.md#case-1069) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/ivanfioravanti/status/2131621317094875325)
+[元の投稿](https://x.com/ivanfioravanti/status/2131621317094875325) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **最初に促される操作と、視線を奪う要素を探しましょう。**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-c8311e552cee47b435.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-poster-1627c3a0f767b5ed16.jpg" alt="画面·AETHER"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-0-poster-1627c3a0f767b5ed16.jpg" alt="画面·AETHER"></a>
 
 [動画全編を見る 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-58f0fd26ecaf58cca9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-poster-51d439e18a35da2d60.jpg" alt="画面·AETHER"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131621317094875325-1-poster-51d439e18a35da2d60.jpg" alt="画面·AETHER"></a>

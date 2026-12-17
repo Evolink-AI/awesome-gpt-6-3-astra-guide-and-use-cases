@@ -1,9 +1,9 @@
 <a id="case-1176"></a>
-### Caso 1176: [Teste·Gothic towers](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@emollick](https://x.com/emollick))
+### [Teste·Gothic towers](https://evolink.ai/gpt-6-3-astra-prompts) (por [@emollick](https://x.com/emollick))
 
 [Voltar à galeria](../../README_pt.md#case-1176) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/emollick/status/2131606595498893821)
+[Publicação original](https://x.com/emollick/status/2131606595498893821) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-2d725636e94ce5a5dd.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-poster-a6a9bca4706620b78a.jpg" alt="Teste·Gothic towers"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131606595498893821-0-poster-a6a9bca4706620b78a.jpg" alt="Teste·Gothic towers"></a>

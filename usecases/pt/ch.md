@@ -1,9 +1,9 @@
 <a id="case-449"></a>
-### Caso 449: [Cena·Monet](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@afrop_afr](https://x.com/afrop_afr))
+### [Cena·Monet](https://evolink.ai/gpt-6-3-astra-prompts) (por [@afrop_afr](https://x.com/afrop_afr))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-449) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/afrop_afr/status/2131907185756229668)
+[Publicação original](https://x.com/afrop_afr/status/2131907185756229668) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="Cena·Monet"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="Cena·Monet"></a>

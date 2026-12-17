@@ -1,9 +1,9 @@
 <a id="case-464"></a>
-### 案例 464: [建模·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
+### [建模·Blender](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@ForwardEditor](https://x.com/ForwardEditor))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-464) · GPT-6.3 Astra
 
-[查看原文](https://x.com/ForwardEditor/status/2131892101147132138)
+[查看原文](https://x.com/ForwardEditor/status/2131892101147132138) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -19,4 +19,4 @@ The creator used their own cat as the subject for a Blender study. Compare the p
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="建模·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="建模·Blender"></a>

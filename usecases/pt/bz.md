@@ -1,9 +1,9 @@
 <a id="case-431"></a>
-### Caso 431: [Jogo·Fighting](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ZryMiller](https://x.com/ZryMiller))
+### [Jogo·Fighting](https://evolink.ai/gpt-6-3-astra-prompts) (por [@ZryMiller](https://x.com/ZryMiller))
 
 [Voltar à galeria](../../gallery/pt/astra-63-play.md#case-431) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/ZryMiller/status/2131918853018144772)
+[Publicação original](https://x.com/ZryMiller/status/2131918853018144772) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-3fc1941420d049a205.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-poster-358a42aed1fdbf1598.jpg" alt="Jogo·Fighting"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131918853018144772-0-poster-358a42aed1fdbf1598.jpg" alt="Jogo·Fighting"></a>

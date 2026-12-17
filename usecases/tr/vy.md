@@ -1,9 +1,9 @@
 <a id="case-1150"></a>
-### Örnek 1150: [Kısa film·Subjective perception](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@creatine_cycle](https://x.com/creatine_cycle))
+### [Kısa film·Subjective perception](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@creatine_cycle](https://x.com/creatine_cycle))
 
 [Galeriye dön](../../README_tr.md#case-1150) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/creatine_cycle/status/2131916056247849321)
+[Orijinal gönderi](https://x.com/creatine_cycle/status/2131916056247849321) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-c30f432448f3d29b89.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-poster-6e6cc07e5218164c53.jpg" alt="Kısa film·Subjective perception"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131916056247849321-0-poster-6e6cc07e5218164c53.jpg" alt="Kısa film·Subjective perception"></a>

@@ -1,9 +1,9 @@
 <a id="case-562"></a>
-### Örnek 562: [Ses ve müzik·Orchestra](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
+### [Ses ve müzik·Orchestra](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
 [Galeriye dön](../../gallery/tr/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/Freeeman_Gordon/status/2131835317531664892)
+[Orijinal gönderi](https://x.com/Freeeman_Gordon/status/2131835317531664892) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Ses ve müzik·Orchestra"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Ses ve müzik·Orchestra"></a>

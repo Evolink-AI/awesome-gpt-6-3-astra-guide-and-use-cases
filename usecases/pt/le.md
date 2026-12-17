@@ -1,9 +1,9 @@
 <a id="case-770"></a>
-### Caso 770: [Análise·2015](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@YijiaHE1019](https://x.com/YijiaHE1019))
+### [Análise·2015](https://evolink.ai/gpt-6-3-astra-prompts) (por [@YijiaHE1019](https://x.com/YijiaHE1019))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/YijiaHE1019/status/2131745854919004254)
+[Publicação original](https://x.com/YijiaHE1019/status/2131745854919004254) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Pause no lance decisivo e confira a narração com a imagem.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-13afa8fe9339780805.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-poster-43293d8f466ea6d3ec.jpg" alt="Análise·2015"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-poster-43293d8f466ea6d3ec.jpg" alt="Análise·2015"></a>

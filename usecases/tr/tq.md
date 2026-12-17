@@ -1,9 +1,9 @@
 <a id="case-1070"></a>
-### Örnek 1070: [3B ortam·Python](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
+### [3B ortam·Python](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@Leviwoyun](https://x.com/Leviwoyun))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-1070) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/Leviwoyun/status/2131620077044994372)
+[Orijinal gönderi](https://x.com/Leviwoyun/status/2131620077044994372) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-ae5fdacf869fe967db.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="3B ortam·Python"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620077044994372-0-poster-7785956a82a194b7fd.jpg" alt="3B ortam·Python"></a>

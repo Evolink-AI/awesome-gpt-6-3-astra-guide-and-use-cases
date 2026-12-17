@@ -1,9 +1,9 @@
 <a id="case-985"></a>
-### Fall 985: [Bewegungsstudie·きなぼう](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@spiral_666_life](https://x.com/spiral_666_life))
+### [Bewegungsstudie·きなぼう](https://evolink.ai/gpt-6-3-astra-prompts) (von [@spiral_666_life](https://x.com/spiral_666_life))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-985) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/spiral_666_life/status/2131677709323624854)
+[Originalbeitrag](https://x.com/spiral_666_life/status/2131677709323624854) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677709323624854-0-8ecfafad42e19cb18f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677709323624854-0-poster-5ff5ec10290e526126.jpg" alt="Bewegungsstudie·きなぼう"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131677709323624854-0-poster-5ff5ec10290e526126.jpg" alt="Bewegungsstudie·きなぼう"></a>

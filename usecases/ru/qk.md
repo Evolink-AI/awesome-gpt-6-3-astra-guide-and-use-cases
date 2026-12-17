@@ -1,9 +1,9 @@
 <a id="case-956"></a>
-### Пример 956: [Игра Driving](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@looper_in_time](https://x.com/looper_in_time))
+### [Игра Driving](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@looper_in_time](https://x.com/looper_in_time))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-956) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/looper_in_time/status/2131687745214914763)
+[Исходная публикация](https://x.com/looper_in_time/status/2131687745214914763) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687745214914763-0-469e5f3d714cc8071d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687745214914763-0-poster-ac05249120db7d366a.jpg" alt="Игра Driving"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131687745214914763-0-poster-ac05249120db7d366a.jpg" alt="Игра Driving"></a>

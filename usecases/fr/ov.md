@@ -1,9 +1,9 @@
 <a id="case-895"></a>
-### Cas 895: [Film·Cyberpunk](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@KawaiiSamizu](https://x.com/KawaiiSamizu))
+### [Film·Cyberpunk](https://evolink.ai/gpt-6-3-astra-prompts) (par [@KawaiiSamizu](https://x.com/KawaiiSamizu))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-895) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/KawaiiSamizu/status/2131710962956648825)
+[Publication originale](https://x.com/KawaiiSamizu/status/2131710962956648825) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -21,10 +21,10 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-0-8eff2c1c56b61f67f7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-0-poster-e9077ac911c6bfac5e.jpg" alt="Film·Cyberpunk"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-0-poster-e9077ac911c6bfac5e.jpg" alt="Film·Cyberpunk"></a>
 
 [Voir la vidéo complète 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-1-6a3a235ee4074e4014.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-1-poster-0026b168321686af2c.jpg" alt="Film·Cyberpunk"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-1-poster-0026b168321686af2c.jpg" alt="Film·Cyberpunk"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-2-a99046e80a3267ac2c.jpg" alt="Film·Cyberpunk"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710962956648825-2-a99046e80a3267ac2c.jpg" alt="Film·Cyberpunk"></a>

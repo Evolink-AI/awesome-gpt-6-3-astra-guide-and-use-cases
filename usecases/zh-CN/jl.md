@@ -1,9 +1,9 @@
 <a id="case-705"></a>
-### 案例 705: [场景·水晶宫](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AndrewGinns](https://x.com/AndrewGinns))
+### [场景·水晶宫](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@AndrewGinns](https://x.com/AndrewGinns))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-705) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/AndrewGinns/status/2131772820065763656)
+[查看原帖](https://x.com/AndrewGinns/status/2131772820065763656) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **选一个地标，用周围物体判断它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-e5000dccf77e10b953.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-poster-34e9a08874cc12e94b.jpg" alt="场景·水晶宫"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131772820065763656-0-poster-34e9a08874cc12e94b.jpg" alt="场景·水晶宫"></a>

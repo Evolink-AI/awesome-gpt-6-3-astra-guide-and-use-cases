@@ -1,9 +1,9 @@
 <a id="case-676"></a>
-### Caso 676: [Jogo·YoruguaSoccer](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@dacelmomac](https://x.com/dacelmomac))
+### [Jogo·YoruguaSoccer](https://evolink.ai/gpt-6-3-astra-prompts) (por [@dacelmomac](https://x.com/dacelmomac))
 
 [Voltar à galeria](../../gallery/pt/astra-63-play.md#case-676) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/dacelmomac/status/2131784017552756944)
+[Publicação original](https://x.com/dacelmomac/status/2131784017552756944) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784017552756944-0-9d49ab29bc9cc6f7aa.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784017552756944-0-poster-3195f5975c3685bd43.jpg" alt="Jogo·YoruguaSoccer"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784017552756944-0-poster-3195f5975c3685bd43.jpg" alt="Jogo·YoruguaSoccer"></a>

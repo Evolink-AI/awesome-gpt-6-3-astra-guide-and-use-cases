@@ -1,9 +1,9 @@
 <a id="case-461"></a>
-### Örnek 461: [Simülasyon·Robotics](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@IsaacSin12](https://x.com/IsaacSin12))
+### [Simülasyon·Robotics](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@IsaacSin12](https://x.com/IsaacSin12))
 
 [Galeriye dön](../../README_tr.md#case-461) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/IsaacSin12/status/2131894276992971261)
+[Orijinal gönderi](https://x.com/IsaacSin12/status/2131894276992971261) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894276992971261-0-d6b90e5518c59c10a7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894276992971261-0-poster-b6c5b09ca83135d17d.jpg" alt="Simülasyon·Robotics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894276992971261-0-poster-b6c5b09ca83135d17d.jpg" alt="Simülasyon·Robotics"></a>

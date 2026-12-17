@@ -1,9 +1,9 @@
 <a id="case-770"></a>
-### 案例 770: [复盘·2015](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@YijiaHE1019](https://x.com/YijiaHE1019))
+### [复盘·2015](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@YijiaHE1019](https://x.com/YijiaHE1019))
 
 [返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-770) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/YijiaHE1019/status/2131745854919004254)
+[查看原帖](https://x.com/YijiaHE1019/status/2131745854919004254) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-13afa8fe9339780805.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-poster-43293d8f466ea6d3ec.jpg" alt="复盘·2015"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745854919004254-0-poster-43293d8f466ea6d3ec.jpg" alt="复盘·2015"></a>

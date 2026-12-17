@@ -1,9 +1,9 @@
 <a id="case-1175"></a>
-### 案例 1175: [游戲·Axie](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@cagyjan1](https://x.com/cagyjan1))
+### [游戲·Axie](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@cagyjan1](https://x.com/cagyjan1))
 
 [返回畫廊](../../README_zh-TW.md#case-1175) · GPT-6.3 Astra
 
-[查看原文](https://x.com/cagyjan1/status/2131612331314688254)
+[查看原文](https://x.com/cagyjan1/status/2131612331314688254) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612331314688254-0-618f03a5fcda691156.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612331314688254-0-poster-301ccdb7e60779cc7f.jpg" alt="游戲·Axie"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612331314688254-0-poster-301ccdb7e60779cc7f.jpg" alt="游戲·Axie"></a>

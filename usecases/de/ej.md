@@ -1,9 +1,9 @@
 <a id="case-523"></a>
-### Fall 523: [Werbefilm·Launch video](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@backnotprop](https://x.com/backnotprop))
+### [Werbefilm·Launch video](https://evolink.ai/gpt-6-3-astra-prompts) (von [@backnotprop](https://x.com/backnotprop))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-523) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/backnotprop/status/2131854235465912698)
+[Originalbeitrag](https://x.com/backnotprop/status/2131854235465912698) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Sieh den Film ohne Ton und markiere, wann das Thema klar wird.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-238693ca6e4bc27c69.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-poster-2c0fd4d828610082dc.jpg" alt="Werbefilm·Launch video"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-poster-2c0fd4d828610082dc.jpg" alt="Werbefilm·Launch video"></a>

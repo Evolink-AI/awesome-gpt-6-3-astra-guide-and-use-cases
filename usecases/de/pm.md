@@ -1,9 +1,9 @@
 <a id="case-922"></a>
-### Fall 922: [Kurzfilm·千里江山](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Rainandust](https://x.com/Rainandust))
+### [Kurzfilm·千里江山](https://evolink.ai/gpt-6-3-astra-prompts) (von [@Rainandust](https://x.com/Rainandust))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-922) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/Rainandust/status/2131701062138835011)
+[Originalbeitrag](https://x.com/Rainandust/status/2131701062138835011) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-335615c45ca700e24d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-poster-59020ba0a6ec0c58ca.jpg" alt="Kurzfilm·千里江山"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701062138835011-0-poster-59020ba0a6ec0c58ca.jpg" alt="Kurzfilm·千里江山"></a>

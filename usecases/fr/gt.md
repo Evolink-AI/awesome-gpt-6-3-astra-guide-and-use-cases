@@ -1,9 +1,9 @@
 <a id="case-605"></a>
-### Cas 605: [Dessin·Revision](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@linaqruf_](https://x.com/linaqruf_))
+### [Dessin·Revision](https://evolink.ai/gpt-6-3-astra-prompts) (par [@linaqruf_](https://x.com/linaqruf_))
 
 [Retour à la galerie](../../README_fr.md#case-605) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/linaqruf_/status/2131811265928729007)
+[Publication originale](https://x.com/linaqruf_/status/2131811265928729007) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Examinez deux échelles pour distinguer composition et texture.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811265928729007-0-237e5f4a27017dbe8a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811265928729007-0-poster-3dd067b290f040822b.jpg" alt="Dessin·Revision"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811265928729007-0-poster-3dd067b290f040822b.jpg" alt="Dessin·Revision"></a>

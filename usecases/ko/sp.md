@@ -1,9 +1,9 @@
 <a id="case-1033"></a>
-### 사례 1033: [단편·Dragon](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@j4kcdq](https://x.com/j4kcdq))
+### [단편·Dragon](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@j4kcdq](https://x.com/j4kcdq))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1033) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/j4kcdq/status/2131661044225614059)
+[원본 게시물](https://x.com/j4kcdq/status/2131661044225614059) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131661044225614059-0-8bbcc8897767a7e0eb.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131661044225614059-0-poster-965285180ec8e8afde.jpg" alt="단편·Dragon"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131661044225614059-0-poster-965285180ec8e8afde.jpg" alt="단편·Dragon"></a>

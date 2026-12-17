@@ -1,9 +1,9 @@
 <a id="case-918"></a>
-### 事例 918: [楽譜·Piano](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@tirthaexe](https://x.com/tirthaexe))
+### [楽譜·Piano](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@tirthaexe](https://x.com/tirthaexe))
 
 [一覧に戻る](../../gallery/ja/astra-63-audio.md#case-918) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/tirthaexe/status/2131703883894526025)
+[元の投稿](https://x.com/tirthaexe/status/2131703883894526025) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **一つのフレーズを追い、リズムや強調が変わる箇所を探しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-716ef720046d6dee91.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-poster-fb43f1b8ab8d3e3660.jpg" alt="楽譜·Piano"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131703883894526025-0-poster-fb43f1b8ab8d3e3660.jpg" alt="楽譜·Piano"></a>

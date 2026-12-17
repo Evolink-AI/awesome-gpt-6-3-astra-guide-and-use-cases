@@ -1,9 +1,9 @@
 <a id="case-771"></a>
-### Fall 771: [Kurzfilm·Ultra](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Vtuber7144](https://x.com/Vtuber7144))
+### [Kurzfilm·Ultra](https://evolink.ai/gpt-6-3-astra-prompts) (von [@Vtuber7144](https://x.com/Vtuber7144))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-771) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/Vtuber7144/status/2131745372427169933)
+[Originalbeitrag](https://x.com/Vtuber7144/status/2131745372427169933) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745372427169933-0-d1440b83a042e3ee75.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745372427169933-0-poster-6cc7d3dd0d24aba758.jpg" alt="Kurzfilm·Ultra"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745372427169933-0-poster-6cc7d3dd0d24aba758.jpg" alt="Kurzfilm·Ultra"></a>

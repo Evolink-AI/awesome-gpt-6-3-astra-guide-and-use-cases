@@ -1,9 +1,9 @@
 <a id="case-787"></a>
-### Пример 787: [Макет Agents](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@wescld](https://x.com/wescld))
+### [Макет Agents](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@wescld](https://x.com/wescld))
 
 [К галерее](../../gallery/ru/astra-63-visual.md#case-787) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/wescld/status/2131742070947856746)
+[Исходная публикация](https://x.com/wescld/status/2131742070947856746) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -19,4 +19,4 @@ The creator applied a round of improvements to an existing agent app.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Макет Agents"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aodpY2vC9G2.jpg" alt="Макет Agents"></a>

@@ -1,9 +1,9 @@
 <a id="case-755"></a>
-### Caso 755: [Cena·風待ちの旅人](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@sepianote](https://x.com/sepianote))
+### [Cena·風待ちの旅人](https://evolink.ai/gpt-6-3-astra-prompts) (por [@sepianote](https://x.com/sepianote))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-755) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/sepianote/status/2131749164241596854)
+[Publicação original](https://x.com/sepianote/status/2131749164241596854) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-ac06ebfb27580125b2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-poster-0aba55703c768098b7.jpg" alt="Cena·風待ちの旅人"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749164241596854-0-poster-0aba55703c768098b7.jpg" alt="Cena·風待ちの旅人"></a>

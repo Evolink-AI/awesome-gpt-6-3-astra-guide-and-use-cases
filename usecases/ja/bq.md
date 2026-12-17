@@ -1,9 +1,9 @@
 <a id="case-422"></a>
-### 事例 422: [背景·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@drishtadyumn](https://x.com/drishtadyumn))
+### [背景·Konark](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@drishtadyumn](https://x.com/drishtadyumn))
 
 [一覧に戻る](../../README_ja.md#case-422) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/drishtadyumn/status/2131924902651507196)
+[元の投稿](https://x.com/drishtadyumn/status/2131924902651507196) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-1be346d71f5ec1dcef.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-poster-f2d8f15782bf13d0fd.jpg" alt="背景·Konark"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131924902651507196-0-poster-f2d8f15782bf13d0fd.jpg" alt="背景·Konark"></a>

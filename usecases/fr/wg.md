@@ -1,9 +1,9 @@
 <a id="case-1168"></a>
-### Cas 1168: [Interface·Shopify globe](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@NathanNoCode](https://x.com/NathanNoCode))
+### [Interface·Shopify globe](https://evolink.ai/gpt-6-3-astra-prompts) (par [@NathanNoCode](https://x.com/NathanNoCode))
 
 [Retour à la galerie](../../README_fr.md#case-1168) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/NathanNoCode/status/2131673020238582091)
+[Publication originale](https://x.com/NathanNoCode/status/2131673020238582091) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Identifiez la première action proposée et les distractions visuelles.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673020238582091-0-045d495ce4d1509be7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673020238582091-0-poster-fb4b7a77bdac6651d8.jpg" alt="Interface·Shopify globe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673020238582091-0-poster-fb4b7a77bdac6651d8.jpg" alt="Interface·Shopify globe"></a>

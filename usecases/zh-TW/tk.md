@@ -1,9 +1,9 @@
 <a id="case-1064"></a>
-### 案例 1064: [實驗·Irodori TTS](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AILogDev](https://x.com/AILogDev))
+### [實驗·Irodori TTS](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@AILogDev](https://x.com/AILogDev))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
-[查看原文](https://x.com/AILogDev/status/2131623820557709373)
+[查看原文](https://x.com/AILogDev/status/2131623820557709373) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **分別記錄畫面效果和作者說明的實現限制。**
 
@@ -19,4 +19,4 @@ The test measures changes to Irodori speech synthesis on an Android neural proce
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="實驗·Irodori TTS"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="實驗·Irodori TTS"></a>

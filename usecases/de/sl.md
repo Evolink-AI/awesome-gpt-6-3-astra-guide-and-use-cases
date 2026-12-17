@@ -1,9 +1,9 @@
 <a id="case-1029"></a>
-### Fall 1029: [Spielanalyse·Tennis × 3](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@coolish](https://x.com/coolish))
+### [Spielanalyse·Tennis × 3](https://evolink.ai/gpt-6-3-astra-prompts) (von [@coolish](https://x.com/coolish))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-1029) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/coolish/status/2131664006205341734)
+[Originalbeitrag](https://x.com/coolish/status/2131664006205341734) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Halte bei der Schlüsselszene an und prüfe den Kommentar am Bild.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-ba9c925e0a5bd26136.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-poster-611c0ba1120e6192c3.jpg" alt="Spielanalyse·Tennis × 3"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664006205341734-0-poster-611c0ba1120e6192c3.jpg" alt="Spielanalyse·Tennis × 3"></a>

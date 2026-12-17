@@ -1,9 +1,9 @@
 <a id="case-988"></a>
-### Örnek 988: [Oyun demosu·Pixelcore](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@aiiii498](https://x.com/aiiii498))
+### [Oyun demosu·Pixelcore](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@aiiii498](https://x.com/aiiii498))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-988) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/aiiii498/status/2131676905854353818)
+[Orijinal gönderi](https://x.com/aiiii498/status/2131676905854353818) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131676905854353818-0-9deab3fe4dd11ea6ae.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131676905854353818-0-poster-05a06d051b8359917b.jpg" alt="Oyun demosu·Pixelcore"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131676905854353818-0-poster-05a06d051b8359917b.jpg" alt="Oyun demosu·Pixelcore"></a>

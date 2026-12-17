@@ -1,9 +1,9 @@
 <a id="case-1079"></a>
-### Caso 1079: [Modelo·WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@teddyaisi](https://x.com/teddyaisi))
+### [Modelo·WebGPU](https://evolink.ai/gpt-6-3-astra-prompts) (por [@teddyaisi](https://x.com/teddyaisi))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/teddyaisi/status/2131618478054662339)
+[Publicação original](https://x.com/teddyaisi/status/2131618478054662339) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-09a11d03c1626c6ef9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-poster-f56905466afd38088b.jpg" alt="Modelo·WebGPU"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-poster-f56905466afd38088b.jpg" alt="Modelo·WebGPU"></a>

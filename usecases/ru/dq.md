@@ -1,9 +1,9 @@
 <a id="case-494"></a>
-### Пример 494: [Кино Bitcoin](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@lylepratt](https://x.com/lylepratt))
+### [Кино Bitcoin](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@lylepratt](https://x.com/lylepratt))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-494) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/lylepratt/status/2131874343705538688)
+[Исходная публикация](https://x.com/lylepratt/status/2131874343705538688) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131874343705538688-0-32197522b3d214cae1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131874343705538688-0-poster-b704b62ffcc1a63a60.jpg" alt="Кино Bitcoin"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131874343705538688-0-poster-b704b62ffcc1a63a60.jpg" alt="Кино Bitcoin"></a>

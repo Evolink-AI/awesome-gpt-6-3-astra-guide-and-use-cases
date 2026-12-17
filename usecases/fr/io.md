@@ -1,9 +1,9 @@
 <a id="case-672"></a>
-### Cas 672: [Publicité·Minimalism](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@jaesmail](https://x.com/jaesmail))
+### [Publicité·Minimalism](https://evolink.ai/gpt-6-3-astra-prompts) (par [@jaesmail](https://x.com/jaesmail))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-672) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/jaesmail/status/2131785325962035277)
+[Publication originale](https://x.com/jaesmail/status/2131785325962035277) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Regardez sans son et notez quand le sujet devient clair.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-735ad09284c776033e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-poster-d23a65879ac28930a2.jpg" alt="Publicité·Minimalism"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785325962035277-0-poster-d23a65879ac28930a2.jpg" alt="Publicité·Minimalism"></a>

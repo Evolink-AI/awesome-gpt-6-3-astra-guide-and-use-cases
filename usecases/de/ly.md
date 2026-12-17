@@ -1,9 +1,9 @@
 <a id="case-790"></a>
-### Fall 790: [Bewegungsstudie·Dance](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@GOROman](https://x.com/GOROman))
+### [Bewegungsstudie·Dance](https://evolink.ai/gpt-6-3-astra-prompts) (von [@GOROman](https://x.com/GOROman))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-790) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/GOROman/status/2131741718378889625)
+[Originalbeitrag](https://x.com/GOROman/status/2131741718378889625) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Halte beim Richtungswechsel an und vergleiche die Formen davor und danach.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-46c9d373aa3f185e72.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-poster-22966c812bc6e533e8.jpg" alt="Bewegungsstudie·Dance"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741718378889625-0-poster-22966c812bc6e533e8.jpg" alt="Bewegungsstudie·Dance"></a>

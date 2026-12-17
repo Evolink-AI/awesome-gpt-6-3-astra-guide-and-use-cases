@@ -1,9 +1,9 @@
 <a id="case-885"></a>
-### Пример 885: [Этюд Sam Altman](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@CodeByPoonam](https://x.com/CodeByPoonam))
+### [Этюд Sam Altman](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@CodeByPoonam](https://x.com/CodeByPoonam))
 
 [К галерее](../../gallery/ru/astra-63-art.md#case-885) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/CodeByPoonam/status/2131713738000699435)
+[Исходная публикация](https://x.com/CodeByPoonam/status/2131713738000699435) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-7c60e80f6fc8f8d419.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-poster-7efb0b9105e20968e1.jpg" alt="Этюд Sam Altman"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-poster-7efb0b9105e20968e1.jpg" alt="Этюд Sam Altman"></a>

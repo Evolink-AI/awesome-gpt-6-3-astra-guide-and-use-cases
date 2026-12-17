@@ -1,9 +1,9 @@
 <a id="case-1170"></a>
-### Caso 1170: [Escena·Unity](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@AmirMushich](https://x.com/AmirMushich))
+### [Escena·Unity](https://evolink.ai/gpt-6-3-astra-prompts) (por [@AmirMushich](https://x.com/AmirMushich))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-1170) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/AmirMushich/status/2131664180268728370)
+[Publicación original](https://x.com/AmirMushich/status/2131664180268728370) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Elige un punto de referencia y estima su escala con los objetos cercanos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-c23b7ce2b735d312e6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-poster-2110a20afe27f5a74b.jpg" alt="Escena·Unity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664180268728370-0-poster-2110a20afe27f5a74b.jpg" alt="Escena·Unity"></a>

@@ -1,9 +1,9 @@
 <a id="case-845"></a>
-### Пример 845: [Мир Engine](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@mosesbabychrist](https://x.com/mosesbabychrist))
+### [Мир Engine](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@mosesbabychrist](https://x.com/mosesbabychrist))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-845) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/mosesbabychrist/status/2131727771646771258)
+[Исходная публикация](https://x.com/mosesbabychrist/status/2131727771646771258) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-73753f02d571fb0a5a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="Мир Engine"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="Мир Engine"></a>

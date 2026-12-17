@@ -1,9 +1,9 @@
 <a id="case-1100"></a>
-### 사례 1100: [음악·Rhythm](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
+### [음악·Rhythm](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@Ada_Lovelace49](https://x.com/Ada_Lovelace49))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-1100) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/Ada_Lovelace49/status/2131613138042916872)
+[원본 게시물](https://x.com/Ada_Lovelace49/status/2131613138042916872) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **한 악구의 리듬이나 강세가 달라지는 지점을 표시하세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613138042916872-0-4029d544d645291602.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613138042916872-0-poster-95c86b11d3178ce5b7.jpg" alt="음악·Rhythm"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131613138042916872-0-poster-95c86b11d3178ce5b7.jpg" alt="음악·Rhythm"></a>

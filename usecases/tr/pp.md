@@ -1,9 +1,9 @@
 <a id="case-925"></a>
-### Örnek 925: [Tanıtım filmi·Capy](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@lnkiai](https://x.com/lnkiai))
+### [Tanıtım filmi·Capy](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@lnkiai](https://x.com/lnkiai))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-925) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/lnkiai/status/2131699738562920888)
+[Orijinal gönderi](https://x.com/lnkiai/status/2131699738562920888) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Sessiz izleyip konunun netleştiği anı işaretleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-ec31c843e19a618f03.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-poster-ac52b70b14b61348da.jpg" alt="Tanıtım filmi·Capy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131699738562920888-0-poster-ac52b70b14b61348da.jpg" alt="Tanıtım filmi·Capy"></a>

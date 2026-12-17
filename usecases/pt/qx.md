@@ -1,9 +1,9 @@
 <a id="case-969"></a>
-### Caso 969: [Curta·Warehouse](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@xKaka1456](https://x.com/xKaka1456))
+### [Curta·Warehouse](https://evolink.ai/gpt-6-3-astra-prompts) (por [@xKaka1456](https://x.com/xKaka1456))
 
 [Voltar à galeria](../../gallery/pt/astra-63-film.md#case-969) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/xKaka1456/status/2131681992953737587)
+[Publicação original](https://x.com/xKaka1456/status/2131681992953737587) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Acompanhe uma borda em primeiro plano em relação ao fundo para avaliar a câmera.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681992953737587-0-a332fea0966bd00d98.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681992953737587-0-poster-bfce2a7f6155f8053e.jpg" alt="Curta·Warehouse"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131681992953737587-0-poster-bfce2a7f6155f8053e.jpg" alt="Curta·Warehouse"></a>

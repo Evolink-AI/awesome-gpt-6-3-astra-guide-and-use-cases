@@ -1,9 +1,9 @@
 <a id="case-674"></a>
-### 사례 674: [악보·Chords](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@marekl](https://x.com/marekl))
+### [악보·Chords](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@marekl](https://x.com/marekl))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-674) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/marekl/status/2131784734069932418)
+[원본 게시물](https://x.com/marekl/status/2131784734069932418) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -19,8 +19,8 @@ The musician used recordings as the basis for identifying notes and chords.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="악보·Chords"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZmRP2oyByx.png" alt="악보·Chords"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="악보·Chords"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-1-de5040a7cb3e5c5012.png" alt="악보·Chords"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="악보·Chords"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131784734069932418-2-0d79a220e7eb93ea75.png" alt="악보·Chords"></a>

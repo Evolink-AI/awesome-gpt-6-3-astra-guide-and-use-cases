@@ -1,9 +1,9 @@
 <a id="case-452"></a>
-### Fall 452: [Spieldemo·San Francisco](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@dimapyanov](https://x.com/dimapyanov))
+### [Spieldemo·San Francisco](https://evolink.ai/gpt-6-3-astra-prompts) (von [@dimapyanov](https://x.com/dimapyanov))
 
 [Zur Galerie](../../gallery/de/astra-63-play.md#case-452) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/dimapyanov/status/2131903891814207958)
+[Originalbeitrag](https://x.com/dimapyanov/status/2131903891814207958) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903891814207958-0-753e03b5e70ad8324e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903891814207958-0-poster-401071a808810e84a4.jpg" alt="Spieldemo·San Francisco"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131903891814207958-0-poster-401071a808810e84a4.jpg" alt="Spieldemo·San Francisco"></a>

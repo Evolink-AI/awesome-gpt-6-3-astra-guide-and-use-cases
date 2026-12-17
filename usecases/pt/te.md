@@ -1,9 +1,9 @@
 <a id="case-1058"></a>
-### Caso 1058: [Música·NumPy](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@nakasyou0](https://x.com/nakasyou0))
+### [Música·NumPy](https://evolink.ai/gpt-6-3-astra-prompts) (por [@nakasyou0](https://x.com/nakasyou0))
 
 [Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-1058) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/nakasyou0/status/2131626280206717416)
+[Publicação original](https://x.com/nakasyou0/status/2131626280206717416) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-73225872f5cb006304.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-poster-45206e7ca5a9b1ae3c.jpg" alt="Música·NumPy"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626280206717416-0-poster-45206e7ca5a9b1ae3c.jpg" alt="Música·NumPy"></a>

@@ -1,9 +1,9 @@
 <a id="case-701"></a>
-### 事例 701: [音楽映像·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@starlight_ueno](https://x.com/starlight_ueno))
+### [音楽映像·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@starlight_ueno](https://x.com/starlight_ueno))
 
 [一覧に戻る](../../README_ja.md#case-701) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/starlight_ueno/status/2131775890766127299)
+[元の投稿](https://x.com/starlight_ueno/status/2131775890766127299) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-d66a1e4d73dc86665a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-poster-c70d2a1a980b5fae5c.jpg" alt="音楽映像·KAMINAKAZA"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131775890766127299-0-poster-c70d2a1a980b5fae5c.jpg" alt="音楽映像·KAMINAKAZA"></a>

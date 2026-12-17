@@ -1,9 +1,9 @@
 <a id="case-780"></a>
-### Case 780: [Audiovisual analysis · 花少2](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@leaf_sanren](https://x.com/leaf_sanren))
+### [Audiovisual analysis · 花少2](https://evolink.ai/gpt-6-3-astra-prompts) (by [@leaf_sanren](https://x.com/leaf_sanren))
 
 [Back to gallery](../README.md#case-780) · GPT-6.3 Astra
 
-[Original post](https://x.com/leaf_sanren/status/2131743769091535250)
+[Original post](https://x.com/leaf_sanren/status/2131743769091535250) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743769091535250-0-fb6a13a120eaf9f0ea.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743769091535250-0-poster-8ebfd2c13920478888.jpg" alt="Audiovisual analysis · 花少2"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743769091535250-0-poster-8ebfd2c13920478888.jpg" alt="Audiovisual analysis · 花少2"></a>

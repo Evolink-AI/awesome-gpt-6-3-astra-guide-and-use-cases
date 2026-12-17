@@ -1,9 +1,9 @@
 <a id="case-482"></a>
-### 案例 482: [建模·MagSafe](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@samrags_](https://x.com/samrags_))
+### [建模·MagSafe](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@samrags_](https://x.com/samrags_))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-482) · GPT-6.3 Astra
 
-[查看原文](https://x.com/samrags_/status/2131880777180692490)
+[查看原文](https://x.com/samrags_/status/2131880777180692490) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -21,12 +21,12 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-1-7a136e55903ac8f9e9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-1-poster-f67701df70c7bf5428.jpg" alt="建模·MagSafe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-1-poster-f67701df70c7bf5428.jpg" alt="建模·MagSafe"></a>
 
 [觀看完整視頻 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-3-6d63d68ba6c6d9adaa.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-3-poster-9687a7d0f3e1a3f4dc.jpg" alt="建模·MagSafe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-3-poster-9687a7d0f3e1a3f4dc.jpg" alt="建模·MagSafe"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-0-3d21e6fa479a84bd74.jpg" alt="建模·MagSafe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-0-3d21e6fa479a84bd74.jpg" alt="建模·MagSafe"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-2-42369f4921fc17cf95.jpg" alt="建模·MagSafe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131880777180692490-2-42369f4921fc17cf95.jpg" alt="建模·MagSafe"></a>

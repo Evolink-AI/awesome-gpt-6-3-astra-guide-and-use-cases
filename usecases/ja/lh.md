@@ -1,9 +1,9 @@
 <a id="case-773"></a>
-### 事例 773: [ゲーム·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@prasenx](https://x.com/prasenx))
+### [ゲーム·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@prasenx](https://x.com/prasenx))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-773) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/prasenx/status/2131745326801498354)
+[元の投稿](https://x.com/prasenx/status/2131745326801498354) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745326801498354-0-425a898bcbe993a36b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745326801498354-0-poster-231bb45014ad8dc5fc.jpg" alt="ゲーム·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131745326801498354-0-poster-231bb45014ad8dc5fc.jpg" alt="ゲーム·Three.js"></a>

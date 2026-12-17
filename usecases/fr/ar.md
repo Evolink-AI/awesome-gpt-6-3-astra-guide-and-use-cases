@@ -1,9 +1,9 @@
 <a id="case-387"></a>
-### Cas 387: [Essai·FFmpeg](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@0xfflock](https://x.com/0xfflock))
+### [Essai·FFmpeg](https://evolink.ai/gpt-6-3-astra-prompts) (par [@0xfflock](https://x.com/0xfflock))
 
 [Retour à la galerie](../../gallery/fr/astra-63-build.md#case-387) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/0xfflock/status/2131967448530510223)
+[Publication originale](https://x.com/0xfflock/status/2131967448530510223) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 
@@ -19,4 +19,4 @@ A video decoder developer asked Astra to review FFmpeg assembly routines. The sc
 
 Type: Demo | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a0sCAhGIHye.jpg" alt="Essai·FFmpeg"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a0sCAhGIHye.jpg" alt="Essai·FFmpeg"></a>

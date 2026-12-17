@@ -1,9 +1,9 @@
 <a id="case-572"></a>
-### 事例 572: [検証·USB-C](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Michaelskywal](https://x.com/Michaelskywal))
+### [検証·USB-C](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Michaelskywal](https://x.com/Michaelskywal))
 
 [一覧に戻る](../../gallery/ja/astra-63-build.md#case-572) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/Michaelskywal/status/2131829425377305054)
+[元の投稿](https://x.com/Michaelskywal/status/2131829425377305054) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **両方の同じ部分を選び、同じ倍率で比較しましょう。**
 
@@ -19,4 +19,4 @@ Astra and Fable received the same USB-C board layout exercise. Compare the place
 
 Type: Evaluation | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="検証·USB-C"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aG4zvyaE2MB.jpg" alt="検証·USB-C"></a>

@@ -1,9 +1,9 @@
 <a id="case-535"></a>
-### 案例 535: [游戲·Indie](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@angelbrodin](https://x.com/angelbrodin))
+### [游戲·Indie](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@angelbrodin](https://x.com/angelbrodin))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-535) · GPT-6.3 Astra
 
-[查看原文](https://x.com/angelbrodin/status/2131849794754908369)
+[查看原文](https://x.com/angelbrodin/status/2131849794754908369) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-6816aa870d62c1776c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="游戲·Indie"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849794754908369-0-poster-ab0a4d599182d80b1e.jpg" alt="游戲·Indie"></a>

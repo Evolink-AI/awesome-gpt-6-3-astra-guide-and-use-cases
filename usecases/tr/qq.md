@@ -1,9 +1,9 @@
 <a id="case-962"></a>
-### Örnek 962: [Görsel ve işitsel analiz·Coaching](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@M777G777](https://x.com/M777G777))
+### [Görsel ve işitsel analiz·Coaching](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@M777G777](https://x.com/M777G777))
 
 [Galeriye dön](../../gallery/tr/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/M777G777/status/2131685875834872216)
+[Orijinal gönderi](https://x.com/M777G777/status/2131685875834872216) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-5bf983b3b69662af69.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-poster-dc270b4555d8c5aacd.jpg" alt="Görsel ve işitsel analiz·Coaching"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-poster-dc270b4555d8c5aacd.jpg" alt="Görsel ve işitsel analiz·Coaching"></a>

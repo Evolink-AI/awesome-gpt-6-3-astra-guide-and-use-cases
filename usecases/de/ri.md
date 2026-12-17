@@ -1,9 +1,9 @@
 <a id="case-990"></a>
-### Fall 990: [Oberflächendesign·Portfolio](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Bunnyyxtan](https://x.com/Bunnyyxtan))
+### [Oberflächendesign·Portfolio](https://evolink.ai/gpt-6-3-astra-prompts) (von [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
 [Zur Galerie](../../gallery/de/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/Bunnyyxtan/status/2131676048496701600)
+[Originalbeitrag](https://x.com/Bunnyyxtan/status/2131676048496701600) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Finde die erste angebotene Aktion und prüfe, was davon ablenkt.**
 
@@ -19,4 +19,4 @@ The designer presents a personal portfolio built with Astra.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="Oberflächendesign·Portfolio"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="Oberflächendesign·Portfolio"></a>

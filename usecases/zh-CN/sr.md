@@ -1,9 +1,9 @@
 <a id="case-1035"></a>
-### 案例 1035: [短片·定格动画](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
+### [短片·定格动画](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1035) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940)
+[查看原帖](https://x.com/Toshi_nyaruo_AI/status/2131659920240189940) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659920240189940-0-62c955627f26031870.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659920240189940-0-poster-ae1fd717e4a7de6aaa.jpg" alt="短片·定格动画"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659920240189940-0-poster-ae1fd717e4a7de6aaa.jpg" alt="短片·定格动画"></a>

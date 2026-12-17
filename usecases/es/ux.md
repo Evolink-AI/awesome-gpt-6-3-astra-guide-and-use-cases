@@ -1,9 +1,9 @@
 <a id="case-1113"></a>
-### Caso 1113: [Videoclip·Idol](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@nayuengin](https://x.com/nayuengin))
+### [Videoclip·Idol](https://evolink.ai/gpt-6-3-astra-prompts) (por [@nayuengin](https://x.com/nayuengin))
 
 [Volver a la galería](../../gallery/es/astra-63-cut.md#case-1113) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/nayuengin/status/2131609650802176153)
+[Publicación original](https://x.com/nayuengin/status/2131609650802176153) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Repite una transición y observa qué une los dos planos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-5f4dcc2a3d0d938881.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-poster-fd74391b4254dbddf9.jpg" alt="Videoclip·Idol"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609650802176153-0-poster-fd74391b4254dbddf9.jpg" alt="Videoclip·Idol"></a>

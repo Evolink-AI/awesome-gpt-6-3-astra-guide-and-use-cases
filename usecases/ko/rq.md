@@ -1,9 +1,9 @@
 <a id="case-998"></a>
-### 사례 998: [미술·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@yygqdkqk](https://x.com/yygqdkqk))
+### [미술·Anime](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@yygqdkqk](https://x.com/yygqdkqk))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-998) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/yygqdkqk/status/2131672577596924182)
+[원본 게시물](https://x.com/yygqdkqk/status/2131672577596924182) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672577596924182-0-6993c3ff83dfe1962b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672577596924182-0-poster-09ee35d2257eacaec9.jpg" alt="미술·Anime"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672577596924182-0-poster-09ee35d2257eacaec9.jpg" alt="미술·Anime"></a>

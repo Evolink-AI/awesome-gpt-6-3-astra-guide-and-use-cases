@@ -1,9 +1,9 @@
 <a id="case-882"></a>
-### Case 882: [3D model · Charlotte](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@hayushuu1ft](https://x.com/hayushuu1ft))
+### [3D model · Charlotte](https://evolink.ai/gpt-6-3-astra-prompts) (by [@hayushuu1ft](https://x.com/hayushuu1ft))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-882) · GPT-6.3 Astra
 
-[Original post](https://x.com/hayushuu1ft/status/2131714470850527335)
+[Original post](https://x.com/hayushuu1ft/status/2131714470850527335) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Check the silhouette first, then inspect how surfaces meet around small details.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-1734cb663e9aa96606.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-poster-01bd4d714ccf87db2a.jpg" alt="3D model · Charlotte"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714470850527335-0-poster-01bd4d714ccf87db2a.jpg" alt="3D model · Charlotte"></a>

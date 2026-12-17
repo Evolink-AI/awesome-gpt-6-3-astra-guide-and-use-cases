@@ -1,9 +1,9 @@
 <a id="case-532"></a>
-### Fall 532: [Klang und Musik·Vocaloid](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@thataintmicroo](https://x.com/thataintmicroo))
+### [Klang und Musik·Vocaloid](https://evolink.ai/gpt-6-3-astra-prompts) (von [@thataintmicroo](https://x.com/thataintmicroo))
 
 [Zur Galerie](../../README_de.md#case-532) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/thataintmicroo/status/2131851489144623509)
+[Originalbeitrag](https://x.com/thataintmicroo/status/2131851489144623509) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-a1f087f770f3f18a01.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-poster-6479f414cd04b5aa32.jpg" alt="Klang und Musik·Vocaloid"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-poster-6479f414cd04b5aa32.jpg" alt="Klang und Musik·Vocaloid"></a>

@@ -1,9 +1,9 @@
 <a id="case-503"></a>
-### 事例 503: [音楽映像·Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
+### [音楽映像·Suno](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-503) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795)
+[元の投稿](https://x.com/a0mUYucgm3JTJp9/status/2131867942249996795) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-142d4db4a86a154b51.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="音楽映像·Suno"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131867942249996795-0-poster-98cfd2b95e9ac656f9.jpg" alt="音楽映像·Suno"></a>

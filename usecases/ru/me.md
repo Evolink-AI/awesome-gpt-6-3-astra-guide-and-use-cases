@@ -1,9 +1,9 @@
 <a id="case-806"></a>
-### Пример 806: [Игра Pelican](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@MacArray](https://x.com/MacArray))
+### [Игра Pelican](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@MacArray](https://x.com/MacArray))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-806) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/MacArray/status/2131737379740496167)
+[Исходная публикация](https://x.com/MacArray/status/2131737379740496167) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-004d77f6d08b929bc7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-poster-dcc2aff8e3e8dfa5c1.jpg" alt="Игра Pelican"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737379740496167-0-poster-dcc2aff8e3e8dfa5c1.jpg" alt="Игра Pelican"></a>

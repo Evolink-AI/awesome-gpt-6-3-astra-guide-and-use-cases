@@ -1,9 +1,9 @@
 <a id="case-555"></a>
-### Fall 555: [Spieldemo·VRChat](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@pichikyo](https://x.com/pichikyo))
+### [Spieldemo·VRChat](https://evolink.ai/gpt-6-3-astra-prompts) (von [@pichikyo](https://x.com/pichikyo))
 
 [Zur Galerie](../../gallery/de/astra-63-play.md#case-555) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/pichikyo/status/2131838967578521843)
+[Originalbeitrag](https://x.com/pichikyo/status/2131838967578521843) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838967578521843-0-fabafea5711a5aed46.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838967578521843-0-poster-0e87266b312933ea74.jpg" alt="Spieldemo·VRChat"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838967578521843-0-poster-0e87266b312933ea74.jpg" alt="Spieldemo·VRChat"></a>

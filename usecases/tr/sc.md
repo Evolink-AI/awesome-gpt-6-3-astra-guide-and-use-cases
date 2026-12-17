@@ -1,9 +1,9 @@
 <a id="case-1020"></a>
-### Örnek 1020: [Kısa film·Ford Mustang](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@EianLu](https://x.com/EianLu))
+### [Kısa film·Ford Mustang](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@EianLu](https://x.com/EianLu))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-1020) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/EianLu/status/2131667270367633532)
+[Orijinal gönderi](https://x.com/EianLu/status/2131667270367633532) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-8a95772aa4b97f8998.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-poster-2fcd11f260b77d68b2.jpg" alt="Kısa film·Ford Mustang"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131667270367633532-0-poster-2fcd11f260b77d68b2.jpg" alt="Kısa film·Ford Mustang"></a>

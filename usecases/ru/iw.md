@@ -1,9 +1,9 @@
 <a id="case-680"></a>
-### Пример 680: [Этюд Poster](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Davidvsrlbi](https://x.com/Davidvsrlbi))
+### [Этюд Poster](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@Davidvsrlbi](https://x.com/Davidvsrlbi))
 
 [К галерее](../../gallery/ru/astra-63-art.md#case-680) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/Davidvsrlbi/status/2131782592563229027)
+[Исходная публикация](https://x.com/Davidvsrlbi/status/2131782592563229027) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Рассмотрите изображение в двух масштабах, сравнив композицию и фактуру.**
 
@@ -19,4 +19,4 @@ The creator designed a character poster to mark the new edition.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="Этюд Poster"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEk9erLqfUM.jpg" alt="Этюд Poster"></a>

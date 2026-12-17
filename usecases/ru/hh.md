@@ -1,9 +1,9 @@
 <a id="case-629"></a>
-### Пример 629: [Мир Tokyo Station](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@danikkk_wqs](https://x.com/danikkk_wqs))
+### [Мир Tokyo Station](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@danikkk_wqs](https://x.com/danikkk_wqs))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-629) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/danikkk_wqs/status/2131799712676127208)
+[Исходная публикация](https://x.com/danikkk_wqs/status/2131799712676127208) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-f355767e61beb0b790.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-poster-0aee79c407f3ede927.jpg" alt="Мир Tokyo Station"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799712676127208-0-poster-0aee79c407f3ede927.jpg" alt="Мир Tokyo Station"></a>

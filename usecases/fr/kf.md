@@ -1,9 +1,9 @@
 <a id="case-735"></a>
-### Cas 735: [Dessin·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@developedbyed](https://x.com/developedbyed))
+### [Dessin·Pixel art](https://evolink.ai/gpt-6-3-astra-prompts) (par [@developedbyed](https://x.com/developedbyed))
 
 [Retour à la galerie](../../gallery/fr/astra-63-art.md#case-735) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/developedbyed/status/2131758140966224351)
+[Publication originale](https://x.com/developedbyed/status/2131758140966224351) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Comparez le même détail des deux versions à la même échelle.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-0df9a2c29e672b770f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-poster-2be7f56f16373b245c.jpg" alt="Dessin·Pixel art"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131758140966224351-0-poster-2be7f56f16373b245c.jpg" alt="Dessin·Pixel art"></a>

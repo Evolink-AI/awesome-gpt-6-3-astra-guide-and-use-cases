@@ -1,9 +1,9 @@
 <a id="case-488"></a>
-### Caso 488: [Jogo·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@DeryaTR_](https://x.com/DeryaTR_))
+### [Jogo·Racing](https://evolink.ai/gpt-6-3-astra-prompts) (por [@DeryaTR_](https://x.com/DeryaTR_))
 
 [Voltar à galeria](../../gallery/pt/astra-63-play.md#case-488) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/DeryaTR_/status/2131878174145528269)
+[Publicação original](https://x.com/DeryaTR_/status/2131878174145528269) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Siga uma ação e veja como a cena indica o resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-933029fdcae0b06c07.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-poster-54ff23cedd172f2648.jpg" alt="Jogo·Racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-poster-54ff23cedd172f2648.jpg" alt="Jogo·Racing"></a>

@@ -1,9 +1,9 @@
 <a id="case-963"></a>
-### Örnek 963: [Müzik klibi·Character](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@neiro_suno05](https://x.com/neiro_suno05))
+### [Müzik klibi·Character](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@neiro_suno05](https://x.com/neiro_suno05))
 
 [Galeriye dön](../../gallery/tr/astra-63-cut.md#case-963) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/neiro_suno05/status/2131685789813874816)
+[Orijinal gönderi](https://x.com/neiro_suno05/status/2131685789813874816) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-37e62be5d95a4680ba.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-poster-96a6b4336e0e7201d5.jpg" alt="Müzik klibi·Character"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685789813874816-0-poster-96a6b4336e0e7201d5.jpg" alt="Müzik klibi·Character"></a>

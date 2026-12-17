@@ -1,9 +1,9 @@
 <a id="case-766"></a>
-### Caso 766: [Simulação·Ray tracing](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Jaenam97](https://x.com/Jaenam97))
+### [Simulação·Ray tracing](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Jaenam97](https://x.com/Jaenam97))
 
 [Voltar à galeria](../../gallery/pt/astra-63-build.md#case-766) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/Jaenam97/status/2131746511138480391)
+[Publicação original](https://x.com/Jaenam97/status/2131746511138480391) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-82cfb2532aca42e571.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-poster-fc3d3b0fbc1ac54455.jpg" alt="Simulação·Ray tracing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131746511138480391-0-poster-fc3d3b0fbc1ac54455.jpg" alt="Simulação·Ray tracing"></a>

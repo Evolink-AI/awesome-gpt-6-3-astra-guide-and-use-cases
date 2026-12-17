@@ -1,9 +1,9 @@
 <a id="case-708"></a>
-### 案例 708: [建模·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@MengTo](https://x.com/MengTo))
+### [建模·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@MengTo](https://x.com/MengTo))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-708) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/MengTo/status/2131771385957773449)
+[查看原帖](https://x.com/MengTo/status/2131771385957773449) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看轮廓，再检查细节处的表面衔接。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-3ed1bbf4abc4a6f726.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-poster-7ce4d668737e5e2f5b.jpg" alt="建模·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-poster-7ce4d668737e5e2f5b.jpg" alt="建模·Three.js"></a>

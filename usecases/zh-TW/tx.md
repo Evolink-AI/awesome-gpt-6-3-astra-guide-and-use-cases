@@ -1,9 +1,9 @@
 <a id="case-1077"></a>
-### 案例 1077: [動作·Doomsday](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@udiWertheimer](https://x.com/udiWertheimer))
+### [動作·Doomsday](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@udiWertheimer](https://x.com/udiWertheimer))
 
 [返回畫廊](../../README_zh-TW.md#case-1077) · GPT-6.3 Astra
 
-[查看原文](https://x.com/udiWertheimer/status/2131618575257346511)
+[查看原文](https://x.com/udiWertheimer/status/2131618575257346511) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **在方向變化處暫停，對照前後的形態。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-2d6fa8c080eb359286.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-poster-d3d4bb3f50141a13f5.jpg" alt="動作·Doomsday"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618575257346511-0-poster-d3d4bb3f50141a13f5.jpg" alt="動作·Doomsday"></a>

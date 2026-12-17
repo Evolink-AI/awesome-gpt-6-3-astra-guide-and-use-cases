@@ -1,9 +1,9 @@
 <a id="case-988"></a>
-### Пример 988: [Игра Pixelcore](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@aiiii498](https://x.com/aiiii498))
+### [Игра Pixelcore](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@aiiii498](https://x.com/aiiii498))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-988) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/aiiii498/status/2131676905854353818)
+[Исходная публикация](https://x.com/aiiii498/status/2131676905854353818) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131676905854353818-0-9deab3fe4dd11ea6ae.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131676905854353818-0-poster-05a06d051b8359917b.jpg" alt="Игра Pixelcore"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131676905854353818-0-poster-05a06d051b8359917b.jpg" alt="Игра Pixelcore"></a>

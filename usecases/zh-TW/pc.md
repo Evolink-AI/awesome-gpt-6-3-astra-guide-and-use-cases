@@ -1,9 +1,9 @@
 <a id="case-912"></a>
-### 案例 912: [游戲·Fight Club](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@DonPudgy](https://x.com/DonPudgy))
+### [游戲·Fight Club](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@DonPudgy](https://x.com/DonPudgy))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-912) · GPT-6.3 Astra
 
-[查看原文](https://x.com/DonPudgy/status/2131706585340580264)
+[查看原文](https://x.com/DonPudgy/status/2131706585340580264) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤一次玩家操作，觀察場景如何反饋結果。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706585340580264-0-fbf82be5e6da08af9e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706585340580264-0-poster-0a1cd1a5eefcb8ec22.jpg" alt="游戲·Fight Club"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706585340580264-0-poster-0a1cd1a5eefcb8ec22.jpg" alt="游戲·Fight Club"></a>

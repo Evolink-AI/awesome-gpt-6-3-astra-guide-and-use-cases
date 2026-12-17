@@ -1,9 +1,9 @@
 <a id="case-987"></a>
-### Caso 987: [Interface·OpenUsage](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@robinebers](https://x.com/robinebers))
+### [Interface·OpenUsage](https://evolink.ai/gpt-6-3-astra-prompts) (por [@robinebers](https://x.com/robinebers))
 
 [Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-987) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/robinebers/status/2131677313012220390)
+[Publicação original](https://x.com/robinebers/status/2131677313012220390) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 
@@ -19,4 +19,4 @@ The creator shared a redesign of the OpenUsage interface.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="Interface·OpenUsage"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/acJ8plyM9ib.jpg" alt="Interface·OpenUsage"></a>

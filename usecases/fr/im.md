@@ -1,9 +1,9 @@
 <a id="case-670"></a>
-### Cas 670: [Décor·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@thtbee_](https://x.com/thtbee_))
+### [Décor·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (par [@thtbee_](https://x.com/thtbee_))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-670) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/thtbee_/status/2131785765676016084)
+[Publication originale](https://x.com/thtbee_/status/2131785765676016084) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-a4939d84a6974e0295.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-poster-badd027b74b2a1a054.jpg" alt="Décor·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131785765676016084-0-poster-badd027b74b2a1a054.jpg" alt="Décor·Three.js"></a>

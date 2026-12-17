@@ -1,9 +1,9 @@
 <a id="case-393"></a>
-### Cas 393: [Mouvement·Live2D](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@misakagogogo](https://x.com/misakagogogo))
+### [Mouvement·Live2D](https://evolink.ai/gpt-6-3-astra-prompts) (par [@misakagogogo](https://x.com/misakagogogo))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-393) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/misakagogogo/status/2131961229275197692)
+[Publication originale](https://x.com/misakagogogo/status/2131961229275197692) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Arrêtez au changement de direction et comparez les poses voisines.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-fa3a77bdc8f3df1e8b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-poster-e55f2fbe7f10b62500.jpg" alt="Mouvement·Live2D"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-poster-e55f2fbe7f10b62500.jpg" alt="Mouvement·Live2D"></a>

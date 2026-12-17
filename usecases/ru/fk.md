@@ -1,9 +1,9 @@
 <a id="case-560"></a>
-### Пример 560: [Кино Attention](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@omarsar0](https://x.com/omarsar0))
+### [Кино Attention](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@omarsar0](https://x.com/omarsar0))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-560) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/omarsar0/status/2131836634903801925)
+[Исходная публикация](https://x.com/omarsar0/status/2131836634903801925) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131836634903801925-0-61e656a4301fb970b2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131836634903801925-0-poster-2548471076ed0f3ee7.jpg" alt="Кино Attention"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131836634903801925-0-poster-2548471076ed0f3ee7.jpg" alt="Кино Attention"></a>

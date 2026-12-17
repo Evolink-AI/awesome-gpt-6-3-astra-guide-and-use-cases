@@ -1,9 +1,9 @@
 <a id="case-783"></a>
-### Örnek 783: [Kısa film·Outsourcing](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@SyntheticBeef](https://x.com/SyntheticBeef))
+### [Kısa film·Outsourcing](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@SyntheticBeef](https://x.com/SyntheticBeef))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-783) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/SyntheticBeef/status/2131742955312730260)
+[Orijinal gönderi](https://x.com/SyntheticBeef/status/2131742955312730260) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-0c14837fdd501a4270.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-poster-8ebd497f90ae45ba09.jpg" alt="Kısa film·Outsourcing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742955312730260-0-poster-8ebd497f90ae45ba09.jpg" alt="Kısa film·Outsourcing"></a>

@@ -1,9 +1,9 @@
 <a id="case-962"></a>
-### Пример 962: [Анализ Coaching](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@M777G777](https://x.com/M777G777))
+### [Анализ Coaching](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@M777G777](https://x.com/M777G777))
 
 [К галерее](../../gallery/ru/astra-63-audio.md#case-962) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/M777G777/status/2131685875834872216)
+[Исходная публикация](https://x.com/M777G777/status/2131685875834872216) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-5bf983b3b69662af69.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-poster-dc270b4555d8c5aacd.jpg" alt="Анализ Coaching"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685875834872216-0-poster-dc270b4555d8c5aacd.jpg" alt="Анализ Coaching"></a>

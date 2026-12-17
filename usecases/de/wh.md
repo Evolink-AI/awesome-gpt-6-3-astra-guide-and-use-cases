@@ -1,9 +1,9 @@
 <a id="case-1169"></a>
-### Fall 1169: [Bildstudie·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### [Bildstudie·Manga storyboard](https://evolink.ai/gpt-6-3-astra-prompts) (von [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [Zur Galerie](../../gallery/de/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/yuuri_aimanga/status/2131666058763497692)
+[Originalbeitrag](https://x.com/yuuri_aimanga/status/2131666058763497692) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Vergleiche zwei Bildgrößen, um Komposition und Textur getrennt zu beurteilen.**
 
@@ -19,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Bildstudie·Manga storyboard"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Bildstudie·Manga storyboard"></a>

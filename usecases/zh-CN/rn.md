@@ -1,9 +1,9 @@
 <a id="case-995"></a>
-### 案例 995: [剪辑·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@zaramentic](https://x.com/zaramentic))
+### [剪辑·Grok](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@zaramentic](https://x.com/zaramentic))
 
 [返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/zaramentic/status/2131673268151300293)
+[查看原帖](https://x.com/zaramentic/status/2131673268151300293) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-c634163559cacc3255.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-poster-720add2012300eae42.jpg" alt="剪辑·Grok"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-poster-720add2012300eae42.jpg" alt="剪辑·Grok"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-1-23f558b2a16f475b5f.jpg" alt="剪辑·Grok"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-1-23f558b2a16f475b5f.jpg" alt="剪辑·Grok"></a>

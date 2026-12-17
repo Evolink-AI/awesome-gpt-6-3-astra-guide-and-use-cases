@@ -1,9 +1,9 @@
 <a id="case-1175"></a>
-### 사례 1175: [게임·Axie](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@cagyjan1](https://x.com/cagyjan1))
+### [게임·Axie](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@cagyjan1](https://x.com/cagyjan1))
 
 [갤러리로 돌아가기](../../README_ko.md#case-1175) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/cagyjan1/status/2131612331314688254)
+[원본 게시물](https://x.com/cagyjan1/status/2131612331314688254) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612331314688254-0-618f03a5fcda691156.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612331314688254-0-poster-301ccdb7e60779cc7f.jpg" alt="게임·Axie"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131612331314688254-0-poster-301ccdb7e60779cc7f.jpg" alt="게임·Axie"></a>

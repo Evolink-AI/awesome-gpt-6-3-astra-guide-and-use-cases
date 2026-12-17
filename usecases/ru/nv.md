@@ -1,9 +1,9 @@
 <a id="case-859"></a>
-### Пример 859: [Мир West Pier](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@charliejhills](https://x.com/charliejhills))
+### [Мир West Pier](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@charliejhills](https://x.com/charliejhills))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-859) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/charliejhills/status/2131723139512217715)
+[Исходная публикация](https://x.com/charliejhills/status/2131723139512217715) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723139512217715-0-ade0ee2ba79601b25c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723139512217715-0-poster-2fb479175035ca5188.jpg" alt="Мир West Pier"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723139512217715-0-poster-2fb479175035ca5188.jpg" alt="Мир West Pier"></a>

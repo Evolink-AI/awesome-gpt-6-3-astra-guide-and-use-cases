@@ -1,9 +1,9 @@
 <a id="case-1034"></a>
-### Cas 1034: [Musique·Erik Dalı](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@AIMevzulari](https://x.com/AIMevzulari))
+### [Musique·Erik Dalı](https://evolink.ai/gpt-6-3-astra-prompts) (par [@AIMevzulari](https://x.com/AIMevzulari))
 
 [Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-1034) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/AIMevzulari/status/2131660325070188855)
+[Publication originale](https://x.com/AIMevzulari/status/2131660325070188855) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une phrase musicale et marquez les changements de rythme ou d’accent.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-4b8a8fd27d6c125ba4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-poster-afd8b0440734fa269f.jpg" alt="Musique·Erik Dalı"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131660325070188855-0-poster-afd8b0440734fa269f.jpg" alt="Musique·Erik Dalı"></a>

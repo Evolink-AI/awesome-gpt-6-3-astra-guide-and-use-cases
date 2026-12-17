@@ -1,9 +1,9 @@
 <a id="case-955"></a>
-### Fall 955: [Videoschnitt·Dario Amodei](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@imjustnewatai](https://x.com/imjustnewatai))
+### [Videoschnitt·Dario Amodei](https://evolink.ai/gpt-6-3-astra-prompts) (von [@imjustnewatai](https://x.com/imjustnewatai))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-955) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/imjustnewatai/status/2131689732363170281)
+[Originalbeitrag](https://x.com/imjustnewatai/status/2131689732363170281) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-d858b927786593ced0.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-poster-62c4854bdaa285a934.jpg" alt="Videoschnitt·Dario Amodei"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689732363170281-0-poster-62c4854bdaa285a934.jpg" alt="Videoschnitt·Dario Amodei"></a>

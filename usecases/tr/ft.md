@@ -1,9 +1,9 @@
 <a id="case-569"></a>
-### Örnek 569: [Kısa film·Viewport](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@yasuya_x2](https://x.com/yasuya_x2))
+### [Kısa film·Viewport](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@yasuya_x2](https://x.com/yasuya_x2))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-569) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/yasuya_x2/status/2131832290917720185)
+[Orijinal gönderi](https://x.com/yasuya_x2/status/2131832290917720185) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-03101c881cb7ac5d5e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-poster-b88cef13835d6aec9a.jpg" alt="Kısa film·Viewport"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832290917720185-0-poster-b88cef13835d6aec9a.jpg" alt="Kısa film·Viewport"></a>

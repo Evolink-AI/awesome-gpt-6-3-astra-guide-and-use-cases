@@ -1,9 +1,9 @@
 <a id="case-1064"></a>
-### Örnek 1064: [Teknik deney·Irodori TTS](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@AILogDev](https://x.com/AILogDev))
+### [Teknik deney·Irodori TTS](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@AILogDev](https://x.com/AILogDev))
 
 [Galeriye dön](../../gallery/tr/astra-63-build.md#case-1064) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/AILogDev/status/2131623820557709373)
+[Orijinal gönderi](https://x.com/AILogDev/status/2131623820557709373) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -19,4 +19,4 @@ The test measures changes to Irodori speech synthesis on an Android neural proce
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="Teknik deney·Irodori TTS"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aN1Dn5lQuIr.jpg" alt="Teknik deney·Irodori TTS"></a>

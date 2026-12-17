@@ -1,9 +1,9 @@
 <a id="case-460"></a>
-### Caso 460: [Videoclipe·ググガガ](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@piyoroppi](https://x.com/piyoroppi))
+### [Videoclipe·ググガガ](https://evolink.ai/gpt-6-3-astra-prompts) (por [@piyoroppi](https://x.com/piyoroppi))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-460) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/piyoroppi/status/2131894367644250270)
+[Publicação original](https://x.com/piyoroppi/status/2131894367644250270) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894367644250270-0-e9a121ab82b70a7a30.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894367644250270-0-poster-ec3629fce6a1879be4.jpg" alt="Videoclipe·ググガガ"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131894367644250270-0-poster-ec3629fce6a1879be4.jpg" alt="Videoclipe·ググガガ"></a>

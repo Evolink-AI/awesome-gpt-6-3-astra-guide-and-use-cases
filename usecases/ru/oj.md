@@ -1,9 +1,9 @@
 <a id="case-883"></a>
-### Пример 883: [Мир Zoo](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Avenoxai](https://x.com/Avenoxai))
+### [Мир Zoo](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@Avenoxai](https://x.com/Avenoxai))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-883) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/Avenoxai/status/2131714153525985494)
+[Исходная публикация](https://x.com/Avenoxai/status/2131714153525985494) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Выберите ориентир и оцените его масштаб по соседним объектам.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-709f4773778b3893bb.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="Мир Zoo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131714153525985494-0-poster-7562d7f198bf4dfc55.jpg" alt="Мир Zoo"></a>

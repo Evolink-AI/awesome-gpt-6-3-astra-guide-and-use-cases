@@ -1,9 +1,9 @@
 <a id="case-953"></a>
-### Caso 953: [Videoclipe·Happy Wan](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@midori_tatsuta](https://x.com/midori_tatsuta))
+### [Videoclipe·Happy Wan](https://evolink.ai/gpt-6-3-astra-prompts) (por [@midori_tatsuta](https://x.com/midori_tatsuta))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-953) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/midori_tatsuta/status/2131689961577721911)
+[Publicação original](https://x.com/midori_tatsuta/status/2131689961577721911) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-d04c106afeddcbd6b1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-poster-de71a1ac96666f2bb1.jpg" alt="Videoclipe·Happy Wan"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131689961577721911-0-poster-de71a1ac96666f2bb1.jpg" alt="Videoclipe·Happy Wan"></a>

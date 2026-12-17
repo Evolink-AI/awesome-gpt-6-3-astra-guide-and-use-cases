@@ -1,9 +1,9 @@
 <a id="case-968"></a>
-### Fall 968: [Kurzfilm·History](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@HarveenChadha](https://x.com/HarveenChadha))
+### [Kurzfilm·History](https://evolink.ai/gpt-6-3-astra-prompts) (von [@HarveenChadha](https://x.com/HarveenChadha))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-968) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/HarveenChadha/status/2131683015575400528)
+[Originalbeitrag](https://x.com/HarveenChadha/status/2131683015575400528) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683015575400528-0-604dbd1157b22aa2c1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683015575400528-0-poster-887999a1d5af49ed1e.jpg" alt="Kurzfilm·History"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683015575400528-0-poster-887999a1d5af49ed1e.jpg" alt="Kurzfilm·History"></a>

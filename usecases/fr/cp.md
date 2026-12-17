@@ -1,9 +1,9 @@
 <a id="case-457"></a>
-### Cas 457: [Décor·Café](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@turingou](https://x.com/turingou))
+### [Décor·Café](https://evolink.ai/gpt-6-3-astra-prompts) (par [@turingou](https://x.com/turingou))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-457) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/turingou/status/2131898800461816154)
+[Publication originale](https://x.com/turingou/status/2131898800461816154) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,10 +21,10 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-fc38da4e20137fd480.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-poster-383a64ea98c0b09533.jpg" alt="Décor·Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-0-poster-383a64ea98c0b09533.jpg" alt="Décor·Café"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-1-5f634df55c57784465.jpg" alt="Décor·Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-1-5f634df55c57784465.jpg" alt="Décor·Café"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-2-186e6a1ba43c6cc4e6.jpg" alt="Décor·Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-2-186e6a1ba43c6cc4e6.jpg" alt="Décor·Café"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-3-e34ab294bd8d94b6b9.jpg" alt="Décor·Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131898800461816154-3-e34ab294bd8d94b6b9.jpg" alt="Décor·Café"></a>

@@ -1,9 +1,9 @@
 <a id="case-410"></a>
-### 案例 410: [實驗·C64](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@mrdoob](https://x.com/mrdoob))
+### [實驗·C64](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@mrdoob](https://x.com/mrdoob))
 
 [返回畫廊](../../README_zh-TW.md#case-410) · GPT-6.3 Astra
 
-[查看原文](https://x.com/mrdoob/status/2131945561448452247)
+[查看原文](https://x.com/mrdoob/status/2131945561448452247) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **分別記錄畫面效果和作者說明的實現限制。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131945561448452247-0-3a74a020010e12a4d0.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131945561448452247-0-poster-69d62aa4ef8f9b633a.jpg" alt="實驗·C64"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131945561448452247-0-poster-69d62aa4ef8f9b633a.jpg" alt="實驗·C64"></a>

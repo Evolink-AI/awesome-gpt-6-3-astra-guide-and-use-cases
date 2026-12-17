@@ -1,9 +1,9 @@
 <a id="case-856"></a>
-### 사례 856: [게임·Pilgrim’s Progress](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@BerithPress](https://x.com/BerithPress))
+### [게임·Pilgrim’s Progress](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@BerithPress](https://x.com/BerithPress))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-856) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/BerithPress/status/2131723723451387944)
+[원본 게시물](https://x.com/BerithPress/status/2131723723451387944) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **한 동작을 따라 화면이 결과를 어떻게 알리는지 보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-40603d7aee3927dc1a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-poster-195a5d102ddd9e3e91.jpg" alt="게임·Pilgrim’s Progress"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723723451387944-0-poster-195a5d102ddd9e3e91.jpg" alt="게임·Pilgrim’s Progress"></a>

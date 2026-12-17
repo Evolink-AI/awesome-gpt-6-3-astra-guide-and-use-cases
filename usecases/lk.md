@@ -1,9 +1,9 @@
 <a id="case-776"></a>
-### Case 776: [Music video · Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@rei080717689](https://x.com/rei080717689))
+### [Music video · Suno](https://evolink.ai/gpt-6-3-astra-prompts) (by [@rei080717689](https://x.com/rei080717689))
 
 [Back to gallery](../gallery/en/astra-63-cut.md#case-776) · GPT-6.3 Astra
 
-[Original post](https://x.com/rei080717689/status/2131744970285695168)
+[Original post](https://x.com/rei080717689/status/2131744970285695168) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Replay a transition and check what carries the viewer into the next shot.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744970285695168-0-e4fc2ce9ce3180350b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744970285695168-0-poster-3c0beebee22e6eafdd.jpg" alt="Music video · Suno"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744970285695168-0-poster-3c0beebee22e6eafdd.jpg" alt="Music video · Suno"></a>

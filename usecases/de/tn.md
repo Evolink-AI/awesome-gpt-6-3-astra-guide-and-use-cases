@@ -1,9 +1,9 @@
 <a id="case-1067"></a>
-### Fall 1067: [Simulationsversuch·Gravity](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@xiangning0](https://x.com/xiangning0))
+### [Simulationsversuch·Gravity](https://evolink.ai/gpt-6-3-astra-prompts) (von [@xiangning0](https://x.com/xiangning0))
 
 [Zur Galerie](../../gallery/de/astra-63-build.md#case-1067) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/xiangning0/status/2131622323467718861)
+[Originalbeitrag](https://x.com/xiangning0/status/2131622323467718861) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Trenne das sichtbare Ergebnis von den genannten technischen Vorgaben.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131622323467718861-0-4fefc6f7e704ddc910.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131622323467718861-0-poster-2de7c5c01bf64ba902.jpg" alt="Simulationsversuch·Gravity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131622323467718861-0-poster-2de7c5c01bf64ba902.jpg" alt="Simulationsversuch·Gravity"></a>

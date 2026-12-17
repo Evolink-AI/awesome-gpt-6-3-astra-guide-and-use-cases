@@ -1,9 +1,9 @@
 <a id="case-997"></a>
-### Caso 997: [Corto·Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@gadi_neelesh](https://x.com/gadi_neelesh))
+### [Corto·Anime](https://evolink.ai/gpt-6-3-astra-prompts) (por [@gadi_neelesh](https://x.com/gadi_neelesh))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-997) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/gadi_neelesh/status/2131672916047917237)
+[Publicación original](https://x.com/gadi_neelesh/status/2131672916047917237) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-048d1ab91f84e88ce7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-poster-f058707606de5187ed.jpg" alt="Corto·Anime"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131672916047917237-0-poster-f058707606de5187ed.jpg" alt="Corto·Anime"></a>

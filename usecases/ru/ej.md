@@ -1,9 +1,9 @@
 <a id="case-523"></a>
-### Пример 523: [Ролик Launch video](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@backnotprop](https://x.com/backnotprop))
+### [Ролик Launch video](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@backnotprop](https://x.com/backnotprop))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-523) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/backnotprop/status/2131854235465912698)
+[Исходная публикация](https://x.com/backnotprop/status/2131854235465912698) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Посмотрите без звука и отметьте, когда становится ясна тема.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-238693ca6e4bc27c69.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-poster-2c0fd4d828610082dc.jpg" alt="Ролик Launch video"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854235465912698-0-poster-2c0fd4d828610082dc.jpg" alt="Ролик Launch video"></a>

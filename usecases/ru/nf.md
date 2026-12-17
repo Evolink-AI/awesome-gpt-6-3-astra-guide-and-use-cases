@@ -1,9 +1,9 @@
 <a id="case-843"></a>
-### Пример 843: [Кино C++](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@LanzhiAI](https://x.com/LanzhiAI))
+### [Кино C++](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@LanzhiAI](https://x.com/LanzhiAI))
 
 [К галерее](../../gallery/ru/astra-63-film.md#case-843) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/LanzhiAI/status/2131728564194340971)
+[Исходная публикация](https://x.com/LanzhiAI/status/2131728564194340971) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-e102cea3a09b681cb8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-poster-094702ef537823fb11.jpg" alt="Кино C++"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131728564194340971-0-poster-094702ef537823fb11.jpg" alt="Кино C++"></a>

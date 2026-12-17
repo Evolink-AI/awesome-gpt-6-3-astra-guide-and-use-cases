@@ -1,9 +1,9 @@
 <a id="case-742"></a>
-### Örnek 742: [Ses ve müzik·1990–2020](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@krassenstein](https://x.com/krassenstein))
+### [Ses ve müzik·1990–2020](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@krassenstein](https://x.com/krassenstein))
 
 [Galeriye dön](../../gallery/tr/astra-63-audio.md#case-742) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/krassenstein/status/2131755260008087793)
+[Orijinal gönderi](https://x.com/krassenstein/status/2131755260008087793) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131755260008087793-0-61f85710461aca7332.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131755260008087793-0-poster-c49c30de231436c908.jpg" alt="Ses ve müzik·1990–2020"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131755260008087793-0-poster-c49c30de231436c908.jpg" alt="Ses ve müzik·1990–2020"></a>

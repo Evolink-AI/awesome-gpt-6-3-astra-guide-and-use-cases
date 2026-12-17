@@ -1,9 +1,9 @@
 <a id="case-861"></a>
-### 案例 861: [樂譜·音樂](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@farnam_violin](https://x.com/farnam_violin))
+### [樂譜·音樂](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@farnam_violin](https://x.com/farnam_violin))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-861) · GPT-6.3 Astra
 
-[查看原文](https://x.com/farnam_violin/status/2131722419270197731)
+[查看原文](https://x.com/farnam_violin/status/2131722419270197731) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟隨一個樂句，記錄節奏或重音變化的位置。**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722419270197731-0-9e124db2d5380cc551.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722419270197731-0-poster-48f0939b2742f07185.jpg" alt="樂譜·音樂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722419270197731-0-poster-48f0939b2742f07185.jpg" alt="樂譜·音樂"></a>
 
 [觀看完整視頻 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722419270197731-1-e364a6b64567a03818.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722419270197731-1-poster-e18be096060a262bcd.jpg" alt="樂譜·音樂"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722419270197731-1-poster-e18be096060a262bcd.jpg" alt="樂譜·音樂"></a>

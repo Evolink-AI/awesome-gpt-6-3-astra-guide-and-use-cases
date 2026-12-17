@@ -1,9 +1,9 @@
 <a id="case-848"></a>
-### Caso 848: [Corto·RhB](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@kunal_twts](https://x.com/kunal_twts))
+### [Corto·RhB](https://evolink.ai/gpt-6-3-astra-prompts) (por [@kunal_twts](https://x.com/kunal_twts))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-848) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/kunal_twts/status/2131726114188079181)
+[Publicación original](https://x.com/kunal_twts/status/2131726114188079181) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131726114188079181-0-41000b630d9b0601ae.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131726114188079181-0-poster-e19f58254eb9314c9f.jpg" alt="Corto·RhB"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131726114188079181-0-poster-e19f58254eb9314c9f.jpg" alt="Corto·RhB"></a>

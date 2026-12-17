@@ -1,9 +1,9 @@
 <a id="case-426"></a>
-### 사례 426: [모델·Cybertruck](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@DirtyTesLa](https://x.com/DirtyTesLa))
+### [모델·Cybertruck](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@DirtyTesLa](https://x.com/DirtyTesLa))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-426) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/DirtyTesLa/status/2131922729628799118)
+[원본 게시물](https://x.com/DirtyTesLa/status/2131922729628799118) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **두 버전의 같은 부분을 동일한 크기로 비교하세요.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-d79396f5f75e7a249a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-poster-f54904e25a09cc0dba.jpg" alt="모델·Cybertruck"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131922729628799118-0-poster-f54904e25a09cc0dba.jpg" alt="모델·Cybertruck"></a>

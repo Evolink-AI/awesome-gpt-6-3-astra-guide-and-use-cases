@@ -1,9 +1,9 @@
 <a id="case-429"></a>
-### Case 429: [Interface design · Kyoto](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@Yanagi_1112](https://x.com/Yanagi_1112))
+### [Interface design · Kyoto](https://evolink.ai/gpt-6-3-astra-prompts) (by [@Yanagi_1112](https://x.com/Yanagi_1112))
 
 [Back to gallery](../gallery/en/astra-63-visual.md#case-429) · GPT-6.3 Astra
 
-[Original post](https://x.com/Yanagi_1112/status/2131920505813029177)
+[Original post](https://x.com/Yanagi_1112/status/2131920505813029177) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Identify the first action the layout invites and check what competes for attention.**
 
@@ -13,4 +13,4 @@ Published media · ▧ 1155 × 2048
 
 Type: Demo | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Interface design · Kyoto"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/asrx-EuRG_e.jpg" alt="Interface design · Kyoto"></a>

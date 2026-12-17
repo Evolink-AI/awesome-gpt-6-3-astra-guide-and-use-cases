@@ -1,9 +1,9 @@
 <a id="case-993"></a>
-### 사례 993: [모델·Airbus × Ferrari](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@ErenAILab](https://x.com/ErenAILab))
+### [모델·Airbus × Ferrari](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@ErenAILab](https://x.com/ErenAILab))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-993) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/ErenAILab/status/2131674534839308481)
+[원본 게시물](https://x.com/ErenAILab/status/2131674534839308481) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-70f6c02ae5e3c5bf13.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-poster-c48c3274b43eb73726.jpg" alt="모델·Airbus × Ferrari"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674534839308481-0-poster-c48c3274b43eb73726.jpg" alt="모델·Airbus × Ferrari"></a>

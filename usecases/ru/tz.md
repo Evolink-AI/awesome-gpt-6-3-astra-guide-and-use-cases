@@ -1,9 +1,9 @@
 <a id="case-1079"></a>
-### Пример 1079: [Модель WebGPU](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@teddyaisi](https://x.com/teddyaisi))
+### [Модель WebGPU](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@teddyaisi](https://x.com/teddyaisi))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-1079) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/teddyaisi/status/2131618478054662339)
+[Исходная публикация](https://x.com/teddyaisi/status/2131618478054662339) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Сравните одну деталь обеих версий в одном масштабе.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-09a11d03c1626c6ef9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-poster-f56905466afd38088b.jpg" alt="Модель WebGPU"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618478054662339-0-poster-f56905466afd38088b.jpg" alt="Модель WebGPU"></a>

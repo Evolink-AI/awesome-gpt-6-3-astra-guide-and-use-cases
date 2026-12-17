@@ -1,9 +1,9 @@
 <a id="case-990"></a>
-### Caso 990: [Interface·Portfolio](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Bunnyyxtan](https://x.com/Bunnyyxtan))
+### [Interface·Portfolio](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
 [Voltar à galeria](../../gallery/pt/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/Bunnyyxtan/status/2131676048496701600)
+[Publicação original](https://x.com/Bunnyyxtan/status/2131676048496701600) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 
@@ -19,4 +19,4 @@ The designer presents a personal portfolio built with Astra.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="Interface·Portfolio"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="Interface·Portfolio"></a>

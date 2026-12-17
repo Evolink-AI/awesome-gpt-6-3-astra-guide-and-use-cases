@@ -1,9 +1,9 @@
 <a id="case-932"></a>
-### Cas 932: [Jeu·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@Xiemaimai610](https://x.com/Xiemaimai610))
+### [Jeu·Racing](https://evolink.ai/gpt-6-3-astra-prompts) (par [@Xiemaimai610](https://x.com/Xiemaimai610))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-932) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/Xiemaimai610/status/2131695133464973673)
+[Publication originale](https://x.com/Xiemaimai610/status/2131695133464973673) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-1878cf082faf5ac67f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-poster-059468d5ebb90e4e91.jpg" alt="Jeu·Racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131695133464973673-0-poster-059468d5ebb90e4e91.jpg" alt="Jeu·Racing"></a>

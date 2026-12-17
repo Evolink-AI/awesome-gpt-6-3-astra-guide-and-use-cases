@@ -1,9 +1,9 @@
 <a id="case-913"></a>
-### 案例 913: [場景·C++](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@wdko](https://x.com/wdko))
+### [場景·C++](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@wdko](https://x.com/wdko))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-913) · GPT-6.3 Astra
 
-[查看原文](https://x.com/wdko/status/2131705534848082161)
+[查看原文](https://x.com/wdko/status/2131705534848082161) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-0e3d3e6388d4711f7e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-poster-7d4fc192ead2c8191c.jpg" alt="場景·C++"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131705534848082161-0-poster-7d4fc192ead2c8191c.jpg" alt="場景·C++"></a>

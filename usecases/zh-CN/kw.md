@@ -1,9 +1,9 @@
 <a id="case-752"></a>
-### 案例 752: [宣传片·見送り同伴](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@junhagemay](https://x.com/junhagemay))
+### [宣传片·見送り同伴](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@junhagemay](https://x.com/junhagemay))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-752) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/junhagemay/status/2131749875700412764)
+[查看原帖](https://x.com/junhagemay/status/2131749875700412764) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先静音观看，记录第一次看清主题的时间。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749875700412764-0-eb3b052aba665ed3c1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749875700412764-0-poster-37e47f9c028c1afc5e.jpg" alt="宣传片·見送り同伴"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131749875700412764-0-poster-37e47f9c028c1afc5e.jpg" alt="宣传片·見送り同伴"></a>

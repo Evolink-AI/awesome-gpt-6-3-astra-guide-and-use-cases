@@ -1,9 +1,9 @@
 <a id="case-896"></a>
-### Cas 896: [Film·ASCII](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@gadi_neelesh](https://x.com/gadi_neelesh))
+### [Film·ASCII](https://evolink.ai/gpt-6-3-astra-prompts) (par [@gadi_neelesh](https://x.com/gadi_neelesh))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-896) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/gadi_neelesh/status/2131710842773307445)
+[Publication originale](https://x.com/gadi_neelesh/status/2131710842773307445) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710842773307445-0-01eb5ff7b4188595a0.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710842773307445-0-poster-db07609d31a83f161b.jpg" alt="Film·ASCII"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131710842773307445-0-poster-db07609d31a83f161b.jpg" alt="Film·ASCII"></a>

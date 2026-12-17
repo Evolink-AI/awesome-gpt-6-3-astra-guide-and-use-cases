@@ -1,9 +1,9 @@
 <a id="case-517"></a>
-### 事例 517: [背景·Alexandria](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ramintahbaz](https://x.com/ramintahbaz))
+### [背景·Alexandria](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@ramintahbaz](https://x.com/ramintahbaz))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-517) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/ramintahbaz/status/2131859966751613432)
+[元の投稿](https://x.com/ramintahbaz/status/2131859966751613432) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **目印を一つ選び、周囲の物から大きさを見積もりましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131859966751613432-0-303eb9322e3f178d9f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131859966751613432-0-poster-639843ea8876a77097.jpg" alt="背景·Alexandria"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131859966751613432-0-poster-639843ea8876a77097.jpg" alt="背景·Alexandria"></a>

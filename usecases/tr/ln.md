@@ -1,9 +1,9 @@
 <a id="case-779"></a>
-### Örnek 779: [Tekrar analizi·PUBG](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@abaranche](https://x.com/abaranche))
+### [Tekrar analizi·PUBG](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@abaranche](https://x.com/abaranche))
 
 [Galeriye dön](../../gallery/tr/astra-63-cut.md#case-779) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/abaranche/status/2131743890059477141)
+[Orijinal gönderi](https://x.com/abaranche/status/2131743890059477141) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **İki sürümde aynı ayrıntıyı aynı ölçekte karşılaştırın.**
 
@@ -21,4 +21,4 @@ Type: Evaluation | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-0711529b876fa11559.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="Tekrar analizi·PUBG"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743890059477141-0-poster-4e7052a9258daf4449.jpg" alt="Tekrar analizi·PUBG"></a>

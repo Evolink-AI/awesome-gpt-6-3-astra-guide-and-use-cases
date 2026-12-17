@@ -1,9 +1,9 @@
 <a id="case-921"></a>
-### Fall 921: [3D-Umgebung·Bosch](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@odin_free](https://x.com/odin_free))
+### [3D-Umgebung·Bosch](https://evolink.ai/gpt-6-3-astra-prompts) (von [@odin_free](https://x.com/odin_free))
 
 [Zur Galerie](../../gallery/de/astra-63-world.md#case-921) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/odin_free/status/2131701352963137971)
+[Originalbeitrag](https://x.com/odin_free/status/2131701352963137971) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Wähle einen Orientierungspunkt und schätze seine Größe anhand der Umgebung.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-3d8b560d759f24a3f2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-poster-abe161d7882c3ac48f.jpg" alt="3D-Umgebung·Bosch"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131701352963137971-0-poster-abe161d7882c3ac48f.jpg" alt="3D-Umgebung·Bosch"></a>

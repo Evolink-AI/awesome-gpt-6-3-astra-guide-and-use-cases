@@ -1,9 +1,9 @@
 <a id="case-730"></a>
-### 案例 730: [插畫·Arknights](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Zichan_AIart](https://x.com/Zichan_AIart))
+### [插畫·Arknights](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Zichan_AIart](https://x.com/Zichan_AIart))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-730) · GPT-6.3 Astra
 
-[查看原文](https://x.com/Zichan_AIart/status/2131761166871564581)
+[查看原文](https://x.com/Zichan_AIart/status/2131761166871564581) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 
@@ -19,16 +19,16 @@ The artist prepared a set of vertical mobile wallpapers based on Arknights.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZTE5bi8vSK.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZTE5bi8vSK.jpg" alt="插畫·Arknights"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-1-b2d021ece7e5d9568c.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-1-b2d021ece7e5d9568c.jpg" alt="插畫·Arknights"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-2-7146155bac5bd2de4f.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-2-7146155bac5bd2de4f.jpg" alt="插畫·Arknights"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-3-808704703dcdd15794.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-3-808704703dcdd15794.jpg" alt="插畫·Arknights"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-4-4b800ccc708ba3df6a.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-4-4b800ccc708ba3df6a.jpg" alt="插畫·Arknights"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-5-5745546a8ba1d33484.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-5-5745546a8ba1d33484.jpg" alt="插畫·Arknights"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-6-eb6d1b793d6b310c0f.jpg" alt="插畫·Arknights"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131761166871564581-6-eb6d1b793d6b310c0f.jpg" alt="插畫·Arknights"></a>

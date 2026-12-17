@@ -1,9 +1,9 @@
 <a id="case-590"></a>
-### Caso 590: [Montaje·Python](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@reach_vb](https://x.com/reach_vb))
+### [Montaje·Python](https://evolink.ai/gpt-6-3-astra-prompts) (por [@reach_vb](https://x.com/reach_vb))
 
 [Volver a la galería](../../gallery/es/astra-63-cut.md#case-590) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/reach_vb/status/2131819093120471546)
+[Publicación original](https://x.com/reach_vb/status/2131819093120471546) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
 
 **Repite una transición y observa qué une los dos planos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-4eda03a48a04e03b59.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-poster-95fa12cbdecfe2d085.jpg" alt="Montaje·Python"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131819093120471546-0-poster-95fa12cbdecfe2d085.jpg" alt="Montaje·Python"></a>

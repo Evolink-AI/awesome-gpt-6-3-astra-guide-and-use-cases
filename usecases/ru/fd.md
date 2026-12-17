@@ -1,9 +1,9 @@
 <a id="case-553"></a>
-### Пример 553: [Звук Studio mix](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@maxescu](https://x.com/maxescu))
+### [Звук Studio mix](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@maxescu](https://x.com/maxescu))
 
 [К галерее](../../README_ru.md#case-553) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/maxescu/status/2131840036022665419)
+[Исходная публикация](https://x.com/maxescu/status/2131840036022665419) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-683625504994890077.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-poster-91214528ddec7ffcf1.jpg" alt="Звук Studio mix"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131840036022665419-0-poster-91214528ddec7ffcf1.jpg" alt="Звук Studio mix"></a>

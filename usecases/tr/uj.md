@@ -1,9 +1,9 @@
 <a id="case-1099"></a>
-### Örnek 1099: [Görsel çalışma·Pixel art](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@KentonVarda](https://x.com/KentonVarda))
+### [Görsel çalışma·Pixel art](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@KentonVarda](https://x.com/KentonVarda))
 
 [Galeriye dön](../../README_tr.md#case-1099) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/KentonVarda/status/2131613144229314738)
+[Orijinal gönderi](https://x.com/KentonVarda/status/2131613144229314738) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 
@@ -19,4 +19,4 @@ The creator tests pixel-level drawing and presents still examples for comparison
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="Görsel çalışma·Pixel art"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a9X2i5tuINI.jpg" alt="Görsel çalışma·Pixel art"></a>

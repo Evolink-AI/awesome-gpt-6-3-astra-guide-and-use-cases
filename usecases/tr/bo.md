@@ -1,9 +1,9 @@
 <a id="case-420"></a>
-### Örnek 420: [Kısa film·Café](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+### [Kısa film·Café](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-420) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/Kashiko_AIart/status/2131925207028019537)
+[Orijinal gönderi](https://x.com/Kashiko_AIart/status/2131925207028019537) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925207028019537-0-e6dfa50a835e7351d7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925207028019537-0-poster-8a0b2d5d3da40d2334.jpg" alt="Kısa film·Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925207028019537-0-poster-8a0b2d5d3da40d2334.jpg" alt="Kısa film·Café"></a>

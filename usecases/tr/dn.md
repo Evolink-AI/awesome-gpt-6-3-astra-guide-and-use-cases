@@ -1,9 +1,9 @@
 <a id="case-491"></a>
-### Örnek 491: [Teknik deney·Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@LuminaBench](https://x.com/LuminaBench))
+### [Teknik deney·Mathematics](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@LuminaBench](https://x.com/LuminaBench))
 
 [Galeriye dön](../../gallery/tr/astra-63-build.md#case-491) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/LuminaBench/status/2131875616488042689)
+[Orijinal gönderi](https://x.com/LuminaBench/status/2131875616488042689) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -19,6 +19,6 @@ The author shows a mathematics research workflow and reports proposed solutions.
 
 Type: Evaluation | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="Teknik deney·Mathematics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/adyL8GeExhg.jpg" alt="Teknik deney·Mathematics"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="Teknik deney·Mathematics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131875616488042689-1-331c61338a78cc4d20.jpg" alt="Teknik deney·Mathematics"></a>

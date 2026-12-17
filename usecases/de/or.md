@@ -1,9 +1,9 @@
 <a id="case-891"></a>
-### Fall 891: [Spielanalyse·Football](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@jgsestier](https://x.com/jgsestier))
+### [Spielanalyse·Football](https://evolink.ai/gpt-6-3-astra-prompts) (von [@jgsestier](https://x.com/jgsestier))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-891) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/jgsestier/status/2131712399447036183)
+[Originalbeitrag](https://x.com/jgsestier/status/2131712399447036183) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Halte bei der Schlüsselszene an und prüfe den Kommentar am Bild.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-502fcbad8e07813099.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-poster-fef7743a2788fde867.jpg" alt="Spielanalyse·Football"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712399447036183-0-poster-fef7743a2788fde867.jpg" alt="Spielanalyse·Football"></a>

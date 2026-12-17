@@ -1,9 +1,9 @@
 <a id="case-1061"></a>
-### Cas 1061: [Film·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@piyoroppi](https://x.com/piyoroppi))
+### [Film·Blender](https://evolink.ai/gpt-6-3-astra-prompts) (par [@piyoroppi](https://x.com/piyoroppi))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1061) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/piyoroppi/status/2131624585087058054)
+[Publication originale](https://x.com/piyoroppi/status/2131624585087058054) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624585087058054-0-d81823d567a2e67d1a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624585087058054-0-poster-c4d6eda1cd1e7b47c6.jpg" alt="Film·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624585087058054-0-poster-c4d6eda1cd1e7b47c6.jpg" alt="Film·Blender"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624585087058054-1-87122b9838c40a74ce.png" alt="Film·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131624585087058054-1-87122b9838c40a74ce.png" alt="Film·Blender"></a>

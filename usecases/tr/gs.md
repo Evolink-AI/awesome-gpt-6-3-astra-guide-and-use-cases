@@ -1,9 +1,9 @@
 <a id="case-604"></a>
-### Örnek 604: [Kısa film·Midjourney](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@SmokeAwayyy](https://x.com/SmokeAwayyy))
+### [Kısa film·Midjourney](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@SmokeAwayyy](https://x.com/SmokeAwayyy))
 
 [Galeriye dön](../../README_tr.md#case-604) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/SmokeAwayyy/status/2131811320097853617)
+[Orijinal gönderi](https://x.com/SmokeAwayyy/status/2131811320097853617) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-629975f01b95e18bdb.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="Kısa film·Midjourney"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131811320097853617-0-poster-a45b90e03009ac6f9b.jpg" alt="Kısa film·Midjourney"></a>

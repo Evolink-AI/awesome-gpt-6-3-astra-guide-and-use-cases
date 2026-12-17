@@ -1,9 +1,9 @@
 <a id="case-1133"></a>
-### Пример 1133: [Игра VFX](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@morizou12011](https://x.com/morizou12011))
+### [Игра VFX](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@morizou12011](https://x.com/morizou12011))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/morizou12011/status/2131604032494108868)
+[Исходная публикация](https://x.com/morizou12011/status/2131604032494108868) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604032494108868-0-b11f029befabed1eb5.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604032494108868-0-poster-a4e2f09f82bcdabf96.jpg" alt="Игра VFX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604032494108868-0-poster-a4e2f09f82bcdabf96.jpg" alt="Игра VFX"></a>

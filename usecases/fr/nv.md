@@ -1,9 +1,9 @@
 <a id="case-859"></a>
-### Cas 859: [Décor·West Pier](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@charliejhills](https://x.com/charliejhills))
+### [Décor·West Pier](https://evolink.ai/gpt-6-3-astra-prompts) (par [@charliejhills](https://x.com/charliejhills))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-859) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/charliejhills/status/2131723139512217715)
+[Publication originale](https://x.com/charliejhills/status/2131723139512217715) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723139512217715-0-ade0ee2ba79601b25c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723139512217715-0-poster-2fb479175035ca5188.jpg" alt="Décor·West Pier"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131723139512217715-0-poster-2fb479175035ca5188.jpg" alt="Décor·West Pier"></a>

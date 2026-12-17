@@ -1,9 +1,9 @@
 <a id="case-877"></a>
-### Fall 877: [Kurzfilm·Chips](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@mikepat711](https://x.com/mikepat711))
+### [Kurzfilm·Chips](https://evolink.ai/gpt-6-3-astra-prompts) (von [@mikepat711](https://x.com/mikepat711))
 
 [Zur Galerie](../../gallery/de/astra-63-film.md#case-877) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/mikepat711/status/2131715575730561401)
+[Originalbeitrag](https://x.com/mikepat711/status/2131715575730561401) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Beobachte eine Vordergrundkante vor dem Hintergrund, um die Kamerabewegung zu beurteilen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715575730561401-0-b2adcd31f578ac907d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715575730561401-0-poster-7af63642903fab4aee.jpg" alt="Kurzfilm·Chips"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715575730561401-0-poster-7af63642903fab4aee.jpg" alt="Kurzfilm·Chips"></a>

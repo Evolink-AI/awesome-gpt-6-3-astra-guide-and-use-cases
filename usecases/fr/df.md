@@ -1,9 +1,9 @@
 <a id="case-483"></a>
-### Cas 483: [Jeu·Snowboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@KrisLachance](https://x.com/KrisLachance))
+### [Jeu·Snowboard](https://evolink.ai/gpt-6-3-astra-prompts) (par [@KrisLachance](https://x.com/KrisLachance))
 
 [Retour à la galerie](../../gallery/fr/astra-63-play.md#case-483) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/KrisLachance/status/2131879754135408709)
+[Publication originale](https://x.com/KrisLachance/status/2131879754135408709) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879754135408709-0-36f476d8c60593dedf.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879754135408709-0-poster-cd69ef340e67f71e30.jpg" alt="Jeu·Snowboard"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131879754135408709-0-poster-cd69ef340e67f71e30.jpg" alt="Jeu·Snowboard"></a>

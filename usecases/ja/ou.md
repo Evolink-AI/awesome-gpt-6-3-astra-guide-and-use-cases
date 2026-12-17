@@ -1,9 +1,9 @@
 <a id="case-894"></a>
-### 事例 894: [造形·Dress-up](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@aruaru_outlaw](https://x.com/aruaru_outlaw))
+### [造形·Dress-up](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@aruaru_outlaw](https://x.com/aruaru_outlaw))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-894) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/aruaru_outlaw/status/2131711146742907081)
+[元の投稿](https://x.com/aruaru_outlaw/status/2131711146742907081) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 
@@ -19,4 +19,4 @@ The creator tested modeling through a character dress-up exercise.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEVTDFzEEQn.jpg" alt="造形·Dress-up"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aEVTDFzEEQn.jpg" alt="造形·Dress-up"></a>

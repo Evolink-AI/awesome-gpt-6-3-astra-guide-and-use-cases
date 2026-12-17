@@ -1,9 +1,9 @@
 <a id="case-715"></a>
-### Örnek 715: [Kısa film·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@Liuhua](https://x.com/Liuhua))
+### [Kısa film·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@Liuhua](https://x.com/Liuhua))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-715) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/Liuhua/status/2131767279247663524)
+[Orijinal gönderi](https://x.com/Liuhua/status/2131767279247663524) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767279247663524-0-6710398f937f056c07.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767279247663524-0-poster-c5f810348f6bcea173.jpg" alt="Kısa film·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131767279247663524-0-poster-c5f810348f6bcea173.jpg" alt="Kısa film·Three.js"></a>

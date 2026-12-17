@@ -1,9 +1,9 @@
 <a id="case-694"></a>
-### 사례 694: [편집·Dubbing](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@amjustadam](https://x.com/amjustadam))
+### [편집·Dubbing](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@amjustadam](https://x.com/amjustadam))
 
 [갤러리로 돌아가기](../../README_ko.md#case-694) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/amjustadam/status/2131778137688023147)
+[원본 게시물](https://x.com/amjustadam/status/2131778137688023147) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131778137688023147-0-89cc7e9629f336fb97.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131778137688023147-0-poster-a759defe6084abbe7e.jpg" alt="편집·Dubbing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131778137688023147-0-poster-a759defe6084abbe7e.jpg" alt="편집·Dubbing"></a>

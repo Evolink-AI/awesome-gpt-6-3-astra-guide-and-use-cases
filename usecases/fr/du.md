@@ -1,9 +1,9 @@
 <a id="case-498"></a>
-### Cas 498: [Jeu·Spider-Man](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@earthtojake](https://x.com/earthtojake))
+### [Jeu·Spider-Man](https://evolink.ai/gpt-6-3-astra-prompts) (par [@earthtojake](https://x.com/earthtojake))
 
 [Retour à la galerie](../../README_fr.md#case-498) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/earthtojake/status/2131870709098107222)
+[Publication originale](https://x.com/earthtojake/status/2131870709098107222) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-98a9d59afb79de9f1b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-poster-a7731b9e9df3d52580.jpg" alt="Jeu·Spider-Man"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870709098107222-0-poster-a7731b9e9df3d52580.jpg" alt="Jeu·Spider-Man"></a>

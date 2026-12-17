@@ -1,9 +1,9 @@
 <a id="case-789"></a>
-### Caso 789: [Edição·Interview](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@ronkavv](https://x.com/ronkavv))
+### [Edição·Interview](https://evolink.ai/gpt-6-3-astra-prompts) (por [@ronkavv](https://x.com/ronkavv))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-789) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/ronkavv/status/2131741740172251508)
+[Publicação original](https://x.com/ronkavv/status/2131741740172251508) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Reveja uma transição e identifique a ligação entre os planos.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-52dd9e4252b82aded7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-poster-889ab7edbffe5a1b7c.jpg" alt="Edição·Interview"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131741740172251508-0-poster-889ab7edbffe5a1b7c.jpg" alt="Edição·Interview"></a>

@@ -2,21 +2,75 @@
 
 ## 2026-12-17
 
-Added 120 GPT-6.3 Astra examples (cases 1739–1858) from 115 creators, with 109 videos and 46 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The rest are linked from its case index and continuation page.
+GPT-6.3 previews and titles now open the [prompt collection](https://evolink.ai/gpt-6-3-astra-prompts). [Use the API](https://evolink.ai/gpt-6-3-astra) opens the model page. The [tool directory](../gallery/en/tools.md) lists projects by name and creator. Existing case links still work.
 
-The December 17 ranking keeps the last recorded counts for #217, #231, #387, #397, #432, #450, #455, #701, #761, #860, #872, #957, #1362, #1433, #1725. Items without a recorded count follow ranked items. Case numbers break ties.
+Added 120 GPT-6.3 Astra examples (cases 1739–1858) from 115 creators, with 109 videos and 46 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
+
+The December 17 ranking uses the last available like count for 15 examples. Items without a recorded count follow ranked items. Stable case IDs break ties.
+
+<details>
+<summary>Examples with an earlier count</summary>
+
+- [A personal website as a computing timeline](../usecases/astra-63-217.md) · @fkadev
+- [One spoken phrase with four emotions](../usecases/astra-63-231.md) · @craigsdennis
+- [Technical experiment · FFmpeg](../usecases/ar.md) · @0xfflock
+- [Music notation · Guitar notation](../usecases/b1.md) · @fujiiguitar
+- [Game demo · MMORPG](../usecases/c0.md) · @luccacerf
+- [Sound and music · Scary Monsters and Nice Sprites](../usecases/ci.md) · @velzied
+- [Game demo · Chrome Dino](../usecases/cn.md) · @anatoli_o
+- [Music video · KAMINAKAZA](../usecases/jh.md) · @starlight_ueno
+- [Short film · YouMind](../usecases/l5.md) · @lifesinger
+- [Video editing · After Effects](../usecases/nw.md) · @qinghuanchi
+- [Replay analysis · Kohli](../usecases/o8.md) · @taherdhanera
+- [Interface design · Menu](../usecases/ql.md) · @Suisaeki
+- [Interface design · Cosmic interface](../usecases/astra-63-1362.md) · @Suisaeki
+- [From a clip to a playable level](../usecases/astra-63-1433.md) · @AlexReibman
+- [A monster encounter in a forest](../usecases/astra-63-1725.md) · @andy_429z
+
+</details>
 
 ## 2026-12-16
 
-Added 139 GPT-6.3 Astra examples (cases 1600–1738) from 134 creators, with 133 videos and 33 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The rest are linked from its case index and continuation page.
+Added 139 GPT-6.3 Astra examples (cases 1600–1738) from 134 creators, with 133 videos and 33 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
 
-The December 16 ranking keeps the last recorded counts for #217, #231, #387, #397, #432, #450, #455, #701, #761, #860, #872. Items without a recorded count follow ranked items. Case numbers break ties.
+The December 16 ranking uses the last available like count for 11 examples. Items without a recorded count follow ranked items. Stable case IDs break ties.
+
+<details>
+<summary>Examples with an earlier count</summary>
+
+- [A personal website as a computing timeline](../usecases/astra-63-217.md) · @fkadev
+- [One spoken phrase with four emotions](../usecases/astra-63-231.md) · @craigsdennis
+- [Technical experiment · FFmpeg](../usecases/ar.md) · @0xfflock
+- [Music notation · Guitar notation](../usecases/b1.md) · @fujiiguitar
+- [Game demo · MMORPG](../usecases/c0.md) · @luccacerf
+- [Sound and music · Scary Monsters and Nice Sprites](../usecases/ci.md) · @velzied
+- [Game demo · Chrome Dino](../usecases/cn.md) · @anatoli_o
+- [Music video · KAMINAKAZA](../usecases/jh.md) · @starlight_ueno
+- [Short film · YouMind](../usecases/l5.md) · @lifesinger
+- [Video editing · After Effects](../usecases/nw.md) · @qinghuanchi
+- [Replay analysis · Kohli](../usecases/o8.md) · @taherdhanera
+
+</details>
 
 ## 2026-12-15
 
-Added 177 GPT-6.3 Astra examples (cases 1423–1599) from 168 creators, with 169 videos and 47 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The rest are linked from its case index and continuation page.
+Added 177 GPT-6.3 Astra examples (cases 1423–1599) from 168 creators, with 169 videos and 47 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
 
-The December 15 ranking keeps the last recorded counts for #231, #387, #397, #432, #450, #455, #761, #860. Items without a recorded count follow ranked items. Case numbers break ties.
+The December 15 ranking uses the last available like count for 8 examples. Items without a recorded count follow ranked items. Stable case IDs break ties.
+
+<details>
+<summary>Examples with an earlier count</summary>
+
+- [One spoken phrase with four emotions](../usecases/astra-63-231.md) · @craigsdennis
+- [Technical experiment · FFmpeg](../usecases/ar.md) · @0xfflock
+- [Music notation · Guitar notation](../usecases/b1.md) · @fujiiguitar
+- [Game demo · MMORPG](../usecases/c0.md) · @luccacerf
+- [Sound and music · Scary Monsters and Nice Sprites](../usecases/ci.md) · @velzied
+- [Game demo · Chrome Dino](../usecases/cn.md) · @anatoli_o
+- [Short film · YouMind](../usecases/l5.md) · @lifesinger
+- [Video editing · After Effects](../usecases/nw.md) · @qinghuanchi
+
+</details>
 
 ## 2026-12-14
 

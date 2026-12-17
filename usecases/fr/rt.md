@@ -1,9 +1,9 @@
 <a id="case-1001"></a>
-### Cas 1001: [Publicité·Harness](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@peculiarvivek](https://x.com/peculiarvivek))
+### [Publicité·Harness](https://evolink.ai/gpt-6-3-astra-prompts) (par [@peculiarvivek](https://x.com/peculiarvivek))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/peculiarvivek/status/2131670818539401334)
+[Publication originale](https://x.com/peculiarvivek/status/2131670818539401334) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Regardez sans son et notez quand le sujet devient clair.**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-1d4e3b3ade98cf4175.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="Publicité·Harness"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="Publicité·Harness"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="Publicité·Harness"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="Publicité·Harness"></a>

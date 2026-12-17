@@ -1,9 +1,9 @@
 <a id="case-1071"></a>
-### 案例 1071: [短片·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@cccch1mneyyyy](https://x.com/cccch1mneyyyy))
+### [短片·Blender](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@cccch1mneyyyy](https://x.com/cccch1mneyyyy))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-1071) · GPT-6.3 Astra
 
-[查看原文](https://x.com/cccch1mneyyyy/status/2131620056899719638)
+[查看原文](https://x.com/cccch1mneyyyy/status/2131620056899719638) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -21,10 +21,10 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-0-dc55157f763bd14e24.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-0-poster-cbd96f0dcd1c30b718.jpg" alt="短片·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-0-poster-cbd96f0dcd1c30b718.jpg" alt="短片·Blender"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-1-5ace228b04aa8a2ddc.jpg" alt="短片·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-1-5ace228b04aa8a2ddc.jpg" alt="短片·Blender"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-2-6d9dedf111aea69bc6.jpg" alt="短片·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-2-6d9dedf111aea69bc6.jpg" alt="短片·Blender"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-3-6bc1681a60d963277d.jpg" alt="短片·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131620056899719638-3-6bc1681a60d963277d.jpg" alt="短片·Blender"></a>

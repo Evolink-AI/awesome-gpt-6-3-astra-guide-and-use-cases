@@ -1,9 +1,9 @@
 <a id="case-850"></a>
-### 案例 850: [動作·Mixar](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@mixie3D](https://x.com/mixie3D))
+### [動作·Mixar](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@mixie3D](https://x.com/mixie3D))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-850) · GPT-6.3 Astra
 
-[查看原文](https://x.com/mixie3D/status/2131725636045779023)
+[查看原文](https://x.com/mixie3D/status/2131725636045779023) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **在方向變化處暫停，對照前後的形態。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-1bf2f4fc5d838480ac.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-poster-c3ab26e925b3c4188e.jpg" alt="動作·Mixar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131725636045779023-0-poster-c3ab26e925b3c4188e.jpg" alt="動作·Mixar"></a>

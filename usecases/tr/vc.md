@@ -1,9 +1,9 @@
 <a id="case-1128"></a>
-### Örnek 1128: [Kısa film·Zillow](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@venturetwins](https://x.com/venturetwins))
+### [Kısa film·Zillow](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@venturetwins](https://x.com/venturetwins))
 
 [Galeriye dön](../../README_tr.md#case-1128) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/venturetwins/status/2131605814012154240)
+[Orijinal gönderi](https://x.com/venturetwins/status/2131605814012154240) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-3a6aae352a07d42fda.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-poster-19a72b8afff7908ca6.jpg" alt="Kısa film·Zillow"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605814012154240-0-poster-19a72b8afff7908ca6.jpg" alt="Kısa film·Zillow"></a>

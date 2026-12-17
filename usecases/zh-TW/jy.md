@@ -1,9 +1,9 @@
 <a id="case-718"></a>
-### 案例 718: [場景·Kedarnath](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@HimUpreti](https://x.com/HimUpreti))
+### [場景·Kedarnath](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@HimUpreti](https://x.com/HimUpreti))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-718) · GPT-6.3 Astra
 
-[查看原文](https://x.com/HimUpreti/status/2131766026706526423)
+[查看原文](https://x.com/HimUpreti/status/2131766026706526423) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766026706526423-0-28a671762204ea2b98.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766026706526423-0-poster-d01a58a1d8d7282c96.jpg" alt="場景·Kedarnath"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766026706526423-0-poster-d01a58a1d8d7282c96.jpg" alt="場景·Kedarnath"></a>

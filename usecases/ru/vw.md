@@ -1,9 +1,9 @@
 <a id="case-1148"></a>
-### Пример 1148: [Игра Backrooms](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+### [Игра Backrooms](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-1148) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/kevin_t_ngo/status/2131618841864343621)
+[Исходная публикация](https://x.com/kevin_t_ngo/status/2131618841864343621) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-4e4abcdae5b03c669a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-poster-645f630d53a231b8d3.jpg" alt="Игра Backrooms"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131618841864343621-0-poster-645f630d53a231b8d3.jpg" alt="Игра Backrooms"></a>

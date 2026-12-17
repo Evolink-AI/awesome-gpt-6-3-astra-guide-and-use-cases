@@ -1,9 +1,9 @@
 <a id="case-597"></a>
-### Пример 597: [Кино Storm](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@prasenx](https://x.com/prasenx))
+### [Кино Storm](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@prasenx](https://x.com/prasenx))
 
 [К галерее](../../README_ru.md#case-597) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/prasenx/status/2131815679796052441)
+[Исходная публикация](https://x.com/prasenx/status/2131815679796052441) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Оцените движение камеры по смещению переднего плана относительно фона.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131815679796052441-0-d31ce2f1f80946f5b8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131815679796052441-0-poster-730c6b58a03de7d8be.jpg" alt="Кино Storm"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131815679796052441-0-poster-730c6b58a03de7d8be.jpg" alt="Кино Storm"></a>

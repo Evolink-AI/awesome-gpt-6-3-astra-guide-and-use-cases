@@ -1,9 +1,9 @@
 <a id="case-1001"></a>
-### 案例 1001: [宣传片·Harness](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@peculiarvivek](https://x.com/peculiarvivek))
+### [宣传片·Harness](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@peculiarvivek](https://x.com/peculiarvivek))
 
 [返回画廊](../../gallery/zh-CN/astra-63-film.md#case-1001) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/peculiarvivek/status/2131670818539401334)
+[查看原帖](https://x.com/peculiarvivek/status/2131670818539401334) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先静音观看，记录第一次看清主题的时间。**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-1d4e3b3ade98cf4175.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="宣传片·Harness"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-0-poster-392379811ed174c0d2.jpg" alt="宣传片·Harness"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="宣传片·Harness"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131670818539401334-1-e09daec06adfe06acf.jpg" alt="宣传片·Harness"></a>

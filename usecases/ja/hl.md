@@ -1,9 +1,9 @@
 <a id="case-633"></a>
-### 事例 633: [検証·Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
+### [検証·Erdős](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
 
 [一覧に戻る](../../gallery/ja/astra-63-build.md#case-633) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/1337isnot1337/status/2131797120118116416)
+[元の投稿](https://x.com/1337isnot1337/status/2131797120118116416) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -19,4 +19,4 @@ The author reports running a collection of Erdős problems overnight. The propos
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="検証·Erdős"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ahw1hqMGYgY.jpg" alt="検証·Erdős"></a>

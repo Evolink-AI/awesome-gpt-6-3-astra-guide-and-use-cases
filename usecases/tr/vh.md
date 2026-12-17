@@ -1,9 +1,9 @@
 <a id="case-1133"></a>
-### Örnek 1133: [Oyun demosu·VFX](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@morizou12011](https://x.com/morizou12011))
+### [Oyun demosu·VFX](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@morizou12011](https://x.com/morizou12011))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-1133) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/morizou12011/status/2131604032494108868)
+[Orijinal gönderi](https://x.com/morizou12011/status/2131604032494108868) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604032494108868-0-b11f029befabed1eb5.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604032494108868-0-poster-a4e2f09f82bcdabf96.jpg" alt="Oyun demosu·VFX"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131604032494108868-0-poster-a4e2f09f82bcdabf96.jpg" alt="Oyun demosu·VFX"></a>

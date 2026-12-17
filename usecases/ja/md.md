@@ -1,9 +1,9 @@
 <a id="case-805"></a>
-### 事例 805: [音楽映像·Suno](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@RRRanyu_ai](https://x.com/RRRanyu_ai))
+### [音楽映像·Suno](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@RRRanyu_ai](https://x.com/RRRanyu_ai))
 
 [一覧に戻る](../../gallery/ja/astra-63-cut.md#case-805) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/RRRanyu_ai/status/2131737573668352452)
+[元の投稿](https://x.com/RRRanyu_ai/status/2131737573668352452) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **場面転換を見直し、次のカットへ導く手がかりを探しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737573668352452-0-f3986b3a7f11c3f51f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737573668352452-0-poster-823041c4bb7f581cad.jpg" alt="音楽映像·Suno"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131737573668352452-0-poster-823041c4bb7f581cad.jpg" alt="音楽映像·Suno"></a>

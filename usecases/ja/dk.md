@@ -1,9 +1,9 @@
 <a id="case-488"></a>
-### 事例 488: [ゲーム·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
+### [ゲーム·Racing](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
 [一覧に戻る](../../gallery/ja/astra-63-play.md#case-488) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/DeryaTR_/status/2131878174145528269)
+[元の投稿](https://x.com/DeryaTR_/status/2131878174145528269) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-933029fdcae0b06c07.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-poster-54ff23cedd172f2648.jpg" alt="ゲーム·Racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131878174145528269-0-poster-54ff23cedd172f2648.jpg" alt="ゲーム·Racing"></a>

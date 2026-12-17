@@ -1,9 +1,9 @@
 <a id="case-464"></a>
-### 사례 464: [모델·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@ForwardEditor](https://x.com/ForwardEditor))
+### [모델·Blender](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@ForwardEditor](https://x.com/ForwardEditor))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-464) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/ForwardEditor/status/2131892101147132138)
+[원본 게시물](https://x.com/ForwardEditor/status/2131892101147132138) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -19,4 +19,4 @@ The creator used their own cat as the subject for a Blender study. Compare the p
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="모델·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a7m5KsYrVCb.jpg" alt="모델·Blender"></a>

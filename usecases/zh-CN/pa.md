@@ -1,9 +1,9 @@
 <a id="case-910"></a>
-### 案例 910: [短片·曲速引擎](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Dr_Singularity](https://x.com/Dr_Singularity))
+### [短片·曲速引擎](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Dr_Singularity](https://x.com/Dr_Singularity))
 
 [返回画廊](../../README_zh-CN.md#case-910) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/Dr_Singularity/status/2131706881626526128)
+[查看原帖](https://x.com/Dr_Singularity/status/2131706881626526128) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟踪前景边缘相对背景的位置，判断镜头运动。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706881626526128-0-6dfa4dff9a62b63ded.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706881626526128-0-poster-43ffe29fc26c55e166.jpg" alt="短片·曲速引擎"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131706881626526128-0-poster-43ffe29fc26c55e166.jpg" alt="短片·曲速引擎"></a>

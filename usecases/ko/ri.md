@@ -1,9 +1,9 @@
 <a id="case-990"></a>
-### 사례 990: [화면·Portfolio](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
+### [화면·Portfolio](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/Bunnyyxtan/status/2131676048496701600)
+[원본 게시물](https://x.com/Bunnyyxtan/status/2131676048496701600) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **먼저 유도하는 동작과 시선을 분산시키는 요소를 찾으세요.**
 
@@ -19,4 +19,4 @@ The designer presents a personal portfolio built with Astra.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="화면·Portfolio"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="화면·Portfolio"></a>

@@ -1,9 +1,9 @@
 <a id="case-573"></a>
-### 事例 573: [ゲーム·Driver](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@m5aoi](https://x.com/m5aoi))
+### [ゲーム·Driver](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@m5aoi](https://x.com/m5aoi))
 
 [一覧に戻る](../../README_ja.md#case-573) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/m5aoi/status/2131827936475197532)
+[元の投稿](https://x.com/m5aoi/status/2131827936475197532) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **一つの操作を追い、結果が画面にどう表れるか確認しましょう。**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-49501c27f998b1a0a6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-poster-e637c6986e647f1f56.jpg" alt="ゲーム·Driver"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-2-poster-e637c6986e647f1f56.jpg" alt="ゲーム·Driver"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-0-5aa66b007914b9493b.jpg" alt="ゲーム·Driver"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-0-5aa66b007914b9493b.jpg" alt="ゲーム·Driver"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-1-16749dff9e75d7e7ae.jpg" alt="ゲーム·Driver"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131827936475197532-1-16749dff9e75d7e7ae.jpg" alt="ゲーム·Driver"></a>

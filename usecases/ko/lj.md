@@ -1,9 +1,9 @@
 <a id="case-775"></a>
-### 사례 775: [동작·Stairs](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@_MaxBlade](https://x.com/_MaxBlade))
+### [동작·Stairs](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@_MaxBlade](https://x.com/_MaxBlade))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-775) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/_MaxBlade/status/2131744997863031157)
+[원본 게시물](https://x.com/_MaxBlade/status/2131744997863031157) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744997863031157-0-d435e17c0e2478ac5b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744997863031157-0-poster-dfc55bebe0f245cbd2.jpg" alt="동작·Stairs"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131744997863031157-0-poster-dfc55bebe0f245cbd2.jpg" alt="동작·Stairs"></a>

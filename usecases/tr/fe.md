@@ -1,9 +1,9 @@
 <a id="case-554"></a>
-### Örnek 554: [3B ortam·Film set](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@eliott__mogenet](https://x.com/eliott__mogenet))
+### [3B ortam·Film set](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@eliott__mogenet](https://x.com/eliott__mogenet))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-554) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/eliott__mogenet/status/2131839966053310793)
+[Orijinal gönderi](https://x.com/eliott__mogenet/status/2131839966053310793) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-aaba252e2362caa145.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-poster-176c98210cf8ed1884.jpg" alt="3B ortam·Film set"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131839966053310793-0-poster-176c98210cf8ed1884.jpg" alt="3B ortam·Film set"></a>

@@ -1,9 +1,9 @@
 <a id="case-562"></a>
-### Пример 562: [Звук Orchestra](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
+### [Звук Orchestra](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@Freeeman_Gordon](https://x.com/Freeeman_Gordon))
 
 [К галерее](../../gallery/ru/astra-63-audio.md#case-562) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/Freeeman_Gordon/status/2131835317531664892)
+[Исходная публикация](https://x.com/Freeeman_Gordon/status/2131835317531664892) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите музыкальную фразу и отметьте смену ритма или акцента.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-83151638a0f929c528.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Звук Orchestra"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835317531664892-0-poster-03514ca679b7c6ffc0.jpg" alt="Звук Orchestra"></a>

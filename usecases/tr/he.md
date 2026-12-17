@@ -1,9 +1,9 @@
 <a id="case-626"></a>
-### Örnek 626: [Kısa film·Meaning of Life](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@gregisenberg](https://x.com/gregisenberg))
+### [Kısa film·Meaning of Life](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@gregisenberg](https://x.com/gregisenberg))
 
 [Galeriye dön](../../README_tr.md#case-626) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/gregisenberg/status/2131802227652341854)
+[Orijinal gönderi](https://x.com/gregisenberg/status/2131802227652341854) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802227652341854-0-d95302b01b9879cdbb.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802227652341854-0-poster-9e9bfbcda44dedc797.jpg" alt="Kısa film·Meaning of Life"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131802227652341854-0-poster-9e9bfbcda44dedc797.jpg" alt="Kısa film·Meaning of Life"></a>

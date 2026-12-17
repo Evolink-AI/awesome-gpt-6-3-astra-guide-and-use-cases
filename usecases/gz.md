@@ -1,9 +1,9 @@
 <a id="case-611"></a>
-### Case 611: [Game demo · Log Horizon](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@Arm4x](https://x.com/Arm4x))
+### [Game demo · Log Horizon](https://evolink.ai/gpt-6-3-astra-prompts) (by [@Arm4x](https://x.com/Arm4x))
 
 [Back to gallery](../README.md#case-611) · GPT-6.3 Astra
 
-[Original post](https://x.com/Arm4x/status/2131809418475966744)
+[Original post](https://x.com/Arm4x/status/2131809418475966744) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
 
 **Follow one player action and check how the scene signals its result.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131809418475966744-0-6cc95123aeffa444aa.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131809418475966744-0-poster-7399798e7c0123c6bc.jpg" alt="Game demo · Log Horizon"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131809418475966744-0-poster-7399798e7c0123c6bc.jpg" alt="Game demo · Log Horizon"></a>

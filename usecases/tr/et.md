@@ -1,9 +1,9 @@
 <a id="case-533"></a>
-### Örnek 533: [Oyun demosu·Mecha](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@AravSrinivas](https://x.com/AravSrinivas))
+### [Oyun demosu·Mecha](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@AravSrinivas](https://x.com/AravSrinivas))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-533) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/AravSrinivas/status/2131850007171244512)
+[Orijinal gönderi](https://x.com/AravSrinivas/status/2131850007171244512) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131850007171244512-0-736991b29d052e0993.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131850007171244512-0-poster-835672fcacfc8cdc33.jpg" alt="Oyun demosu·Mecha"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131850007171244512-0-poster-835672fcacfc8cdc33.jpg" alt="Oyun demosu·Mecha"></a>

@@ -1,9 +1,9 @@
 <a id="case-410"></a>
-### Caso 410: [Teste·C64](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@mrdoob](https://x.com/mrdoob))
+### [Teste·C64](https://evolink.ai/gpt-6-3-astra-prompts) (por [@mrdoob](https://x.com/mrdoob))
 
 [Voltar à galeria](../../README_pt.md#case-410) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/mrdoob/status/2131945561448452247)
+[Publicação original](https://x.com/mrdoob/status/2131945561448452247) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Separe o resultado visual das restrições técnicas relatadas.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131945561448452247-0-3a74a020010e12a4d0.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131945561448452247-0-poster-69d62aa4ef8f9b633a.jpg" alt="Teste·C64"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131945561448452247-0-poster-69d62aa4ef8f9b633a.jpg" alt="Teste·C64"></a>

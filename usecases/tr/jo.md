@@ -1,9 +1,9 @@
 <a id="case-708"></a>
-### Örnek 708: [3B model·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@MengTo](https://x.com/MengTo))
+### [3B model·Three.js](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@MengTo](https://x.com/MengTo))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-708) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/MengTo/status/2131771385957773449)
+[Orijinal gönderi](https://x.com/MengTo/status/2131771385957773449) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-3ed1bbf4abc4a6f726.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-poster-7ce4d668737e5e2f5b.jpg" alt="3B model·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771385957773449-0-poster-7ce4d668737e5e2f5b.jpg" alt="3B model·Three.js"></a>

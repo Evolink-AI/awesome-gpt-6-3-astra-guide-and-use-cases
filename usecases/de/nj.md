@@ -1,9 +1,9 @@
 <a id="case-847"></a>
-### Fall 847: [Spieldemo·Racing](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@fekdaoui](https://x.com/fekdaoui))
+### [Spieldemo·Racing](https://evolink.ai/gpt-6-3-astra-prompts) (von [@fekdaoui](https://x.com/fekdaoui))
 
 [Zur Galerie](../../gallery/de/astra-63-play.md#case-847) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/fekdaoui/status/2131727164479361045)
+[Originalbeitrag](https://x.com/fekdaoui/status/2131727164479361045) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-bf9030956f52c40524.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-poster-c8846211f7fb065edc.jpg" alt="Spieldemo·Racing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727164479361045-0-poster-c8846211f7fb065edc.jpg" alt="Spieldemo·Racing"></a>

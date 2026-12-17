@@ -1,9 +1,9 @@
 <a id="case-983"></a>
-### 案例 983: [插画·Paint](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@microdurian](https://x.com/microdurian))
+### [插画·Paint](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@microdurian](https://x.com/microdurian))
 
 [返回画廊](../../gallery/zh-CN/astra-63-art.md#case-983) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/microdurian/status/2131678000555164074)
+[查看原帖](https://x.com/microdurian/status/2131678000555164074) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-b0a4d07133bad94ed6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-poster-e7e7c784da46202a51.jpg" alt="插画·Paint"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131678000555164074-0-poster-e7e7c784da46202a51.jpg" alt="插画·Paint"></a>

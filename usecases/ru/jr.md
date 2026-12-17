@@ -1,9 +1,9 @@
 <a id="case-711"></a>
-### Пример 711: [Монтаж Anime](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@0xMrWzrd](https://x.com/0xMrWzrd))
+### [Монтаж Anime](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@0xMrWzrd](https://x.com/0xMrWzrd))
 
 [К галерее](../../gallery/ru/astra-63-cut.md#case-711) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/0xMrWzrd/status/2131770409179664865)
+[Исходная публикация](https://x.com/0xMrWzrd/status/2131770409179664865) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Пересмотрите переход и найдите связь между кадрами.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-a9d1384ace93923652.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-poster-dc8eda4e57b641db9c.jpg" alt="Монтаж Anime"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131770409179664865-0-poster-dc8eda4e57b641db9c.jpg" alt="Монтаж Anime"></a>

@@ -1,9 +1,9 @@
 <a id="case-662"></a>
-### 案例 662: [場景·餐廳](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@notjazii](https://x.com/notjazii))
+### [場景·餐廳](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@notjazii](https://x.com/notjazii))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-662) · GPT-6.3 Astra
 
-[查看原文](https://x.com/notjazii/status/2131788331474399324)
+[查看原文](https://x.com/notjazii/status/2131788331474399324) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-f23ff70470ed326dca.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="場景·餐廳"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788331474399324-0-poster-f69b8a7efe32db6fb8.jpg" alt="場景·餐廳"></a>

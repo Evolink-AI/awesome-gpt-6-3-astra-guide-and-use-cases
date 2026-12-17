@@ -1,9 +1,9 @@
 <a id="case-391"></a>
-### 事例 391: [検証·Gaia DR4](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+### [検証·Gaia DR4](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
 [一覧に戻る](../../gallery/ja/astra-63-build.md#case-391) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/1kartikkabadi1/status/2131962161081753977)
+[元の投稿](https://x.com/1kartikkabadi1/status/2131962161081753977) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -19,4 +19,4 @@ The task was to investigate an existing hypothesis using Gaia data. The chart do
 
 Type: Evaluation | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="検証·Gaia DR4"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="検証·Gaia DR4"></a>

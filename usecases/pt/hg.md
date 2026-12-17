@@ -1,9 +1,9 @@
 <a id="case-628"></a>
-### Caso 628: [Cena·Expo](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@AI_News_KACKY](https://x.com/AI_News_KACKY))
+### [Cena·Expo](https://evolink.ai/gpt-6-3-astra-prompts) (por [@AI_News_KACKY](https://x.com/AI_News_KACKY))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-628) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/AI_News_KACKY/status/2131799858927620380)
+[Publicação original](https://x.com/AI_News_KACKY/status/2131799858927620380) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Escolha um ponto de referência e estime a escala pelos objetos próximos.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799858927620380-0-46c7cfa14d72b00a65.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799858927620380-0-poster-d7d37aeae950669eda.jpg" alt="Cena·Expo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799858927620380-0-poster-d7d37aeae950669eda.jpg" alt="Cena·Expo"></a>
 
 [Ver vídeo completo 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799858927620380-1-88311ec57d8c63396d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799858927620380-1-poster-1cf7803d091e710840.jpg" alt="Cena·Expo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131799858927620380-1-poster-1cf7803d091e710840.jpg" alt="Cena·Expo"></a>

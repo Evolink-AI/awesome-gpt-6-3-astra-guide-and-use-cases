@@ -1,9 +1,9 @@
 <a id="case-745"></a>
-### 案例 745: [游戏·地图](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@LumenGameDev](https://x.com/LumenGameDev))
+### [游戏·地图](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@LumenGameDev](https://x.com/LumenGameDev))
 
 [返回画廊](../../gallery/zh-CN/astra-63-play.md#case-745) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/LumenGameDev/status/2131753865142022325)
+[查看原帖](https://x.com/LumenGameDev/status/2131753865142022325) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **跟踪一次玩家操作，观察场景如何反馈结果。**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-85370b630a857759a4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-poster-f183b364e88e8c0ba5.jpg" alt="游戏·地图"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-0-poster-f183b364e88e8c0ba5.jpg" alt="游戏·地图"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-1-d525606be494dfd7c8.jpg" alt="游戏·地图"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131753865142022325-1-d525606be494dfd7c8.jpg" alt="游戏·地图"></a>

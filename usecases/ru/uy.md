@@ -1,9 +1,9 @@
 <a id="case-1114"></a>
-### Пример 1114: [Игра Subway](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@bijanbowen](https://x.com/bijanbowen))
+### [Игра Subway](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@bijanbowen](https://x.com/bijanbowen))
 
 [К галерее](../../README_ru.md#case-1114) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/bijanbowen/status/2131609575136890897)
+[Исходная публикация](https://x.com/bijanbowen/status/2131609575136890897) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609575136890897-0-30199e80d92f2451a1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609575136890897-0-poster-0336e666fb2a6ac8be.jpg" alt="Игра Subway"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609575136890897-0-poster-0336e666fb2a6ac8be.jpg" alt="Игра Subway"></a>

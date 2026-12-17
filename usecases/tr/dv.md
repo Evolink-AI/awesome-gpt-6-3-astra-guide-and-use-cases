@@ -1,9 +1,9 @@
 <a id="case-499"></a>
-### Örnek 499: [3B model·Serenity](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@martin_casado](https://x.com/martin_casado))
+### [3B model·Serenity](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@martin_casado](https://x.com/martin_casado))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-499) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/martin_casado/status/2131870214698778818)
+[Orijinal gönderi](https://x.com/martin_casado/status/2131870214698778818) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870214698778818-0-8652eb6db839d44453.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870214698778818-0-poster-a50bafc1f6c5b7453f.jpg" alt="3B model·Serenity"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131870214698778818-0-poster-a50bafc1f6c5b7453f.jpg" alt="3B model·Serenity"></a>

@@ -1,9 +1,9 @@
 <a id="case-419"></a>
-### 案例 419: [插画·咖啡](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@guilippert_v4](https://x.com/guilippert_v4))
+### [插画·咖啡](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@guilippert_v4](https://x.com/guilippert_v4))
 
 [返回画廊](../../gallery/zh-CN/astra-63-art.md#case-419) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/guilippert_v4/status/2131925733282927105)
+[查看原帖](https://x.com/guilippert_v4/status/2131925733282927105) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **用两种缩放比例查看图像，分别观察构图和表面细节。**
 
@@ -19,12 +19,12 @@ The campaign uses one coffee brand across five ad visuals.
 
 Type: Demo | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-pbXHBP_hz.jpg" alt="插画·咖啡"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a-pbXHBP_hz.jpg" alt="插画·咖啡"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-1-072a8ee33807dda60b.jpg" alt="插画·咖啡"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-1-072a8ee33807dda60b.jpg" alt="插画·咖啡"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-2-71d2f7cd0f1e359aa5.jpg" alt="插画·咖啡"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-2-71d2f7cd0f1e359aa5.jpg" alt="插画·咖啡"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-3-9a08e344f83167ace3.jpg" alt="插画·咖啡"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-3-9a08e344f83167ace3.jpg" alt="插画·咖啡"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-4-d6e9bbd79840db79ad.jpg" alt="插画·咖啡"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925733282927105-4-d6e9bbd79840db79ad.jpg" alt="插画·咖啡"></a>

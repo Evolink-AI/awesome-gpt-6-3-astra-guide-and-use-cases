@@ -1,9 +1,9 @@
 <a id="case-845"></a>
-### 案例 845: [场景·Engine](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@mosesbabychrist](https://x.com/mosesbabychrist))
+### [场景·Engine](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@mosesbabychrist](https://x.com/mosesbabychrist))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-845) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/mosesbabychrist/status/2131727771646771258)
+[查看原帖](https://x.com/mosesbabychrist/status/2131727771646771258) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **选一个地标，用周围物体判断它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-73753f02d571fb0a5a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="场景·Engine"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131727771646771258-0-poster-2c6fd0c7e56f8b451d.jpg" alt="场景·Engine"></a>

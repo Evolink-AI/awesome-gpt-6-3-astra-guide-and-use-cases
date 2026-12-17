@@ -1,9 +1,9 @@
 <a id="case-1169"></a>
-### 사례 1169: [미술·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### [미술·Manga storyboard](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/yuuri_aimanga/status/2131666058763497692)
+[원본 게시물](https://x.com/yuuri_aimanga/status/2131666058763497692) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **두 배율에서 구도와 표면 디테일을 나누어 보세요.**
 
@@ -19,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="미술·Manga storyboard"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="미술·Manga storyboard"></a>

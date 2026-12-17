@@ -1,9 +1,9 @@
 <a id="case-449"></a>
-### Cas 449: [Décor·Monet](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@afrop_afr](https://x.com/afrop_afr))
+### [Décor·Monet](https://evolink.ai/gpt-6-3-astra-prompts) (par [@afrop_afr](https://x.com/afrop_afr))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-449) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/afrop_afr/status/2131907185756229668)
+[Publication originale](https://x.com/afrop_afr/status/2131907185756229668) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-e467fbd3245a1ffeab.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="Décor·Monet"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131907185756229668-0-poster-4faae4c26ca852bace.jpg" alt="Décor·Monet"></a>

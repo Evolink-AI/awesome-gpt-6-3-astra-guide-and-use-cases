@@ -1,9 +1,9 @@
 <a id="case-563"></a>
-### Caso 563: [Ilustração·Game Boy Color](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@shaunralston](https://x.com/shaunralston))
+### [Ilustração·Game Boy Color](https://evolink.ai/gpt-6-3-astra-prompts) (por [@shaunralston](https://x.com/shaunralston))
 
 [Voltar à galeria](../../gallery/pt/astra-63-art.md#case-563) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/shaunralston/status/2131835225387012199)
+[Publicação original](https://x.com/shaunralston/status/2131835225387012199) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
 
 **Use duas escalas para distinguir composição e textura.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835225387012199-0-9a1e8137f71e47830c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835225387012199-0-poster-066f39fe1521f64e16.jpg" alt="Ilustração·Game Boy Color"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131835225387012199-0-poster-066f39fe1521f64e16.jpg" alt="Ilustração·Game Boy Color"></a>

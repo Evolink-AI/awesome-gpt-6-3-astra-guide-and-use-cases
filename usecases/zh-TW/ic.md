@@ -1,9 +1,9 @@
 <a id="case-660"></a>
-### 案例 660: [建模·CAD](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@GrantSlatton](https://x.com/GrantSlatton))
+### [建模·CAD](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@GrantSlatton](https://x.com/GrantSlatton))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-660) · GPT-6.3 Astra
 
-[查看原文](https://x.com/GrantSlatton/status/2131788682478944436)
+[查看原文](https://x.com/GrantSlatton/status/2131788682478944436) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -19,6 +19,6 @@ The author filmed a motor controller next to a coin to give a CAD reconstruction
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="建模·CAD"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="建模·CAD"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="建模·CAD"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="建模·CAD"></a>

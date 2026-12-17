@@ -1,9 +1,9 @@
 <a id="case-739"></a>
-### 事例 739: [短編·Optical illusion](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Capybara_Stock](https://x.com/Capybara_Stock))
+### [短編·Optical illusion](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Capybara_Stock](https://x.com/Capybara_Stock))
 
 [一覧に戻る](../../README_ja.md#case-739) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/Capybara_Stock/status/2131756568463204440)
+[元の投稿](https://x.com/Capybara_Stock/status/2131756568463204440) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
 
 **前景の端と背景のずれからカメラの動きを読みましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756568463204440-0-067c7da035b7edcbc9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756568463204440-0-poster-6c061fcc312ec84d1a.jpg" alt="短編·Optical illusion"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131756568463204440-0-poster-6c061fcc312ec84d1a.jpg" alt="短編·Optical illusion"></a>

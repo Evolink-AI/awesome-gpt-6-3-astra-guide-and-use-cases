@@ -1,9 +1,9 @@
 <a id="case-1130"></a>
-### Fall 1130: [Videoschnitt·Sam Altman](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@JaydenDavisNC](https://x.com/JaydenDavisNC))
+### [Videoschnitt·Sam Altman](https://evolink.ai/gpt-6-3-astra-prompts) (von [@JaydenDavisNC](https://x.com/JaydenDavisNC))
 
 [Zur Galerie](../../gallery/de/astra-63-cut.md#case-1130) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/JaydenDavisNC/status/2131605398977138900)
+[Originalbeitrag](https://x.com/JaydenDavisNC/status/2131605398977138900) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
 
 **Spiele einen Übergang erneut und achte auf die Verbindung zum nächsten Bild.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605398977138900-0-db8ba5c98e09778cb8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605398977138900-0-poster-a51fcb2e43fe456812.jpg" alt="Videoschnitt·Sam Altman"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131605398977138900-0-poster-a51fcb2e43fe456812.jpg" alt="Videoschnitt·Sam Altman"></a>

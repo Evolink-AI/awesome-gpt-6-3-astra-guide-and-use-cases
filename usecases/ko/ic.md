@@ -1,9 +1,9 @@
 <a id="case-660"></a>
-### 사례 660: [모델·CAD](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@GrantSlatton](https://x.com/GrantSlatton))
+### [모델·CAD](https://evolink.ai/gpt-6-3-astra-prompts) (제작자 [@GrantSlatton](https://x.com/GrantSlatton))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-660) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/GrantSlatton/status/2131788682478944436)
+[원본 게시물](https://x.com/GrantSlatton/status/2131788682478944436) · **[API 사용](https://evolink.ai/gpt-6-3-astra)**
 
 **윤곽을 본 뒤 세부 표면이 만나는 부분을 살펴보세요.**
 
@@ -19,6 +19,6 @@ The author filmed a motor controller next to a coin to give a CAD reconstruction
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="모델·CAD"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aZ3rvJj6wdl.jpg" alt="모델·CAD"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="모델·CAD"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131788682478944436-1-2a47b9ef5ffd0f8193.jpg" alt="모델·CAD"></a>

@@ -1,9 +1,9 @@
 <a id="case-892"></a>
-### 案例 892: [建模·Splatting](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Vochsel](https://x.com/Vochsel))
+### [建模·Splatting](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Vochsel](https://x.com/Vochsel))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-892) · GPT-6.3 Astra
 
-[查看原文](https://x.com/Vochsel/status/2131712056412012927)
+[查看原文](https://x.com/Vochsel/status/2131712056412012927) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **先看輪廓，再檢查細節處的表面銜接。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712056412012927-0-bef26aecae66b03e05.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712056412012927-0-poster-a7b48cad196c76d27f.jpg" alt="建模·Splatting"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712056412012927-0-poster-a7b48cad196c76d27f.jpg" alt="建模·Splatting"></a>

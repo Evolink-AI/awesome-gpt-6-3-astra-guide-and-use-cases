@@ -1,9 +1,9 @@
 <a id="case-413"></a>
-### Örnek 413: [3B ortam·Charlie Munger](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@realEstateTrent](https://x.com/realEstateTrent))
+### [3B ortam·Charlie Munger](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@realEstateTrent](https://x.com/realEstateTrent))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-413) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/realEstateTrent/status/2131938811169132587)
+[Orijinal gönderi](https://x.com/realEstateTrent/status/2131938811169132587) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir işaret seçip çevresindeki nesnelerle ölçeğini tahmin edin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131938811169132587-0-46d6a6591f9467dbf6.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131938811169132587-0-poster-247e6eab8c180a244a.jpg" alt="3B ortam·Charlie Munger"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131938811169132587-0-poster-247e6eab8c180a244a.jpg" alt="3B ortam·Charlie Munger"></a>

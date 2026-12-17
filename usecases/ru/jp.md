@@ -1,9 +1,9 @@
 <a id="case-709"></a>
-### Пример 709: [Жест Monocular](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@DerekNee](https://x.com/DerekNee))
+### [Жест Monocular](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@DerekNee](https://x.com/DerekNee))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-709) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/DerekNee/status/2131771166012661948)
+[Исходная публикация](https://x.com/DerekNee/status/2131771166012661948) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
 
 **Остановитесь на смене направления и сравните соседние позы.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-93a1d02b2ba913f70c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-poster-5b9357264b11d8e9e4.jpg" alt="Жест Monocular"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131771166012661948-0-poster-5b9357264b11d8e9e4.jpg" alt="Жест Monocular"></a>

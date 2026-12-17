@@ -1,9 +1,9 @@
 <a id="case-536"></a>
-### Örnek 536: [Oyun demosu·Dota × Counter-Strike](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@petergostev](https://x.com/petergostev))
+### [Oyun demosu·Dota × Counter-Strike](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@petergostev](https://x.com/petergostev))
 
 [Galeriye dön](../../gallery/tr/astra-63-play.md#case-536) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/petergostev/status/2131849657462456730)
+[Orijinal gönderi](https://x.com/petergostev/status/2131849657462456730) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
 
 **Bir oyuncu eylemini izleyip sahnenin verdiği tepkiye bakın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Oyun demosu·Dota × Counter-Strike"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Oyun demosu·Dota × Counter-Strike"></a>

@@ -1,9 +1,9 @@
 <a id="case-887"></a>
-### Cas 887: [Film·Sound design](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@birdabo](https://x.com/birdabo))
+### [Film·Sound design](https://evolink.ai/gpt-6-3-astra-prompts) (par [@birdabo](https://x.com/birdabo))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-887) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/birdabo/status/2131713577698672935)
+[Publication originale](https://x.com/birdabo/status/2131713577698672935) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-bcdad40ddca4edf81e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-poster-1de9a0a3bbac4903ce.jpg" alt="Film·Sound design"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713577698672935-0-poster-1de9a0a3bbac4903ce.jpg" alt="Film·Sound design"></a>

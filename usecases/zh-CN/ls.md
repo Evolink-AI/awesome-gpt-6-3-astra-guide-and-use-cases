@@ -1,9 +1,9 @@
 <a id="case-784"></a>
-### 案例 784: [复盘·花样滑冰](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ishtarist](https://x.com/ishtarist))
+### [复盘·花样滑冰](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@ishtarist](https://x.com/ishtarist))
 
 [返回画廊](../../README_zh-CN.md#case-784) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/ishtarist/status/2131742795706814788)
+[查看原帖](https://x.com/ishtarist/status/2131742795706814788) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
 
 **在关键动作处暂停，核对解说与画面是否吻合。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742795706814788-0-ea540bbccf00e0a447.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742795706814788-0-poster-7057460bd846c713d3.jpg" alt="复盘·花样滑冰"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131742795706814788-0-poster-7057460bd846c713d3.jpg" alt="复盘·花样滑冰"></a>
