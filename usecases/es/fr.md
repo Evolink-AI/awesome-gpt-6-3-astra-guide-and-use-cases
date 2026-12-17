@@ -1,9 +1,9 @@
 <a id="case-567"></a>
-### [Juego·Minecraft](https://evolink.ai/gpt-6-3-astra-prompts) (por [@Angaisb_](https://x.com/Angaisb_))
+### [Juego·Minecraft](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@Angaisb_](https://x.com/Angaisb_))
 
 [Volver a la galería](../../gallery/es/astra-63-play.md#case-567) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/Angaisb_/status/2131833622932156424) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
+[Publicación original](https://x.com/Angaisb_/status/2131833622932156424) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833622932156424-0-bd16da1fa145ae6dd8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833622932156424-0-poster-966d90b9cdb891ebef.jpg" alt="Juego·Minecraft"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131833622932156424-0-poster-966d90b9cdb891ebef.jpg" alt="Juego·Minecraft"></a>

@@ -1,9 +1,9 @@
 <a id="case-1027"></a>
-### [Макет Micrographics](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@jshguo](https://x.com/jshguo))
+### [Макет Micrographics](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@jshguo](https://x.com/jshguo))
 
 [К галерее](../../gallery/ru/astra-63-visual.md#case-1027) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/jshguo/status/2131664817752559923) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
+[Исходная публикация](https://x.com/jshguo/status/2131664817752559923) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Определите первое предлагаемое действие и отвлекающие элементы.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664817752559923-0-f5318a3b83bfcf468c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664817752559923-0-poster-12e10ccd5f2227c11c.jpg" alt="Макет Micrographics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664817752559923-0-poster-12e10ccd5f2227c11c.jpg" alt="Макет Micrographics"></a>

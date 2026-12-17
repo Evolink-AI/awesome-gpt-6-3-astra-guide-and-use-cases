@@ -1,9 +1,9 @@
 <a id="case-965"></a>
-### [造形·Python](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
+### [造形·Python](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@Leviwoyun](https://x.com/Leviwoyun))
 
 [一覧に戻る](../../gallery/ja/astra-63-world.md#case-965) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/Leviwoyun/status/2131683780322836545) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
+[元の投稿](https://x.com/Leviwoyun/status/2131683780322836545) · **[API を使う](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **輪郭を確認し、細部で面がどうつながるか見ましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683780322836545-0-ffb3b7b71c01e18844.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683780322836545-0-poster-cc30485b7cee193b4f.jpg" alt="造形·Python"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131683780322836545-0-poster-cc30485b7cee193b4f.jpg" alt="造形·Python"></a>

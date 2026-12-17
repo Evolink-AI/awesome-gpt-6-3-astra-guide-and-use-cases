@@ -1,9 +1,9 @@
 <a id="case-990"></a>
-### [界面·作品集](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
+### [界面·作品集](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@Bunnyyxtan](https://x.com/Bunnyyxtan))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-990) · GPT-6.3 Astra
 
-[查看原文](https://x.com/Bunnyyxtan/status/2131676048496701600) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
+[查看原文](https://x.com/Bunnyyxtan/status/2131676048496701600) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 
@@ -19,4 +19,4 @@ The designer presents a personal portfolio built with Astra.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="界面·作品集"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atmtx9GgwOh.jpg" alt="界面·作品集"></a>

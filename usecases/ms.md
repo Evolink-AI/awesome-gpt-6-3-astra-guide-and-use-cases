@@ -1,9 +1,9 @@
 <a id="case-820"></a>
-### [Game demo · Rhythm](https://evolink.ai/gpt-6-3-astra-prompts) (by [@vinaph0t0](https://x.com/vinaph0t0))
+### [Game demo · Rhythm](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (by [@vinaph0t0](https://x.com/vinaph0t0))
 
 [Back to gallery](../gallery/en/astra-63-play.md#case-820) · GPT-6.3 Astra
 
-[Original post](https://x.com/vinaph0t0/status/2131733062396563573) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
+[Original post](https://x.com/vinaph0t0/status/2131733062396563573) · **[Use the API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Follow one player action and check how the scene signals its result.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733062396563573-0-861e066c26b46c68a2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733062396563573-0-poster-8e38be78c08c560420.jpg" alt="Game demo · Rhythm"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733062396563573-0-poster-8e38be78c08c560420.jpg" alt="Game demo · Rhythm"></a>

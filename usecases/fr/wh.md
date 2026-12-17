@@ -1,9 +1,9 @@
 <a id="case-1169"></a>
-### [Dessin·Manga storyboard](https://evolink.ai/gpt-6-3-astra-prompts) (par [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### [Dessin·Manga storyboard](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [Retour à la galerie](../../gallery/fr/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/yuuri_aimanga/status/2131666058763497692) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
+[Publication originale](https://x.com/yuuri_aimanga/status/2131666058763497692) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Examinez deux échelles pour distinguer composition et texture.**
 
@@ -19,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Dessin·Manga storyboard"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="Dessin·Manga storyboard"></a>

@@ -1,9 +1,9 @@
 <a id="case-876"></a>
-### [Spieldemo·Six chapters](https://evolink.ai/gpt-6-3-astra-prompts) (von [@chongdashu](https://x.com/chongdashu))
+### [Spieldemo·Six chapters](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (von [@chongdashu](https://x.com/chongdashu))
 
 [Zur Galerie](../../gallery/de/astra-63-play.md#case-876) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/chongdashu/status/2131715650477584773) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
+[Originalbeitrag](https://x.com/chongdashu/status/2131715650477584773) · **[API nutzen](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Verfolge eine Spielhandlung und prüfe die Rückmeldung der Szene.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715650477584773-0-c200fe0e861bef8ae8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715650477584773-0-poster-1885c1d449a4b303db.jpg" alt="Spieldemo·Six chapters"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715650477584773-0-poster-1885c1d449a4b303db.jpg" alt="Spieldemo·Six chapters"></a>

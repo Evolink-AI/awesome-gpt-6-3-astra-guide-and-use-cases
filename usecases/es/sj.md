@@ -1,9 +1,9 @@
 <a id="case-1027"></a>
-### [Interfaz·Micrographics](https://evolink.ai/gpt-6-3-astra-prompts) (por [@jshguo](https://x.com/jshguo))
+### [Interfaz·Micrographics](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@jshguo](https://x.com/jshguo))
 
 [Volver a la galería](../../gallery/es/astra-63-visual.md#case-1027) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/jshguo/status/2131664817752559923) · **[Usar la API](https://evolink.ai/gpt-6-3-astra)**
+[Publicación original](https://x.com/jshguo/status/2131664817752559923) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Identifica la primera acción sugerida y qué elementos distraen.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664817752559923-0-f5318a3b83bfcf468c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664817752559923-0-poster-12e10ccd5f2227c11c.jpg" alt="Interfaz·Micrographics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131664817752559923-0-poster-12e10ccd5f2227c11c.jpg" alt="Interfaz·Micrographics"></a>

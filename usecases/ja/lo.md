@@ -1,9 +1,9 @@
 <a id="case-780"></a>
-### [解析·花少2](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@leaf_sanren](https://x.com/leaf_sanren))
+### [解析·花少2](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@leaf_sanren](https://x.com/leaf_sanren))
 
 [一覧に戻る](../../README_ja.md#case-780) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/leaf_sanren/status/2131743769091535250) · **[API を使う](https://evolink.ai/gpt-6-3-astra)**
+[元の投稿](https://x.com/leaf_sanren/status/2131743769091535250) · **[API を使う](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [動画全編を見る 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743769091535250-0-fb6a13a120eaf9f0ea.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743769091535250-0-poster-8ebfd2c13920478888.jpg" alt="解析·花少2"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131743769091535250-0-poster-8ebfd2c13920478888.jpg" alt="解析·花少2"></a>

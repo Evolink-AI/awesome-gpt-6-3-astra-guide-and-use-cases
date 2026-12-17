@@ -1,9 +1,9 @@
 <a id="case-391"></a>
-### [Тест Gaia DR4](https://evolink.ai/gpt-6-3-astra-prompts) (автор [@1kartikkabadi1](https://x.com/1kartikkabadi1))
+### [Тест Gaia DR4](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@1kartikkabadi1](https://x.com/1kartikkabadi1))
 
 [К галерее](../../gallery/ru/astra-63-build.md#case-391) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/1kartikkabadi1/status/2131962161081753977) · **[Использовать API](https://evolink.ai/gpt-6-3-astra)**
+[Исходная публикация](https://x.com/1kartikkabadi1/status/2131962161081753977) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Отделите видимый результат от заявленных технических ограничений.**
 
@@ -19,4 +19,4 @@ The task was to investigate an existing hypothesis using Gaia data. The chart do
 
 Type: Evaluation | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Тест Gaia DR4"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aOMhNmeq3fq.jpg" alt="Тест Gaia DR4"></a>

@@ -1,9 +1,9 @@
 <a id="case-767"></a>
-### [Arayüz tasarımı·Ski](https://evolink.ai/gpt-6-3-astra-prompts) (yazan [@ianneo_ai](https://x.com/ianneo_ai))
+### [Arayüz tasarımı·Ski](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@ianneo_ai](https://x.com/ianneo_ai))
 
 [Galeriye dön](../../gallery/tr/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/ianneo_ai/status/2131746500971827541) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra)**
+[Orijinal gönderi](https://x.com/ianneo_ai/status/2131746500971827541) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **İlk önerilen eylemi ve dikkati dağıtan öğeleri belirleyin.**
 
@@ -19,4 +19,4 @@ The design brief pairs a ski companion app with a Christmas snow scene.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Arayüz tasarımı·Ski"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="Arayüz tasarımı·Ski"></a>

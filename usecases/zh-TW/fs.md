@@ -1,9 +1,9 @@
 <a id="case-568"></a>
-### [短片·自我介紹](https://evolink.ai/gpt-6-3-astra-prompts) (作者 [@baran__robin](https://x.com/baran__robin))
+### [短片·自我介紹](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@baran__robin](https://x.com/baran__robin))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-568) · GPT-6.3 Astra
 
-[查看原文](https://x.com/baran__robin/status/2131832887301329112) · **[使用 API](https://evolink.ai/gpt-6-3-astra)**
+[查看原文](https://x.com/baran__robin/status/2131832887301329112) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **跟蹤前景邊緣相對背景的位置，判斷鏡頭運動。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832887301329112-0-5ece9c72d3604d9dd8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832887301329112-0-poster-e1bc9a895c7f7478e6.jpg" alt="短片·自我介紹"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131832887301329112-0-poster-e1bc9a895c7f7478e6.jpg" alt="短片·自我介紹"></a>

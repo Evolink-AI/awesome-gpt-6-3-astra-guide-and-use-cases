@@ -1,9 +1,9 @@
 <a id="case-521"></a>
-### [Klang und Musik·Daft Punk](https://evolink.ai/gpt-6-3-astra-prompts) (von [@bomberfish77](https://x.com/bomberfish77))
+### [Klang und Musik·Daft Punk](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (von [@bomberfish77](https://x.com/bomberfish77))
 
 [Zur Galerie](../../gallery/de/astra-63-audio.md#case-521) · GPT-6.3 Astra
 
-[Originalbeitrag](https://x.com/bomberfish77/status/2131856248303706163) · **[API nutzen](https://evolink.ai/gpt-6-3-astra)**
+[Originalbeitrag](https://x.com/bomberfish77/status/2131856248303706163) · **[API nutzen](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Verfolge eine Phrase und markiere Änderungen in Rhythmus oder Betonung.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ganzes Video ansehen 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-f9ed8a763e59aef34a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="Klang und Musik·Daft Punk"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131856248303706163-0-poster-435d2ff6773974d656.jpg" alt="Klang und Musik·Daft Punk"></a>

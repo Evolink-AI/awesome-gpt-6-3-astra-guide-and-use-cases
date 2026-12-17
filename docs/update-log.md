@@ -2,7 +2,7 @@
 
 ## 2026-12-17
 
-GPT-6.3 previews and titles now open the [prompt collection](https://evolink.ai/gpt-6-3-astra-prompts). [Use the API](https://evolink.ai/gpt-6-3-astra) opens the model page. The [tool directory](../gallery/en/tools.md) lists projects by name and creator. Existing case links still work.
+GPT-6.3 previews and titles now open the [prompt collection](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=updates_prompts). [Use the API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=updates_api) opens the model page. The [tool directory](../gallery/en/tools.md) lists projects by name and creator. Existing case links still work.
 
 Added 120 GPT-6.3 Astra examples from 115 creators, with 109 videos and 46 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
 

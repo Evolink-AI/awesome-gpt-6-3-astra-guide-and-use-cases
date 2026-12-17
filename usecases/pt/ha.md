@@ -1,9 +1,9 @@
 <a id="case-622"></a>
-### [Partitura·Infinity Nikki](https://evolink.ai/gpt-6-3-astra-prompts) (por [@nihui](https://x.com/nihui))
+### [Partitura·Infinity Nikki](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@nihui](https://x.com/nihui))
 
 [Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-622) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/nihui/status/2131803134431474058) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
+[Publicação original](https://x.com/nihui/status/2131803134431474058) · **[Usar a API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131803134431474058-0-96a6154439759a724e.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131803134431474058-0-poster-a11ba8afdc4c45da5b.jpg" alt="Partitura·Infinity Nikki"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131803134431474058-0-poster-a11ba8afdc4c45da5b.jpg" alt="Partitura·Infinity Nikki"></a>

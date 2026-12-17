@@ -1,9 +1,9 @@
 <a id="case-1055"></a>
-### [Edição·Neon](https://evolink.ai/gpt-6-3-astra-prompts) (por [@369Serena](https://x.com/369Serena))
+### [Edição·Neon](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@369Serena](https://x.com/369Serena))
 
 [Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-1055) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/369Serena/status/2131626759481180169) · **[Usar a API](https://evolink.ai/gpt-6-3-astra)**
+[Publicação original](https://x.com/369Serena/status/2131626759481180169) · **[Usar a API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Compare o mesmo detalhe nas duas versões com a mesma escala.**
 
@@ -21,8 +21,8 @@ Type: Evaluation | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-0-c11d9628b1fde107b3.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-0-poster-98629584d411b5d8aa.jpg" alt="Edição·Neon"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-0-poster-98629584d411b5d8aa.jpg" alt="Edição·Neon"></a>
 
 [Ver vídeo completo 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-1-9889432f2d9298936c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-1-poster-c91db7ec31f92e35f7.jpg" alt="Edição·Neon"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131626759481180169-1-poster-c91db7ec31f92e35f7.jpg" alt="Edição·Neon"></a>

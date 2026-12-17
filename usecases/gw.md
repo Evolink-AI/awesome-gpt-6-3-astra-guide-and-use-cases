@@ -1,9 +1,9 @@
 <a id="case-608"></a>
-### [3D environment · Industrial hall](https://evolink.ai/gpt-6-3-astra-prompts) (by [@dken_w](https://x.com/dken_w))
+### [3D environment · Industrial hall](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (by [@dken_w](https://x.com/dken_w))
 
 [Back to gallery](../gallery/en/astra-63-world.md#case-608) · GPT-6.3 Astra
 
-[Original post](https://x.com/dken_w/status/2131810298994819306) · **[Use the API](https://evolink.ai/gpt-6-3-astra)**
+[Original post](https://x.com/dken_w/status/2131810298994819306) · **[Use the API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Pick a landmark and use the surrounding objects to estimate its scale.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-12
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810298994819306-0-a975f8aa9ddcccf0a8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810298994819306-0-poster-abfcbb4052e8e63939.jpg" alt="3D environment · Industrial hall"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131810298994819306-0-poster-abfcbb4052e8e63939.jpg" alt="3D environment · Industrial hall"></a>

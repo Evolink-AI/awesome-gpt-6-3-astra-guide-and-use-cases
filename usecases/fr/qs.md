@@ -1,9 +1,9 @@
 <a id="case-964"></a>
-### [Clip·ACE Music](https://evolink.ai/gpt-6-3-astra-prompts) (par [@tokimeki3mg2](https://x.com/tokimeki3mg2))
+### [Clip·ACE Music](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@tokimeki3mg2](https://x.com/tokimeki3mg2))
 
 [Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-964) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/tokimeki3mg2/status/2131685305292112370) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra)**
+[Publication originale](https://x.com/tokimeki3mg2/status/2131685305292112370) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-9643dc74dce51f8310.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-poster-c37bc5dd4d962fe8d1.jpg" alt="Clip·ACE Music"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131685305292112370-0-poster-c37bc5dd4d962fe8d1.jpg" alt="Clip·ACE Music"></a>
