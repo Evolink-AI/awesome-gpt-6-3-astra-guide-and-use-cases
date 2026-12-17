@@ -1,7 +1,7 @@
 <a id="case-995"></a>
 ### 案例 995: [剪辑·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@zaramentic](https://x.com/zaramentic))
 
-[返回画廊](../../README_zh-CN.md#case-995) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/zaramentic/status/2131673268151300293)
 

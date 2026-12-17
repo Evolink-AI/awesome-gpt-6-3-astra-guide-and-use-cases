@@ -1,7 +1,7 @@
 <a id="case-818"></a>
 ### Пример 818: [Монтаж xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@soontiago](https://x.com/soontiago))
 
-[К галерее](../../README_ru.md#case-818) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-818) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/soontiago/status/2131733614270480783)
 

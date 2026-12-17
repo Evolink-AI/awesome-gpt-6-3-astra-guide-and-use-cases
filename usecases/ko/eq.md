@@ -1,7 +1,7 @@
 <a id="case-530"></a>
 ### 사례 530: [공간·Convenience store](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@norio](https://x.com/norio))
 
-[갤러리로 돌아가기](../../README_ko.md#case-530) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-530) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/norio/status/2131851686276956167)
 

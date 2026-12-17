@@ -1,7 +1,7 @@
 <a id="case-1034"></a>
 ### Fall 1034: [Klang und Musik·Erik Dalı](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@AIMevzulari](https://x.com/AIMevzulari))
 
-[Zur Galerie](../../README_de.md#case-1034) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-1034) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/AIMevzulari/status/2131660325070188855)
 

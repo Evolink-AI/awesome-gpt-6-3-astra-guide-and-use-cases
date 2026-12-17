@@ -1,7 +1,7 @@
 <a id="case-697"></a>
 ### 事例 697: [短編·AI slop](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@simonw](https://x.com/simonw))
 
-[一覧に戻る](../../README_ja.md#case-697) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-film.md#case-697) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/simonw/status/2131776958002573772)
 

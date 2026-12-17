@@ -1,7 +1,7 @@
 <a id="case-483"></a>
 ### Case 483: [Game demo · Snowboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@KrisLachance](https://x.com/KrisLachance))
 
-[Back to gallery](../README.md#case-483) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-483) · GPT-6.3 Astra
 
 [Original post](https://x.com/KrisLachance/status/2131879754135408709)
 

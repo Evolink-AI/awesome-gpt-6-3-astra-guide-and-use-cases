@@ -1,7 +1,7 @@
 <a id="case-818"></a>
 ### Örnek 818: [Video düzenleme·xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@soontiago](https://x.com/soontiago))
 
-[Galeriye dön](../../README_tr.md#case-818) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-818) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/soontiago/status/2131733614270480783)
 

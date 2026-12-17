@@ -1,7 +1,7 @@
 <a id="case-1034"></a>
 ### Örnek 1034: [Ses ve müzik·Erik Dalı](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@AIMevzulari](https://x.com/AIMevzulari))
 
-[Galeriye dön](../../README_tr.md#case-1034) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-audio.md#case-1034) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/AIMevzulari/status/2131660325070188855)
 

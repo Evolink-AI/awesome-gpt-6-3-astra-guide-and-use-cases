@@ -1,7 +1,7 @@
 <a id="case-818"></a>
 ### 案例 818: [剪辑·xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@soontiago](https://x.com/soontiago))
 
-[返回画廊](../../README_zh-CN.md#case-818) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-818) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/soontiago/status/2131733614270480783)
 

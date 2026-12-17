@@ -1,7 +1,7 @@
 <a id="case-956"></a>
 ### Case 956: [Game demo · Driving](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@looper_in_time](https://x.com/looper_in_time))
 
-[Back to gallery](../README.md#case-956) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-play.md#case-956) · GPT-6.3 Astra
 
 [Original post](https://x.com/looper_in_time/status/2131687745214914763)
 

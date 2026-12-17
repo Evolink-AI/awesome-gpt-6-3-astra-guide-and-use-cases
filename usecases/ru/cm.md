@@ -1,7 +1,7 @@
 <a id="case-454"></a>
 ### Пример 454: [Тест Blender × Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@paukraft](https://x.com/paukraft))
 
-[К галерее](../../README_ru.md#case-454) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-454) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/paukraft/status/2131903354020262241)
 

@@ -1,7 +1,7 @@
 <a id="case-633"></a>
 ### Cas 633: [Essai·Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@1337isnot1337](https://x.com/1337isnot1337))
 
-[Retour à la galerie](../../README_fr.md#case-633) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-build.md#case-633) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/1337isnot1337/status/2131797120118116416)
 

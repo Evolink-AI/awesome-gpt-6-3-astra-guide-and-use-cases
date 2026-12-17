@@ -1,7 +1,7 @@
 <a id="case-697"></a>
 ### 사례 697: [단편·AI slop](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@simonw](https://x.com/simonw))
 
-[갤러리로 돌아가기](../../README_ko.md#case-697) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-697) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/simonw/status/2131776958002573772)
 

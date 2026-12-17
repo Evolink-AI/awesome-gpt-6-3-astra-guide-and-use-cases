@@ -1,7 +1,7 @@
 <a id="case-995"></a>
 ### Örnek 995: [Video düzenleme·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@zaramentic](https://x.com/zaramentic))
 
-[Galeriye dön](../../README_tr.md#case-995) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/zaramentic/status/2131673268151300293)
 

@@ -1,7 +1,7 @@
 <a id="case-697"></a>
 ### 案例 697: [短片·誇張 AI 風格](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@simonw](https://x.com/simonw))
 
-[返回畫廊](../../README_zh-TW.md#case-697) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-film.md#case-697) · GPT-6.3 Astra
 
 [查看原文](https://x.com/simonw/status/2131776958002573772)
 

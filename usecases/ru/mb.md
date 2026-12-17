@@ -1,7 +1,7 @@
 <a id="case-803"></a>
 ### Пример 803: [Тест Microfilm](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@HistoryGPT](https://x.com/HistoryGPT))
 
-[К галерее](../../README_ru.md#case-803) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-803) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/HistoryGPT/status/2131737866803839245)
 

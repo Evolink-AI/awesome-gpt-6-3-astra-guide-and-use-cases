@@ -1,7 +1,7 @@
 <a id="case-995"></a>
 ### Caso 995: [Montaje·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@zaramentic](https://x.com/zaramentic))
 
-[Volver a la galería](../../README_es.md#case-995) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/zaramentic/status/2131673268151300293)
 

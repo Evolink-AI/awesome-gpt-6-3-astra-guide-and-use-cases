@@ -1,7 +1,7 @@
 <a id="case-803"></a>
 ### Örnek 803: [Teknik deney·Microfilm](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@HistoryGPT](https://x.com/HistoryGPT))
 
-[Galeriye dön](../../README_tr.md#case-803) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-803) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/HistoryGPT/status/2131737866803839245)
 

@@ -1,7 +1,7 @@
 <a id="case-483"></a>
 ### Пример 483: [Игра Snowboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@KrisLachance](https://x.com/KrisLachance))
 
-[К галерее](../../README_ru.md#case-483) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-483) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/KrisLachance/status/2131879754135408709)
 

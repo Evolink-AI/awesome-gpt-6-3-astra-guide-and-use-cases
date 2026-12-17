@@ -1,7 +1,7 @@
 <a id="case-995"></a>
 ### Caso 995: [Edição·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@zaramentic](https://x.com/zaramentic))
 
-[Voltar à galeria](../../README_pt.md#case-995) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/zaramentic/status/2131673268151300293)
 

@@ -1,7 +1,7 @@
 <a id="case-491"></a>
 ### Örnek 491: [Teknik deney·Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@LuminaBench](https://x.com/LuminaBench))
 
-[Galeriye dön](../../README_tr.md#case-491) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-491) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/LuminaBench/status/2131875616488042689)
 

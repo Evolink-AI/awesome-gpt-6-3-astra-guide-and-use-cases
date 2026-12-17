@@ -1,7 +1,7 @@
 <a id="case-483"></a>
 ### Örnek 483: [Oyun demosu·Snowboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@KrisLachance](https://x.com/KrisLachance))
 
-[Galeriye dön](../../README_tr.md#case-483) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-483) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/KrisLachance/status/2131879754135408709)
 

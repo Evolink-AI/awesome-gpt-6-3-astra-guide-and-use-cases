@@ -1,7 +1,7 @@
 <a id="case-530"></a>
 ### Fall 530: [3D-Umgebung·Convenience store](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@norio](https://x.com/norio))
 
-[Zur Galerie](../../README_de.md#case-530) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-530) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/norio/status/2131851686276956167)
 

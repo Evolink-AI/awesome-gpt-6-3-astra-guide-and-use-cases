@@ -1,7 +1,7 @@
 <a id="case-483"></a>
 ### 사례 483: [게임·Snowboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@KrisLachance](https://x.com/KrisLachance))
 
-[갤러리로 돌아가기](../../README_ko.md#case-483) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-483) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/KrisLachance/status/2131879754135408709)
 

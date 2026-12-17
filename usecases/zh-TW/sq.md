@@ -1,7 +1,7 @@
 <a id="case-1034"></a>
 ### 案例 1034: [音樂·Erik Dalı](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@AIMevzulari](https://x.com/AIMevzulari))
 
-[返回畫廊](../../README_zh-TW.md#case-1034) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-audio.md#case-1034) · GPT-6.3 Astra
 
 [查看原文](https://x.com/AIMevzulari/status/2131660325070188855)
 

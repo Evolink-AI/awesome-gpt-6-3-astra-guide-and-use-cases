@@ -1,7 +1,7 @@
 <a id="case-956"></a>
 ### Пример 956: [Игра Driving](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@looper_in_time](https://x.com/looper_in_time))
 
-[К галерее](../../README_ru.md#case-956) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-956) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/looper_in_time/status/2131687745214914763)
 

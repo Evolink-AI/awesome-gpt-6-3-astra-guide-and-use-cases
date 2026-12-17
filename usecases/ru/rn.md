@@ -1,7 +1,7 @@
 <a id="case-995"></a>
 ### Пример 995: [Монтаж Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@zaramentic](https://x.com/zaramentic))
 
-[К галерее](../../README_ru.md#case-995) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/zaramentic/status/2131673268151300293)
 

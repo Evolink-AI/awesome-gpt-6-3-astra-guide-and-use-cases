@@ -1,7 +1,7 @@
 <a id="case-633"></a>
 ### Caso 633: [Prueba·Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@1337isnot1337](https://x.com/1337isnot1337))
 
-[Volver a la galería](../../README_es.md#case-633) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-build.md#case-633) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/1337isnot1337/status/2131797120118116416)
 

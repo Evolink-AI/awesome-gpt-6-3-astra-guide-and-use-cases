@@ -1,7 +1,7 @@
 <a id="case-491"></a>
 ### 사례 491: [실험·Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@LuminaBench](https://x.com/LuminaBench))
 
-[갤러리로 돌아가기](../../README_ko.md#case-491) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-491) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/LuminaBench/status/2131875616488042689)
 

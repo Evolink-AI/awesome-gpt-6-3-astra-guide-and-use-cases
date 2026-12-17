@@ -1,7 +1,7 @@
 <a id="case-818"></a>
 ### 사례 818: [편집·xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@soontiago](https://x.com/soontiago))
 
-[갤러리로 돌아가기](../../README_ko.md#case-818) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-818) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/soontiago/status/2131733614270480783)
 

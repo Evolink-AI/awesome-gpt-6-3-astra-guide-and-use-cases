@@ -1,7 +1,7 @@
 <a id="case-491"></a>
 ### Fall 491: [Technikversuch·Mathematics](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@LuminaBench](https://x.com/LuminaBench))
 
-[Zur Galerie](../../README_de.md#case-491) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-491) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/LuminaBench/status/2131875616488042689)
 

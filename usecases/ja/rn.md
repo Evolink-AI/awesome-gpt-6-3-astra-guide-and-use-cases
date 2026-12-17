@@ -1,7 +1,7 @@
 <a id="case-995"></a>
 ### 事例 995: [編集·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@zaramentic](https://x.com/zaramentic))
 
-[一覧に戻る](../../README_ja.md#case-995) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/zaramentic/status/2131673268151300293)
 

@@ -1,7 +1,7 @@
 <a id="case-803"></a>
 ### 事例 803: [検証·Microfilm](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@HistoryGPT](https://x.com/HistoryGPT))
 
-[一覧に戻る](../../README_ja.md#case-803) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-803) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/HistoryGPT/status/2131737866803839245)
 

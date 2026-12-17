@@ -1,7 +1,7 @@
 <a id="case-454"></a>
 ### 사례 454: [실험·Blender × Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@paukraft](https://x.com/paukraft))
 
-[갤러리로 돌아가기](../../README_ko.md#case-454) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-454) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/paukraft/status/2131903354020262241)
 

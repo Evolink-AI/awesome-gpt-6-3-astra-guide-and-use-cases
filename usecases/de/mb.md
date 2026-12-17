@@ -1,7 +1,7 @@
 <a id="case-803"></a>
 ### Fall 803: [Technikversuch·Microfilm](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@HistoryGPT](https://x.com/HistoryGPT))
 
-[Zur Galerie](../../README_de.md#case-803) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-803) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/HistoryGPT/status/2131737866803839245)
 

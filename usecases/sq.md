@@ -1,7 +1,7 @@
 <a id="case-1034"></a>
 ### Case 1034: [Sound and music · Erik Dalı](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@AIMevzulari](https://x.com/AIMevzulari))
 
-[Back to gallery](../README.md#case-1034) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-audio.md#case-1034) · GPT-6.3 Astra
 
 [Original post](https://x.com/AIMevzulari/status/2131660325070188855)
 

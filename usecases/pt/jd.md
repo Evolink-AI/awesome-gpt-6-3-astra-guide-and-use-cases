@@ -1,7 +1,7 @@
 <a id="case-697"></a>
 ### Caso 697: [Curta·AI slop](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@simonw](https://x.com/simonw))
 
-[Voltar à galeria](../../README_pt.md#case-697) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-film.md#case-697) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/simonw/status/2131776958002573772)
 

@@ -1,7 +1,7 @@
 <a id="case-491"></a>
 ### 案例 491: [實驗·數學](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@LuminaBench](https://x.com/LuminaBench))
 
-[返回畫廊](../../README_zh-TW.md#case-491) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-491) · GPT-6.3 Astra
 
 [查看原文](https://x.com/LuminaBench/status/2131875616488042689)
 

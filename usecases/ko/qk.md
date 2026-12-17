@@ -1,7 +1,7 @@
 <a id="case-956"></a>
 ### 사례 956: [게임·Driving](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@looper_in_time](https://x.com/looper_in_time))
 
-[갤러리로 돌아가기](../../README_ko.md#case-956) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-956) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/looper_in_time/status/2131687745214914763)
 

@@ -1,7 +1,7 @@
 <a id="case-633"></a>
 ### 案例 633: [實驗·Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@1337isnot1337](https://x.com/1337isnot1337))
 
-[返回畫廊](../../README_zh-TW.md#case-633) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-633) · GPT-6.3 Astra
 
 [查看原文](https://x.com/1337isnot1337/status/2131797120118116416)
 

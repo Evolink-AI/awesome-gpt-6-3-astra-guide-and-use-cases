@@ -1,7 +1,7 @@
 <a id="case-956"></a>
 ### Örnek 956: [Oyun demosu·Driving](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@looper_in_time](https://x.com/looper_in_time))
 
-[Galeriye dön](../../README_tr.md#case-956) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-956) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/looper_in_time/status/2131687745214914763)
 

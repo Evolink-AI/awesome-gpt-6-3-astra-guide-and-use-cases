@@ -1,7 +1,7 @@
 <a id="case-956"></a>
 ### 事例 956: [ゲーム·Driving](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@looper_in_time](https://x.com/looper_in_time))
 
-[一覧に戻る](../../README_ja.md#case-956) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-play.md#case-956) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/looper_in_time/status/2131687745214914763)
 

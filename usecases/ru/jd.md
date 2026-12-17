@@ -1,7 +1,7 @@
 <a id="case-697"></a>
 ### Пример 697: [Кино AI slop](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@simonw](https://x.com/simonw))
 
-[К галерее](../../README_ru.md#case-697) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-film.md#case-697) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/simonw/status/2131776958002573772)
 

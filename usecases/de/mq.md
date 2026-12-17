@@ -1,7 +1,7 @@
 <a id="case-818"></a>
 ### Fall 818: [Videoschnitt·xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@soontiago](https://x.com/soontiago))
 
-[Zur Galerie](../../README_de.md#case-818) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-818) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/soontiago/status/2131733614270480783)
 

@@ -1,7 +1,7 @@
 <a id="case-633"></a>
 ### Пример 633: [Тест Erdős](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@1337isnot1337](https://x.com/1337isnot1337))
 
-[К галерее](../../README_ru.md#case-633) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-633) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/1337isnot1337/status/2131797120118116416)
 

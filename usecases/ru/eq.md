@@ -1,7 +1,7 @@
 <a id="case-530"></a>
 ### Пример 530: [Мир Convenience store](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@norio](https://x.com/norio))
 
-[К галерее](../../README_ru.md#case-530) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-530) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/norio/status/2131851686276956167)
 

@@ -1,7 +1,7 @@
 <a id="case-454"></a>
 ### Case 454: [Technical experiment · Blender × Boat](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@paukraft](https://x.com/paukraft))
 
-[Back to gallery](../README.md#case-454) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-454) · GPT-6.3 Astra
 
 [Original post](https://x.com/paukraft/status/2131903354020262241)
 

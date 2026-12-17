@@ -1,7 +1,7 @@
 <a id="case-803"></a>
 ### 案例 803: [实验·缩微胶片](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@HistoryGPT](https://x.com/HistoryGPT))
 
-[返回画廊](../../README_zh-CN.md#case-803) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-build.md#case-803) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/HistoryGPT/status/2131737866803839245)
 

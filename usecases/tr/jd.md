@@ -1,7 +1,7 @@
 <a id="case-697"></a>
 ### Örnek 697: [Kısa film·AI slop](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@simonw](https://x.com/simonw))
 
-[Galeriye dön](../../README_tr.md#case-697) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-film.md#case-697) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/simonw/status/2131776958002573772)
 

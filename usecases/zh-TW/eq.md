@@ -1,7 +1,7 @@
 <a id="case-530"></a>
 ### 案例 530: [場景·便利店](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@norio](https://x.com/norio))
 
-[返回畫廊](../../README_zh-TW.md#case-530) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-530) · GPT-6.3 Astra
 
 [查看原文](https://x.com/norio/status/2131851686276956167)
 

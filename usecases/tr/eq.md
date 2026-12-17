@@ -1,7 +1,7 @@
 <a id="case-530"></a>
 ### Örnek 530: [3B ortam·Convenience store](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@norio](https://x.com/norio))
 
-[Galeriye dön](../../README_tr.md#case-530) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-530) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/norio/status/2131851686276956167)
 

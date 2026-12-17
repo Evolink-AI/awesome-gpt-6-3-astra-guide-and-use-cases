@@ -1,7 +1,7 @@
 <a id="case-483"></a>
 ### 案例 483: [游戏·单板滑雪](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@KrisLachance](https://x.com/KrisLachance))
 
-[返回画廊](../../README_zh-CN.md#case-483) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-play.md#case-483) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/KrisLachance/status/2131879754135408709)
 
