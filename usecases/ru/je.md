@@ -1,7 +1,7 @@
 <a id="case-698"></a>
 ### Пример 698: [Клип Beat sync](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[К галерее](../../README_ru.md#case-698) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-698) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/cocktailpeanut/status/2131776862833811569)
 

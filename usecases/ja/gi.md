@@ -1,7 +1,7 @@
 <a id="case-594"></a>
 ### 事例 594: [背景·İnönü](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Emre1130](https://x.com/Emre1130))
 
-[一覧に戻る](../../README_ja.md#case-594) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-594) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/Emre1130/status/2131816970924507604)
 

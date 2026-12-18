@@ -1,7 +1,7 @@
 <a id="case-594"></a>
 ### Fall 594: [3D-Umgebung·İnönü](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@Emre1130](https://x.com/Emre1130))
 
-[Zur Galerie](../../README_de.md#case-594) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-594) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/Emre1130/status/2131816970924507604)
 

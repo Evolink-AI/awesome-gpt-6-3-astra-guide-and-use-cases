@@ -1,7 +1,7 @@
 <a id="case-1063"></a>
 ### 事例 1063: [作画·Brush](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@yygqdkqk](https://x.com/yygqdkqk))
 
-[一覧に戻る](../../README_ja.md#case-1063) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-art.md#case-1063) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/yygqdkqk/status/2131624025097203743)
 

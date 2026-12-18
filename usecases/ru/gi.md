@@ -1,7 +1,7 @@
 <a id="case-594"></a>
 ### Пример 594: [Мир İnönü](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@Emre1130](https://x.com/Emre1130))
 
-[К галерее](../../README_ru.md#case-594) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-594) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/Emre1130/status/2131816970924507604)
 

@@ -1,7 +1,7 @@
 <a id="case-1077"></a>
 ### 案例 1077: [動作·Doomsday](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@udiWertheimer](https://x.com/udiWertheimer))
 
-[返回畫廊](../../README_zh-TW.md#case-1077) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1077) · GPT-6.3 Astra
 
 [查看原文](https://x.com/udiWertheimer/status/2131618575257346511)
 

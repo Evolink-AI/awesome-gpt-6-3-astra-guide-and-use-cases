@@ -1,7 +1,7 @@
 <a id="case-1077"></a>
 ### 사례 1077: [동작·Doomsday](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@udiWertheimer](https://x.com/udiWertheimer))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1077) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1077) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/udiWertheimer/status/2131618575257346511)
 

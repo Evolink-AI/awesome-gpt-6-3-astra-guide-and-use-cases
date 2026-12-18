@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### Cas 423: [Interface·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@DeryaTR_](https://x.com/DeryaTR_))
 
-[Retour à la galerie](../../README_fr.md#case-423) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/DeryaTR_/status/2131924562853921185)
 

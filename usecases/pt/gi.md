@@ -1,7 +1,7 @@
 <a id="case-594"></a>
 ### Caso 594: [Cena·İnönü](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@Emre1130](https://x.com/Emre1130))
 
-[Voltar à galeria](../../README_pt.md#case-594) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-594) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/Emre1130/status/2131816970924507604)
 

@@ -1,7 +1,7 @@
 <a id="case-698"></a>
 ### Örnek 698: [Müzik klibi·Beat sync](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[Galeriye dön](../../README_tr.md#case-698) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-698) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/cocktailpeanut/status/2131776862833811569)
 

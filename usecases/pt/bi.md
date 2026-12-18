@@ -1,7 +1,7 @@
 <a id="case-414"></a>
 ### Caso 414: [Música·Chord analysis](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@kenjisuzuki_](https://x.com/kenjisuzuki_))
 
-[Voltar à galeria](../../README_pt.md#case-414) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-414) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/kenjisuzuki_/status/2131936197815746962)
 

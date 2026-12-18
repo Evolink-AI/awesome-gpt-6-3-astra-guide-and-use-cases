@@ -1,7 +1,7 @@
 <a id="case-414"></a>
 ### 사례 414: [음악·Chord analysis](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@kenjisuzuki_](https://x.com/kenjisuzuki_))
 
-[갤러리로 돌아가기](../../README_ko.md#case-414) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-audio.md#case-414) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/kenjisuzuki_/status/2131936197815746962)
 

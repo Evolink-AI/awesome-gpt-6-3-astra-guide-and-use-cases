@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### Пример 967: [Мир Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@deedydas](https://x.com/deedydas))
 
-[К галерее](../../README_ru.md#case-967) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/deedydas/status/2131683559375081789)
 

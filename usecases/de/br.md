@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### Fall 423: [Oberflächendesign·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@DeryaTR_](https://x.com/DeryaTR_))
 
-[Zur Galerie](../../README_de.md#case-423) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/DeryaTR_/status/2131924562853921185)
 

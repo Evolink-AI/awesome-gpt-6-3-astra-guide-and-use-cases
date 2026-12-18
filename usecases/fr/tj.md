@@ -1,7 +1,7 @@
 <a id="case-1063"></a>
 ### Cas 1063: [Dessin·Brush](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@yygqdkqk](https://x.com/yygqdkqk))
 
-[Retour à la galerie](../../README_fr.md#case-1063) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-art.md#case-1063) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/yygqdkqk/status/2131624025097203743)
 

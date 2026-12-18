@@ -1,7 +1,7 @@
 <a id="case-414"></a>
 ### Пример 414: [Звук Chord analysis](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@kenjisuzuki_](https://x.com/kenjisuzuki_))
 
-[К галерее](../../README_ru.md#case-414) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-audio.md#case-414) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/kenjisuzuki_/status/2131936197815746962)
 

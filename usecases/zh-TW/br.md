@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### 案例 423: [界面·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
-[返回畫廊](../../README_zh-TW.md#case-423) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [查看原文](https://x.com/DeryaTR_/status/2131924562853921185)
 

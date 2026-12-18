@@ -1,7 +1,7 @@
 <a id="case-1077"></a>
 ### Örnek 1077: [Hareket canlandırma·Doomsday](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@udiWertheimer](https://x.com/udiWertheimer))
 
-[Galeriye dön](../../README_tr.md#case-1077) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-1077) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/udiWertheimer/status/2131618575257346511)
 

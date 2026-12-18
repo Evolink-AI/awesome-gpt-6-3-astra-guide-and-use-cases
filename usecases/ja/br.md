@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### 事例 423: [画面·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
-[一覧に戻る](../../README_ja.md#case-423) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/DeryaTR_/status/2131924562853921185)
 

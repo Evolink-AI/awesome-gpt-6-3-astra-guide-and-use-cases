@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### Örnek 423: [Arayüz tasarımı·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
 
-[Galeriye dön](../../README_tr.md#case-423) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/DeryaTR_/status/2131924562853921185)
 

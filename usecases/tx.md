@@ -1,7 +1,7 @@
 <a id="case-1077"></a>
 ### Case 1077: [Motion recreation · Doomsday](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@udiWertheimer](https://x.com/udiWertheimer))
 
-[Back to gallery](../README.md#case-1077) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-world.md#case-1077) · GPT-6.3 Astra
 
 [Original post](https://x.com/udiWertheimer/status/2131618575257346511)
 

@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### 사례 967: [공간·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@deedydas](https://x.com/deedydas))
 
-[갤러리로 돌아가기](../../README_ko.md#case-967) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/deedydas/status/2131683559375081789)
 

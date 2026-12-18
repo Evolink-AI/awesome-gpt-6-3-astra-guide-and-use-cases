@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### 事例 967: [背景·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@deedydas](https://x.com/deedydas))
 
-[一覧に戻る](../../README_ja.md#case-967) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/deedydas/status/2131683559375081789)
 

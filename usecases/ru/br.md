@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### Пример 423: [Макет Butterfly Atlas](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@DeryaTR_](https://x.com/DeryaTR_))
 
-[К галерее](../../README_ru.md#case-423) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/DeryaTR_/status/2131924562853921185)
 

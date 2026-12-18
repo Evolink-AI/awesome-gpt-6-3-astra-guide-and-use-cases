@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### Caso 967: [Cena·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@deedydas](https://x.com/deedydas))
 
-[Voltar à galeria](../../README_pt.md#case-967) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/deedydas/status/2131683559375081789)
 

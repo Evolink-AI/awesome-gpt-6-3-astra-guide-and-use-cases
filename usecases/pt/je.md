@@ -1,7 +1,7 @@
 <a id="case-698"></a>
 ### Caso 698: [Videoclipe·Beat sync](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[Voltar à galeria](../../README_pt.md#case-698) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-698) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/cocktailpeanut/status/2131776862833811569)
 

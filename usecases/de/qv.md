@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### Fall 967: [3D-Umgebung·Konark](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@deedydas](https://x.com/deedydas))
 
-[Zur Galerie](../../README_de.md#case-967) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/deedydas/status/2131683559375081789)
 

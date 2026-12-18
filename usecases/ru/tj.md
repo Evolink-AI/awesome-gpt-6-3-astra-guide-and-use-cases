@@ -1,7 +1,7 @@
 <a id="case-1063"></a>
 ### Пример 1063: [Этюд Brush](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@yygqdkqk](https://x.com/yygqdkqk))
 
-[К галерее](../../README_ru.md#case-1063) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-art.md#case-1063) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/yygqdkqk/status/2131624025097203743)
 
