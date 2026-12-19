@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### 案例 520: [剪辑·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@venturetwins](https://x.com/venturetwins))
 
-[返回画廊](../../README_zh-CN.md#case-520) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/venturetwins/status/2131858940925448696)
 

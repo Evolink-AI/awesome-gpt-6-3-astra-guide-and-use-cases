@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### Пример 593: [Монтаж Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@blueemi99](https://x.com/blueemi99))
 
-[К галерее](../../README_ru.md#case-593) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/blueemi99/status/2131817670559625458)
 

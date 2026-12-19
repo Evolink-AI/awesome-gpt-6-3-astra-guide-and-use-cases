@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### Örnek 701: [Müzik klibi·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@starlight_ueno](https://x.com/starlight_ueno))
 
-[Galeriye dön](../../README_tr.md#case-701) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/starlight_ueno/status/2131775890766127299)
 

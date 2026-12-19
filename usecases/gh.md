@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### Case 593: [Video editing · Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@blueemi99](https://x.com/blueemi99))
 
-[Back to gallery](../README.md#case-593) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [Original post](https://x.com/blueemi99/status/2131817670559625458)
 

@@ -1,7 +1,7 @@
 <a id="case-385"></a>
 ### Cas 385: [Jeu·Dungeon RPG](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@jaredpalmer](https://x.com/jaredpalmer))
 
-[Retour à la galerie](../../README_fr.md#case-385) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-play.md#case-385) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/jaredpalmer/status/2131972126441959773)
 

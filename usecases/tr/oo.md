@@ -1,7 +1,7 @@
 <a id="case-888"></a>
 ### Örnek 888: [Teknik deney·PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@meishengsimon](https://x.com/meishengsimon))
 
-[Galeriye dön](../../README_tr.md#case-888) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-888) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/meishengsimon/status/2131713179856130080)
 

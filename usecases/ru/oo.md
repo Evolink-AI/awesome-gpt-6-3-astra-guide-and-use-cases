@@ -1,7 +1,7 @@
 <a id="case-888"></a>
 ### Пример 888: [Тест PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@meishengsimon](https://x.com/meishengsimon))
 
-[К галерее](../../README_ru.md#case-888) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-888) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/meishengsimon/status/2131713179856130080)
 

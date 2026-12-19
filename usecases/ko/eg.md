@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### 사례 520: [편집·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@venturetwins](https://x.com/venturetwins))
 
-[갤러리로 돌아가기](../../README_ko.md#case-520) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/venturetwins/status/2131858940925448696)
 

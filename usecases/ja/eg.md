@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### 事例 520: [編集·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@venturetwins](https://x.com/venturetwins))
 
-[一覧に戻る](../../README_ja.md#case-520) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/venturetwins/status/2131858940925448696)
 

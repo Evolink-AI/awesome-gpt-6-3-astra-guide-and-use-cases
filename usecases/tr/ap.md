@@ -1,7 +1,7 @@
 <a id="case-385"></a>
 ### Örnek 385: [Oyun demosu·Dungeon RPG](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@jaredpalmer](https://x.com/jaredpalmer))
 
-[Galeriye dön](../../README_tr.md#case-385) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-play.md#case-385) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/jaredpalmer/status/2131972126441959773)
 

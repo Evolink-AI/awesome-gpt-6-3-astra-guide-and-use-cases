@@ -1,7 +1,7 @@
 <a id="case-888"></a>
 ### 案例 888: [實驗·PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@meishengsimon](https://x.com/meishengsimon))
 
-[返回畫廊](../../README_zh-TW.md#case-888) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-888) · GPT-6.3 Astra
 
 [查看原文](https://x.com/meishengsimon/status/2131713179856130080)
 

@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### Cas 520: [Montage·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@venturetwins](https://x.com/venturetwins))
 
-[Retour à la galerie](../../README_fr.md#case-520) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/venturetwins/status/2131858940925448696)
 

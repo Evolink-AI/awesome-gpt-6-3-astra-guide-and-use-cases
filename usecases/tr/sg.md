@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### Örnek 1024: [Simülasyon·Weather](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Galeriye dön](../../README_tr.md#case-1024) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/higgsfield_ai/status/2131666142129537058)
 

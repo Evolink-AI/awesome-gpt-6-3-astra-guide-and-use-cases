@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### 事例 593: [編集·Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@blueemi99](https://x.com/blueemi99))
 
-[一覧に戻る](../../README_ja.md#case-593) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/blueemi99/status/2131817670559625458)
 

@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### 案例 593: [剪輯·Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@blueemi99](https://x.com/blueemi99))
 
-[返回畫廊](../../README_zh-TW.md#case-593) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [查看原文](https://x.com/blueemi99/status/2131817670559625458)
 

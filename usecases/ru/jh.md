@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### Пример 701: [Клип KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@starlight_ueno](https://x.com/starlight_ueno))
 
-[К галерее](../../README_ru.md#case-701) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/starlight_ueno/status/2131775890766127299)
 

@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### 사례 701: [뮤직비디오·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@starlight_ueno](https://x.com/starlight_ueno))
 
-[갤러리로 돌아가기](../../README_ko.md#case-701) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/starlight_ueno/status/2131775890766127299)
 

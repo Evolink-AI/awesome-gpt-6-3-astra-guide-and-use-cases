@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### Caso 593: [Edição·Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@blueemi99](https://x.com/blueemi99))
 
-[Voltar à galeria](../../README_pt.md#case-593) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/blueemi99/status/2131817670559625458)
 

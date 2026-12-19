@@ -1,7 +1,7 @@
 <a id="case-888"></a>
 ### Fall 888: [Technikversuch·PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (von [@meishengsimon](https://x.com/meishengsimon))
 
-[Zur Galerie](../../README_de.md#case-888) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-888) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/meishengsimon/status/2131713179856130080)
 

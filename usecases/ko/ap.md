@@ -1,7 +1,7 @@
 <a id="case-385"></a>
 ### 사례 385: [게임·Dungeon RPG](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@jaredpalmer](https://x.com/jaredpalmer))
 
-[갤러리로 돌아가기](../../README_ko.md#case-385) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-play.md#case-385) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/jaredpalmer/status/2131972126441959773)
 

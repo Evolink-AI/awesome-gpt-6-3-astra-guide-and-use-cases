@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### Caso 701: [Videoclipe·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@starlight_ueno](https://x.com/starlight_ueno))
 
-[Voltar à galeria](../../README_pt.md#case-701) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/starlight_ueno/status/2131775890766127299)
 

@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### Cas 593: [Montage·Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@blueemi99](https://x.com/blueemi99))
 
-[Retour à la galerie](../../README_fr.md#case-593) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/blueemi99/status/2131817670559625458)
 

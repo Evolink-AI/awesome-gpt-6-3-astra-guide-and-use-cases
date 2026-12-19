@@ -1,7 +1,7 @@
 <a id="case-385"></a>
 ### 案例 385: [游戲·地牢角色扮演](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@jaredpalmer](https://x.com/jaredpalmer))
 
-[返回畫廊](../../README_zh-TW.md#case-385) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-play.md#case-385) · GPT-6.3 Astra
 
 [查看原文](https://x.com/jaredpalmer/status/2131972126441959773)
 

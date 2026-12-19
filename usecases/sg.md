@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### Case 1024: [Simulation · Weather](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Back to gallery](../README.md#case-1024) · GPT-6.3 Astra
+[Back to gallery](../gallery/en/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [Original post](https://x.com/higgsfield_ai/status/2131666142129537058)
 

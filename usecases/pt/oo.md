@@ -1,7 +1,7 @@
 <a id="case-888"></a>
 ### Caso 888: [Teste·PCB](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@meishengsimon](https://x.com/meishengsimon))
 
-[Voltar à galeria](../../README_pt.md#case-888) · GPT-6.3 Astra
+[Voltar à galeria](../../gallery/pt/astra-63-build.md#case-888) · GPT-6.3 Astra
 
 [Publicação original](https://x.com/meishengsimon/status/2131713179856130080)
 

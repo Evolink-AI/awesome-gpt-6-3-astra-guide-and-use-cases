@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### 事例 1024: [模擬·Weather](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[一覧に戻る](../../README_ja.md#case-1024) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/higgsfield_ai/status/2131666142129537058)
 

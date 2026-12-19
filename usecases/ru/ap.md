@@ -1,7 +1,7 @@
 <a id="case-385"></a>
 ### Пример 385: [Игра Dungeon RPG](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@jaredpalmer](https://x.com/jaredpalmer))
 
-[К галерее](../../README_ru.md#case-385) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-play.md#case-385) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/jaredpalmer/status/2131972126441959773)
 

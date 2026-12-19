@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### Örnek 520: [Video düzenleme·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@venturetwins](https://x.com/venturetwins))
 
-[Galeriye dön](../../README_tr.md#case-520) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/venturetwins/status/2131858940925448696)
 

@@ -1,5 +1,11 @@
 # Case updates
 
+## 2026-12-19
+
+Added 94 GPT-6.3 Astra examples (cases 1958–2051) from 89 creators, with 94 videos and 18 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The rest are linked from its case index and continuation page.
+
+The December 19 ranking keeps the last recorded counts for #231, #387, #397, #432, #455, #701, #761, #860, #872, #1335, #1433, #1725. Items without a recorded count follow ranked items. Case numbers break ties.
+
 ## 2026-12-18
 
 Added 99 GPT-6.3 Astra examples (cases 1859–1957) from 95 creators, with 94 videos and 13 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The rest are linked from its case index and continuation page.

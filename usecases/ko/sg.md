@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### 사례 1024: [모의·Weather](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1024) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/higgsfield_ai/status/2131666142129537058)
 

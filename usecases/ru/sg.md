@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### Пример 1024: [Опыт Weather](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[К галерее](../../README_ru.md#case-1024) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/higgsfield_ai/status/2131666142129537058)
 

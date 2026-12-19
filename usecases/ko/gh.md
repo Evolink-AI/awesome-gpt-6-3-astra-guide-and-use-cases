@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### 사례 593: [편집·Astra](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@blueemi99](https://x.com/blueemi99))
 
-[갤러리로 돌아가기](../../README_ko.md#case-593) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/blueemi99/status/2131817670559625458)
 

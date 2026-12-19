@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### Пример 520: [Монтаж Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@venturetwins](https://x.com/venturetwins))
 
-[К галерее](../../README_ru.md#case-520) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/venturetwins/status/2131858940925448696)
 
