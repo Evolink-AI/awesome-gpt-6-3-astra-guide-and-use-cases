@@ -28,13 +28,13 @@
 **Claude Code にインストール**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 **Codex にインストール**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 あとはこう頼むだけ: `京都のシティ・アーク・モンタージュを作って。`

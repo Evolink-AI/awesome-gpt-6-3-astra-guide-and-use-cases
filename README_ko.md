@@ -28,13 +28,13 @@
 **Claude Code에 설치**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 **Codex에 설치**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 그다음 이렇게 요청하세요: `부산으로 시티 아크 몽타주를 만들어 줘.`

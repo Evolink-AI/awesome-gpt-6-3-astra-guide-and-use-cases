@@ -28,13 +28,13 @@ Give your agent one city. It researches 36–40 local things with sources, shoot
 **Install for Claude Code**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 **Install for Codex**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 Then ask: `Make a city arc montage of Kyoto.`

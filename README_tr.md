@@ -28,13 +28,13 @@ Ajanınıza bir şehir verin. O şehre ait 36–40 şeyi kaynaklarıyla araştı
 **Claude Code için kur**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.claude/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 **Codex için kur**
 
 ```bash
-npx -y degit cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/skills/city-arc-montage ~/.codex/skills/city-arc-montage && npm install -g @evolinkai/cli && evolink auth login
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill city-arc-montage --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
 ```
 
 Sonra şunu yazın: `İstanbul için bir city arc montage yap.`
