@@ -41,12 +41,58 @@ npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill cit
 
 需要 Python 3.9+（含 numpy）、ffmpeg 和 Node.js 22+。圖片、影片和音樂透過 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) 生成；按公開價一支約 $5，花錢前 agent 會先給你看報價。 [Skill 檔案](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Skill：AI 導演拍短片
+
+給 agent 一個劇本。它會拆分鏡、產生角色定妝和關鍵影格、一段段生成並檢查、把各段接得看不出接縫，最後剪成片。需要時先在 Blender 裡搭白模定好站位和機位，還能從 Freesound 挑真實音效。
+
+**安裝到 Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**安裝到 Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+然後說: `把 script.md 拍成一部 60 秒的短片。`
+
+需要 Python 3.10+（含 numpy 和 opencv-python）、ffmpeg 和 Node.js 22+；只有搭白模才需要 Blender 5.3。影片和圖片透過 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) 用 Seedance 2.6、MiniMax H3、Wan 3.0、HappyHorse 1.1 和 GPT Image 2.6 生成；一段 5 秒依模型不同報價 $0.38–1.56，花錢前 agent 會先給你看報價。 改編自 [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin)（Apache-2.0），只把呼叫模型的部分換成了 EvoLink。 [Skill 檔案](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Skill：動態圖形音樂 MV
+
+給 agent 一首歌和一句創意。它會研究這首歌，寫出角色和場景方案給你確認，再生成角色和動畫鏡頭，加上動態圖形和特效，算出整支 MV。
+
+**安裝到 Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**安裝到 Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+然後說: `幫 song.mp3 做一支 MV：霓虹城市裡的追逐。`
+
+需要 Ruby 3.2+、Node.js 22+、ffmpeg、ImageMagick、Python 3 和 Chrome。圖片、影片和分軌透過 [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) 用 GPT Image 2.6、MiniMax H3 Max 和 Seed Audio 1.5 生成，也可以用 AI 音樂模型配樂；一支 3 分鐘的 MV 報價約 $28，花錢前 agent 會先給你看報價。 改編自 [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill)（MIT），只把呼叫模型的部分從 Fal 換成了 EvoLink。 [Skill 檔案](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 目錄</summary>
 
 - [🎞️ Skill：城市同構圖快切片](#city-arc-montage-skill)
+- [🎥 Skill：AI 導演拍短片](#film-director-skill)
+- [🎵 Skill：動態圖形音樂 MV](#music-video-skill)
 - [🎬 GPT-6.3 Astra 案例圖庫](#astra-63-gallery) (1910)
   - [🎵 音樂創作與視聽理解](#astra-63-audio) (127)
   - [🎬 程式渲染與動畫製作](#astra-63-film) (351)

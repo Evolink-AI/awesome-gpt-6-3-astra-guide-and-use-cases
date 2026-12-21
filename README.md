@@ -41,12 +41,58 @@ Then ask: `Make a city arc montage of Kyoto.`
 
 Needs Python 3.9+ with numpy, ffmpeg and Node.js 22+. Images, video and music are generated through [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); a full film is quoted at about $5 at public prices, and the agent shows the quote before it spends anything. [Skill files](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Skill: Film Director
+
+Give your agent a script. It plans the shots, makes character sheets and keyframes, generates and checks each clip, joins them without visible seams and cuts the film. It can block a scene in Blender first and pick real sound effects from Freesound.
+
+**Install for Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Install for Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Then ask: `Shoot script.md as a 60-second short film.`
+
+Needs Python 3.10+ with numpy and opencv-python, ffmpeg and Node.js 22+; Blender 5.3 only for scene blocking. Video and images are generated through [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) with Seedance 2.6, MiniMax H3, Wan 3.0, HappyHorse 1.1 and GPT Image 2.6; a 5-second clip is quoted at $0.38–1.56 depending on the model, and the agent shows the quote before it spends anything. Adapted from [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0). Only the model calls were switched to EvoLink. [Skill files](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Skill: Motion Graphics Music Video
+
+Give your agent a song and one creative line. It researches the song, writes a character and scene plan for your approval, generates characters and animated shots, adds motion graphics and effects, and renders the whole music video.
+
+**Install for Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Install for Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Then ask: `Make a music video for song.mp3: a neon city chase.`
+
+Needs Ruby 3.2+, Node.js 22+, ffmpeg, ImageMagick, Python 3 and Chrome. Images, video and stems are generated through [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) with GPT Image 2.6, MiniMax H3 Max and Seed Audio 1.5, plus an optional AI music model; a 3-minute video is quoted at about $28, and the agent shows the quote before it spends anything. Adapted from [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT). Only the model calls were switched from Fal to EvoLink. [Skill files](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Menu</summary>
 
 - [🎞️ Skill: City Arc Montage](#city-arc-montage-skill)
+- [🎥 Skill: Film Director](#film-director-skill)
+- [🎵 Skill: Motion Graphics Music Video](#music-video-skill)
 - [🎬 GPT-6.3 Astra Gallery](#astra-63-gallery) (1910)
   - [🎵 Music creation and audiovisual understanding](#astra-63-audio) (127)
   - [🎬 Code-rendered films and animation](#astra-63-film) (351)

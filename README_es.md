@@ -41,12 +41,58 @@ Después pide: `Haz un city arc montage de Sevilla.`
 
 Requiere Python 3.9+ con numpy, ffmpeg y Node.js 22+. Las imágenes, el vídeo y la música se generan con [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); un vídeo completo cuesta unos $5 a precios públicos y el agente muestra el presupuesto antes de gastar. [Archivos de la skill](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Skill: Film Director
+
+Dale a tu agente un guion. Planifica los planos, crea hojas de personaje y fotogramas clave, genera y revisa cada clip, los une sin cortes visibles y monta la película. Si hace falta, primero organiza la escena en Blender y elige efectos de sonido reales de Freesound.
+
+**Instalar en Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Instalar en Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Después pide: `Rueda script.md como un cortometraje de 60 segundos.`
+
+Requiere Python 3.10+ con numpy y opencv-python, ffmpeg y Node.js 22+; Blender 5.3 solo para organizar la escena. El vídeo y las imágenes se generan con [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) usando Seedance 2.6, MiniMax H3, Wan 3.0, HappyHorse 1.1 y GPT Image 2.6; un clip de 5 segundos se presupuesta en $0.38–1.56 según el modelo y el agente muestra el presupuesto antes de gastar. Adaptada de [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0). Solo se cambiaron las llamadas a los modelos, que ahora pasan por EvoLink. [Archivos de la skill](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Skill: Motion Graphics Music Video
+
+Dale a tu agente una canción y una idea en una línea. Investiga la canción, escribe un plan de personajes y escenas para que lo apruebes, genera los personajes y los planos animados, añade motion graphics y efectos, y renderiza el videoclip completo.
+
+**Instalar en Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Instalar en Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Después pide: `Haz un videoclip para song.mp3: una persecución en una ciudad de neón.`
+
+Requiere Ruby 3.2+, Node.js 22+, ffmpeg, ImageMagick, Python 3 y Chrome. Las imágenes, el vídeo y las pistas separadas se generan con [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) usando GPT Image 2.6, MiniMax H3 Max y Seed Audio 1.5, y opcionalmente un modelo de música con IA; un vídeo de 3 minutos se presupuesta en unos $28 y el agente muestra el presupuesto antes de gastar. Adaptada de [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT). Solo se cambiaron las llamadas a los modelos, que pasan de Fal a EvoLink. [Archivos de la skill](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Índice</summary>
 
 - [🎞️ Skill: City Arc Montage](#city-arc-montage-skill)
+- [🎥 Skill: Film Director](#film-director-skill)
+- [🎵 Skill: Motion Graphics Music Video](#music-video-skill)
 - [🎬 Galería de GPT-6.3 Astra](#astra-63-gallery) (1910)
   - [🎵 Creación musical y comprensión audiovisual](#astra-63-audio) (127)
   - [🎬 Cortos y animaciones creados con código](#astra-63-film) (351)

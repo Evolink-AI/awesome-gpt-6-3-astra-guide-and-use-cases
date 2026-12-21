@@ -41,12 +41,58 @@ Sonra şunu yazın: `İstanbul için bir city arc montage yap.`
 
 Python 3.9+ (numpy), ffmpeg ve Node.js 22+ gerekir. Görseller, video ve müzik [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) üzerinden üretilir; bir filmin herkese açık fiyatlarla maliyeti yaklaşık 5 $'dır ve ajan harcamadan önce fiyat teklifini gösterir. [Skill dosyaları](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Skill: Film Director
+
+Ajanınıza bir senaryo verin. Planları çıkarır, karakter sayfalarını ve anahtar kareleri üretir, her klibi üretip kontrol eder, klipleri görünür ek yeri olmadan birleştirir ve filmi kurgular. Gerekirse sahneyi önce Blender’da kurar ve Freesound’dan gerçek ses efektleri seçer.
+
+**Claude Code için kur**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex için kur**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Sonra şunu yazın: `script.md’yi 60 saniyelik bir kısa film olarak çek.`
+
+Python 3.10+ (numpy ve opencv-python), ffmpeg ve Node.js 22+ gerekir; Blender 5.3 yalnızca sahne kurmak için. Video ve görseller [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) üzerinden Seedance 2.6, MiniMax H3, Wan 3.0, HappyHorse 1.1 ve GPT Image 2.6 ile üretilir; 5 saniyelik bir klip modele göre 0,38–1,56 $ fiyatlanır ve ajan harcamadan önce fiyat teklifini gösterir. [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0) uyarlamasıdır. Yalnızca model çağrıları EvoLink’e geçirildi. [Skill dosyaları](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Skill: Motion Graphics Music Video
+
+Ajanınıza bir şarkı ve tek satırlık bir fikir verin. Şarkıyı araştırır, onayınız için bir karakter ve sahne planı yazar, karakterleri ve animasyonlu planları üretir, hareketli grafik ve efektler ekler ve klibin tamamını render eder.
+
+**Claude Code için kur**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex için kur**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Sonra şunu yazın: `song.mp3 için bir klip yap: neon bir şehirde kovalamaca.`
+
+Ruby 3.2+, Node.js 22+, ffmpeg, ImageMagick, Python 3 ve Chrome gerekir. Görseller, video ve ayrılmış kanallar [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) üzerinden GPT Image 2.6, MiniMax H3 Max ve Seed Audio 1.5 ile, isteğe bağlı olarak bir yapay zekâ müzik modeliyle üretilir; 3 dakikalık bir klip yaklaşık 28 $ fiyatlanır ve ajan harcamadan önce fiyat teklifini gösterir. [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT) uyarlamasıdır. Yalnızca model çağrıları Fal’dan EvoLink’e geçirildi. [Skill dosyaları](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 İçindekiler</summary>
 
 - [🎞️ Skill: City Arc Montage](#city-arc-montage-skill)
+- [🎥 Skill: Film Director](#film-director-skill)
+- [🎵 Skill: Motion Graphics Music Video](#music-video-skill)
 - [🎬 GPT-6.3 Astra Galerisi](#astra-63-gallery) (1910)
   - [🎵 Müzik üretimi ve görsel işitsel kavrayış](#astra-63-audio) (127)
   - [🎬 Kodla kısa film ve animasyon üretimi](#astra-63-film) (351)

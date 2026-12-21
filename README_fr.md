@@ -41,12 +41,58 @@ Puis demandez: `Fais un city arc montage de Marseille.`
 
 Nécessite Python 3.9+ avec numpy, ffmpeg et Node.js 22+. Images, vidéo et musique sont générées via [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) ; un film complet coûte environ 5 $ aux prix publics, et l’agent affiche le devis avant toute dépense. [Fichiers de la skill](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Skill : Film Director
+
+Donnez un scénario à votre agent. Il découpe les plans, crée les fiches personnages et les images clés, génère et vérifie chaque plan, les raccorde sans coupe visible et monte le film. Si besoin, il met d’abord la scène en place dans Blender et choisit de vrais bruitages sur Freesound.
+
+**Installer pour Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Installer pour Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Puis demandez: `Tourne script.md en court métrage de 60 secondes.`
+
+Nécessite Python 3.10+ avec numpy et opencv-python, ffmpeg et Node.js 22+ ; Blender 5.3 seulement pour la mise en place des scènes. Vidéo et images sont générées via [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) avec Seedance 2.6, MiniMax H3, Wan 3.0, HappyHorse 1.1 et GPT Image 2.6 ; un plan de 5 secondes est chiffré entre 0,38 et 1,56 $ selon le modèle, et l’agent affiche le devis avant toute dépense. Adaptée de [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0). Seuls les appels aux modèles ont été modifiés pour passer par EvoLink. [Fichiers de la skill](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Skill : Motion Graphics Music Video
+
+Donnez à votre agent une chanson et une idée en une ligne. Il étudie la chanson, rédige un plan des personnages et des scènes à valider, génère les personnages et les plans animés, ajoute motion design et effets, puis rend le clip complet.
+
+**Installer pour Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Installer pour Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Puis demandez: `Fais un clip pour song.mp3 : une course-poursuite dans une ville au néon.`
+
+Nécessite Ruby 3.2+, Node.js 22+, ffmpeg, ImageMagick, Python 3 et Chrome. Images, vidéo et pistes séparées sont générées via [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) avec GPT Image 2.6, MiniMax H3 Max et Seed Audio 1.5, avec en option un modèle de musique IA ; un clip de 3 minutes est chiffré à environ 28 $, et l’agent affiche le devis avant toute dépense. Adaptée de [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT). Seuls les appels aux modèles ont été modifiés pour passer de Fal à EvoLink. [Fichiers de la skill](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Sommaire</summary>
 
 - [🎞️ Skill : City Arc Montage](#city-arc-montage-skill)
+- [🎥 Skill : Film Director](#film-director-skill)
+- [🎵 Skill : Motion Graphics Music Video](#music-video-skill)
 - [🎬 Galerie GPT-6.3 Astra](#astra-63-gallery) (1910)
   - [🎵 Création musicale et compréhension audiovisuelle](#astra-63-audio) (127)
   - [🎬 Courts métrages et animations par le code](#astra-63-film) (351)

@@ -1,0 +1,199 @@
+{
+ "price_usd_per_s": {
+  "note": "美元/秒，键是 EvoLink 模型 ID，list 里按清晰度（quality）；每一项的 source 是查询命令和日期。只是参照：真要花的钱以 evolink estimate 的报价为准（最低收费、取整、参考视频秒数都算在里面）",
+  "wan3.0-text-to-video": {
+   "list": {
+    "480p": 0.0375,
+    "720p": 0.075,
+    "1080p": 0.15
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.075 美元"
+  },
+  "wan3.0-image-to-video": {
+   "list": {
+    "480p": 0.0375,
+    "720p": 0.075,
+    "1080p": 0.15
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.075 美元"
+  },
+  "wan3.0-reference-video": {
+   "list": {
+    "480p": 0.0375,
+    "720p": 0.075,
+    "1080p": 0.15
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按（参考视频秒数 + 输出秒数）计；参考图不计费；每个任务最低 0.075 美元"
+  },
+  "wan3.0-prime-text-to-video": {
+   "list": {
+    "480p": 0.0578,
+    "720p": 0.1191,
+    "1080p": 0.2381
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "快队列；按输出秒数计；每个任务最低 0.1156 美元"
+  },
+  "wan3.0-prime-image-to-video": {
+   "list": {
+    "480p": 0.0578,
+    "720p": 0.1191,
+    "1080p": 0.2381
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "快队列；按输出秒数计；每个任务最低 0.1156 美元"
+  },
+  "wan3.0-prime-reference-video": {
+   "list": {
+    "480p": 0.0578,
+    "720p": 0.1191,
+    "1080p": 0.2381
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "快队列；按（参考视频秒数 + 输出秒数）计；每个任务最低 0.1156 美元"
+  },
+  "happyhorse-1.1-text-to-video": {
+   "list": {
+    "720p": 0.112,
+    "1080p": 0.1445
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；价格表另有 480p 一档（0.056），但 schema 只收 720p、1080p"
+  },
+  "happyhorse-1.1-image-to-video": {
+   "list": {
+    "720p": 0.112,
+    "1080p": 0.1445
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；价格表另有 480p 一档（0.056），但 schema 只收 720p、1080p"
+  },
+  "happyhorse-1.1-reference-to-video": {
+   "list": {
+    "720p": 0.112,
+    "1080p": 0.1445
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；价格表另有 480p 一档（0.056），但 schema 只收 720p、1080p"
+  },
+  "seedance-2.6-text-to-video": {
+   "list": {
+    "720p": 0.3124,
+    "1080p": 0.7809,
+    "4k": 1.2494
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.581 美元；content_filter 关掉加 10%"
+  },
+  "seedance-2.6-image-to-video": {
+   "list": {
+    "720p": 0.3124,
+    "1080p": 0.7809,
+    "4k": 1.2494
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.581 美元；content_filter 关掉加 10%"
+  },
+  "seedance-2.6-reference-to-video": {
+   "list": {
+    "720p": 0.3124,
+    "1080p": 0.7809,
+    "4k": 1.2494
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "不带视频时按输出秒数计；带参考视频时改用 with_video_input 的单价，按（输入 + 输出）秒数计；每个任务最低 0.581 美元",
+   "with_video_input": {
+    "720p": 0.1902,
+    "1080p": 0.4748,
+    "4k": 0.7653
+   }
+  },
+  "seedance-2.6-video-extend": {
+   "list": {
+    "720p": 0.3124,
+    "1080p": 0.7809,
+    "4k": 1.2494
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "不带视频时按输出秒数计；带参考视频时改用 with_video_input 的单价，按（输入 + 输出）秒数计；每个任务最低 0.581 美元",
+   "with_video_input": {
+    "720p": 0.1902,
+    "1080p": 0.4748,
+    "4k": 0.7653
+   }
+  },
+  "seedance-2.5-text-to-video": {
+   "list": {
+    "480p": 0.1374,
+    "720p": 0.2954,
+    "1080p": 0.7386
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.5495 美元；价格表另有 4k 一档（1.1818），但 2.5 的 schema 不收 4k"
+  },
+  "seedance-2.5-image-to-video": {
+   "list": {
+    "480p": 0.1374,
+    "720p": 0.2954,
+    "1080p": 0.7386
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.5495 美元；价格表另有 4k 一档（1.1818），但 2.5 的 schema 不收 4k"
+  },
+  "seedance-2.5-reference-to-video": {
+   "list": {
+    "480p": 0.1374,
+    "720p": 0.2954,
+    "1080p": 0.7386
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "不带视频时按输出秒数计；带参考视频时改用 with_video_input 的单价，按（输入 + 输出）秒数计；每个任务最低 0.5495 美元",
+   "with_video_input": {
+    "480p": 0.0839,
+    "720p": 0.1799,
+    "1080p": 0.4491
+   }
+  },
+  "seedance-2.5-video-extend": {
+   "list": {
+    "480p": 0.1374,
+    "720p": 0.2954,
+    "1080p": 0.7386
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "不带视频时按输出秒数计；带参考视频时改用 with_video_input 的单价，按（输入 + 输出）秒数计；每个任务最低 0.5495 美元",
+   "with_video_input": {
+    "480p": 0.0839,
+    "720p": 0.1799,
+    "1080p": 0.4491
+   }
+  },
+  "minimax-h3-max-text-to-video": {
+   "list": {
+    "480p": 0.0475,
+    "768p": 0.076
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.2375 美元"
+  },
+  "minimax-h3-max-image-to-video": {
+   "list": {
+    "480p": 0.0475,
+    "768p": 0.076
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "按输出秒数计；每个任务最低 0.2375 美元"
+  },
+  "minimax-h3-max-reference-to-video": {
+   "list": {
+    "480p": 0.0475,
+    "768p": 0.076
+   },
+   "source": "evolink models pricing --model <id> --view full（公开默认价，不含账户折扣），2026-12-20 查",
+   "note": "输出秒数按这一档；参考视频另按输入秒数计（480p 0.0525、768p 0.1359 美元/秒）；参考图前 2 张不计费，之后每张 0.0703 美元；每个任务最低 0.2375 美元"
+  }
+ }
+}

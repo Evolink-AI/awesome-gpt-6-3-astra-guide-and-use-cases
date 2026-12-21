@@ -1,0 +1,9 @@
+{
+ "name": "smoke_sd26",
+ "model": "seedance-2.6",
+ "duration": 4,
+ "resolution": "720P",
+ "ratio": "16:9",
+ "audio": true,
+ "prompt": "A white ceramic teapot on a wooden table by a rainy window. Steam rises slowly from the spout. Fixed camera, close-up, one continuous shot, no cuts. Sound: soft rain on the glass, no music, no speech."
+}

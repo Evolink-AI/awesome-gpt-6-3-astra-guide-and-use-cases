@@ -41,12 +41,58 @@ npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill cit
 
 Python 3.9 以上（numpy）、ffmpeg、Node.js 22 以上が必要です。画像・動画・音楽は [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill) で生成します。1 本あたり公開価格で約 $5 で、費用が発生する前にエージェントが見積もりを提示します。 [スキルのファイル](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 スキル：Film Director
+
+脚本を渡すだけ。エージェントがカット割りを決め、キャラクターシートとキーフレームを作り、1 カットずつ生成して確認し、つなぎ目が見えないように編集して 1 本に仕上げます。必要なら先に Blender で位置関係を組み、Freesound から実録の効果音も選びます。
+
+**Claude Code にインストール**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex にインストール**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+あとはこう頼むだけ: `script.md を 60 秒の短編映画にして。`
+
+Python 3.10 以上（numpy と opencv-python）、ffmpeg、Node.js 22 以上が必要です。Blender 5.3 はシーンを組むときだけ使います。動画と画像は [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) で Seedance 2.6、MiniMax H3、Wan 3.0、HappyHorse 1.1、GPT Image 2.6 を使って生成します。5 秒 1 カットの見積もりはモデルにより $0.38〜1.56 で、費用が発生する前にエージェントが見積もりを提示します。 [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin)（Apache-2.0）を改変したものです。変えたのはモデルを呼び出す部分だけで、EvoLink に切り替えています。 [スキルのファイル](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 スキル：Motion Graphics Music Video
+
+曲とひとことのアイデアを渡すだけ。エージェントが曲を調べ、キャラクターとシーンの案を作って承認をもらい、キャラクターとアニメーションのカットを生成し、モーショングラフィックスとエフェクトを加えて MV 全体を書き出します。
+
+**Claude Code にインストール**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Codex にインストール**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+あとはこう頼むだけ: `song.mp3 の MV を作って。ネオンの街の追跡劇で。`
+
+Ruby 3.2 以上、Node.js 22 以上、ffmpeg、ImageMagick、Python 3、Chrome が必要です。画像・動画・ステムは [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) で GPT Image 2.6、MiniMax H3 Max、Seed Audio 1.5 を使って生成し、AI 音楽モデルで曲を作ることもできます。3 分の MV で見積もりは約 $28 で、費用が発生する前にエージェントが見積もりを提示します。 [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill)（MIT）を改変したものです。変えたのはモデルを呼び出す部分だけで、Fal から EvoLink に切り替えています。 [スキルのファイル](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 目次</summary>
 
 - [🎞️ スキル：City Arc Montage](#city-arc-montage-skill)
+- [🎥 スキル：Film Director](#film-director-skill)
+- [🎵 スキル：Motion Graphics Music Video](#music-video-skill)
 - [🎬 GPT-6.3 Astra 事例ギャラリー](#astra-63-gallery) (1910)
   - [🎵 音楽制作と映像・音声の理解](#astra-63-audio) (127)
   - [🎬 コードによる映像制作とアニメーション](#astra-63-film) (351)
