@@ -6,7 +6,7 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 <a id="tool-blender"></a>
 
-## Blender (183)
+## Blender (208)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Colorisation d’une sculpture · Blender · 13×</a> · <a href="https://x.com/andreysuperior">@andreysuperior</a> · [Détails](../../usecases/fr/astra-63-147.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Visite d’une usine de puces · TSMC · Blender</a> · <a href="https://x.com/0interestrates">@0interestrates</a> · [Détails](../../usecases/fr/astra-63-158.md)
@@ -191,12 +191,37 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cerveau en 3D</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [Détails](../../usecases/fr/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prototype sous-marin</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [Détails](../../usecases/fr/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lacs de Banff</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [Détails](../../usecases/fr/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prévisualisation d’un combat animé</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [Détails](../../usecases/fr/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Images clés des expressions</a> · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · [Détails](../../usecases/fr/astra-63-1865.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Attaque d’un monstre</a> · <a href="https://x.com/vivichan_dev">@vivichan_dev</a> · [Détails](../../usecases/fr/astra-63-1896.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade dans un village abandonné</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [Détails](../../usecases/fr/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Visite de Solaria City</a> · <a href="https://x.com/notjazii">@notjazii</a> · [Détails](../../usecases/fr/astra-63-1900.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement d’angle à rythme constant</a> · <a href="https://x.com/ailker">@ailker</a> · [Détails](../../usecases/fr/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Karts à six roues</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [Détails](../../usecases/fr/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Esquiver une hache dans un jeu de rôle</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [Détails](../../usecases/fr/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Travelling au milieu de la foule</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [Détails](../../usecases/fr/astra-63-1913.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pièces mobiles d’un break</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [Détails](../../usecases/fr/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vaisseau au-dessus du désert</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [Détails](../../usecases/fr/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Reconstitution du palais Hanyuan</a> · <a href="https://x.com/heydengai">@heydengai</a> · [Détails](../../usecases/fr/astra-63-1943.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation d’un portrait</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [Détails](../../usecases/fr/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prévisualisation d’un lancer de bouteille</a> · <a href="https://x.com/lanshu">@lanshu</a> · [Détails](../../usecases/fr/astra-63-1956.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Une manette en gros plan</a> · <a href="https://x.com/robbietilton">@robbietilton</a> · [Détails](../../usecases/fr/astra-63-1972.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">La taille d’un temple rupestre</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [Détails](../../usecases/fr/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène de foule en images de synthèse</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouche d’une séquence animée</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [Détails](../../usecases/fr/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prototype de stratégie dans une vallée</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [Détails](../../usecases/fr/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Traînées lumineuses dans la brume</a> · <a href="https://x.com/dustinhollywood">@dustinhollywood</a> · [Détails](../../usecases/fr/astra-63-2010.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Balade à plusieurs près de l’étang</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [Détails](../../usecases/fr/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Une vallée fluviale en plusieurs plans</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [Détails](../../usecases/fr/astra-63-2021.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation d’un portrait dans Blender</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [Détails](../../usecases/fr/astra-63-2031.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Bar d’aéroport à la première personne</a> · <a href="https://x.com/creatine_cycle">@creatine_cycle</a> · [Détails](../../usecases/fr/astra-63-2035.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un accessoire dans deux moteurs</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [Détails](../../usecases/fr/astra-63-2050.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-three-js"></a>
 
-## Three.js (115)
+## Three.js (135)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville dans la tempête · Blender</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-159.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu de rôle dans une cathédrale · Three.js</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-161.md)
@@ -313,12 +338,32 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Éditeur de personnages en ligne</a> · <a href="https://x.com/azakhary">@azakhary</a> · [Détails](../../usecases/fr/astra-63-1776.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Portails entre les mondes</a> · <a href="https://x.com/konstipaulus">@konstipaulus</a> · [Détails](../../usecases/fr/astra-63-1779.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Villes néon inversées</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol à dos de dragon</a> · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · [Détails](../../usecases/fr/astra-63-1862.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cascades et châteaux du parc</a> · <a href="https://x.com/MengTo">@MengTo</a> · [Détails](../../usecases/fr/astra-63-1870.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Karts à six roues</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [Détails](../../usecases/fr/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Traversée d’un village en voiture</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [Détails](../../usecases/fr/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Finitions d’un jeu de fans</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [Détails](../../usecases/fr/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu de vol au-dessus de l’Islande</a> · <a href="https://x.com/olafurns">@olafurns</a> · [Détails](../../usecases/fr/astra-63-1949.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Exploration sous-marine sur mobile</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [Détails](../../usecases/fr/astra-63-1950.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol en combinaison ailée</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [Détails](../../usecases/fr/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Basket de salle d’arcade</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [Détails](../../usecases/fr/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Sortilèges en temps réel</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [Détails](../../usecases/fr/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle anatomique du pied</a> · <a href="https://x.com/azakhary">@azakhary</a> · [Détails](../../usecases/fr/astra-63-1974.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">La taille d’un temple rupestre</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [Détails](../../usecases/fr/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade au lac de Kandy</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [Détails](../../usecases/fr/astra-63-1991.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Siège d’un château</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [Détails](../../usecases/fr/astra-63-1997.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course en apesanteur</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [Détails](../../usecases/fr/astra-63-1999.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Simulation d’une mer agitée</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [Détails](../../usecases/fr/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Balade à plusieurs près de l’étang</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [Détails](../../usecases/fr/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Exploration du royaume englouti de Shu</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [Détails](../../usecases/fr/astra-63-2022.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un accessoire dans deux moteurs</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [Détails](../../usecases/fr/astra-63-2050.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-codex"></a>
 
-## Codex (62)
+## Codex (66)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Avatar par extension · VRM · Codex</a> · <a href="https://x.com/hajimetwi3">@hajimetwi3</a> · [Détails](../../usecases/fr/astra-63-214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pyramide du Louvre · Blender · Codex</a> · <a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · [Détails](../../usecases/fr/astra-63-218.md)
@@ -382,12 +427,16 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage sous plusieurs angles</a> · <a href="https://x.com/dycwjb5992363">@dycwjb5992363</a> · [Détails](../../usecases/fr/astra-63-1802.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cerveau en 3D</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [Détails](../../usecases/fr/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Recréer le rythme du montage</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [Détails](../../usecases/fr/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Karts à six roues</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [Détails](../../usecases/fr/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Portrait à partir d’une vidéo à 360°</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [Détails](../../usecases/fr/astra-63-1923.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Simulation d’une mer agitée</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [Détails](../../usecases/fr/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu de courses en grande surface</a> · <a href="https://x.com/ramonable">@ramonable</a> · [Détails](../../usecases/fr/astra-63-2043.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-c-plus-plus"></a>
 
-## C++ (34)
+## C++ (41)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">19 plans de synthèse · C++</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [Détails](../../usecases/fr/astra-63-169.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Récit urbain animé · C++</a> · <a href="https://x.com/petergostev">@petergostev</a> · [Détails](../../usecases/fr/astra-63-363.md)
@@ -423,52 +472,64 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Trou noir en musique</a> · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · [Détails](../../usecases/fr/astra-63-1784.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage de SF en C++</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/astra-63-1838.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lacs de Banff</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [Détails](../../usecases/fr/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage animé en C++</a> · <a href="https://x.com/davelee">@davelee</a> · [Détails](../../usecases/fr/astra-63-1876.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Port avec canal surélevé</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Outil de contrôle des expressions</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [Détails](../../usecases/fr/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Alcatraz à partir de photos</a> · <a href="https://x.com/0xmts">@0xmts</a> · [Détails](../../usecases/fr/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un village sur les hauteurs du port</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-2014.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement en plan continu</a> · <a href="https://x.com/georgevibing">@georgevibing</a> · [Détails](../../usecases/fr/astra-63-2023.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade au village</a> · <a href="https://x.com/ashen_one">@ashen_one</a> · [Détails](../../usecases/fr/astra-63-2032.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-higgsfield"></a>
+<a id="tool-unreal-engine"></a>
 
-## Higgsfield (33)
+## Unreal Engine (38)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Dix échelles de l’univers · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-178.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vibrations dans le sable · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-185.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage au bord de l’eau · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-194.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville vue de la rue · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lumière et reflets sur le pont · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-238.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Balle sur le cordage · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-244.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Du filaire au rendu · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène d’action programmée · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-326.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement de caméra par code · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/en.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [Détails](../../usecases/fr/h6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·New York</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/rk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/s2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Automotive</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/s4.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai de simulation·Weather</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/sg.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Materials</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/su.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Istanbul timeline</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [Détails](../../usecases/fr/astra-63-1221.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [Détails](../../usecases/fr/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Narrated comic</a> · <a href="https://x.com/mqasem">@mqasem</a> · [Détails](../../usecases/fr/astra-63-1390.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Planche de manga animée</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [Détails](../../usecases/fr/astra-63-1437.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Première et dernière images</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [Détails](../../usecases/fr/astra-63-1438.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Combat en manga</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [Détails](../../usecases/fr/astra-63-1442.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage en mouvement</a> · <a href="https://x.com/monokern">@monokern</a> · [Détails](../../usecases/fr/astra-63-1443.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Du storyboard à l’animation</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1462.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage en rythme</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [Détails](../../usecases/fr/astra-63-1514.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Dessin et animation</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1546.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Saut en vignettes</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [Détails](../../usecases/fr/astra-63-1570.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Danseuse au miroir</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [Détails](../../usecases/fr/astra-63-1583.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Plan-séquence dans Blender</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/astra-63-1618.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouche des images intermédiaires</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [Détails](../../usecases/fr/astra-63-1633.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage fantastique</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage en log</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage de SF en C++</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu de course en direct · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [Détails](../../usecases/fr/astra-63-168.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Co-op</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [Détails](../../usecases/fr/er.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [Détails](../../usecases/fr/gz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [Détails](../../usecases/fr/i2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [Détails](../../usecases/fr/astra-63-1214.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Third-person strategy</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [Détails](../../usecases/fr/astra-63-1219.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Cyberpunk</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [Détails](../../usecases/fr/astra-63-1249.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Unreal and Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1268.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Unreal production</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Overnight build</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [Détails](../../usecases/fr/astra-63-1299.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvements de MetaHuman</a> · <a href="https://x.com/fal">@fal</a> · [Détails](../../usecases/fr/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Coulisses de la démo Unreal</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Paysage de vallée</a> · <a href="https://x.com/rewind02">@rewind02</a> · [Détails](../../usecases/fr/astra-63-1485.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Rue postapocalyptique</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [Détails](../../usecases/fr/astra-63-1496.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu de film Unreal</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [Détails](../../usecases/fr/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage mécanique</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [Détails](../../usecases/fr/astra-63-1521.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor de jeu cinématographique</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville dans le navigateur</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [Détails](../../usecases/fr/astra-63-1569.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville vivante</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [Détails](../../usecases/fr/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lumière et mécanique</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1609.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Survivre aux intempéries</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [Détails](../../usecases/fr/astra-63-1614.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Appartement de cinéma en 3D</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [Détails](../../usecases/fr/astra-63-1617.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Chien mécanique</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [Détails](../../usecases/fr/astra-63-1627.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Champ de bataille historique</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [Détails](../../usecases/fr/astra-63-1716.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Conduite urbaine dans Unreal</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Avant-poste 17</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [Détails](../../usecases/fr/astra-63-1761.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aventure en forêt</a> · <a href="https://x.com/agrande">@agrande</a> · [Détails](../../usecases/fr/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Monde désertique</a> · <a href="https://x.com/dabit3">@dabit3</a> · [Détails](../../usecases/fr/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Citadelle dans la vallée</a> · <a href="https://x.com/rewind02">@rewind02</a> · [Détails](../../usecases/fr/astra-63-1777.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade dans une ville steampunk</a> · <a href="https://x.com/rewind02">@rewind02</a> · [Détails](../../usecases/fr/astra-63-1796.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prototype sous-marin</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [Détails](../../usecases/fr/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade dans un village abandonné</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [Détails](../../usecases/fr/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Traversée d’un village en voiture</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [Détails](../../usecases/fr/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Portage d’un jeu entre moteurs</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [Détails](../../usecases/fr/astra-63-2004.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prototype de stratégie dans une vallée</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [Détails](../../usecases/fr/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Expressions d’un humain virtuel</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-2018.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Une scène dans deux moteurs</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [Détails](../../usecases/fr/astra-63-2024.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-python"></a>
 
-## Python (33)
+## Python (35)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [Détails](../../usecases/fr/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Musique·Moth Relay</a> · <a href="https://x.com/jessi_cata">@jessi_cata</a> · [Détails](../../usecases/fr/d0.md)
@@ -503,51 +564,55 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cerveau en 3D</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [Détails](../../usecases/fr/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prototype sous-marin</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [Détails](../../usecases/fr/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lacs de Banff</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [Détails](../../usecases/fr/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vaisseau au-dessus du désert</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [Détails](../../usecases/fr/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Regroupement thématique des pages</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [Détails](../../usecases/fr/astra-63-2019.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-unreal-engine"></a>
+<a id="tool-higgsfield"></a>
 
-## Unreal Engine (32)
+## Higgsfield (34)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu de course en direct · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [Détails](../../usecases/fr/astra-63-168.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Co-op</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [Détails](../../usecases/fr/er.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [Détails](../../usecases/fr/gz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [Détails](../../usecases/fr/i2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [Détails](../../usecases/fr/astra-63-1214.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Third-person strategy</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [Détails](../../usecases/fr/astra-63-1219.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Cyberpunk</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [Détails](../../usecases/fr/astra-63-1249.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Unreal and Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1268.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Unreal production</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Overnight build</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [Détails](../../usecases/fr/astra-63-1299.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvements de MetaHuman</a> · <a href="https://x.com/fal">@fal</a> · [Détails](../../usecases/fr/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Coulisses de la démo Unreal</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Paysage de vallée</a> · <a href="https://x.com/rewind02">@rewind02</a> · [Détails](../../usecases/fr/astra-63-1485.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Rue postapocalyptique</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [Détails](../../usecases/fr/astra-63-1496.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu de film Unreal</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [Détails](../../usecases/fr/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage mécanique</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [Détails](../../usecases/fr/astra-63-1521.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor de jeu cinématographique</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville dans le navigateur</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [Détails](../../usecases/fr/astra-63-1569.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville vivante</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [Détails](../../usecases/fr/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lumière et mécanique</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1609.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Survivre aux intempéries</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [Détails](../../usecases/fr/astra-63-1614.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Appartement de cinéma en 3D</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [Détails](../../usecases/fr/astra-63-1617.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Chien mécanique</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [Détails](../../usecases/fr/astra-63-1627.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Champ de bataille historique</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [Détails](../../usecases/fr/astra-63-1716.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Conduite urbaine dans Unreal</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-1729.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Avant-poste 17</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [Détails](../../usecases/fr/astra-63-1761.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aventure en forêt</a> · <a href="https://x.com/agrande">@agrande</a> · [Détails](../../usecases/fr/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Monde désertique</a> · <a href="https://x.com/dabit3">@dabit3</a> · [Détails](../../usecases/fr/astra-63-1772.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Citadelle dans la vallée</a> · <a href="https://x.com/rewind02">@rewind02</a> · [Détails](../../usecases/fr/astra-63-1777.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade dans une ville steampunk</a> · <a href="https://x.com/rewind02">@rewind02</a> · [Détails](../../usecases/fr/astra-63-1796.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prototype sous-marin</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [Détails](../../usecases/fr/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Dix échelles de l’univers · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-178.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vibrations dans le sable · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-185.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage au bord de l’eau · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-194.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville vue de la rue · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-204.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lumière et reflets sur le pont · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-238.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Balle sur le cordage · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-244.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Du filaire au rendu · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/astra-63-285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène d’action programmée · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-326.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement de caméra par code · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/en.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [Détails](../../usecases/fr/h6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·New York</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/rk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/s2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Automotive</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/s4.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai de simulation·Weather</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/sg.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Materials</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [Détails](../../usecases/fr/su.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Istanbul timeline</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [Détails](../../usecases/fr/astra-63-1221.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [Détails](../../usecases/fr/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Narrated comic</a> · <a href="https://x.com/mqasem">@mqasem</a> · [Détails](../../usecases/fr/astra-63-1390.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Planche de manga animée</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [Détails](../../usecases/fr/astra-63-1437.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Première et dernière images</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [Détails](../../usecases/fr/astra-63-1438.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Combat en manga</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [Détails](../../usecases/fr/astra-63-1442.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnage en mouvement</a> · <a href="https://x.com/monokern">@monokern</a> · [Détails](../../usecases/fr/astra-63-1443.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Du storyboard à l’animation</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1462.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage en rythme</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [Détails](../../usecases/fr/astra-63-1514.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Dessin et animation</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1546.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Saut en vignettes</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [Détails](../../usecases/fr/astra-63-1570.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Danseuse au miroir</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [Détails](../../usecases/fr/astra-63-1583.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Plan-séquence dans Blender</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/astra-63-1618.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouche des images intermédiaires</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [Détails](../../usecases/fr/astra-63-1633.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage fantastique</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage en log</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage de SF en C++</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [Détails](../../usecases/fr/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage et étalonnage d’une scène</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1941.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-suno"></a>
 
-## Suno (26)
+## Suno (29)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip au rythme du morceau · Suno</a> · <a href="https://x.com/turingou">@turingou</a> · [Détails](../../usecases/fr/astra-63-175.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Trois expériences musicales · Suno</a> · <a href="https://x.com/minchoi">@minchoi</a> · [Détails](../../usecases/fr/astra-63-316.md)
@@ -575,37 +640,15 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip d’un personnage</a> · <a href="https://x.com/H_u_l_o_p">@H_u_l_o_p</a> · [Détails](../../usecases/fr/astra-63-1662.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Exploration urbaine</a> · <a href="https://x.com/guruten2012">@guruten2012</a> · [Détails](../../usecases/fr/astra-63-1714.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Récit au piano</a> · <a href="https://x.com/Tohru2222">@Tohru2222</a> · [Détails](../../usecases/fr/astra-63-1846.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-html"></a>
-
-## HTML (18)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Overnight game</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [Détails](../../usecases/fr/astra-63-1248.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Short session</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [Détails](../../usecases/fr/astra-63-1287.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Coordinated agents</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [Détails](../../usecases/fr/astra-63-1322.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai de simulation·Siege</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [Détails](../../usecases/fr/astra-63-1342.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Open world</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-1358.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Walkable space</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [Détails](../../usecases/fr/astra-63-1359.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Single-file 3D</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [Détails](../../usecases/fr/astra-63-1364.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Donjon aléatoire en HTML</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [Détails](../../usecases/fr/astra-63-1499.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Intérieur d’un ordinateur</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [Détails](../../usecases/fr/astra-63-1519.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Survie futuriste</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-1536.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course infinie du poulpe</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip musical en code</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [Détails](../../usecases/fr/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cyclisme en HTML</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [Détails](../../usecases/fr/astra-63-1616.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Dinosaure sur un bras géant</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1643.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Plan de ville pliable</a> · <a href="https://x.com/superalesha">@superalesha</a> · [Détails](../../usecases/fr/astra-63-1709.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course verticale en bateau</a> · <a href="https://x.com/superalesha">@superalesha</a> · [Détails](../../usecases/fr/astra-63-1731.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol à dos de dragon</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-1747.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu fantastique en un fichier</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [Détails](../../usecases/fr/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Groupe d’instruments modélisés</a> · <a href="https://x.com/fuoeba">@fuoeba</a> · [Détails](../../usecases/fr/astra-63-1908.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage au rythme de la musique</a> · <a href="https://x.com/super_bonochin">@super_bonochin</a> · [Détails](../../usecases/fr/astra-63-1922.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Paroles au rythme de la musique</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [Détails](../../usecases/fr/astra-63-2037.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-kling"></a>
 
-## Kling (18)
+## Kling (26)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Style study</a> · <a href="https://x.com/akuai33">@akuai33</a> · [Détails](../../usecases/fr/astra-63-1386.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Planche de manga animée</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [Détails](../../usecases/fr/astra-63-1437.md)
@@ -625,12 +668,20 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouches après agrandissement</a> · <a href="https://x.com/aimikoda">@aimikoda</a> · [Détails](../../usecases/fr/astra-63-1803.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un chat en vedette</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [Détails](../../usecases/fr/astra-63-1824.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Correction d’animation</a> · <a href="https://x.com/PocketScreenAI">@PocketScreenAI</a> · [Détails](../../usecases/fr/astra-63-1825.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prévisualisation d’un combat animé</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [Détails](../../usecases/fr/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Générique animé pour un profil</a> · <a href="https://x.com/XMihura">@XMihura</a> · [Détails](../../usecases/fr/astra-63-1880.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Découpage d’une scène d’action</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [Détails](../../usecases/fr/astra-63-1894.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Préparation d’une animation fantastique</a> · <a href="https://x.com/DantaroDanstar">@DantaroDanstar</a> · [Détails](../../usecases/fr/astra-63-1912.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Sortilèges en temps réel</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [Détails](../../usecases/fr/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Du scénarimage à la scène d’action</a> · <a href="https://x.com/benyuls">@benyuls</a> · [Détails](../../usecases/fr/astra-63-1986.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouche d’une séquence animée</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [Détails](../../usecases/fr/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouche de quatre-vingt-dix images</a> · <a href="https://x.com/yachimat_manga">@yachimat_manga</a> · [Détails](../../usecases/fr/astra-63-2036.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-webgpu"></a>
 
-## WebGPU (17)
+## WebGPU (22)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Foule dans une tour · WebGPU</a> · <a href="https://x.com/dreamwieber">@dreamwieber</a> · [Détails](../../usecases/fr/astra-63-142.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Cat · Three.js</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [Détails](../../usecases/fr/aq.md)
@@ -649,12 +700,44 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cinq rendus du mont Rushmore</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [Détails](../../usecases/fr/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Station thermale enneigée</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-1653.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Villes néon inversées</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Centre commercial sous différents éclairages</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [Détails](../../usecases/fr/astra-63-1925.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement de moteur de rendu web</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [Détails](../../usecases/fr/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Simulation d’une mer agitée</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [Détails](../../usecases/fr/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Une scène dans deux moteurs</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [Détails](../../usecases/fr/astra-63-2024.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Intérieur éclairé par des reflets</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [Détails](../../usecases/fr/astra-63-2030.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-html"></a>
+
+## HTML (20)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Overnight game</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [Détails](../../usecases/fr/astra-63-1248.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Short session</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [Détails](../../usecases/fr/astra-63-1287.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Coordinated agents</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [Détails](../../usecases/fr/astra-63-1322.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai de simulation·Siege</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [Détails](../../usecases/fr/astra-63-1342.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Open world</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-1358.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Walkable space</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [Détails](../../usecases/fr/astra-63-1359.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Single-file 3D</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [Détails](../../usecases/fr/astra-63-1364.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Donjon aléatoire en HTML</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [Détails](../../usecases/fr/astra-63-1499.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Intérieur d’un ordinateur</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [Détails](../../usecases/fr/astra-63-1519.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Survie futuriste</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-1536.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course infinie du poulpe</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip musical en code</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [Détails](../../usecases/fr/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cyclisme en HTML</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [Détails](../../usecases/fr/astra-63-1616.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Dinosaure sur un bras géant</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1643.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Plan de ville pliable</a> · <a href="https://x.com/superalesha">@superalesha</a> · [Détails](../../usecases/fr/astra-63-1709.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course verticale en bateau</a> · <a href="https://x.com/superalesha">@superalesha</a> · [Détails](../../usecases/fr/astra-63-1731.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol à dos de dragon</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [Détails](../../usecases/fr/astra-63-1747.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu fantastique en un fichier</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [Détails](../../usecases/fr/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un bonhomme de neige la nuit</a> · <a href="https://x.com/evanpunk2077">@evanpunk2077</a> · [Détails](../../usecases/fr/astra-63-2046.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-tripo"></a>
 
-## Tripo (14)
+## Tripo (19)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [Détails](../../usecases/fr/c0.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·3D avatar</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [Détails](../../usecases/fr/c1.md)
@@ -670,12 +753,17 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparatif de jeux WebGL</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [Détails](../../usecases/fr/astra-63-1805.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle de robot</a> · <a href="https://x.com/Needless_coM">@Needless_coM</a> · [Détails](../../usecases/fr/astra-63-1812.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparaison de deux retouches</a> · <a href="https://x.com/huang18825">@huang18825</a> · [Détails](../../usecases/fr/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Outil de contrôle des expressions</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [Détails](../../usecases/fr/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville sous un arbre géant</a> · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · [Détails](../../usecases/fr/astra-63-1906.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pièces mobiles d’un break</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [Détails](../../usecases/fr/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol en combinaison ailée</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [Détails](../../usecases/fr/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Exploration du royaume englouti de Shu</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [Détails](../../usecases/fr/astra-63-2022.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-mcp"></a>
 
-## MCP (13)
+## MCP (17)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [Détails](../../usecases/fr/astra-63-1214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Premiere workflow</a> · <a href="https://x.com/himanshucuts">@himanshucuts</a> · [Détails](../../usecases/fr/astra-63-1316.md)
@@ -690,30 +778,38 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Chanteuse virtuelle en 3D</a> · <a href="https://x.com/SushiNFTart">@SushiNFTart</a> · [Détails](../../usecases/fr/astra-63-1801.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage avec MCP</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [Détails](../../usecases/fr/astra-63-1822.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparaison de deux retouches</a> · <a href="https://x.com/huang18825">@huang18825</a> · [Détails](../../usecases/fr/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prévisualisation d’un combat animé</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [Détails](../../usecases/fr/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage à partir d’une image</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [Détails](../../usecases/fr/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Démonstration d’un outil en ligne de commande</a> · <a href="https://x.com/brackin">@brackin</a> · [Détails](../../usecases/fr/astra-63-1966.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Du scénarimage à la scène d’action</a> · <a href="https://x.com/benyuls">@benyuls</a> · [Détails](../../usecases/fr/astra-63-1986.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-elevenlabs"></a>
+<a id="tool-fal"></a>
 
-## ElevenLabs (11)
+## fal (15)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pourquoi tant de baleines · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [Détails](../../usecases/fr/astra-63-344.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [Détails](../../usecases/fr/c0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [Détails](../../usecases/fr/h8.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [Détails](../../usecases/fr/lf.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [Détails](../../usecases/fr/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Neo’s room</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [Détails](../../usecases/fr/astra-63-1182.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Voice-over</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [Détails](../../usecases/fr/astra-63-1336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course sur fond de métal</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1455.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Simulateur de ferme</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [Détails](../../usecases/fr/astra-63-1738.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Arène de combat</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1427.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Coulisses de la démo Unreal</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu de film Unreal</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [Détails](../../usecases/fr/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor de jeu cinématographique</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville vivante</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [Détails](../../usecases/fr/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Composition d’une scène spatiale</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [Détails](../../usecases/fr/astra-63-1677.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course automobile sur mobile</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [Détails](../../usecases/fr/astra-63-1687.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Conduite urbaine dans Unreal</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-1729.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aventure en forêt</a> · <a href="https://x.com/agrande">@agrande</a> · [Détails](../../usecases/fr/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Monde désertique</a> · <a href="https://x.com/dabit3">@dabit3</a> · [Détails](../../usecases/fr/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pointes de glace en temps réel</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement d’angle à rythme constant</a> · <a href="https://x.com/ailker">@ailker</a> · [Détails](../../usecases/fr/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Traversée d’un village en voiture</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [Détails](../../usecases/fr/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Basket de salle d’arcade</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [Détails](../../usecases/fr/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Expressions d’un humain virtuel</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-2018.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-metal"></a>
 
-## Metal (11)
+## Metal (14)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [Détails](../../usecases/fr/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Monocular</a> · <a href="https://x.com/DerekNee">@DerekNee</a> · [Détails](../../usecases/fr/jp.md)
@@ -726,23 +822,100 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film du palais d’Été impérial</a> · <a href="https://x.com/lanshu">@lanshu</a> · [Détails](../../usecases/fr/astra-63-1481.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Cinq rendus du mont Rushmore</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [Détails](../../usecases/fr/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Lacs de Banff</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [Détails](../../usecases/fr/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Port avec canal surélevé</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Alcatraz à partir de photos</a> · <a href="https://x.com/0xmts">@0xmts</a> · [Détails](../../usecases/fr/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un village sur les hauteurs du port</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [Détails](../../usecases/fr/astra-63-2014.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-fal"></a>
+<a id="tool-elevenlabs"></a>
 
-## fal (10)
+## ElevenLabs (13)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Arène de combat</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1427.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Coulisses de la démo Unreal</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu de film Unreal</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [Détails](../../usecases/fr/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor de jeu cinématographique</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Ville vivante</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [Détails](../../usecases/fr/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Composition d’une scène spatiale</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [Détails](../../usecases/fr/astra-63-1677.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course automobile sur mobile</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [Détails](../../usecases/fr/astra-63-1687.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Conduite urbaine dans Unreal</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pourquoi tant de baleines · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [Détails](../../usecases/fr/astra-63-344.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [Détails](../../usecases/fr/c0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [Détails](../../usecases/fr/h8.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [Détails](../../usecases/fr/lf.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [Détails](../../usecases/fr/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Neo’s room</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [Détails](../../usecases/fr/astra-63-1182.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Voice-over</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [Détails](../../usecases/fr/astra-63-1336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course sur fond de métal</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1455.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Simulateur de ferme</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [Détails](../../usecases/fr/astra-63-1738.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aventure en forêt</a> · <a href="https://x.com/agrande">@agrande</a> · [Détails](../../usecases/fr/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Monde désertique</a> · <a href="https://x.com/dabit3">@dabit3</a> · [Détails](../../usecases/fr/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol en combinaison ailée</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [Détails](../../usecases/fr/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Siège d’un château</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [Détails](../../usecases/fr/astra-63-1997.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-gemini"></a>
+
+## Gemini (13)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [Détails](../../usecases/fr/astra-63-1274.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Terrain materials</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [Détails](../../usecases/fr/astra-63-1315.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Comic storyboard</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [Détails](../../usecases/fr/astra-63-1408.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor pour Godot</a> · <a href="https://x.com/woodlats">@woodlats</a> · [Détails](../../usecases/fr/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparaison des moteurs locaux</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [Détails](../../usecases/fr/astra-63-1478.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course infinie du poulpe</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Trois portraits d’après une photo</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [Détails](../../usecases/fr/astra-63-1634.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparaison de deux retouches</a> · <a href="https://x.com/huang18825">@huang18825</a> · [Détails](../../usecases/fr/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Chronométrage d’une escale</a> · <a href="https://x.com/erik_kokalj">@erik_kokalj</a> · [Détails](../../usecases/fr/astra-63-1884.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux îles flottantes aux moulins</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [Détails](../../usecases/fr/astra-63-1975.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux rendus d’une piscine en verre</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [Détails](../../usecases/fr/astra-63-1976.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux versions d’une scène 3D</a> · <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · [Détails](../../usecases/fr/astra-63-1982.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-godot"></a>
+
+## Godot (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Godot aquarium</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [Détails](../../usecases/fr/b0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [Détails](../../usecases/fr/fy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Subway</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [Détails](../../usecases/fr/uy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Bourg historique</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [Détails](../../usecases/fr/astra-63-1461.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Spa des loutres</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [Détails](../../usecases/fr/astra-63-1475.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor pour Godot</a> · <a href="https://x.com/woodlats">@woodlats</a> · [Détails](../../usecases/fr/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux sorts</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [Détails](../../usecases/fr/astra-63-1624.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jardin d’eau en bordure du village</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [Détails](../../usecases/fr/astra-63-1915.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un village au fil des saisons</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [Détails](../../usecases/fr/astra-63-1945.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Portage d’un jeu entre moteurs</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [Détails](../../usecases/fr/astra-63-2004.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-unity"></a>
+
+## Unity (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation du compagnon · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [Détails](../../usecases/fr/astra-63-157.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [Détails](../../usecases/fr/j9.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [Détails](../../usecases/fr/wi.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Unity study</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [Détails](../../usecases/fr/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [Détails](../../usecases/fr/astra-63-1346.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Unity prototype</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1394.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement procédural</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jardin forestier interactif</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [Détails](../../usecases/fr/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Esquiver une hache dans un jeu de rôle</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [Détails](../../usecases/fr/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Quartier aux néons généré par code</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1927.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-webgl"></a>
+
+## WebGL (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai de simulation·Clouds</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [Détails](../../usecases/fr/fz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [Détails](../../usecases/fr/go.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Time travel</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [Détails](../../usecases/fr/gv.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Milky Way</a> · <a href="https://x.com/softpoo">@softpoo</a> · [Détails](../../usecases/fr/vk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [Détails](../../usecases/fr/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu du carrelage</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [Détails](../../usecases/fr/astra-63-1454.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparatif de jeux WebGL</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [Détails](../../usecases/fr/astra-63-1805.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement de moteur de rendu web</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [Détails](../../usecases/fr/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Siège d’un château</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [Détails](../../usecases/fr/astra-63-1997.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -762,6 +935,22 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
+<a id="tool-happywan"></a>
+
+## HappyWan (9)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [Détails](../../usecases/fr/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Ensemble tracking shot</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [Détails](../../usecases/fr/astra-63-1279.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Opening credits</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [Détails](../../usecases/fr/astra-63-1418.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvements de MetaHuman</a> · <a href="https://x.com/fal">@fal</a> · [Détails](../../usecases/fr/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Série de science-fiction, épisode 3</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [Détails](../../usecases/fr/astra-63-1470.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage fantastique</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage en log</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un chat en vedette</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [Détails](../../usecases/fr/astra-63-1824.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Travelling au milieu de la foule</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [Détails](../../usecases/fr/astra-63-1913.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
 <a id="tool-seedance"></a>
 
 ## Seedance (9)
@@ -778,48 +967,18 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-gemini"></a>
+<a id="tool-nano-banana-3"></a>
 
-## Gemini (8)
+## Nano Banana 3 (8)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [Détails](../../usecases/fr/astra-63-1274.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Terrain materials</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [Détails](../../usecases/fr/astra-63-1315.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Comic storyboard</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [Détails](../../usecases/fr/astra-63-1408.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor pour Godot</a> · <a href="https://x.com/woodlats">@woodlats</a> · [Détails](../../usecases/fr/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparaison des moteurs locaux</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [Détails](../../usecases/fr/astra-63-1478.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course infinie du poulpe</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Trois portraits d’après une photo</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [Détails](../../usecases/fr/astra-63-1634.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparaison de deux retouches</a> · <a href="https://x.com/huang18825">@huang18825</a> · [Détails](../../usecases/fr/astra-63-1847.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-happywan"></a>
-
-## HappyWan (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [Détails](../../usecases/fr/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Ensemble tracking shot</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [Détails](../../usecases/fr/astra-63-1279.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Opening credits</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [Détails](../../usecases/fr/astra-63-1418.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvements de MetaHuman</a> · <a href="https://x.com/fal">@fal</a> · [Détails](../../usecases/fr/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Série de science-fiction, épisode 3</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [Détails](../../usecases/fr/astra-63-1470.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage fantastique</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Étalonnage en log</a> · <a href="https://x.com/axultan">@axultan</a> · [Détails](../../usecases/fr/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un chat en vedette</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [Détails](../../usecases/fr/astra-63-1824.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-unity"></a>
-
-## Unity (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation du compagnon · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [Détails](../../usecases/fr/astra-63-157.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [Détails](../../usecases/fr/j9.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [Détails](../../usecases/fr/wi.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Unity study</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [Détails](../../usecases/fr/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Frame continuity</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [Détails](../../usecases/fr/astra-63-1204.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [Détails](../../usecases/fr/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Unity prototype</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1394.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement procédural</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jardin forestier interactif</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [Détails](../../usecases/fr/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Character turnarounds</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [Détails](../../usecases/fr/astra-63-1370.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·One-photo Blender</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [Détails](../../usecases/fr/astra-63-1374.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip musical en code</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [Détails](../../usecases/fr/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aventure en forêt</a> · <a href="https://x.com/agrande">@agrande</a> · [Détails](../../usecases/fr/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pointes de glace en temps réel</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage d’un film de promotion urbaine</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [Détails](../../usecases/fr/astra-63-1895.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -837,79 +996,69 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-godot"></a>
-
-## Godot (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Godot aquarium</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [Détails](../../usecases/fr/b0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [Détails](../../usecases/fr/fy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Subway</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [Détails](../../usecases/fr/uy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Bourg historique</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [Détails](../../usecases/fr/astra-63-1461.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Spa des loutres</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [Détails](../../usecases/fr/astra-63-1475.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor pour Godot</a> · <a href="https://x.com/woodlats">@woodlats</a> · [Détails](../../usecases/fr/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux sorts</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [Détails](../../usecases/fr/astra-63-1624.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-webgl"></a>
-
-## WebGL (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai de simulation·Clouds</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [Détails](../../usecases/fr/fz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [Détails](../../usecases/fr/go.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Time travel</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [Détails](../../usecases/fr/gv.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Milky Way</a> · <a href="https://x.com/softpoo">@softpoo</a> · [Détails](../../usecases/fr/vk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [Détails](../../usecases/fr/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu du carrelage</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [Détails](../../usecases/fr/astra-63-1454.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Comparatif de jeux WebGL</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [Détails](../../usecases/fr/astra-63-1805.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-nano-banana-3"></a>
-
-## Nano Banana 3 (6)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Frame continuity</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [Détails](../../usecases/fr/astra-63-1204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Essai·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [Détails](../../usecases/fr/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle·Character turnarounds</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [Détails](../../usecases/fr/astra-63-1370.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·One-photo Blender</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [Détails](../../usecases/fr/astra-63-1374.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Clip musical en code</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [Détails](../../usecases/fr/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aventure en forêt</a> · <a href="https://x.com/agrande">@agrande</a> · [Détails](../../usecases/fr/astra-63-1769.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-devin"></a>
-
-## Devin (5)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Dungeon RPG</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [Détails](../../usecases/fr/ap.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [Détails](../../usecases/fr/gb.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [Détails](../../usecases/fr/l1.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Agent comparison</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [Détails](../../usecases/fr/astra-63-1222.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Monde désertique</a> · <a href="https://x.com/dabit3">@dabit3</a> · [Détails](../../usecases/fr/astra-63-1772.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
 <a id="tool-javascript"></a>
 
-## JavaScript (5)
+## JavaScript (7)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Film·Theo</a> · <a href="https://x.com/dummerspast39">@dummerspast39</a> · [Détails](../../usecases/fr/astra-63-1197.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Canvas tracing</a> · <a href="https://x.com/yzr_koba">@yzr_koba</a> · [Détails](../../usecases/fr/astra-63-1385.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Sortie en bateau</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [Détails](../../usecases/fr/astra-63-1429.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Concert en JavaScript</a> · <a href="https://x.com/pedroh96">@pedroh96</a> · [Détails](../../usecases/fr/astra-63-1602.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course en apesanteur</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [Détails](../../usecases/fr/astra-63-1999.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-muse-video-2"></a>
+
+## Muse Video 2 (7)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pointes de glace en temps réel</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Anneaux magiques en temps réel</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1877.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement d’angle à rythme constant</a> · <a href="https://x.com/ailker">@ailker</a> · [Détails](../../usecases/fr/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux animations d’un jouet</a> · <a href="https://x.com/mKLAPPEREN_">@mKLAPPEREN_</a> · [Détails](../../usecases/fr/astra-63-1910.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage à partir d’une image</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [Détails](../../usecases/fr/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage et étalonnage d’une scène</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [Détails](../../usecases/fr/astra-63-1941.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Paroles au rythme de la musique</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [Détails](../../usecases/fr/astra-63-2037.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-devin"></a>
+
+## Devin (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Dungeon RPG</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [Détails](../../usecases/fr/ap.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [Détails](../../usecases/fr/gb.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Décor·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [Détails](../../usecases/fr/l1.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Jeu·Agent comparison</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [Détails](../../usecases/fr/astra-63-1222.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Monde désertique</a> · <a href="https://x.com/dabit3">@dabit3</a> · [Détails](../../usecases/fr/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Visite de Solaria City</a> · <a href="https://x.com/notjazii">@notjazii</a> · [Détails](../../usecases/fr/astra-63-1900.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-live2d"></a>
+
+## Live2D (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [Détails](../../usecases/fr/ax.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [Détails](../../usecases/fr/sa.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Compagnon Live2D</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [Détails](../../usecases/fr/astra-63-1431.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Avatar à partir d’un dessin</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [Détails](../../usecases/fr/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Page avec un personnage interactif</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [Détails](../../usecases/fr/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Sélection interactive de tenues</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [Détails](../../usecases/fr/astra-63-2013.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
 <a id="tool-davinci"></a>
 
-## DaVinci (4)
+## DaVinci (5)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Connexion à la piste de montage · DaVinci Resolve · MCP</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [Détails](../../usecases/fr/astra-63-348.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Live-action effects</a> · <a href="https://x.com/BenJ_2051">@BenJ_2051</a> · [Détails](../../usecases/fr/astra-63-1291.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage dans Resolve</a> · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · [Détails](../../usecases/fr/astra-63-1741.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage avec MCP</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [Détails](../../usecases/fr/astra-63-1822.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène de foule en images de synthèse</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1990.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -924,14 +1073,14 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-live2d"></a>
+<a id="tool-grok"></a>
 
-## Live2D (4)
+## Grok (4)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [Détails](../../usecases/fr/ax.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [Détails](../../usecases/fr/sa.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Compagnon Live2D</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [Détails](../../usecases/fr/astra-63-1431.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Avatar à partir d’un dessin</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [Détails](../../usecases/fr/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Monday dance</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [Détails](../../usecases/fr/astra-63-1193.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Maison de Beethoven</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [Détails](../../usecases/fr/astra-63-1434.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Panorama d’Austin</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [Détails](../../usecases/fr/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Démonstration d’un outil en ligne de commande</a> · <a href="https://x.com/brackin">@brackin</a> · [Détails](../../usecases/fr/astra-63-1966.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -945,13 +1094,53 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-grok"></a>
+<a id="tool-c-sharp"></a>
 
-## Grok (3)
+## C# (3)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage·Monday dance</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [Détails](../../usecases/fr/astra-63-1193.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Maison de Beethoven</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [Détails](../../usecases/fr/astra-63-1434.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Panorama d’Austin</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [Détails](../../usecases/fr/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement procédural</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol à dos de dragon sous Windows</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [Détails](../../usecases/fr/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Quartier aux néons généré par code</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1927.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-fable-5-2"></a>
+
+## Fable 5.2 (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Finitions d’un jeu de fans</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [Détails](../../usecases/fr/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène de foule en images de synthèse</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Rediffusion d’une partie de shogi</a> · <a href="https://x.com/HayattiQ">@HayattiQ</a> · [Détails](../../usecases/fr/astra-63-2039.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-metahuman"></a>
+
+## MetaHuman (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvements de MetaHuman</a> · <a href="https://x.com/fal">@fal</a> · [Détails](../../usecases/fr/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Expressions d’un humain virtuel</a> · <a href="https://x.com/xikhar">@xikhar</a> · [Détails](../../usecases/fr/astra-63-2018.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-midjourney"></a>
+
+## Midjourney (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Court métrage à partir d’une image</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [Détails](../../usecases/fr/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation d’un portrait</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [Détails](../../usecases/fr/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation d’un portrait dans Blender</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [Détails](../../usecases/fr/astra-63-2031.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-sumus"></a>
+
+## Sumus (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnages web interactifs</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [Détails](../../usecases/fr/astra-63-1793.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Page avec un personnage interactif</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [Détails](../../usecases/fr/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Sélection interactive de tenues</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [Détails](../../usecases/fr/astra-63-2013.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -964,21 +1153,48 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-c-sharp"></a>
+<a id="tool-atlas"></a>
 
-## C# (2)
+## Atlas (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvement procédural</a> · <a href="https://x.com/_kzr">@_kzr</a> · [Détails](../../usecases/fr/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol à dos de dragon sous Windows</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [Détails](../../usecases/fr/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Rendus du produit Atlas</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [Détails](../../usecases/fr/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vaisseau au-dessus du désert</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [Détails](../../usecases/fr/astra-63-1930.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-metahuman"></a>
+<a id="tool-dots"></a>
 
-## MetaHuman (2)
+## dots (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Mouvements de MetaHuman</a> · <a href="https://x.com/fal">@fal</a> · [Détails](../../usecases/fr/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Entraînement de football</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [Détails](../../usecases/fr/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Création simultanée d’illustrations</a> · <a href="https://x.com/tetumemo">@tetumemo</a> · [Détails](../../usecases/fr/astra-63-1937.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Présentation d’une application pour montre</a> · <a href="https://x.com/victornunez">@victornunez</a> · [Détails](../../usecases/fr/astra-63-1978.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-google-flow"></a>
+
+## Google Flow (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Une chaise au bord de la mer</a> · <a href="https://x.com/nicekate8888">@nicekate8888</a> · [Détails](../../usecases/fr/astra-63-2040.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Des routes qui contournent les obstacles</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [Détails](../../usecases/fr/astra-63-2048.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-houdini"></a>
+
+## Houdini (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène de foule en images de synthèse</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Des routes qui contournent les obstacles</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [Détails](../../usecases/fr/astra-63-2048.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-popost"></a>
+
+## popost (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Recréer le rythme du montage</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [Détails](../../usecases/fr/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prévisualisation d’un lancer de bouteille</a> · <a href="https://x.com/lanshu">@lanshu</a> · [Détails](../../usecases/fr/astra-63-1956.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -1009,6 +1225,14 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
+<a id="tool-3d-ai-studio"></a>
+
+## 3D AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un univers de jeu au crayon</a> · <a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · [Détails](../../usecases/fr/astra-63-1983.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
 <a id="tool-ableton-live"></a>
 
 ## Ableton Live (1)
@@ -1017,11 +1241,75 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-atlas"></a>
+<a id="tool-acrylic"></a>
 
-## Atlas (1)
+## Acrylic (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Rendus du produit Atlas</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [Détails](../../usecases/fr/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Prévisualisation d’un combat animé</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [Détails](../../usecases/fr/astra-63-1864.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-bge"></a>
+
+## BGE (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Regroupement thématique des pages</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [Détails](../../usecases/fr/astra-63-2019.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-blockbench"></a>
+
+## Blockbench (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Textures d’une créature à peu de polygones</a> · <a href="https://x.com/Ghost773748999">@Ghost773748999</a> · [Détails](../../usecases/fr/astra-63-1886.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-cinetic-v3"></a>
+
+## Cinetic v3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Animation des états d’un bouton</a> · <a href="https://x.com/LexnLin">@LexnLin</a> · [Détails](../../usecases/fr/astra-63-1959.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-comfyui"></a>
+
+## ComfyUI (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène de foule en images de synthèse</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1990.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-cozyclay"></a>
+
+## CozyClay (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Découpage d’une scène d’action</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [Détails](../../usecases/fr/astra-63-1894.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-crayon"></a>
+
+## Crayon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Finitions d’un jeu de fans</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [Détails](../../usecases/fr/astra-63-1936.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-droid"></a>
+
+## Droid (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Une vallée fluviale en plusieurs plans</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [Détails](../../usecases/fr/astra-63-2021.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-esp32"></a>
+
+## ESP32 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Sapin à LED programmable</a> · <a href="https://x.com/wesbos">@wesbos</a> · [Détails](../../usecases/fr/astra-63-1887.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -1033,11 +1321,51 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
+<a id="tool-gameable"></a>
+
+## Gameable (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Exploration sous-marine sur mobile</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [Détails](../../usecases/fr/astra-63-1950.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-gemini-neon"></a>
+
+## Gemini Neon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Des routes qui contournent les obstacles</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [Détails](../../usecases/fr/astra-63-2048.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-glsl"></a>
+
+## GLSL (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Pointes de glace en temps réel</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [Détails](../../usecases/fr/astra-63-1860.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-google-ai-studio"></a>
+
+## Google AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Analyse tactique de boxe</a> · <a href="https://x.com/4_Ben_Media">@4_Ben_Media</a> · [Détails](../../usecases/fr/astra-63-2041.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
 <a id="tool-home-assistant"></a>
 
 ## Home Assistant (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Interface·Kitchen dashboard</a> · <a href="https://x.com/jarradgrigg">@jarradgrigg</a> · [Détails](../../usecases/fr/astra-63-1380.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-humanoit"></a>
+
+## Humanoit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Modèle anatomique du pied</a> · <a href="https://x.com/azakhary">@azakhary</a> · [Détails](../../usecases/fr/astra-63-1974.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -1049,11 +1377,75 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
+<a id="tool-kicad"></a>
+
+## KiCad (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux implantations de carte pour concentrateur USB</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [Détails](../../usecases/fr/astra-63-2051.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-kirino-go"></a>
+
+## Kirino Go (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Karts à six roues</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [Détails](../../usecases/fr/astra-63-1905.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-magi-2"></a>
+
+## Magi-2 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage d’un film de promotion urbaine</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [Détails](../../usecases/fr/astra-63-1895.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-mapanything"></a>
+
+## MapAnything (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement d’angle à rythme constant</a> · <a href="https://x.com/ailker">@ailker</a> · [Détails](../../usecases/fr/astra-63-1902.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-mediapipe"></a>
+
+## MediaPipe (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement d’angle à rythme constant</a> · <a href="https://x.com/ailker">@ailker</a> · [Détails](../../usecases/fr/astra-63-1902.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-minilm"></a>
+
+## MiniLM (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Regroupement thématique des pages</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [Détails](../../usecases/fr/astra-63-2019.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-minimax-h3"></a>
+
+## MiniMax H3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Portrait à partir d’une vidéo à 360°</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [Détails](../../usecases/fr/astra-63-1923.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
 <a id="tool-minimax-m4"></a>
 
 ## MiniMax M4 (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Découpage Astra pour MiniMax M4</a> · <a href="https://x.com/alin_zone">@alin_zone</a> · [Détails](../../usecases/fr/astra-63-1518.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-mondo-s-nico"></a>
+
+## Mondo Sónico (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Des routes qui contournent les obstacles</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [Détails](../../usecases/fr/astra-63-2048.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -1073,6 +1465,14 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
+<a id="tool-nano-banana"></a>
+
+## Nano Banana (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
 <a id="tool-novelai"></a>
 
 ## NovelAI (1)
@@ -1081,11 +1481,59 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
-<a id="tool-popost"></a>
+<a id="tool-omarchy"></a>
 
-## popost (1)
+## Omarchy (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Recréer le rythme du montage</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [Détails](../../usecases/fr/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Fonds d’écran du folklore norvégien</a> · <a href="https://x.com/iamdothash">@iamdothash</a> · [Détails](../../usecases/fr/astra-63-1970.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-openstreetmap"></a>
+
+## OpenStreetMap (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Promenade au lac de Kandy</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [Détails](../../usecases/fr/astra-63-1991.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-poly-haven"></a>
+
+## Poly Haven (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Vol en combinaison ailée</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [Détails](../../usecases/fr/astra-63-1955.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-runway"></a>
+
+## Runway (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Un indice dans une goutte de pluie</a> · <a href="https://x.com/LucBerkefeld">@LucBerkefeld</a> · [Détails](../../usecases/fr/astra-63-2015.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-safari"></a>
+
+## Safari (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Aperçu d’une chaise sur mobile</a> · <a href="https://x.com/psantloki">@psantloki</a> · [Détails](../../usecases/fr/astra-63-1961.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-seed-audio"></a>
+
+## Seed Audio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Montage d’un film de promotion urbaine</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [Détails](../../usecases/fr/astra-63-1895.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-spline"></a>
+
+## Spline (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course sur les sentiers de montagne</a> · <a href="https://x.com/gaborpribek">@gaborpribek</a> · [Détails](../../usecases/fr/astra-63-1980.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -1094,14 +1542,6 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 ## Strudel (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Survol musical de San Francisco · Blender · Strudel</a> · <a href="https://x.com/jake11moran">@jake11moran</a> · [Détails](../../usecases/fr/astra-63-219.md)
-
-[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
-
-<a id="tool-sumus"></a>
-
-## Sumus (1)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Personnages web interactifs</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [Détails](../../usecases/fr/astra-63-1793.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
@@ -1121,10 +1561,58 @@ Choisissez un outil pour voir les projets et leurs auteurs. Un projet peut utili
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
 
+<a id="tool-synth1"></a>
+
+## Synth1 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Transcription musicale avec Synth1</a> · <a href="https://x.com/senba_pH08">@senba_pH08</a> · [Détails](../../usecases/fr/astra-63-1940.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
 <a id="tool-topaz"></a>
 
 ## Topaz (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Retouche image par image</a> · <a href="https://x.com/azed_ai">@azed_ai</a> · [Détails](../../usecases/fr/astra-63-1778.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-trellis"></a>
+
+## Trellis (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Scène de foule en images de synthèse</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [Détails](../../usecases/fr/astra-63-1990.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-tscircuit"></a>
+
+## tscircuit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Deux implantations de carte pour concentrateur USB</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [Détails](../../usecases/fr/astra-63-2051.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-upernet"></a>
+
+## UPerNet (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Changement d’angle à rythme constant</a> · <a href="https://x.com/ailker">@ailker</a> · [Détails](../../usecases/fr/astra-63-1902.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-vrchat"></a>
+
+## VRChat (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Éclairage d’un quartier au néon</a> · <a href="https://x.com/Mori_vrc">@Mori_vrc</a> · [Détails](../../usecases/fr/astra-63-1962.md)
+
+[← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)
+
+<a id="tool-web-audio-api"></a>
+
+## Web Audio API (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Course d’obstacles dans le navigateur</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [Détails](../../usecases/fr/astra-63-1933.md)
 
 [← Retour à la galerie](../../README_fr.md#menu) · [🛠 Explorer par outil](../../README_fr.md#astra-63-tools)

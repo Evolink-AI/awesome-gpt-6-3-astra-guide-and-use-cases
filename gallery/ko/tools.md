@@ -6,7 +6,7 @@
 
 <a id="tool-blender"></a>
 
-## Blender (183)
+## Blender (208)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">여러 각도에서 조각 채색 · Blender · 13×</a> · <a href="https://x.com/andreysuperior">@andreysuperior</a> · [상세](../../usecases/ko/astra-63-147.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반도체 공장 1인칭 투어 · TSMC · Blender</a> · <a href="https://x.com/0interestrates">@0interestrates</a> · [상세](../../usecases/ko/astra-63-158.md)
@@ -191,12 +191,37 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뇌 구조 3D 영상</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [상세](../../usecases/ko/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">심해 탐험 시제품</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [상세](../../usecases/ko/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">밴프 호수 재현</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [상세](../../usecases/ko/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 격투 동선 설계</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [상세](../../usecases/ko/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">표정 키프레임</a> · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · [상세](../../usecases/ko/astra-63-1865.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">몬스터 공격 동작</a> · <a href="https://x.com/vivichan_dev">@vivichan_dev</a> · [상세](../../usecases/ko/astra-63-1896.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">폐촌 산책</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [상세](../../usecases/ko/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">솔라리아 시티 둘러보기</a> · <a href="https://x.com/notjazii">@notjazii</a> · [상세](../../usecases/ko/astra-63-1900.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작 타이밍을 유지한 시점 전환</a> · <a href="https://x.com/ailker">@ailker</a> · [상세](../../usecases/ko/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6륜 카트 경주</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [상세](../../usecases/ko/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">쿼터뷰 게임의 도끼 회피</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [상세](../../usecases/ko/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">군중 속 롱테이크 동선</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [상세](../../usecases/ko/astra-63-1913.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">왜건의 가동 부품</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [상세](../../usecases/ko/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 위의 우주선</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [상세](../../usecases/ko/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">함원전 복원</a> · <a href="https://x.com/heydengai">@heydengai</a> · [상세](../../usecases/ko/astra-63-1943.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">초상화 표정 애니메이션</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [상세](../../usecases/ko/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">병 던지고 받기 동작 설계</a> · <a href="https://x.com/lanshu">@lanshu</a> · [상세](../../usecases/ko/astra-63-1956.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 패드 근접 촬영</a> · <a href="https://x.com/robbietilton">@robbietilton</a> · [상세](../../usecases/ko/astra-63-1972.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">석굴 사원을 깎는 과정</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [상세](../../usecases/ko/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물 군중 장면</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 장면 보정</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [상세](../../usecases/ko/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">계곡 전략 게임 시제품</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [상세](../../usecases/ko/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">안개 속 빛의 궤적</a> · <a href="https://x.com/dustinhollywood">@dustinhollywood</a> · [상세](../../usecases/ko/astra-63-2010.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">여럿이 함께하는 연못 산책</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [상세](../../usecases/ko/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">여러 층으로 구성한 강 풍경</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [상세](../../usecases/ko/astra-63-2021.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blender 초상화 애니메이션</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [상세](../../usecases/ko/astra-63-2031.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">일인칭 시점의 공항 바</a> · <a href="https://x.com/creatine_cycle">@creatine_cycle</a> · [상세](../../usecases/ko/astra-63-2035.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 엔진으로 표현한 소품</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [상세](../../usecases/ko/astra-63-2050.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-three-js"></a>
 
-## Three.js (115)
+## Three.js (135)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">폭풍 속 도시 게임 · Blender</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-159.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">대성당 판타지 게임 · Three.js</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-161.md)
@@ -313,12 +338,32 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">웹 캐릭터 편집기</a> · <a href="https://x.com/azakhary">@azakhary</a> · [상세](../../usecases/ko/astra-63-1776.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">평행 세계 포털</a> · <a href="https://x.com/konstipaulus">@konstipaulus</a> · [상세](../../usecases/ko/astra-63-1779.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뒤집힌 네온 도시</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">용의 비행</a> · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · [상세](../../usecases/ko/astra-63-1862.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">테마파크의 폭포와 성</a> · <a href="https://x.com/MengTo">@MengTo</a> · [상세](../../usecases/ko/astra-63-1870.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6륜 카트 경주</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [상세](../../usecases/ko/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">시골 마을 드라이브</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [상세](../../usecases/ko/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">팬 게임 마무리</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [상세](../../usecases/ko/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">아이슬란드 비행 게임</a> · <a href="https://x.com/olafurns">@olafurns</a> · [상세](../../usecases/ko/astra-63-1949.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">스마트폰 수중 탐험</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [상세](../../usecases/ko/astra-63-1950.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">윙슈트 비행</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [상세](../../usecases/ko/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">아케이드 농구</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [상세](../../usecases/ko/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 마법 효과</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [상세](../../usecases/ko/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">발 해부 모형</a> · <a href="https://x.com/azakhary">@azakhary</a> · [상세](../../usecases/ko/astra-63-1974.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">석굴 사원을 깎는 과정</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [상세](../../usecases/ko/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캔디 호수 탐방</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [상세](../../usecases/ko/astra-63-1991.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">성 포위전</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [상세](../../usecases/ko/astra-63-1997.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반중력 경주</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [상세](../../usecases/ko/astra-63-1999.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">폭풍우 치는 바다 시뮬레이션</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [상세](../../usecases/ko/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">여럿이 함께하는 연못 산책</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [상세](../../usecases/ko/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">물속의 고대 촉나라 탐험</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [상세](../../usecases/ko/astra-63-2022.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 엔진으로 표현한 소품</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [상세](../../usecases/ko/astra-63-2050.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-codex"></a>
 
-## Codex (62)
+## Codex (66)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">플러그인 아바타 제작 · VRM · Codex</a> · <a href="https://x.com/hajimetwi3">@hajimetwi3</a> · [상세](../../usecases/ko/astra-63-214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">루브르 피라미드 · Blender · Codex</a> · <a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · [상세](../../usecases/ko/astra-63-218.md)
@@ -382,12 +427,16 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">여러 각도의 캐릭터</a> · <a href="https://x.com/dycwjb5992363">@dycwjb5992363</a> · [상세](../../usecases/ko/astra-63-1802.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뇌 구조 3D 영상</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [상세](../../usecases/ko/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">영상 편집 리듬 재현</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [상세](../../usecases/ko/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6륜 카트 경주</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [상세](../../usecases/ko/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">회전 영상 기반 인물 모델</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [상세](../../usecases/ko/astra-63-1923.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">폭풍우 치는 바다 시뮬레이션</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [상세](../../usecases/ko/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">창고형 매장 쇼핑 게임</a> · <a href="https://x.com/ramonable">@ramonable</a> · [상세](../../usecases/ko/astra-63-2043.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-c-plus-plus"></a>
 
-## C++ (34)
+## C++ (41)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">렌더링 장면 19개 · C++</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [상세](../../usecases/ko/astra-63-169.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">도시 애니메이션 서사 · C++</a> · <a href="https://x.com/petergostev">@petergostev</a> · [상세](../../usecases/ko/astra-63-363.md)
@@ -423,52 +472,64 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">블랙홀과 배경 음악</a> · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · [상세](../../usecases/ko/astra-63-1784.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++로 만든 SF 단편</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/astra-63-1838.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">밴프 호수 재현</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [상세](../../usecases/ko/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++ 단편 애니메이션</a> · <a href="https://x.com/davelee">@davelee</a> · [상세](../../usecases/ko/astra-63-1876.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">고가 운하가 있는 항구</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캐릭터 표정 검사 도구</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [상세](../../usecases/ko/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사진으로 재현한 앨커트래즈섬</a> · <a href="https://x.com/0xmts">@0xmts</a> · [상세](../../usecases/ko/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">항구가 내려다보이는 언덕 마을</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-2014.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">한 장면에 담은 인물 동작</a> · <a href="https://x.com/georgevibing">@georgevibing</a> · [상세](../../usecases/ko/astra-63-2023.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">시골 마을 산책</a> · <a href="https://x.com/ashen_one">@ashen_one</a> · [상세](../../usecases/ko/astra-63-2032.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-higgsfield"></a>
+<a id="tool-unreal-engine"></a>
 
-## Higgsfield (33)
+## Unreal Engine (38)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">우주의 열 가지 규모 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-178.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모래로 진동 시각화 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-185.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">물가의 캐릭터 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-194.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거리에서 본 도시 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">다리의 빛과 반사 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-238.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공과 라켓의 접촉 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-244.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">와이어프레임에서 최종 장면까지 · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 액션 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-326.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 카메라 움직임 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/en.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뮤직비디오·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [상세](../../usecases/ko/h6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·New York</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/rk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/s2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Automotive</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/s4.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모의·Weather</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/sg.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Materials</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/su.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Istanbul timeline</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [상세](../../usecases/ko/astra-63-1221.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [상세](../../usecases/ko/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Narrated comic</a> · <a href="https://x.com/mqasem">@mqasem</a> · [상세](../../usecases/ko/astra-63-1390.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">만화 한 페이지의 애니메이션</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [상세](../../usecases/ko/astra-63-1437.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">첫 프레임과 끝 프레임</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [상세](../../usecases/ko/astra-63-1438.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">격투 장면 원화</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [상세](../../usecases/ko/astra-63-1442.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">움직이는 만화 인물</a> · <a href="https://x.com/monokern">@monokern</a> · [상세](../../usecases/ko/astra-63-1443.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">콘티에서 애니메이션으로</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1462.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">박자에 맞춘 편집</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [상세](../../usecases/ko/astra-63-1514.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">원화와 애니메이션</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1546.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">점프 장면의 칸 구성</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [상세](../../usecases/ko/astra-63-1570.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거울 속 무용수</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [상세](../../usecases/ko/astra-63-1583.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">블렌더 롱테이크</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/astra-63-1618.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">중간 프레임 수정</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [상세](../../usecases/ko/astra-63-1633.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">판타지 영상 색보정</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로그 영상 색보정</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++로 만든 SF 단편</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">방송 중 만든 레이싱 게임 · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [상세](../../usecases/ko/astra-63-168.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Co-op</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [상세](../../usecases/ko/er.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [상세](../../usecases/ko/gz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [상세](../../usecases/ko/i2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [상세](../../usecases/ko/astra-63-1214.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Third-person strategy</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [상세](../../usecases/ko/astra-63-1219.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Cyberpunk</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [상세](../../usecases/ko/astra-63-1249.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Unreal and Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1268.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Unreal production</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Overnight build</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [상세](../../usecases/ko/astra-63-1299.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메타휴먼 동작</a> · <a href="https://x.com/fal">@fal</a> · [상세](../../usecases/ko/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 데모 제작기</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">계곡 풍경</a> · <a href="https://x.com/rewind02">@rewind02</a> · [상세](../../usecases/ko/astra-63-1485.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">종말 이후의 거리</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [상세](../../usecases/ko/astra-63-1496.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 단편 예고</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [상세](../../usecases/ko/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">기계 캐릭터</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [상세](../../usecases/ko/astra-63-1521.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 배경 기술 시연</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 도시</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [상세](../../usecases/ko/astra-63-1569.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">살아 있는 마을</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [상세](../../usecases/ko/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">기계 장면의 조명</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1609.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">악천후 생존 게임</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [상세](../../usecases/ko/astra-63-1614.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">영화 속 아파트 재현</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [상세](../../usecases/ko/astra-63-1617.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">기계 개와 도시</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [상세](../../usecases/ko/astra-63-1627.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">역사 전장 게임 제작</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [상세](../../usecases/ko/astra-63-1716.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 도심 주행</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">17번 전초기지</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [상세](../../usecases/ko/astra-63-1761.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 모험</a> · <a href="https://x.com/agrande">@agrande</a> · [상세](../../usecases/ko/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 세계 탐험</a> · <a href="https://x.com/dabit3">@dabit3</a> · [상세](../../usecases/ko/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">계곡의 성채</a> · <a href="https://x.com/rewind02">@rewind02</a> · [상세](../../usecases/ko/astra-63-1777.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">걸어 보는 스팀펑크 도시</a> · <a href="https://x.com/rewind02">@rewind02</a> · [상세](../../usecases/ko/astra-63-1796.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">심해 탐험 시제품</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [상세](../../usecases/ko/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">폐촌 산책</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [상세](../../usecases/ko/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">시골 마을 드라이브</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [상세](../../usecases/ko/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 엔진 간 이식</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [상세](../../usecases/ko/astra-63-2004.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">계곡 전략 게임 시제품</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [상세](../../usecases/ko/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물의 표정</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-2018.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 엔진으로 그린 같은 장면</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [상세](../../usecases/ko/astra-63-2024.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-python"></a>
 
-## Python (33)
+## Python (35)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [상세](../../usecases/ko/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">음악·Moth Relay</a> · <a href="https://x.com/jessi_cata">@jessi_cata</a> · [상세](../../usecases/ko/d0.md)
@@ -503,51 +564,55 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뇌 구조 3D 영상</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [상세](../../usecases/ko/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">심해 탐험 시제품</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [상세](../../usecases/ko/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">밴프 호수 재현</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [상세](../../usecases/ko/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 위의 우주선</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [상세](../../usecases/ko/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">웹페이지 주제별 군집화</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [상세](../../usecases/ko/astra-63-2019.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-unreal-engine"></a>
+<a id="tool-higgsfield"></a>
 
-## Unreal Engine (32)
+## Higgsfield (34)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">방송 중 만든 레이싱 게임 · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [상세](../../usecases/ko/astra-63-168.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Co-op</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [상세](../../usecases/ko/er.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [상세](../../usecases/ko/gz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [상세](../../usecases/ko/i2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [상세](../../usecases/ko/astra-63-1214.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Third-person strategy</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [상세](../../usecases/ko/astra-63-1219.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Cyberpunk</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [상세](../../usecases/ko/astra-63-1249.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Unreal and Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1268.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Unreal production</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Overnight build</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [상세](../../usecases/ko/astra-63-1299.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메타휴먼 동작</a> · <a href="https://x.com/fal">@fal</a> · [상세](../../usecases/ko/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 데모 제작기</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">계곡 풍경</a> · <a href="https://x.com/rewind02">@rewind02</a> · [상세](../../usecases/ko/astra-63-1485.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">종말 이후의 거리</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [상세](../../usecases/ko/astra-63-1496.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 단편 예고</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [상세](../../usecases/ko/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">기계 캐릭터</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [상세](../../usecases/ko/astra-63-1521.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 배경 기술 시연</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 도시</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [상세](../../usecases/ko/astra-63-1569.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">살아 있는 마을</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [상세](../../usecases/ko/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">기계 장면의 조명</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1609.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">악천후 생존 게임</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [상세](../../usecases/ko/astra-63-1614.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">영화 속 아파트 재현</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [상세](../../usecases/ko/astra-63-1617.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">기계 개와 도시</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [상세](../../usecases/ko/astra-63-1627.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">역사 전장 게임 제작</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [상세](../../usecases/ko/astra-63-1716.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 도심 주행</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-1729.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">17번 전초기지</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [상세](../../usecases/ko/astra-63-1761.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 모험</a> · <a href="https://x.com/agrande">@agrande</a> · [상세](../../usecases/ko/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 세계 탐험</a> · <a href="https://x.com/dabit3">@dabit3</a> · [상세](../../usecases/ko/astra-63-1772.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">계곡의 성채</a> · <a href="https://x.com/rewind02">@rewind02</a> · [상세](../../usecases/ko/astra-63-1777.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">걸어 보는 스팀펑크 도시</a> · <a href="https://x.com/rewind02">@rewind02</a> · [상세](../../usecases/ko/astra-63-1796.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">심해 탐험 시제품</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [상세](../../usecases/ko/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">우주의 열 가지 규모 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-178.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모래로 진동 시각화 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-185.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">물가의 캐릭터 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-194.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거리에서 본 도시 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-204.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">다리의 빛과 반사 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-238.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공과 라켓의 접촉 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-244.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">와이어프레임에서 최종 장면까지 · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/astra-63-285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 액션 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-326.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 카메라 움직임 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/en.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뮤직비디오·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [상세](../../usecases/ko/h6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·New York</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/rk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/s2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Automotive</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/s4.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모의·Weather</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/sg.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Materials</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [상세](../../usecases/ko/su.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Istanbul timeline</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [상세](../../usecases/ko/astra-63-1221.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [상세](../../usecases/ko/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Narrated comic</a> · <a href="https://x.com/mqasem">@mqasem</a> · [상세](../../usecases/ko/astra-63-1390.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">만화 한 페이지의 애니메이션</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [상세](../../usecases/ko/astra-63-1437.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">첫 프레임과 끝 프레임</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [상세](../../usecases/ko/astra-63-1438.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">격투 장면 원화</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [상세](../../usecases/ko/astra-63-1442.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">움직이는 만화 인물</a> · <a href="https://x.com/monokern">@monokern</a> · [상세](../../usecases/ko/astra-63-1443.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">콘티에서 애니메이션으로</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1462.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">박자에 맞춘 편집</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [상세](../../usecases/ko/astra-63-1514.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">원화와 애니메이션</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1546.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">점프 장면의 칸 구성</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [상세](../../usecases/ko/astra-63-1570.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거울 속 무용수</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [상세](../../usecases/ko/astra-63-1583.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">블렌더 롱테이크</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/astra-63-1618.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">중간 프레임 수정</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [상세](../../usecases/ko/astra-63-1633.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">판타지 영상 색보정</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로그 영상 색보정</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++로 만든 SF 단편</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [상세](../../usecases/ko/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">짧은 장면 편집 및 색 보정</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1941.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-suno"></a>
 
-## Suno (26)
+## Suno (29)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">곡에 맞춘 영상 · Suno</a> · <a href="https://x.com/turingou">@turingou</a> · [상세](../../usecases/ko/astra-63-175.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">세 가지 음악 실험 · Suno</a> · <a href="https://x.com/minchoi">@minchoi</a> · [상세](../../usecases/ko/astra-63-316.md)
@@ -575,37 +640,15 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캐릭터 뮤직비디오</a> · <a href="https://x.com/H_u_l_o_p">@H_u_l_o_p</a> · [상세](../../usecases/ko/astra-63-1662.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">도심 지도 탐험</a> · <a href="https://x.com/guruten2012">@guruten2012</a> · [상세](../../usecases/ko/astra-63-1714.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">피아노로 전하는 이야기</a> · <a href="https://x.com/Tohru2222">@Tohru2222</a> · [상세](../../usecases/ko/astra-63-1846.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-html"></a>
-
-## HTML (18)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Overnight game</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [상세](../../usecases/ko/astra-63-1248.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Short session</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [상세](../../usecases/ko/astra-63-1287.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Coordinated agents</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [상세](../../usecases/ko/astra-63-1322.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모의·Siege</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [상세](../../usecases/ko/astra-63-1342.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Open world</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-1358.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Walkable space</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [상세](../../usecases/ko/astra-63-1359.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Single-file 3D</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [상세](../../usecases/ko/astra-63-1364.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTML 무작위 던전</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [상세](../../usecases/ko/astra-63-1499.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">컴퓨터 내부</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [상세](../../usecases/ko/astra-63-1519.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공상 과학 생존 게임</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-1536.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">문어 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 뮤직비디오</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [상세](../../usecases/ko/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTML 자전거 게임</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [상세](../../usecases/ko/astra-63-1616.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거인의 팔을 달리는 공룡</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1643.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">지도를 접어 도시 바꾸기</a> · <a href="https://x.com/superalesha">@superalesha</a> · [상세](../../usecases/ko/astra-63-1709.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">수직 수로 보트 경주</a> · <a href="https://x.com/superalesha">@superalesha</a> · [상세](../../usecases/ko/astra-63-1731.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">용을 타고 비행</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-1747.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단일 파일 판타지 게임</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [상세](../../usecases/ko/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">물리 모델 악기 밴드</a> · <a href="https://x.com/fuoeba">@fuoeba</a> · [상세](../../usecases/ko/astra-63-1908.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">음악에 맞춘 장면 전환</a> · <a href="https://x.com/super_bonochin">@super_bonochin</a> · [상세](../../usecases/ko/astra-63-1922.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">음악에 맞춰 움직이는 가사</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [상세](../../usecases/ko/astra-63-2037.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-kling"></a>
 
-## Kling (18)
+## Kling (26)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Style study</a> · <a href="https://x.com/akuai33">@akuai33</a> · [상세](../../usecases/ko/astra-63-1386.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">만화 한 페이지의 애니메이션</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [상세](../../usecases/ko/astra-63-1437.md)
@@ -625,12 +668,20 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">확대 후 프레임 보정</a> · <a href="https://x.com/aimikoda">@aimikoda</a> · [상세](../../usecases/ko/astra-63-1803.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반려묘가 주인공인 영상</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [상세](../../usecases/ko/astra-63-1824.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 화면 보정</a> · <a href="https://x.com/PocketScreenAI">@PocketScreenAI</a> · [상세](../../usecases/ko/astra-63-1825.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 격투 동선 설계</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [상세](../../usecases/ko/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">소셜 계정 애니메이션 오프닝</a> · <a href="https://x.com/XMihura">@XMihura</a> · [상세](../../usecases/ko/astra-63-1880.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">액션 장면 스토리보드</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [상세](../../usecases/ko/astra-63-1894.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">판타지 애니메이션 설정 작업</a> · <a href="https://x.com/DantaroDanstar">@DantaroDanstar</a> · [상세](../../usecases/ko/astra-63-1912.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 마법 효과</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [상세](../../usecases/ko/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">콘티에서 액션 장면까지</a> · <a href="https://x.com/benyuls">@benyuls</a> · [상세](../../usecases/ko/astra-63-1986.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 장면 보정</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [상세](../../usecases/ko/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 90프레임 수정</a> · <a href="https://x.com/yachimat_manga">@yachimat_manga</a> · [상세](../../usecases/ko/astra-63-2036.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-webgpu"></a>
 
-## WebGPU (17)
+## WebGPU (22)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">고층 건물의 군중 · WebGPU</a> · <a href="https://x.com/dreamwieber">@dreamwieber</a> · [상세](../../usecases/ko/astra-63-142.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Cat · Three.js</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [상세](../../usecases/ko/aq.md)
@@ -649,12 +700,44 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">러시모어산 렌더링 비교</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [상세](../../usecases/ko/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">눈 덮인 온천 마을</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-1653.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">뒤집힌 네온 도시</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">조명이 변하는 쇼핑몰</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [상세](../../usecases/ko/astra-63-1925.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 게임 렌더러 전환</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [상세](../../usecases/ko/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">폭풍우 치는 바다 시뮬레이션</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [상세](../../usecases/ko/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 엔진으로 그린 같은 장면</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [상세](../../usecases/ko/astra-63-2024.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반사광이 비치는 실내</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [상세](../../usecases/ko/astra-63-2030.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-html"></a>
+
+## HTML (20)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Overnight game</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [상세](../../usecases/ko/astra-63-1248.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Short session</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [상세](../../usecases/ko/astra-63-1287.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Coordinated agents</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [상세](../../usecases/ko/astra-63-1322.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모의·Siege</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [상세](../../usecases/ko/astra-63-1342.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Open world</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-1358.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Walkable space</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [상세](../../usecases/ko/astra-63-1359.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Single-file 3D</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [상세](../../usecases/ko/astra-63-1364.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTML 무작위 던전</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [상세](../../usecases/ko/astra-63-1499.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">컴퓨터 내부</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [상세](../../usecases/ko/astra-63-1519.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공상 과학 생존 게임</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-1536.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">문어 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 뮤직비디오</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [상세](../../usecases/ko/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTML 자전거 게임</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [상세](../../usecases/ko/astra-63-1616.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거인의 팔을 달리는 공룡</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1643.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">지도를 접어 도시 바꾸기</a> · <a href="https://x.com/superalesha">@superalesha</a> · [상세](../../usecases/ko/astra-63-1709.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">수직 수로 보트 경주</a> · <a href="https://x.com/superalesha">@superalesha</a> · [상세](../../usecases/ko/astra-63-1731.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">용을 타고 비행</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [상세](../../usecases/ko/astra-63-1747.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단일 파일 판타지 게임</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [상세](../../usecases/ko/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">가로등 아래에서 눈사람 만들기</a> · <a href="https://x.com/evanpunk2077">@evanpunk2077</a> · [상세](../../usecases/ko/astra-63-2046.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-tripo"></a>
 
-## Tripo (14)
+## Tripo (19)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [상세](../../usecases/ko/c0.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·3D avatar</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [상세](../../usecases/ko/c1.md)
@@ -670,12 +753,17 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">WebGL 게임 화면 비교</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [상세](../../usecases/ko/astra-63-1805.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메카 모델</a> · <a href="https://x.com/Needless_coM">@Needless_coM</a> · [상세](../../usecases/ko/astra-63-1812.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 모델 수정 비교</a> · <a href="https://x.com/huang18825">@huang18825</a> · [상세](../../usecases/ko/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캐릭터 표정 검사 도구</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [상세](../../usecases/ko/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">거대한 나무 아래 마을</a> · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · [상세](../../usecases/ko/astra-63-1906.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">왜건의 가동 부품</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [상세](../../usecases/ko/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">윙슈트 비행</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [상세](../../usecases/ko/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">물속의 고대 촉나라 탐험</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [상세](../../usecases/ko/astra-63-2022.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-mcp"></a>
 
-## MCP (13)
+## MCP (17)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [상세](../../usecases/ko/astra-63-1214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Premiere workflow</a> · <a href="https://x.com/himanshucuts">@himanshucuts</a> · [상세](../../usecases/ko/astra-63-1316.md)
@@ -690,30 +778,38 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">3D 가상 가수</a> · <a href="https://x.com/SushiNFTart">@SushiNFTart</a> · [상세](../../usecases/ko/astra-63-1801.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MCP로 영상 편집</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [상세](../../usecases/ko/astra-63-1822.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 모델 수정 비교</a> · <a href="https://x.com/huang18825">@huang18825</a> · [상세](../../usecases/ko/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 격투 동선 설계</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [상세](../../usecases/ko/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">한 장면에서 시작한 단편</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [상세](../../usecases/ko/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">명령줄 도구 시연</a> · <a href="https://x.com/brackin">@brackin</a> · [상세](../../usecases/ko/astra-63-1966.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">콘티에서 액션 장면까지</a> · <a href="https://x.com/benyuls">@benyuls</a> · [상세](../../usecases/ko/astra-63-1986.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-elevenlabs"></a>
+<a id="tool-fal"></a>
 
-## ElevenLabs (11)
+## fal (15)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">고래가 자주 등장하는 이유 · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [상세](../../usecases/ko/astra-63-344.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [상세](../../usecases/ko/c0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [상세](../../usecases/ko/h8.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [상세](../../usecases/ko/lf.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [상세](../../usecases/ko/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Neo’s room</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [상세](../../usecases/ko/astra-63-1182.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Voice-over</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [상세](../../usecases/ko/astra-63-1336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">헤비메탈 경주</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1455.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">작은 농장 시뮬레이션</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [상세](../../usecases/ko/astra-63-1738.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">대전 경기장</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1427.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 데모 제작기</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 단편 예고</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [상세](../../usecases/ko/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 배경 기술 시연</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">살아 있는 마을</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [상세](../../usecases/ko/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">우주 장면 합성</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [상세](../../usecases/ko/astra-63-1677.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모바일 충돌 경주</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [상세](../../usecases/ko/astra-63-1687.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 도심 주행</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-1729.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 모험</a> · <a href="https://x.com/agrande">@agrande</a> · [상세](../../usecases/ko/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 세계 탐험</a> · <a href="https://x.com/dabit3">@dabit3</a> · [상세](../../usecases/ko/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 얼음 가시 효과</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작 타이밍을 유지한 시점 전환</a> · <a href="https://x.com/ailker">@ailker</a> · [상세](../../usecases/ko/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">시골 마을 드라이브</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [상세](../../usecases/ko/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">아케이드 농구</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [상세](../../usecases/ko/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물의 표정</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-2018.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-metal"></a>
 
-## Metal (11)
+## Metal (14)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [상세](../../usecases/ko/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Monocular</a> · <a href="https://x.com/DerekNee">@DerekNee</a> · [상세](../../usecases/ko/jp.md)
@@ -726,23 +822,100 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">원명원 복원 영상</a> · <a href="https://x.com/lanshu">@lanshu</a> · [상세](../../usecases/ko/astra-63-1481.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">러시모어산 렌더링 비교</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [상세](../../usecases/ko/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">밴프 호수 재현</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [상세](../../usecases/ko/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">고가 운하가 있는 항구</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사진으로 재현한 앨커트래즈섬</a> · <a href="https://x.com/0xmts">@0xmts</a> · [상세](../../usecases/ko/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">항구가 내려다보이는 언덕 마을</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [상세](../../usecases/ko/astra-63-2014.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-fal"></a>
+<a id="tool-elevenlabs"></a>
 
-## fal (10)
+## ElevenLabs (13)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">대전 경기장</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1427.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 데모 제작기</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 단편 예고</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [상세](../../usecases/ko/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 배경 기술 시연</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">살아 있는 마을</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [상세](../../usecases/ko/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">우주 장면 합성</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [상세](../../usecases/ko/astra-63-1677.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모바일 충돌 경주</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [상세](../../usecases/ko/astra-63-1687.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">언리얼 도심 주행</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">고래가 자주 등장하는 이유 · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [상세](../../usecases/ko/astra-63-344.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [상세](../../usecases/ko/c0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [상세](../../usecases/ko/h8.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [상세](../../usecases/ko/lf.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [상세](../../usecases/ko/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Neo’s room</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [상세](../../usecases/ko/astra-63-1182.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Voice-over</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [상세](../../usecases/ko/astra-63-1336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">헤비메탈 경주</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1455.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">작은 농장 시뮬레이션</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [상세](../../usecases/ko/astra-63-1738.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 모험</a> · <a href="https://x.com/agrande">@agrande</a> · [상세](../../usecases/ko/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 세계 탐험</a> · <a href="https://x.com/dabit3">@dabit3</a> · [상세](../../usecases/ko/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">윙슈트 비행</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [상세](../../usecases/ko/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">성 포위전</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [상세](../../usecases/ko/astra-63-1997.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-gemini"></a>
+
+## Gemini (13)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [상세](../../usecases/ko/astra-63-1274.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Terrain materials</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [상세](../../usecases/ko/astra-63-1315.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Comic storyboard</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [상세](../../usecases/ko/astra-63-1408.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 배경 제작</a> · <a href="https://x.com/woodlats">@woodlats</a> · [상세](../../usecases/ko/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로컬 추론 비교</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [상세](../../usecases/ko/astra-63-1478.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">문어 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사진 한 장으로 만든 초상 셋</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [상세](../../usecases/ko/astra-63-1634.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 모델 수정 비교</a> · <a href="https://x.com/huang18825">@huang18825</a> · [상세](../../usecases/ko/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">항공기 지상 작업 시간 측정</a> · <a href="https://x.com/erik_kokalj">@erik_kokalj</a> · [상세](../../usecases/ko/astra-63-1884.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">풍차가 있는 두 공중섬</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [상세](../../usecases/ko/astra-63-1975.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">유리 수영장 렌더링 비교</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [상세](../../usecases/ko/astra-63-1976.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 3D 장면 비교</a> · <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · [상세](../../usecases/ko/astra-63-1982.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-godot"></a>
+
+## Godot (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Godot aquarium</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [상세](../../usecases/ko/b0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [상세](../../usecases/ko/fy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Subway</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [상세](../../usecases/ko/uy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">전통 마을</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [상세](../../usecases/ko/astra-63-1461.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">수달 스파</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [상세](../../usecases/ko/astra-63-1475.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 배경 제작</a> · <a href="https://x.com/woodlats">@woodlats</a> · [상세](../../usecases/ko/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 마법 효과</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [상세](../../usecases/ko/astra-63-1624.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">마을 외곽의 수생 정원</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [상세](../../usecases/ko/astra-63-1915.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사계절이 바뀌는 마을</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [상세](../../usecases/ko/astra-63-1945.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임 엔진 간 이식</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [상세](../../usecases/ko/astra-63-2004.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-unity"></a>
+
+## Unity (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동료 따라가기 동작 · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [상세](../../usecases/ko/astra-63-157.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [상세](../../usecases/ko/j9.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [상세](../../usecases/ko/wi.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Unity study</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [상세](../../usecases/ko/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실험·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [상세](../../usecases/ko/astra-63-1346.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Unity prototype</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1394.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">절차적 움직임</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 정원 체험</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [상세](../../usecases/ko/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">쿼터뷰 게임의 도끼 회피</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [상세](../../usecases/ko/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">절차적으로 만든 네온 거리</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1927.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-webgl"></a>
+
+## WebGL (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모의·Clouds</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [상세](../../usecases/ko/fz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [상세](../../usecases/ko/go.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Time travel</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [상세](../../usecases/ko/gv.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Milky Way</a> · <a href="https://x.com/softpoo">@softpoo</a> · [상세](../../usecases/ko/vk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [상세](../../usecases/ko/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">타일 시공 미리보기</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [상세](../../usecases/ko/astra-63-1454.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">WebGL 게임 화면 비교</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [상세](../../usecases/ko/astra-63-1805.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 게임 렌더러 전환</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [상세](../../usecases/ko/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">성 포위전</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [상세](../../usecases/ko/astra-63-1997.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -762,6 +935,22 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
+<a id="tool-happywan"></a>
+
+## HappyWan (9)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [상세](../../usecases/ko/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Ensemble tracking shot</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [상세](../../usecases/ko/astra-63-1279.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Opening credits</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [상세](../../usecases/ko/astra-63-1418.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메타휴먼 동작</a> · <a href="https://x.com/fal">@fal</a> · [상세](../../usecases/ko/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공상 과학 시트콤 3화</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [상세](../../usecases/ko/astra-63-1470.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">판타지 영상 색보정</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로그 영상 색보정</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반려묘가 주인공인 영상</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [상세](../../usecases/ko/astra-63-1824.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">군중 속 롱테이크 동선</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [상세](../../usecases/ko/astra-63-1913.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
 <a id="tool-seedance"></a>
 
 ## Seedance (9)
@@ -778,48 +967,18 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-gemini"></a>
+<a id="tool-nano-banana-3"></a>
 
-## Gemini (8)
+## Nano Banana 3 (8)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [상세](../../usecases/ko/astra-63-1274.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Terrain materials</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [상세](../../usecases/ko/astra-63-1315.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Comic storyboard</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [상세](../../usecases/ko/astra-63-1408.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 배경 제작</a> · <a href="https://x.com/woodlats">@woodlats</a> · [상세](../../usecases/ko/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로컬 추론 비교</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [상세](../../usecases/ko/astra-63-1478.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">문어 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사진 한 장으로 만든 초상 셋</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [상세](../../usecases/ko/astra-63-1634.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 모델 수정 비교</a> · <a href="https://x.com/huang18825">@huang18825</a> · [상세](../../usecases/ko/astra-63-1847.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-happywan"></a>
-
-## HappyWan (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [상세](../../usecases/ko/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Ensemble tracking shot</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [상세](../../usecases/ko/astra-63-1279.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Opening credits</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [상세](../../usecases/ko/astra-63-1418.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메타휴먼 동작</a> · <a href="https://x.com/fal">@fal</a> · [상세](../../usecases/ko/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공상 과학 시트콤 3화</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [상세](../../usecases/ko/astra-63-1470.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">판타지 영상 색보정</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로그 영상 색보정</a> · <a href="https://x.com/axultan">@axultan</a> · [상세](../../usecases/ko/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반려묘가 주인공인 영상</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [상세](../../usecases/ko/astra-63-1824.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-unity"></a>
-
-## Unity (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동료 따라가기 동작 · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [상세](../../usecases/ko/astra-63-157.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [상세](../../usecases/ko/j9.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [상세](../../usecases/ko/wi.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Unity study</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [상세](../../usecases/ko/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Frame continuity</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [상세](../../usecases/ko/astra-63-1204.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실험·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [상세](../../usecases/ko/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Unity prototype</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1394.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">절차적 움직임</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 정원 체험</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [상세](../../usecases/ko/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Character turnarounds</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [상세](../../usecases/ko/astra-63-1370.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·One-photo Blender</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [상세](../../usecases/ko/astra-63-1374.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 뮤직비디오</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [상세](../../usecases/ko/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 모험</a> · <a href="https://x.com/agrande">@agrande</a> · [상세](../../usecases/ko/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 얼음 가시 효과</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">도시 홍보 영상 편집</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [상세](../../usecases/ko/astra-63-1895.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -837,79 +996,69 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-godot"></a>
-
-## Godot (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Godot aquarium</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [상세](../../usecases/ko/b0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [상세](../../usecases/ko/fy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Subway</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [상세](../../usecases/ko/uy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">전통 마을</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [상세](../../usecases/ko/astra-63-1461.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">수달 스파</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [상세](../../usecases/ko/astra-63-1475.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 배경 제작</a> · <a href="https://x.com/woodlats">@woodlats</a> · [상세](../../usecases/ko/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">두 가지 마법 효과</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [상세](../../usecases/ko/astra-63-1624.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-webgl"></a>
-
-## WebGL (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모의·Clouds</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [상세](../../usecases/ko/fz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [상세](../../usecases/ko/go.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Time travel</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [상세](../../usecases/ko/gv.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Milky Way</a> · <a href="https://x.com/softpoo">@softpoo</a> · [상세](../../usecases/ko/vk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [상세](../../usecases/ko/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">타일 시공 미리보기</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [상세](../../usecases/ko/astra-63-1454.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">WebGL 게임 화면 비교</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [상세](../../usecases/ko/astra-63-1805.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-nano-banana-3"></a>
-
-## Nano Banana 3 (6)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Frame continuity</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [상세](../../usecases/ko/astra-63-1204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실험·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [상세](../../usecases/ko/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모델·Character turnarounds</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [상세](../../usecases/ko/astra-63-1370.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·One-photo Blender</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [상세](../../usecases/ko/astra-63-1374.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">코드로 만든 뮤직비디오</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [상세](../../usecases/ko/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">숲속 모험</a> · <a href="https://x.com/agrande">@agrande</a> · [상세](../../usecases/ko/astra-63-1769.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-devin"></a>
-
-## Devin (5)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Dungeon RPG</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [상세](../../usecases/ko/ap.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [상세](../../usecases/ko/gb.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [상세](../../usecases/ko/l1.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Agent comparison</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [상세](../../usecases/ko/astra-63-1222.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 세계 탐험</a> · <a href="https://x.com/dabit3">@dabit3</a> · [상세](../../usecases/ko/astra-63-1772.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
 <a id="tool-javascript"></a>
 
-## JavaScript (5)
+## JavaScript (7)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">단편·Theo</a> · <a href="https://x.com/dummerspast39">@dummerspast39</a> · [상세](../../usecases/ko/astra-63-1197.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Canvas tracing</a> · <a href="https://x.com/yzr_koba">@yzr_koba</a> · [상세](../../usecases/ko/astra-63-1385.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">보트 운전</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [상세](../../usecases/ko/astra-63-1429.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">자바스크립트 공연 재현</a> · <a href="https://x.com/pedroh96">@pedroh96</a> · [상세](../../usecases/ko/astra-63-1602.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">반중력 경주</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [상세](../../usecases/ko/astra-63-1999.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-muse-video-2"></a>
+
+## Muse Video 2 (7)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 얼음 가시 효과</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 마법 고리</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1877.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작 타이밍을 유지한 시점 전환</a> · <a href="https://x.com/ailker">@ailker</a> · [상세](../../usecases/ko/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">장난감 애니메이션 두 가지</a> · <a href="https://x.com/mKLAPPEREN_">@mKLAPPEREN_</a> · [상세](../../usecases/ko/astra-63-1910.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">한 장면에서 시작한 단편</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [상세](../../usecases/ko/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">짧은 장면 편집 및 색 보정</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [상세](../../usecases/ko/astra-63-1941.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">음악에 맞춰 움직이는 가사</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [상세](../../usecases/ko/astra-63-2037.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-devin"></a>
+
+## Devin (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Dungeon RPG</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [상세](../../usecases/ko/ap.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [상세](../../usecases/ko/gb.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">공간·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [상세](../../usecases/ko/l1.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">게임·Agent comparison</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [상세](../../usecases/ko/astra-63-1222.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 세계 탐험</a> · <a href="https://x.com/dabit3">@dabit3</a> · [상세](../../usecases/ko/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">솔라리아 시티 둘러보기</a> · <a href="https://x.com/notjazii">@notjazii</a> · [상세](../../usecases/ko/astra-63-1900.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-live2d"></a>
+
+## Live2D (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [상세](../../usecases/ko/ax.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [상세](../../usecases/ko/sa.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Live2D 동반자</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [상세](../../usecases/ko/astra-63-1431.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">일러스트 아바타 리깅</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [상세](../../usecases/ko/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캐릭터를 움직이는 웹페이지</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [상세](../../usecases/ko/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">대화형 의상 선택 화면</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [상세](../../usecases/ko/astra-63-2013.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
 <a id="tool-davinci"></a>
 
-## DaVinci (4)
+## DaVinci (5)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집 타임라인 연동 · DaVinci Resolve · MCP</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [상세](../../usecases/ko/astra-63-348.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Live-action effects</a> · <a href="https://x.com/BenJ_2051">@BenJ_2051</a> · [상세](../../usecases/ko/astra-63-1291.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">리졸브 영상 편집</a> · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · [상세](../../usecases/ko/astra-63-1741.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MCP로 영상 편집</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [상세](../../usecases/ko/astra-63-1822.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물 군중 장면</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1990.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -924,14 +1073,14 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-live2d"></a>
+<a id="tool-grok"></a>
 
-## Live2D (4)
+## Grok (4)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [상세](../../usecases/ko/ax.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [상세](../../usecases/ko/sa.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Live2D 동반자</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [상세](../../usecases/ko/astra-63-1431.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">일러스트 아바타 리깅</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [상세](../../usecases/ko/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Monday dance</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [상세](../../usecases/ko/astra-63-1193.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">베토벤의 집</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [상세](../../usecases/ko/astra-63-1434.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">오스틴의 도시 변화</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [상세](../../usecases/ko/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">명령줄 도구 시연</a> · <a href="https://x.com/brackin">@brackin</a> · [상세](../../usecases/ko/astra-63-1966.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -945,13 +1094,53 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-grok"></a>
+<a id="tool-c-sharp"></a>
 
-## Grok (3)
+## C# (3)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">편집·Monday dance</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [상세](../../usecases/ko/astra-63-1193.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">베토벤의 집</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [상세](../../usecases/ko/astra-63-1434.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">오스틴의 도시 변화</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [상세](../../usecases/ko/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">절차적 움직임</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">윈도우 용 타기 게임</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [상세](../../usecases/ko/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">절차적으로 만든 네온 거리</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1927.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-fable-5-2"></a>
+
+## Fable 5.2 (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">팬 게임 마무리</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [상세](../../usecases/ko/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물 군중 장면</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">쇼기 대국 다시 보기</a> · <a href="https://x.com/HayattiQ">@HayattiQ</a> · [상세](../../usecases/ko/astra-63-2039.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-metahuman"></a>
+
+## MetaHuman (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메타휴먼 동작</a> · <a href="https://x.com/fal">@fal</a> · [상세](../../usecases/ko/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물의 표정</a> · <a href="https://x.com/xikhar">@xikhar</a> · [상세](../../usecases/ko/astra-63-2018.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-midjourney"></a>
+
+## Midjourney (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">한 장면에서 시작한 단편</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [상세](../../usecases/ko/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">초상화 표정 애니메이션</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [상세](../../usecases/ko/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blender 초상화 애니메이션</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [상세](../../usecases/ko/astra-63-2031.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-sumus"></a>
+
+## Sumus (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">웹 캐릭터 상호작용</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [상세](../../usecases/ko/astra-63-1793.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캐릭터를 움직이는 웹페이지</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [상세](../../usecases/ko/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">대화형 의상 선택 화면</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [상세](../../usecases/ko/astra-63-2013.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -964,21 +1153,48 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-c-sharp"></a>
+<a id="tool-atlas"></a>
 
-## C# (2)
+## Atlas (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">절차적 움직임</a> · <a href="https://x.com/_kzr">@_kzr</a> · [상세](../../usecases/ko/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">윈도우 용 타기 게임</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [상세](../../usecases/ko/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Atlas 제품 렌더링</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [상세](../../usecases/ko/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">사막 위의 우주선</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [상세](../../usecases/ko/astra-63-1930.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-metahuman"></a>
+<a id="tool-dots"></a>
 
-## MetaHuman (2)
+## dots (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">메타휴먼 동작</a> · <a href="https://x.com/fal">@fal</a> · [상세](../../usecases/ko/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">축구 훈련장</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [상세](../../usecases/ko/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">삽화 동시 생성</a> · <a href="https://x.com/tetumemo">@tetumemo</a> · [상세](../../usecases/ko/astra-63-1937.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">스마트워치 앱 출시 영상</a> · <a href="https://x.com/victornunez">@victornunez</a> · [상세](../../usecases/ko/astra-63-1978.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-google-flow"></a>
+
+## Google Flow (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">바닷가의 의자</a> · <a href="https://x.com/nicekate8888">@nicekate8888</a> · [상세](../../usecases/ko/astra-63-2040.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">장애물을 우회하는 도로</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [상세](../../usecases/ko/astra-63-2048.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-houdini"></a>
+
+## Houdini (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물 군중 장면</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">장애물을 우회하는 도로</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [상세](../../usecases/ko/astra-63-2048.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-popost"></a>
+
+## popost (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">영상 편집 리듬 재현</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [상세](../../usecases/ko/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">병 던지고 받기 동작 설계</a> · <a href="https://x.com/lanshu">@lanshu</a> · [상세](../../usecases/ko/astra-63-1956.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -1009,6 +1225,14 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
+<a id="tool-3d-ai-studio"></a>
+
+## 3D AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">연필로 그린 게임 세계</a> · <a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · [상세](../../usecases/ko/astra-63-1983.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
 <a id="tool-ableton-live"></a>
 
 ## Ableton Live (1)
@@ -1017,11 +1241,75 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-atlas"></a>
+<a id="tool-acrylic"></a>
 
-## Atlas (1)
+## Acrylic (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Atlas 제품 렌더링</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [상세](../../usecases/ko/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 격투 동선 설계</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [상세](../../usecases/ko/astra-63-1864.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-bge"></a>
+
+## BGE (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">웹페이지 주제별 군집화</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [상세](../../usecases/ko/astra-63-2019.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-blockbench"></a>
+
+## Blockbench (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">로우폴리 생물 텍스처</a> · <a href="https://x.com/Ghost773748999">@Ghost773748999</a> · [상세](../../usecases/ko/astra-63-1886.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-cinetic-v3"></a>
+
+## Cinetic v3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">버튼 상태 애니메이션</a> · <a href="https://x.com/LexnLin">@LexnLin</a> · [상세](../../usecases/ko/astra-63-1959.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-comfyui"></a>
+
+## ComfyUI (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물 군중 장면</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1990.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-cozyclay"></a>
+
+## CozyClay (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">액션 장면 스토리보드</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [상세](../../usecases/ko/astra-63-1894.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-crayon"></a>
+
+## Crayon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">팬 게임 마무리</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [상세](../../usecases/ko/astra-63-1936.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-droid"></a>
+
+## Droid (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">여러 층으로 구성한 강 풍경</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [상세](../../usecases/ko/astra-63-2021.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-esp32"></a>
+
+## ESP32 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">프로그래밍 가능한 LED 트리</a> · <a href="https://x.com/wesbos">@wesbos</a> · [상세](../../usecases/ko/astra-63-1887.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -1033,11 +1321,51 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
+<a id="tool-gameable"></a>
+
+## Gameable (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">스마트폰 수중 탐험</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [상세](../../usecases/ko/astra-63-1950.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-gemini-neon"></a>
+
+## Gemini Neon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">장애물을 우회하는 도로</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [상세](../../usecases/ko/astra-63-2048.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-glsl"></a>
+
+## GLSL (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">실시간 얼음 가시 효과</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [상세](../../usecases/ko/astra-63-1860.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-google-ai-studio"></a>
+
+## Google AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">복싱 전술 해설</a> · <a href="https://x.com/4_Ben_Media">@4_Ben_Media</a> · [상세](../../usecases/ko/astra-63-2041.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
 <a id="tool-home-assistant"></a>
 
 ## Home Assistant (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">화면·Kitchen dashboard</a> · <a href="https://x.com/jarradgrigg">@jarradgrigg</a> · [상세](../../usecases/ko/astra-63-1380.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-humanoit"></a>
+
+## Humanoit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">발 해부 모형</a> · <a href="https://x.com/azakhary">@azakhary</a> · [상세](../../usecases/ko/astra-63-1974.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -1049,11 +1377,75 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
+<a id="tool-kicad"></a>
+
+## KiCad (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">USB 허브 기판 배치 두 가지</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [상세](../../usecases/ko/astra-63-2051.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-kirino-go"></a>
+
+## Kirino Go (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6륜 카트 경주</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [상세](../../usecases/ko/astra-63-1905.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-magi-2"></a>
+
+## Magi-2 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">도시 홍보 영상 편집</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [상세](../../usecases/ko/astra-63-1895.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-mapanything"></a>
+
+## MapAnything (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작 타이밍을 유지한 시점 전환</a> · <a href="https://x.com/ailker">@ailker</a> · [상세](../../usecases/ko/astra-63-1902.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-mediapipe"></a>
+
+## MediaPipe (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작 타이밍을 유지한 시점 전환</a> · <a href="https://x.com/ailker">@ailker</a> · [상세](../../usecases/ko/astra-63-1902.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-minilm"></a>
+
+## MiniLM (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">웹페이지 주제별 군집화</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [상세](../../usecases/ko/astra-63-2019.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-minimax-h3"></a>
+
+## MiniMax H3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">회전 영상 기반 인물 모델</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [상세](../../usecases/ko/astra-63-1923.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
 <a id="tool-minimax-m4"></a>
 
 ## MiniMax M4 (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Astra 콘티와 MiniMax M4 영상</a> · <a href="https://x.com/alin_zone">@alin_zone</a> · [상세](../../usecases/ko/astra-63-1518.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-mondo-s-nico"></a>
+
+## Mondo Sónico (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">장애물을 우회하는 도로</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [상세](../../usecases/ko/astra-63-2048.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -1073,6 +1465,14 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
+<a id="tool-nano-banana"></a>
+
+## Nano Banana (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
 <a id="tool-novelai"></a>
 
 ## NovelAI (1)
@@ -1081,11 +1481,59 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
-<a id="tool-popost"></a>
+<a id="tool-omarchy"></a>
 
-## popost (1)
+## Omarchy (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">영상 편집 리듬 재현</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [상세](../../usecases/ko/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">노르웨이 민담 배경화면</a> · <a href="https://x.com/iamdothash">@iamdothash</a> · [상세](../../usecases/ko/astra-63-1970.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-openstreetmap"></a>
+
+## OpenStreetMap (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">캔디 호수 탐방</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [상세](../../usecases/ko/astra-63-1991.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-poly-haven"></a>
+
+## Poly Haven (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">윙슈트 비행</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [상세](../../usecases/ko/astra-63-1955.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-runway"></a>
+
+## Runway (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">빗방울 속 단서</a> · <a href="https://x.com/LucBerkefeld">@LucBerkefeld</a> · [상세](../../usecases/ko/astra-63-2015.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-safari"></a>
+
+## Safari (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">모바일 의자 미리보기</a> · <a href="https://x.com/psantloki">@psantloki</a> · [상세](../../usecases/ko/astra-63-1961.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-seed-audio"></a>
+
+## Seed Audio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">도시 홍보 영상 편집</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [상세](../../usecases/ko/astra-63-1895.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-spline"></a>
+
+## Spline (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">산길 달리기</a> · <a href="https://x.com/gaborpribek">@gaborpribek</a> · [상세](../../usecases/ko/astra-63-1980.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -1094,14 +1542,6 @@
 ## Strudel (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">샌프란시스코 비행과 음악 · Blender · Strudel</a> · <a href="https://x.com/jake11moran">@jake11moran</a> · [상세](../../usecases/ko/astra-63-219.md)
-
-[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
-
-<a id="tool-sumus"></a>
-
-## Sumus (1)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">웹 캐릭터 상호작용</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [상세](../../usecases/ko/astra-63-1793.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
@@ -1121,10 +1561,58 @@
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
 
+<a id="tool-synth1"></a>
+
+## Synth1 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Synth1을 활용한 채보</a> · <a href="https://x.com/senba_pH08">@senba_pH08</a> · [상세](../../usecases/ko/astra-63-1940.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
 <a id="tool-topaz"></a>
 
 ## Topaz (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">애니메이션 프레임 수정</a> · <a href="https://x.com/azed_ai">@azed_ai</a> · [상세](../../usecases/ko/astra-63-1778.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-trellis"></a>
+
+## Trellis (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">디지털 인물 군중 장면</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [상세](../../usecases/ko/astra-63-1990.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-tscircuit"></a>
+
+## tscircuit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">USB 허브 기판 배치 두 가지</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [상세](../../usecases/ko/astra-63-2051.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-upernet"></a>
+
+## UPerNet (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">동작 타이밍을 유지한 시점 전환</a> · <a href="https://x.com/ailker">@ailker</a> · [상세](../../usecases/ko/astra-63-1902.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-vrchat"></a>
+
+## VRChat (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">네온 거리의 조명</a> · <a href="https://x.com/Mori_vrc">@Mori_vrc</a> · [상세](../../usecases/ko/astra-63-1962.md)
+
+[← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)
+
+<a id="tool-web-audio-api"></a>
+
+## Web Audio API (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">브라우저 장애물 달리기</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [상세](../../usecases/ko/astra-63-1933.md)
 
 [← 갤러리로 돌아가기](../../README_ko.md#menu) · [🛠 도구별 사례 찾기](../../README_ko.md#astra-63-tools)

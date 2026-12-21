@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### [Müzik klibi·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@starlight_ueno](https://x.com/starlight_ueno))
 
-[Galeriye dön](../../README_tr.md#case-701) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/starlight_ueno/status/2131775890766127299) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

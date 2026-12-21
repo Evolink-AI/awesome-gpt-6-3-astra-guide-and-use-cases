@@ -6,7 +6,7 @@
 
 <a id="tool-blender"></a>
 
-## Blender (183)
+## Blender (208)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">多視点で彫刻を彩色 · Blender · 13×</a> · <a href="https://x.com/andreysuperior">@andreysuperior</a> · [詳細](../../usecases/ja/astra-63-147.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">半導体工場の一人称ツアー · TSMC · Blender</a> · <a href="https://x.com/0interestrates">@0interestrates</a> · [詳細](../../usecases/ja/astra-63-158.md)
@@ -191,12 +191,37 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">脳の立体構造</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [詳細](../../usecases/ja/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索の試作</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [詳細](../../usecases/ja/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">バンフの湖を再現</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [詳細](../../usecases/ja/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメ格闘シーンの動線設計</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [詳細](../../usecases/ja/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">表情のキーフレーム</a> · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · [詳細](../../usecases/ja/astra-63-1865.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">モンスターの攻撃モーション</a> · <a href="https://x.com/vivichan_dev">@vivichan_dev</a> · [詳細](../../usecases/ja/astra-63-1896.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">廃村の散策</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [詳細](../../usecases/ja/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ソラリアシティ散策</a> · <a href="https://x.com/notjazii">@notjazii</a> · [詳細](../../usecases/ja/astra-63-1900.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動きの間を保った視点変更</a> · <a href="https://x.com/ailker">@ailker</a> · [詳細](../../usecases/ja/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6輪カートレース</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [詳細](../../usecases/ja/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">斧をかわす見下ろし型RPG</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [詳細](../../usecases/ja/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆の中を移動する長回し</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [詳細](../../usecases/ja/astra-63-1913.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ワゴン車の可動部品</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [詳細](../../usecases/ja/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠上空の宇宙船</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [詳細](../../usecases/ja/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">含元殿の復元</a> · <a href="https://x.com/heydengai">@heydengai</a> · [詳細](../../usecases/ja/astra-63-1943.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">肖像画の表情アニメ</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [詳細](../../usecases/ja/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボトルを投げて受ける動作設計</a> · <a href="https://x.com/lanshu">@lanshu</a> · [詳細](../../usecases/ja/astra-63-1956.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コントローラーの接写</a> · <a href="https://x.com/robbietilton">@robbietilton</a> · [詳細](../../usecases/ja/astra-63-1972.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">石窟寺院が彫られる過程</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [詳細](../../usecases/ja/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆のCG映像</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメ映像の部分修正</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [詳細](../../usecases/ja/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">谷を舞台にした戦略ゲーム</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [詳細](../../usecases/ja/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">霧の中の光跡</a> · <a href="https://x.com/dustinhollywood">@dustinhollywood</a> · [詳細](../../usecases/ja/astra-63-2010.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">仲間と池のほとりを散策</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [詳細](../../usecases/ja/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奥行きのある川の風景</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [詳細](../../usecases/ja/astra-63-2021.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blenderで肖像画を動かす</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [詳細](../../usecases/ja/astra-63-2031.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">空港のバーの一人称視点</a> · <a href="https://x.com/creatine_cycle">@creatine_cycle</a> · [詳細](../../usecases/ja/astra-63-2035.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">二つのエンジンで描く小道具</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [詳細](../../usecases/ja/astra-63-2050.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-three-js"></a>
 
-## Three.js (115)
+## Three.js (135)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">嵐の街のゲーム · Blender</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-159.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">聖堂のダークファンタジー · Three.js</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-161.md)
@@ -313,12 +338,32 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザの人物編集</a> · <a href="https://x.com/azakhary">@azakhary</a> · [詳細](../../usecases/ja/astra-63-1776.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">異世界への扉</a> · <a href="https://x.com/konstipaulus">@konstipaulus</a> · [詳細](../../usecases/ja/astra-63-1779.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反転したネオン都市</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">竜の飛行</a> · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · [詳細](../../usecases/ja/astra-63-1862.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">テーマパークの滝と城</a> · <a href="https://x.com/MengTo">@MengTo</a> · [詳細](../../usecases/ja/astra-63-1870.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6輪カートレース</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [詳細](../../usecases/ja/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">村の未舗装路をドライブ</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [詳細](../../usecases/ja/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ファンゲームの仕上げ</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [詳細](../../usecases/ja/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アイスランド上空の飛行ゲーム</a> · <a href="https://x.com/olafurns">@olafurns</a> · [詳細](../../usecases/ja/astra-63-1949.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">スマホで海中探索</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [詳細](../../usecases/ja/astra-63-1950.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウイングスーツ飛行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [詳細](../../usecases/ja/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アーケードのバスケゲーム</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [詳細](../../usecases/ja/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">リアルタイムの魔法演出</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [詳細](../../usecases/ja/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">足の解剖模型</a> · <a href="https://x.com/azakhary">@azakhary</a> · [詳細](../../usecases/ja/astra-63-1974.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">石窟寺院が彫られる過程</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [詳細](../../usecases/ja/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャンディ湖の散策</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [詳細](../../usecases/ja/astra-63-1991.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城を囲む攻城戦</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [詳細](../../usecases/ja/astra-63-1997.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反重力レース</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [詳細](../../usecases/ja/astra-63-1999.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">嵐の海のシミュレーション</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [詳細](../../usecases/ja/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">仲間と池のほとりを散策</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [詳細](../../usecases/ja/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水中の古代蜀を探索</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [詳細](../../usecases/ja/astra-63-2022.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">二つのエンジンで描く小道具</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [詳細](../../usecases/ja/astra-63-2050.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-codex"></a>
 
-## Codex (62)
+## Codex (66)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">プラグインでアバター制作 · VRM · Codex</a> · <a href="https://x.com/hajimetwi3">@hajimetwi3</a> · [詳細](../../usecases/ja/astra-63-214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ルーヴルのピラミッド · Blender · Codex</a> · <a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · [詳細](../../usecases/ja/astra-63-218.md)
@@ -382,12 +427,16 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">多方向から見る人物モデル</a> · <a href="https://x.com/dycwjb5992363">@dycwjb5992363</a> · [詳細](../../usecases/ja/astra-63-1802.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">脳の立体構造</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [詳細](../../usecases/ja/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集のリズムを再現</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [詳細](../../usecases/ja/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6輪カートレース</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [詳細](../../usecases/ja/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">周回動画から作る立体肖像</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [詳細](../../usecases/ja/astra-63-1923.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">嵐の海のシミュレーション</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [詳細](../../usecases/ja/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">大型スーパーの買い物ゲーム</a> · <a href="https://x.com/ramonable">@ramonable</a> · [詳細](../../usecases/ja/astra-63-2043.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-c-plus-plus"></a>
 
-## C++ (34)
+## C++ (41)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">全19カットの映像 · C++</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [詳細](../../usecases/ja/astra-63-169.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">都市アニメの物語 · C++</a> · <a href="https://x.com/petergostev">@petergostev</a> · [詳細](../../usecases/ja/astra-63-363.md)
@@ -423,52 +472,64 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラックホールと劇伴</a> · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · [詳細](../../usecases/ja/astra-63-1784.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++のSF短編</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/astra-63-1838.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">バンフの湖を再現</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [詳細](../../usecases/ja/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++で作る短編アニメ</a> · <a href="https://x.com/davelee">@davelee</a> · [詳細](../../usecases/ja/astra-63-1876.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">高架運河のある港</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターの表情検査ツール</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [詳細](../../usecases/ja/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">写真から再現したアルカトラズ島</a> · <a href="https://x.com/0xmts">@0xmts</a> · [詳細](../../usecases/ja/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">港を見下ろす丘の町</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-2014.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ワンカットの人物動作</a> · <a href="https://x.com/georgevibing">@georgevibing</a> · [詳細](../../usecases/ja/astra-63-2023.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">田園の村を散策</a> · <a href="https://x.com/ashen_one">@ashen_one</a> · [詳細](../../usecases/ja/astra-63-2032.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-higgsfield"></a>
+<a id="tool-unreal-engine"></a>
 
-## Higgsfield (33)
+## Unreal Engine (38)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">宇宙の十の尺度 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-178.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂で振動を可視化 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-185.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水辺のキャラクター · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-194.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街路から見た都市 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">橋の光と反射 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-238.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボールとラケットの接触 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-244.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ワイヤーから完成映像へ · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作るアクション · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-326.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作るカメラワーク · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/en.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽映像·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [詳細](../../usecases/ja/h6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·New York</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/rk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/s2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Automotive</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/s4.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模擬·Weather</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/sg.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Materials</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/su.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Istanbul timeline</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [詳細](../../usecases/ja/astra-63-1221.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [詳細](../../usecases/ja/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Narrated comic</a> · <a href="https://x.com/mqasem">@mqasem</a> · [詳細](../../usecases/ja/astra-63-1390.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画一ページの動画化</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [詳細](../../usecases/ja/astra-63-1437.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">最初と最後のコマ</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [詳細](../../usecases/ja/astra-63-1438.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">格闘シーンの原画</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [詳細](../../usecases/ja/astra-63-1442.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動き出す漫画の人物</a> · <a href="https://x.com/monokern">@monokern</a> · [詳細](../../usecases/ja/astra-63-1443.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">絵コンテからアニメへ</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1462.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音に合わせた再編集</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [詳細](../../usecases/ja/astra-63-1514.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">原画と動画</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1546.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ジャンプのコマ割り</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [詳細](../../usecases/ja/astra-63-1570.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">鏡の中の踊り手</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [詳細](../../usecases/ja/astra-63-1583.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blenderの長回し</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/astra-63-1618.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">中割りの修正</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [詳細](../../usecases/ja/astra-63-1633.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">幻想映像の色調整</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Log素材の色調整</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++のSF短編</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">配信中に作るレースゲーム · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [詳細](../../usecases/ja/astra-63-168.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Co-op</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [詳細](../../usecases/ja/er.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [詳細](../../usecases/ja/gz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [詳細](../../usecases/ja/i2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [詳細](../../usecases/ja/astra-63-1214.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Third-person strategy</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [詳細](../../usecases/ja/astra-63-1219.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Cyberpunk</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [詳細](../../usecases/ja/astra-63-1249.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Unreal and Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1268.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Unreal production</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Overnight build</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [詳細](../../usecases/ja/astra-63-1299.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MetaHumanの動作</a> · <a href="https://x.com/fal">@fal</a> · [詳細](../../usecases/ja/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealデモの制作過程</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">谷の風景</a> · <a href="https://x.com/rewind02">@rewind02</a> · [詳細](../../usecases/ja/astra-63-1485.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">終末後の街路</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [詳細](../../usecases/ja/astra-63-1496.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの短編予告</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [詳細](../../usecases/ja/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">機械キャラクター</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [詳細](../../usecases/ja/astra-63-1521.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム背景の技術デモ</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザの都市</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [詳細](../../usecases/ja/astra-63-1569.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">生きた町</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [詳細](../../usecases/ja/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">機械と照明の演出</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1609.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">異常気象を生き延びる</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [詳細](../../usecases/ja/astra-63-1614.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">映画の部屋を3Dで再現</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [詳細](../../usecases/ja/astra-63-1617.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">機械犬の街歩き</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [詳細](../../usecases/ja/astra-63-1627.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">歴史合戦ゲームの制作</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [詳細](../../usecases/ja/astra-63-1716.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの市街地走行</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">前哨基地17</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [詳細](../../usecases/ja/astra-63-1761.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の横スクロール冒険</a> · <a href="https://x.com/agrande">@agrande</a> · [詳細](../../usecases/ja/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠世界の探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [詳細](../../usecases/ja/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">谷間の城下町</a> · <a href="https://x.com/rewind02">@rewind02</a> · [詳細](../../usecases/ja/astra-63-1777.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">歩ける蒸気都市</a> · <a href="https://x.com/rewind02">@rewind02</a> · [詳細](../../usecases/ja/astra-63-1796.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索の試作</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [詳細](../../usecases/ja/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">廃村の散策</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [詳細](../../usecases/ja/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">村の未舗装路をドライブ</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [詳細](../../usecases/ja/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲームエンジン間の移植</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [詳細](../../usecases/ja/astra-63-2004.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">谷を舞台にした戦略ゲーム</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [詳細](../../usecases/ja/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">デジタル人物の表情</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-2018.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同じ場面を二つのエンジンで描画</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [詳細](../../usecases/ja/astra-63-2024.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-python"></a>
 
-## Python (33)
+## Python (35)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [詳細](../../usecases/ja/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽·Moth Relay</a> · <a href="https://x.com/jessi_cata">@jessi_cata</a> · [詳細](../../usecases/ja/d0.md)
@@ -503,51 +564,55 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">脳の立体構造</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [詳細](../../usecases/ja/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索の試作</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [詳細](../../usecases/ja/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">バンフの湖を再現</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [詳細](../../usecases/ja/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠上空の宇宙船</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [詳細](../../usecases/ja/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウェブページの意味的な分類</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [詳細](../../usecases/ja/astra-63-2019.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-unreal-engine"></a>
+<a id="tool-higgsfield"></a>
 
-## Unreal Engine (32)
+## Higgsfield (34)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">配信中に作るレースゲーム · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [詳細](../../usecases/ja/astra-63-168.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Co-op</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [詳細](../../usecases/ja/er.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [詳細](../../usecases/ja/gz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [詳細](../../usecases/ja/i2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [詳細](../../usecases/ja/astra-63-1214.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Third-person strategy</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [詳細](../../usecases/ja/astra-63-1219.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Cyberpunk</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [詳細](../../usecases/ja/astra-63-1249.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Unreal and Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1268.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Unreal production</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Overnight build</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [詳細](../../usecases/ja/astra-63-1299.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MetaHumanの動作</a> · <a href="https://x.com/fal">@fal</a> · [詳細](../../usecases/ja/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealデモの制作過程</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">谷の風景</a> · <a href="https://x.com/rewind02">@rewind02</a> · [詳細](../../usecases/ja/astra-63-1485.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">終末後の街路</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [詳細](../../usecases/ja/astra-63-1496.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの短編予告</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [詳細](../../usecases/ja/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">機械キャラクター</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [詳細](../../usecases/ja/astra-63-1521.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム背景の技術デモ</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザの都市</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [詳細](../../usecases/ja/astra-63-1569.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">生きた町</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [詳細](../../usecases/ja/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">機械と照明の演出</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1609.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">異常気象を生き延びる</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [詳細](../../usecases/ja/astra-63-1614.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">映画の部屋を3Dで再現</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [詳細](../../usecases/ja/astra-63-1617.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">機械犬の街歩き</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [詳細](../../usecases/ja/astra-63-1627.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">歴史合戦ゲームの制作</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [詳細](../../usecases/ja/astra-63-1716.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの市街地走行</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-1729.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">前哨基地17</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [詳細](../../usecases/ja/astra-63-1761.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の横スクロール冒険</a> · <a href="https://x.com/agrande">@agrande</a> · [詳細](../../usecases/ja/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠世界の探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [詳細](../../usecases/ja/astra-63-1772.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">谷間の城下町</a> · <a href="https://x.com/rewind02">@rewind02</a> · [詳細](../../usecases/ja/astra-63-1777.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">歩ける蒸気都市</a> · <a href="https://x.com/rewind02">@rewind02</a> · [詳細](../../usecases/ja/astra-63-1796.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索の試作</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [詳細](../../usecases/ja/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">宇宙の十の尺度 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-178.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂で振動を可視化 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-185.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水辺のキャラクター · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-194.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街路から見た都市 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-204.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">橋の光と反射 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-238.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボールとラケットの接触 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-244.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ワイヤーから完成映像へ · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/astra-63-285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作るアクション · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-326.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作るカメラワーク · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/en.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽映像·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [詳細](../../usecases/ja/h6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·New York</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/rk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/s2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Automotive</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/s4.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模擬·Weather</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/sg.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Materials</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [詳細](../../usecases/ja/su.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Istanbul timeline</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [詳細](../../usecases/ja/astra-63-1221.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [詳細](../../usecases/ja/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Narrated comic</a> · <a href="https://x.com/mqasem">@mqasem</a> · [詳細](../../usecases/ja/astra-63-1390.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画一ページの動画化</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [詳細](../../usecases/ja/astra-63-1437.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">最初と最後のコマ</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [詳細](../../usecases/ja/astra-63-1438.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">格闘シーンの原画</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [詳細](../../usecases/ja/astra-63-1442.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動き出す漫画の人物</a> · <a href="https://x.com/monokern">@monokern</a> · [詳細](../../usecases/ja/astra-63-1443.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">絵コンテからアニメへ</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1462.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音に合わせた再編集</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [詳細](../../usecases/ja/astra-63-1514.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">原画と動画</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1546.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ジャンプのコマ割り</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [詳細](../../usecases/ja/astra-63-1570.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">鏡の中の踊り手</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [詳細](../../usecases/ja/astra-63-1583.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blenderの長回し</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/astra-63-1618.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">中割りの修正</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [詳細](../../usecases/ja/astra-63-1633.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">幻想映像の色調整</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Log素材の色調整</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">C++のSF短編</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [詳細](../../usecases/ja/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短いシーンの編集と色調整</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1941.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-suno"></a>
 
-## Suno (26)
+## Suno (29)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">曲調に合わせた映像 · Suno</a> · <a href="https://x.com/turingou">@turingou</a> · [詳細](../../usecases/ja/astra-63-175.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">三つの音楽実験 · Suno</a> · <a href="https://x.com/minchoi">@minchoi</a> · [詳細](../../usecases/ja/astra-63-316.md)
@@ -575,37 +640,15 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターソングの映像</a> · <a href="https://x.com/H_u_l_o_p">@H_u_l_o_p</a> · [詳細](../../usecases/ja/astra-63-1662.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">市街地マップの探索</a> · <a href="https://x.com/guruten2012">@guruten2012</a> · [詳細](../../usecases/ja/astra-63-1714.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ピアノで綴る物語</a> · <a href="https://x.com/Tohru2222">@Tohru2222</a> · [詳細](../../usecases/ja/astra-63-1846.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-html"></a>
-
-## HTML (18)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Overnight game</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [詳細](../../usecases/ja/astra-63-1248.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Short session</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [詳細](../../usecases/ja/astra-63-1287.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Coordinated agents</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [詳細](../../usecases/ja/astra-63-1322.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模擬·Siege</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [詳細](../../usecases/ja/astra-63-1342.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Open world</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-1358.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Walkable space</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [詳細](../../usecases/ja/astra-63-1359.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Single-file 3D</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [詳細](../../usecases/ja/astra-63-1364.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTMLのランダムダンジョン</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [詳細](../../usecases/ja/astra-63-1499.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">パソコンの内部</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [詳細](../../usecases/ja/astra-63-1519.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">SFサバイバル</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-1536.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">タコのランゲーム</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作る音楽映像</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [詳細](../../usecases/ja/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTML自転車ゲーム</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [詳細](../../usecases/ja/astra-63-1616.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">巨大な腕を走る恐竜</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1643.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">地図を折って街を変える</a> · <a href="https://x.com/superalesha">@superalesha</a> · [詳細](../../usecases/ja/astra-63-1709.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">垂直水路のボートレース</a> · <a href="https://x.com/superalesha">@superalesha</a> · [詳細](../../usecases/ja/astra-63-1731.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">竜に乗って空へ</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-1747.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">単一ファイルの冒険ゲーム</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [詳細](../../usecases/ja/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">物理モデル音源のバンド</a> · <a href="https://x.com/fuoeba">@fuoeba</a> · [詳細](../../usecases/ja/astra-63-1908.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽に合わせたカット割り</a> · <a href="https://x.com/super_bonochin">@super_bonochin</a> · [詳細](../../usecases/ja/astra-63-1922.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽に合わせて動く歌詞</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [詳細](../../usecases/ja/astra-63-2037.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-kling"></a>
 
-## Kling (18)
+## Kling (26)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Style study</a> · <a href="https://x.com/akuai33">@akuai33</a> · [詳細](../../usecases/ja/astra-63-1386.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画一ページの動画化</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [詳細](../../usecases/ja/astra-63-1437.md)
@@ -625,12 +668,20 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">解像度を上げた後の修正</a> · <a href="https://x.com/aimikoda">@aimikoda</a> · [詳細](../../usecases/ja/astra-63-1803.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">飼い猫を動画の主役に</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [詳細](../../usecases/ja/astra-63-1824.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメの映像補修</a> · <a href="https://x.com/PocketScreenAI">@PocketScreenAI</a> · [詳細](../../usecases/ja/astra-63-1825.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメ格闘シーンの動線設計</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [詳細](../../usecases/ja/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">SNSアカウントのアニメ風オープニング</a> · <a href="https://x.com/XMihura">@XMihura</a> · [詳細](../../usecases/ja/astra-63-1880.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アクションシーンの絵コンテ</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [詳細](../../usecases/ja/astra-63-1894.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ファンタジーアニメの設定作り</a> · <a href="https://x.com/DantaroDanstar">@DantaroDanstar</a> · [詳細](../../usecases/ja/astra-63-1912.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">リアルタイムの魔法演出</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [詳細](../../usecases/ja/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">絵コンテからアクションシーンへ</a> · <a href="https://x.com/benyuls">@benyuls</a> · [詳細](../../usecases/ja/astra-63-1986.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメ映像の部分修正</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [詳細](../../usecases/ja/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメの九十コマを修正</a> · <a href="https://x.com/yachimat_manga">@yachimat_manga</a> · [詳細](../../usecases/ja/astra-63-2036.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-webgpu"></a>
 
-## WebGPU (17)
+## WebGPU (22)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">高層ビルの群衆 · WebGPU</a> · <a href="https://x.com/dreamwieber">@dreamwieber</a> · [詳細](../../usecases/ja/astra-63-142.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Cat · Three.js</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [詳細](../../usecases/ja/aq.md)
@@ -649,12 +700,44 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ラシュモア山の描画比較</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [詳細](../../usecases/ja/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">雪の温泉街</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-1653.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反転したネオン都市</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">光が変化するショッピングモール</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [詳細](../../usecases/ja/astra-63-1925.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザゲームの描画方式の移行</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [詳細](../../usecases/ja/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">嵐の海のシミュレーション</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [詳細](../../usecases/ja/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同じ場面を二つのエンジンで描画</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [詳細](../../usecases/ja/astra-63-2024.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反射光が照らす室内</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [詳細](../../usecases/ja/astra-63-2030.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-html"></a>
+
+## HTML (20)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Overnight game</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [詳細](../../usecases/ja/astra-63-1248.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Short session</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [詳細](../../usecases/ja/astra-63-1287.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Coordinated agents</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [詳細](../../usecases/ja/astra-63-1322.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模擬·Siege</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [詳細](../../usecases/ja/astra-63-1342.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Open world</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-1358.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Walkable space</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [詳細](../../usecases/ja/astra-63-1359.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Single-file 3D</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [詳細](../../usecases/ja/astra-63-1364.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTMLのランダムダンジョン</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [詳細](../../usecases/ja/astra-63-1499.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">パソコンの内部</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [詳細](../../usecases/ja/astra-63-1519.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">SFサバイバル</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-1536.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">タコのランゲーム</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作る音楽映像</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [詳細](../../usecases/ja/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">HTML自転車ゲーム</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [詳細](../../usecases/ja/astra-63-1616.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">巨大な腕を走る恐竜</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1643.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">地図を折って街を変える</a> · <a href="https://x.com/superalesha">@superalesha</a> · [詳細](../../usecases/ja/astra-63-1709.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">垂直水路のボートレース</a> · <a href="https://x.com/superalesha">@superalesha</a> · [詳細](../../usecases/ja/astra-63-1731.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">竜に乗って空へ</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [詳細](../../usecases/ja/astra-63-1747.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">単一ファイルの冒険ゲーム</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [詳細](../../usecases/ja/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街灯の下で雪だるま作り</a> · <a href="https://x.com/evanpunk2077">@evanpunk2077</a> · [詳細](../../usecases/ja/astra-63-2046.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-tripo"></a>
 
-## Tripo (14)
+## Tripo (19)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [詳細](../../usecases/ja/c0.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·3D avatar</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [詳細](../../usecases/ja/c1.md)
@@ -670,12 +753,17 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">WebGLゲーム比較</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [詳細](../../usecases/ja/astra-63-1805.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">メカの立体模型</a> · <a href="https://x.com/Needless_coM">@Needless_coM</a> · [詳細](../../usecases/ja/astra-63-1812.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">モデル修正の比較</a> · <a href="https://x.com/huang18825">@huang18825</a> · [詳細](../../usecases/ja/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターの表情検査ツール</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [詳細](../../usecases/ja/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">大樹の下の城下町</a> · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · [詳細](../../usecases/ja/astra-63-1906.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ワゴン車の可動部品</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [詳細](../../usecases/ja/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウイングスーツ飛行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [詳細](../../usecases/ja/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水中の古代蜀を探索</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [詳細](../../usecases/ja/astra-63-2022.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-mcp"></a>
 
-## MCP (13)
+## MCP (17)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·In-game footage</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [詳細](../../usecases/ja/astra-63-1214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Premiere workflow</a> · <a href="https://x.com/himanshucuts">@himanshucuts</a> · [詳細](../../usecases/ja/astra-63-1316.md)
@@ -690,30 +778,38 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">3Dのバーチャル歌手</a> · <a href="https://x.com/SushiNFTart">@SushiNFTart</a> · [詳細](../../usecases/ja/astra-63-1801.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MCPを使った動画編集</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [詳細](../../usecases/ja/astra-63-1822.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">モデル修正の比較</a> · <a href="https://x.com/huang18825">@huang18825</a> · [詳細](../../usecases/ja/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメ格闘シーンの動線設計</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [詳細](../../usecases/ja/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">1枚の画像から作る短編</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [詳細](../../usecases/ja/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コマンドラインツールの紹介</a> · <a href="https://x.com/brackin">@brackin</a> · [詳細](../../usecases/ja/astra-63-1966.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">絵コンテからアクションシーンへ</a> · <a href="https://x.com/benyuls">@benyuls</a> · [詳細](../../usecases/ja/astra-63-1986.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-elevenlabs"></a>
+<a id="tool-fal"></a>
 
-## ElevenLabs (11)
+## fal (15)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">クジラがよく登場する理由 · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [詳細](../../usecases/ja/astra-63-344.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [詳細](../../usecases/ja/c0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [詳細](../../usecases/ja/h8.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [詳細](../../usecases/ja/lf.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [詳細](../../usecases/ja/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Neo’s room</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [詳細](../../usecases/ja/astra-63-1182.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Voice-over</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [詳細](../../usecases/ja/astra-63-1336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">メタル風レース</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1455.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">小さな農場シミュレーター</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [詳細](../../usecases/ja/astra-63-1738.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">対戦アリーナ</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1427.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealデモの制作過程</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの短編予告</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [詳細](../../usecases/ja/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム背景の技術デモ</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">生きた町</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [詳細](../../usecases/ja/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">宇宙シーンの合成</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [詳細](../../usecases/ja/astra-63-1677.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">スマホの衝突レース</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [詳細](../../usecases/ja/astra-63-1687.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの市街地走行</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-1729.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の横スクロール冒険</a> · <a href="https://x.com/agrande">@agrande</a> · [詳細](../../usecases/ja/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠世界の探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [詳細](../../usecases/ja/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">氷のとげのリアルタイム描画</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動きの間を保った視点変更</a> · <a href="https://x.com/ailker">@ailker</a> · [詳細](../../usecases/ja/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">村の未舗装路をドライブ</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [詳細](../../usecases/ja/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アーケードのバスケゲーム</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [詳細](../../usecases/ja/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">デジタル人物の表情</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-2018.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-metal"></a>
 
-## Metal (11)
+## Metal (14)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [詳細](../../usecases/ja/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Monocular</a> · <a href="https://x.com/DerekNee">@DerekNee</a> · [詳細](../../usecases/ja/jp.md)
@@ -726,23 +822,100 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">円明園の復元映像</a> · <a href="https://x.com/lanshu">@lanshu</a> · [詳細](../../usecases/ja/astra-63-1481.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ラシュモア山の描画比較</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [詳細](../../usecases/ja/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">バンフの湖を再現</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [詳細](../../usecases/ja/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">高架運河のある港</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">写真から再現したアルカトラズ島</a> · <a href="https://x.com/0xmts">@0xmts</a> · [詳細](../../usecases/ja/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">港を見下ろす丘の町</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [詳細](../../usecases/ja/astra-63-2014.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-fal"></a>
+<a id="tool-elevenlabs"></a>
 
-## fal (10)
+## ElevenLabs (13)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">対戦アリーナ</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1427.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealデモの制作過程</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの短編予告</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [詳細](../../usecases/ja/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム背景の技術デモ</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">生きた町</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [詳細](../../usecases/ja/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">宇宙シーンの合成</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [詳細](../../usecases/ja/astra-63-1677.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">スマホの衝突レース</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [詳細](../../usecases/ja/astra-63-1687.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Unrealの市街地走行</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">クジラがよく登場する理由 · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [詳細](../../usecases/ja/astra-63-344.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [詳細](../../usecases/ja/c0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [詳細](../../usecases/ja/h8.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [詳細](../../usecases/ja/lf.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [詳細](../../usecases/ja/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Neo’s room</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [詳細](../../usecases/ja/astra-63-1182.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Voice-over</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [詳細](../../usecases/ja/astra-63-1336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">メタル風レース</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1455.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">小さな農場シミュレーター</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [詳細](../../usecases/ja/astra-63-1738.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の横スクロール冒険</a> · <a href="https://x.com/agrande">@agrande</a> · [詳細](../../usecases/ja/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠世界の探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [詳細](../../usecases/ja/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウイングスーツ飛行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [詳細](../../usecases/ja/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城を囲む攻城戦</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [詳細](../../usecases/ja/astra-63-1997.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-gemini"></a>
+
+## Gemini (13)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [詳細](../../usecases/ja/astra-63-1274.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Terrain materials</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [詳細](../../usecases/ja/astra-63-1315.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Comic storyboard</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [詳細](../../usecases/ja/astra-63-1408.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godotの環境構築</a> · <a href="https://x.com/woodlats">@woodlats</a> · [詳細](../../usecases/ja/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ローカル推論の比較</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [詳細](../../usecases/ja/astra-63-1478.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">タコのランゲーム</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">写真1枚から三つの肖像</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [詳細](../../usecases/ja/astra-63-1634.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">モデル修正の比較</a> · <a href="https://x.com/huang18825">@huang18825</a> · [詳細](../../usecases/ja/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">航空機の地上作業の計時</a> · <a href="https://x.com/erik_kokalj">@erik_kokalj</a> · [詳細](../../usecases/ja/astra-63-1884.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">風車が立つ二つの浮島</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [詳細](../../usecases/ja/astra-63-1975.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ガラスプールの描画比較</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [詳細](../../usecases/ja/astra-63-1976.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">二つの立体シーンの比較</a> · <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · [詳細](../../usecases/ja/astra-63-1982.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-godot"></a>
+
+## Godot (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Godot aquarium</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [詳細](../../usecases/ja/b0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [詳細](../../usecases/ja/fy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Subway</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [詳細](../../usecases/ja/uy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">歴史風の町並み</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [詳細](../../usecases/ja/astra-63-1461.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">カワウソのスパ</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [詳細](../../usecases/ja/astra-63-1475.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godotの環境構築</a> · <a href="https://x.com/woodlats">@woodlats</a> · [詳細](../../usecases/ja/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">二つの魔法演出</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [詳細](../../usecases/ja/astra-63-1624.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">村外れの水辺の庭</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [詳細](../../usecases/ja/astra-63-1915.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">四季の移ろう町</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [詳細](../../usecases/ja/astra-63-1945.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲームエンジン間の移植</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [詳細](../../usecases/ja/astra-63-2004.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-unity"></a>
+
+## Unity (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">仲間の追従アニメ · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [詳細](../../usecases/ja/astra-63-157.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [詳細](../../usecases/ja/j9.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [詳細](../../usecases/ja/wi.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Unity study</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [詳細](../../usecases/ja/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">検証·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [詳細](../../usecases/ja/astra-63-1346.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Unity prototype</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1394.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手続き型の動作</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の宿の庭遊び</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [詳細](../../usecases/ja/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">斧をかわす見下ろし型RPG</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [詳細](../../usecases/ja/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手続き型生成のネオン街</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1927.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-webgl"></a>
+
+## WebGL (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模擬·Clouds</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [詳細](../../usecases/ja/fz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [詳細](../../usecases/ja/go.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Time travel</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [詳細](../../usecases/ja/gv.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Milky Way</a> · <a href="https://x.com/softpoo">@softpoo</a> · [詳細](../../usecases/ja/vk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [詳細](../../usecases/ja/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">タイルの試し張り</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [詳細](../../usecases/ja/astra-63-1454.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">WebGLゲーム比較</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [詳細](../../usecases/ja/astra-63-1805.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザゲームの描画方式の移行</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [詳細](../../usecases/ja/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城を囲む攻城戦</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [詳細](../../usecases/ja/astra-63-1997.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -762,6 +935,22 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
+<a id="tool-happywan"></a>
+
+## HappyWan (9)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [詳細](../../usecases/ja/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Ensemble tracking shot</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [詳細](../../usecases/ja/astra-63-1279.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Opening credits</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [詳細](../../usecases/ja/astra-63-1418.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MetaHumanの動作</a> · <a href="https://x.com/fal">@fal</a> · [詳細](../../usecases/ja/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">SFコメディ第3話</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [詳細](../../usecases/ja/astra-63-1470.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">幻想映像の色調整</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Log素材の色調整</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">飼い猫を動画の主役に</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [詳細](../../usecases/ja/astra-63-1824.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆の中を移動する長回し</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [詳細](../../usecases/ja/astra-63-1913.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
 <a id="tool-seedance"></a>
 
 ## Seedance (9)
@@ -778,48 +967,18 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-gemini"></a>
+<a id="tool-nano-banana-3"></a>
 
-## Gemini (8)
+## Nano Banana 3 (8)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [詳細](../../usecases/ja/astra-63-1274.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Terrain materials</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [詳細](../../usecases/ja/astra-63-1315.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Comic storyboard</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [詳細](../../usecases/ja/astra-63-1408.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godotの環境構築</a> · <a href="https://x.com/woodlats">@woodlats</a> · [詳細](../../usecases/ja/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ローカル推論の比較</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [詳細](../../usecases/ja/astra-63-1478.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">タコのランゲーム</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">写真1枚から三つの肖像</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [詳細](../../usecases/ja/astra-63-1634.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">モデル修正の比較</a> · <a href="https://x.com/huang18825">@huang18825</a> · [詳細](../../usecases/ja/astra-63-1847.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-happywan"></a>
-
-## HappyWan (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Property tour</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [詳細](../../usecases/ja/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Ensemble tracking shot</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [詳細](../../usecases/ja/astra-63-1279.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Opening credits</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [詳細](../../usecases/ja/astra-63-1418.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MetaHumanの動作</a> · <a href="https://x.com/fal">@fal</a> · [詳細](../../usecases/ja/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">SFコメディ第3話</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [詳細](../../usecases/ja/astra-63-1470.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">幻想映像の色調整</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Log素材の色調整</a> · <a href="https://x.com/axultan">@axultan</a> · [詳細](../../usecases/ja/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">飼い猫を動画の主役に</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [詳細](../../usecases/ja/astra-63-1824.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-unity"></a>
-
-## Unity (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">仲間の追従アニメ · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [詳細](../../usecases/ja/astra-63-157.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [詳細](../../usecases/ja/j9.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [詳細](../../usecases/ja/wi.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Unity study</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [詳細](../../usecases/ja/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Frame continuity</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [詳細](../../usecases/ja/astra-63-1204.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">検証·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [詳細](../../usecases/ja/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Unity prototype</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1394.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手続き型の動作</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の宿の庭遊び</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [詳細](../../usecases/ja/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Character turnarounds</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [詳細](../../usecases/ja/astra-63-1370.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·One-photo Blender</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [詳細](../../usecases/ja/astra-63-1374.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作る音楽映像</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [詳細](../../usecases/ja/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の横スクロール冒険</a> · <a href="https://x.com/agrande">@agrande</a> · [詳細](../../usecases/ja/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">氷のとげのリアルタイム描画</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">都市のPR映像の編集</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [詳細](../../usecases/ja/astra-63-1895.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -837,79 +996,69 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-godot"></a>
-
-## Godot (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Godot aquarium</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [詳細](../../usecases/ja/b0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [詳細](../../usecases/ja/fy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Subway</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [詳細](../../usecases/ja/uy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">歴史風の町並み</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [詳細](../../usecases/ja/astra-63-1461.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">カワウソのスパ</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [詳細](../../usecases/ja/astra-63-1475.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godotの環境構築</a> · <a href="https://x.com/woodlats">@woodlats</a> · [詳細](../../usecases/ja/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">二つの魔法演出</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [詳細](../../usecases/ja/astra-63-1624.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-webgl"></a>
-
-## WebGL (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模擬·Clouds</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [詳細](../../usecases/ja/fz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [詳細](../../usecases/ja/go.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Time travel</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [詳細](../../usecases/ja/gv.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Milky Way</a> · <a href="https://x.com/softpoo">@softpoo</a> · [詳細](../../usecases/ja/vk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [詳細](../../usecases/ja/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">タイルの試し張り</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [詳細](../../usecases/ja/astra-63-1454.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">WebGLゲーム比較</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [詳細](../../usecases/ja/astra-63-1805.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-nano-banana-3"></a>
-
-## Nano Banana 3 (6)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Frame continuity</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [詳細](../../usecases/ja/astra-63-1204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">検証·Foliage palette</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [詳細](../../usecases/ja/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">造形·Character turnarounds</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [詳細](../../usecases/ja/astra-63-1370.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·One-photo Blender</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [詳細](../../usecases/ja/astra-63-1374.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コードで作る音楽映像</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [詳細](../../usecases/ja/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森の横スクロール冒険</a> · <a href="https://x.com/agrande">@agrande</a> · [詳細](../../usecases/ja/astra-63-1769.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-devin"></a>
-
-## Devin (5)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Dungeon RPG</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [詳細](../../usecases/ja/ap.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [詳細](../../usecases/ja/gb.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [詳細](../../usecases/ja/l1.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Agent comparison</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [詳細](../../usecases/ja/astra-63-1222.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠世界の探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [詳細](../../usecases/ja/astra-63-1772.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
 <a id="tool-javascript"></a>
 
-## JavaScript (5)
+## JavaScript (7)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短編·Theo</a> · <a href="https://x.com/dummerspast39">@dummerspast39</a> · [詳細](../../usecases/ja/astra-63-1197.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Canvas tracing</a> · <a href="https://x.com/yzr_koba">@yzr_koba</a> · [詳細](../../usecases/ja/astra-63-1385.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボート操縦</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [詳細](../../usecases/ja/astra-63-1429.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">JavaScriptでライブを再現</a> · <a href="https://x.com/pedroh96">@pedroh96</a> · [詳細](../../usecases/ja/astra-63-1602.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反重力レース</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [詳細](../../usecases/ja/astra-63-1999.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-muse-video-2"></a>
+
+## Muse Video 2 (7)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">氷のとげのリアルタイム描画</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">魔法の光輪のリアルタイム描画</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1877.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動きの間を保った視点変更</a> · <a href="https://x.com/ailker">@ailker</a> · [詳細](../../usecases/ja/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">おもちゃのアニメ2種</a> · <a href="https://x.com/mKLAPPEREN_">@mKLAPPEREN_</a> · [詳細](../../usecases/ja/astra-63-1910.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">1枚の画像から作る短編</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [詳細](../../usecases/ja/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短いシーンの編集と色調整</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [詳細](../../usecases/ja/astra-63-1941.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽に合わせて動く歌詞</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [詳細](../../usecases/ja/astra-63-2037.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-devin"></a>
+
+## Devin (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Dungeon RPG</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [詳細](../../usecases/ja/ap.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [詳細](../../usecases/ja/gb.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">背景·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [詳細](../../usecases/ja/l1.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ゲーム·Agent comparison</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [詳細](../../usecases/ja/astra-63-1222.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠世界の探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [詳細](../../usecases/ja/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ソラリアシティ散策</a> · <a href="https://x.com/notjazii">@notjazii</a> · [詳細](../../usecases/ja/astra-63-1900.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-live2d"></a>
+
+## Live2D (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [詳細](../../usecases/ja/ax.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [詳細](../../usecases/ja/sa.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Live2Dの相棒</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [詳細](../../usecases/ja/astra-63-1431.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">一枚絵から動くアバターへ</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [詳細](../../usecases/ja/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターを動かせるページ</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [詳細](../../usecases/ja/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">着せ替えの操作画面</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [詳細](../../usecases/ja/astra-63-2013.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
 <a id="tool-davinci"></a>
 
-## DaVinci (4)
+## DaVinci (5)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集タイムライン連携 · DaVinci Resolve · MCP</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [詳細](../../usecases/ja/astra-63-348.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Live-action effects</a> · <a href="https://x.com/BenJ_2051">@BenJ_2051</a> · [詳細](../../usecases/ja/astra-63-1291.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Resolveの長尺編集</a> · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · [詳細](../../usecases/ja/astra-63-1741.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MCPを使った動画編集</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [詳細](../../usecases/ja/astra-63-1822.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆のCG映像</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1990.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -924,14 +1073,14 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-live2d"></a>
+<a id="tool-grok"></a>
 
-## Live2D (4)
+## Grok (4)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [詳細](../../usecases/ja/ax.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動作·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [詳細](../../usecases/ja/sa.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Live2Dの相棒</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [詳細](../../usecases/ja/astra-63-1431.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">一枚絵から動くアバターへ</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [詳細](../../usecases/ja/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Monday dance</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [詳細](../../usecases/ja/astra-63-1193.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ベートーヴェンの家</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [詳細](../../usecases/ja/astra-63-1434.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">オースティンの街並み</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [詳細](../../usecases/ja/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">コマンドラインツールの紹介</a> · <a href="https://x.com/brackin">@brackin</a> · [詳細](../../usecases/ja/astra-63-1966.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -945,13 +1094,53 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-grok"></a>
+<a id="tool-c-sharp"></a>
 
-## Grok (3)
+## C# (3)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集·Monday dance</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [詳細](../../usecases/ja/astra-63-1193.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ベートーヴェンの家</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [詳細](../../usecases/ja/astra-63-1434.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">オースティンの街並み</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [詳細](../../usecases/ja/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手続き型の動作</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Windowsで竜に乗る</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [詳細](../../usecases/ja/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手続き型生成のネオン街</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1927.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-fable-5-2"></a>
+
+## Fable 5.2 (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ファンゲームの仕上げ</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [詳細](../../usecases/ja/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆のCG映像</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">将棋対局の再生</a> · <a href="https://x.com/HayattiQ">@HayattiQ</a> · [詳細](../../usecases/ja/astra-63-2039.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-metahuman"></a>
+
+## MetaHuman (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MetaHumanの動作</a> · <a href="https://x.com/fal">@fal</a> · [詳細](../../usecases/ja/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">デジタル人物の表情</a> · <a href="https://x.com/xikhar">@xikhar</a> · [詳細](../../usecases/ja/astra-63-2018.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-midjourney"></a>
+
+## Midjourney (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">1枚の画像から作る短編</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [詳細](../../usecases/ja/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">肖像画の表情アニメ</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [詳細](../../usecases/ja/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blenderで肖像画を動かす</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [詳細](../../usecases/ja/astra-63-2031.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-sumus"></a>
+
+## Sumus (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターと遊べるサイト</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [詳細](../../usecases/ja/astra-63-1793.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターを動かせるページ</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [詳細](../../usecases/ja/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">着せ替えの操作画面</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [詳細](../../usecases/ja/astra-63-2013.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -964,21 +1153,48 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-c-sharp"></a>
+<a id="tool-atlas"></a>
 
-## C# (2)
+## Atlas (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手続き型の動作</a> · <a href="https://x.com/_kzr">@_kzr</a> · [詳細](../../usecases/ja/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Windowsで竜に乗る</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [詳細](../../usecases/ja/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Atlasの製品画像</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [詳細](../../usecases/ja/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">砂漠上空の宇宙船</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [詳細](../../usecases/ja/astra-63-1930.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-metahuman"></a>
+<a id="tool-dots"></a>
 
-## MetaHuman (2)
+## dots (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MetaHumanの動作</a> · <a href="https://x.com/fal">@fal</a> · [詳細](../../usecases/ja/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">サッカー練習場</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [詳細](../../usecases/ja/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">イラストの一括生成</a> · <a href="https://x.com/tetumemo">@tetumemo</a> · [詳細](../../usecases/ja/astra-63-1937.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">腕時計アプリの紹介映像</a> · <a href="https://x.com/victornunez">@victornunez</a> · [詳細](../../usecases/ja/astra-63-1978.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-google-flow"></a>
+
+## Google Flow (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">海辺の椅子</a> · <a href="https://x.com/nicekate8888">@nicekate8888</a> · [詳細](../../usecases/ja/astra-63-2040.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障害物を避ける道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [詳細](../../usecases/ja/astra-63-2048.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-houdini"></a>
+
+## Houdini (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆のCG映像</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障害物を避ける道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [詳細](../../usecases/ja/astra-63-2048.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-popost"></a>
+
+## popost (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集のリズムを再現</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [詳細](../../usecases/ja/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボトルを投げて受ける動作設計</a> · <a href="https://x.com/lanshu">@lanshu</a> · [詳細](../../usecases/ja/astra-63-1956.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -1009,6 +1225,14 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
+<a id="tool-3d-ai-studio"></a>
+
+## 3D AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">鉛筆画風のゲーム世界</a> · <a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · [詳細](../../usecases/ja/astra-63-1983.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
 <a id="tool-ableton-live"></a>
 
 ## Ableton Live (1)
@@ -1017,11 +1241,75 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-atlas"></a>
+<a id="tool-acrylic"></a>
 
-## Atlas (1)
+## Acrylic (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Atlasの製品画像</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [詳細](../../usecases/ja/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメ格闘シーンの動線設計</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [詳細](../../usecases/ja/astra-63-1864.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-bge"></a>
+
+## BGE (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウェブページの意味的な分類</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [詳細](../../usecases/ja/astra-63-2019.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-blockbench"></a>
+
+## Blockbench (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ローポリ生物のテクスチャ</a> · <a href="https://x.com/Ghost773748999">@Ghost773748999</a> · [詳細](../../usecases/ja/astra-63-1886.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-cinetic-v3"></a>
+
+## Cinetic v3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボタンの状態変化</a> · <a href="https://x.com/LexnLin">@LexnLin</a> · [詳細](../../usecases/ja/astra-63-1959.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-comfyui"></a>
+
+## ComfyUI (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆のCG映像</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1990.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-cozyclay"></a>
+
+## CozyClay (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アクションシーンの絵コンテ</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [詳細](../../usecases/ja/astra-63-1894.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-crayon"></a>
+
+## Crayon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ファンゲームの仕上げ</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [詳細](../../usecases/ja/astra-63-1936.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-droid"></a>
+
+## Droid (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奥行きのある川の風景</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [詳細](../../usecases/ja/astra-63-2021.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-esp32"></a>
+
+## ESP32 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">プログラムで光るLEDツリー</a> · <a href="https://x.com/wesbos">@wesbos</a> · [詳細](../../usecases/ja/astra-63-1887.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -1033,11 +1321,51 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
+<a id="tool-gameable"></a>
+
+## Gameable (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">スマホで海中探索</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [詳細](../../usecases/ja/astra-63-1950.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-gemini-neon"></a>
+
+## Gemini Neon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障害物を避ける道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [詳細](../../usecases/ja/astra-63-2048.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-glsl"></a>
+
+## GLSL (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">氷のとげのリアルタイム描画</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [詳細](../../usecases/ja/astra-63-1860.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-google-ai-studio"></a>
+
+## Google AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ボクシングの戦術図解</a> · <a href="https://x.com/4_Ben_Media">@4_Ben_Media</a> · [詳細](../../usecases/ja/astra-63-2041.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
 <a id="tool-home-assistant"></a>
 
 ## Home Assistant (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">画面·Kitchen dashboard</a> · <a href="https://x.com/jarradgrigg">@jarradgrigg</a> · [詳細](../../usecases/ja/astra-63-1380.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-humanoit"></a>
+
+## Humanoit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">足の解剖模型</a> · <a href="https://x.com/azakhary">@azakhary</a> · [詳細](../../usecases/ja/astra-63-1974.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -1049,11 +1377,75 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
+<a id="tool-kicad"></a>
+
+## KiCad (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">USBハブの基板レイアウト比較</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [詳細](../../usecases/ja/astra-63-2051.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-kirino-go"></a>
+
+## Kirino Go (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">6輪カートレース</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [詳細](../../usecases/ja/astra-63-1905.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-magi-2"></a>
+
+## Magi-2 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">都市のPR映像の編集</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [詳細](../../usecases/ja/astra-63-1895.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-mapanything"></a>
+
+## MapAnything (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動きの間を保った視点変更</a> · <a href="https://x.com/ailker">@ailker</a> · [詳細](../../usecases/ja/astra-63-1902.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-mediapipe"></a>
+
+## MediaPipe (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動きの間を保った視点変更</a> · <a href="https://x.com/ailker">@ailker</a> · [詳細](../../usecases/ja/astra-63-1902.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-minilm"></a>
+
+## MiniLM (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウェブページの意味的な分類</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [詳細](../../usecases/ja/astra-63-2019.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-minimax-h3"></a>
+
+## MiniMax H3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">周回動画から作る立体肖像</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [詳細](../../usecases/ja/astra-63-1923.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
 <a id="tool-minimax-m4"></a>
 
 ## MiniMax M4 (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Astraの絵コンテとMiniMax M4の映像</a> · <a href="https://x.com/alin_zone">@alin_zone</a> · [詳細](../../usecases/ja/astra-63-1518.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-mondo-s-nico"></a>
+
+## Mondo Sónico (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障害物を避ける道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [詳細](../../usecases/ja/astra-63-2048.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -1073,6 +1465,14 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
+<a id="tool-nano-banana"></a>
+
+## Nano Banana (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
 <a id="tool-novelai"></a>
 
 ## NovelAI (1)
@@ -1081,11 +1481,59 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
-<a id="tool-popost"></a>
+<a id="tool-omarchy"></a>
 
-## popost (1)
+## Omarchy (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">編集のリズムを再現</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [詳細](../../usecases/ja/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ノルウェー民話の壁紙</a> · <a href="https://x.com/iamdothash">@iamdothash</a> · [詳細](../../usecases/ja/astra-63-1970.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-openstreetmap"></a>
+
+## OpenStreetMap (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャンディ湖の散策</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [詳細](../../usecases/ja/astra-63-1991.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-poly-haven"></a>
+
+## Poly Haven (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ウイングスーツ飛行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [詳細](../../usecases/ja/astra-63-1955.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-runway"></a>
+
+## Runway (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">雨粒に隠された伏線</a> · <a href="https://x.com/LucBerkefeld">@LucBerkefeld</a> · [詳細](../../usecases/ja/astra-63-2015.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-safari"></a>
+
+## Safari (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">スマホで見る椅子の立体模型</a> · <a href="https://x.com/psantloki">@psantloki</a> · [詳細](../../usecases/ja/astra-63-1961.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-seed-audio"></a>
+
+## Seed Audio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">都市のPR映像の編集</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [詳細](../../usecases/ja/astra-63-1895.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-spline"></a>
+
+## Spline (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山道のトレイルラン</a> · <a href="https://x.com/gaborpribek">@gaborpribek</a> · [詳細](../../usecases/ja/astra-63-1980.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -1094,14 +1542,6 @@
 ## Strudel (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音楽付きのサンフランシスコ空撮 · Blender · Strudel</a> · <a href="https://x.com/jake11moran">@jake11moran</a> · [詳細](../../usecases/ja/astra-63-219.md)
-
-[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
-
-<a id="tool-sumus"></a>
-
-## Sumus (1)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">キャラクターと遊べるサイト</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [詳細](../../usecases/ja/astra-63-1793.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
@@ -1121,10 +1561,58 @@
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
 
+<a id="tool-synth1"></a>
+
+## Synth1 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Synth1での耳コピ</a> · <a href="https://x.com/senba_pH08">@senba_pH08</a> · [詳細](../../usecases/ja/astra-63-1940.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
 <a id="tool-topaz"></a>
 
 ## Topaz (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">アニメのコマ修正</a> · <a href="https://x.com/azed_ai">@azed_ai</a> · [詳細](../../usecases/ja/astra-63-1778.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-trellis"></a>
+
+## Trellis (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">群衆のCG映像</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [詳細](../../usecases/ja/astra-63-1990.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-tscircuit"></a>
+
+## tscircuit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">USBハブの基板レイアウト比較</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [詳細](../../usecases/ja/astra-63-2051.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-upernet"></a>
+
+## UPerNet (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">動きの間を保った視点変更</a> · <a href="https://x.com/ailker">@ailker</a> · [詳細](../../usecases/ja/astra-63-1902.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-vrchat"></a>
+
+## VRChat (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ネオン街の照明</a> · <a href="https://x.com/Mori_vrc">@Mori_vrc</a> · [詳細](../../usecases/ja/astra-63-1962.md)
+
+[← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)
+
+<a id="tool-web-audio-api"></a>
+
+## Web Audio API (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">ブラウザ障害物レース</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [詳細](../../usecases/ja/astra-63-1933.md)
 
 [← 一覧に戻る](../../README_ja.md#menu) · [🛠 ツール別に探す](../../README_ja.md#astra-63-tools)

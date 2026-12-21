@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### [MV剪輯·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@starlight_ueno](https://x.com/starlight_ueno))
 
-[返回畫廊](../../README_zh-TW.md#case-701) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [查看原文](https://x.com/starlight_ueno/status/2131775890766127299) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

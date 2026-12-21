@@ -1,7 +1,7 @@
 <a id="case-414"></a>
 ### [音乐·和弦分析](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@kenjisuzuki_](https://x.com/kenjisuzuki_))
 
-[返回画廊](../../README_zh-CN.md#case-414) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-audio.md#case-414) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/kenjisuzuki_/status/2131936197815746962) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### [Montage·Astra](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@blueemi99](https://x.com/blueemi99))
 
-[Retour à la galerie](../../README_fr.md#case-593) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/blueemi99/status/2131817670559625458) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

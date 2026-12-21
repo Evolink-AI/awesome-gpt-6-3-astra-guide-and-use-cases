@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### [Video düzenleme·Astra](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@blueemi99](https://x.com/blueemi99))
 
-[Galeriye dön](../../README_tr.md#case-593) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/blueemi99/status/2131817670559625458) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

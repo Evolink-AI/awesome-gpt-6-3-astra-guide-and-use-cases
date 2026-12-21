@@ -1,7 +1,7 @@
 <a id="case-593"></a>
 ### [編集·Astra](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@blueemi99](https://x.com/blueemi99))
 
-[一覧に戻る](../../README_ja.md#case-593) · GPT-6.3 Astra
+[一覧に戻る](../../gallery/ja/astra-63-cut.md#case-593) · GPT-6.3 Astra
 
 [元の投稿](https://x.com/blueemi99/status/2131817670559625458) · **[API を使う](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

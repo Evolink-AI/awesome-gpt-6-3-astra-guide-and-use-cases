@@ -1,7 +1,7 @@
 <a id="case-385"></a>
 ### [Juego·Dungeon RPG](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@jaredpalmer](https://x.com/jaredpalmer))
 
-[Volver a la galería](../../README_es.md#case-385) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-play.md#case-385) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/jaredpalmer/status/2131972126441959773) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

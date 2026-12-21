@@ -1,7 +1,7 @@
 <a id="case-1063"></a>
 ### [Bildstudie·Brush](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (von [@yygqdkqk](https://x.com/yygqdkqk))
 
-[Zur Galerie](../../README_de.md#case-1063) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-art.md#case-1063) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/yygqdkqk/status/2131624025097203743) · **[API nutzen](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

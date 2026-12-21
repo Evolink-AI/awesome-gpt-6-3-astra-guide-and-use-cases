@@ -1,7 +1,7 @@
 <a id="case-1063"></a>
 ### [미술·Brush](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (제작자 [@yygqdkqk](https://x.com/yygqdkqk))
 
-[갤러리로 돌아가기](../../README_ko.md#case-1063) · GPT-6.3 Astra
+[갤러리로 돌아가기](../../gallery/ko/astra-63-art.md#case-1063) · GPT-6.3 Astra
 
 [원본 게시물](https://x.com/yygqdkqk/status/2131624025097203743) · **[API 사용](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

@@ -1,7 +1,7 @@
 <a id="case-698"></a>
 ### [Клип Beat sync](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@cocktailpeanut](https://x.com/cocktailpeanut))
 
-[К галерее](../../README_ru.md#case-698) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-cut.md#case-698) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/cocktailpeanut/status/2131776862833811569) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

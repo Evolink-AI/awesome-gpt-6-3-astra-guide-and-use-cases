@@ -1,7 +1,7 @@
 <a id="case-423"></a>
 ### [Interface·Butterfly Atlas](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@DeryaTR_](https://x.com/DeryaTR_))
 
-[Retour à la galerie](../../README_fr.md#case-423) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-visual.md#case-423) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/DeryaTR_/status/2131924562853921185) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

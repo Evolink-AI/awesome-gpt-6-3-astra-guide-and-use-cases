@@ -6,7 +6,7 @@
 
 <a id="tool-blender"></a>
 
-## Blender (183)
+## Blender (208)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">多视角雕塑上色 · Blender · 13×</a> · <a href="https://x.com/andreysuperior">@andreysuperior</a> · [详情](../../usecases/zh-CN/astra-63-147.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">晶圆厂第一人称漫游 · TSMC · Blender</a> · <a href="https://x.com/0interestrates">@0interestrates</a> · [详情](../../usecases/zh-CN/astra-63-158.md)
@@ -191,12 +191,37 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">三维脑部结构动画</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [详情](../../usecases/zh-CN/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索原型</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [详情](../../usecases/zh-CN/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">班夫湖景重建</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [详情](../../usecases/zh-CN/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作分镜与镜头节奏</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [详情](../../usecases/zh-CN/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">面部表情关键帧</a> · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · [详情](../../usecases/zh-CN/astra-63-1865.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">怪兽攻击动作</a> · <a href="https://x.com/vivichan_dev">@vivichan_dev</a> · [详情](../../usecases/zh-CN/astra-63-1896.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">废村步行路线</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [详情](../../usecases/zh-CN/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">日光城漫游</a> · <a href="https://x.com/notjazii">@notjazii</a> · [详情](../../usecases/zh-CN/astra-63-1900.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">换机位保留动作节奏</a> · <a href="https://x.com/ailker">@ailker</a> · [详情](../../usecases/zh-CN/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">六轮卡丁车</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [详情](../../usecases/zh-CN/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">俯视角战斗闪避</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [详情](../../usecases/zh-CN/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">人群长镜头调度</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [详情](../../usecases/zh-CN/astra-63-1913.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">旅行车的活动部件</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [详情](../../usecases/zh-CN/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠上空的飞船</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [详情](../../usecases/zh-CN/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">含元殿数字复原</a> · <a href="https://x.com/heydengai">@heydengai</a> · [详情](../../usecases/zh-CN/astra-63-1943.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">肖像的面部动画</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [详情](../../usecases/zh-CN/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">抛瓶和接瓶动作预演</a> · <a href="https://x.com/lanshu">@lanshu</a> · [详情](../../usecases/zh-CN/astra-63-1956.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手柄摇杆特写</a> · <a href="https://x.com/robbietilton">@robbietilton</a> · [详情](../../usecases/zh-CN/astra-63-1972.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">石窟神庙的开凿过程</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [详情](../../usecases/zh-CN/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字群像场面</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动画片段的局部调整</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [详情](../../usecases/zh-CN/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山谷策略游戏原型</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [详情](../../usecases/zh-CN/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">雾气中的光轨</a> · <a href="https://x.com/dustinhollywood">@dustinhollywood</a> · [详情](../../usecases/zh-CN/astra-63-2010.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">湖畔多人漫游</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [详情](../../usecases/zh-CN/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">静态背景与河谷前景</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [详情](../../usecases/zh-CN/astra-63-2021.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从肖像到面部动画</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [详情](../../usecases/zh-CN/astra-63-2031.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">候机时的第一视角</a> · <a href="https://x.com/creatine_cycle">@creatine_cycle</a> · [详情](../../usecases/zh-CN/astra-63-2035.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同一件道具的双引擎渲染</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [详情](../../usecases/zh-CN/astra-63-2050.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-three-js"></a>
 
-## Three.js (115)
+## Three.js (135)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">风暴中的城市游戏 · Blender</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-159.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">暗黑教堂角色扮演游戏 · Three.js</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-161.md)
@@ -313,12 +338,32 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">浏览器角色编辑器</a> · <a href="https://x.com/azakhary">@azakhary</a> · [详情](../../usecases/zh-CN/astra-63-1776.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">在平行世界间穿梭</a> · <a href="https://x.com/konstipaulus">@konstipaulus</a> · [详情](../../usecases/zh-CN/astra-63-1779.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">倒置霓虹城市</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">飞龙俯冲</a> · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · [详情](../../usecases/zh-CN/astra-63-1862.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奇幻乐园的瀑布与城堡</a> · <a href="https://x.com/MengTo">@MengTo</a> · [详情](../../usecases/zh-CN/astra-63-1870.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">六轮卡丁车</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [详情](../../usecases/zh-CN/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">乡村公路驾驶</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [详情](../../usecases/zh-CN/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同人动作游戏细节调整</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [详情](../../usecases/zh-CN/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">冰岛上空的飞行游戏</a> · <a href="https://x.com/olafurns">@olafurns</a> · [详情](../../usecases/zh-CN/astra-63-1949.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">移动浏览器中的水下探索</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [详情](../../usecases/zh-CN/astra-63-1950.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">翼装飞行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [详情](../../usecases/zh-CN/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街机投篮</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [详情](../../usecases/zh-CN/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时法术特效</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [详情](../../usecases/zh-CN/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">足部解剖模型</a> · <a href="https://x.com/azakhary">@azakhary</a> · [详情](../../usecases/zh-CN/astra-63-1974.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">石窟神庙的开凿过程</a> · <a href="https://x.com/janag0uda">@janag0uda</a> · [详情](../../usecases/zh-CN/astra-63-1979.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫游康提湖畔</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [详情](../../usecases/zh-CN/astra-63-1991.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城墙攻防场景</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [详情](../../usecases/zh-CN/astra-63-1997.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反重力竞速</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [详情](../../usecases/zh-CN/astra-63-1999.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">风暴海面的实时模拟</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [详情](../../usecases/zh-CN/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">湖畔多人漫游</a> · <a href="https://x.com/aunnieonchain">@aunnieonchain</a> · [详情](../../usecases/zh-CN/astra-63-2020.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">海底古蜀探索</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [详情](../../usecases/zh-CN/astra-63-2022.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同一件道具的双引擎渲染</a> · <a href="https://x.com/shmopixbzn">@shmopixbzn</a> · [详情](../../usecases/zh-CN/astra-63-2050.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-codex"></a>
 
-## Codex (62)
+## Codex (66)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">设计插件生成虚拟形象 · VRM · Codex</a> · <a href="https://x.com/hajimetwi3">@hajimetwi3</a> · [详情](../../usecases/zh-CN/astra-63-214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">卢浮宫金字塔 · Blender · Codex</a> · <a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · [详情](../../usecases/zh-CN/astra-63-218.md)
@@ -382,12 +427,16 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">多角度角色建模</a> · <a href="https://x.com/dycwjb5992363">@dycwjb5992363</a> · [详情](../../usecases/zh-CN/astra-63-1802.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">三维脑部结构动画</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [详情](../../usecases/zh-CN/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">视频节奏与结构重剪</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [详情](../../usecases/zh-CN/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">六轮卡丁车</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [详情](../../usecases/zh-CN/astra-63-1905.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从环绕视频到人像模型</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [详情](../../usecases/zh-CN/astra-63-1923.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">风暴海面的实时模拟</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [详情](../../usecases/zh-CN/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">仓储超市购物任务</a> · <a href="https://x.com/ramonable">@ramonable</a> · [详情](../../usecases/zh-CN/astra-63-2043.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-c-plus-plus"></a>
 
-## C++ (34)
+## C++ (41)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">19 个纯渲染镜头 · C++</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [详情](../../usecases/zh-CN/astra-63-169.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用城市动画叙事 · C++</a> · <a href="https://x.com/petergostev">@petergostev</a> · [详情](../../usecases/zh-CN/astra-63-363.md)
@@ -423,52 +472,64 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">黑洞与代码配乐</a> · <a href="https://x.com/itsmarinasid">@itsmarinasid</a> · [详情](../../usecases/zh-CN/astra-63-1784.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码渲染的科幻短片</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/astra-63-1838.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">班夫湖景重建</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [详情](../../usecases/zh-CN/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用 C++ 制作的动画短片</a> · <a href="https://x.com/davelee">@davelee</a> · [详情](../../usecases/zh-CN/astra-63-1876.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">高架运河港口</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色表情检查工具</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [详情](../../usecases/zh-CN/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从照片重建恶魔岛</a> · <a href="https://x.com/0xmts">@0xmts</a> · [详情](../../usecases/zh-CN/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">港口上方的山城</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-2014.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">连续镜头中的人物动作</a> · <a href="https://x.com/georgevibing">@georgevibing</a> · [详情](../../usecases/zh-CN/astra-63-2023.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">田园村落的漫游镜头</a> · <a href="https://x.com/ashen_one">@ashen_one</a> · [详情](../../usecases/zh-CN/astra-63-2032.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-higgsfield"></a>
+<a id="tool-unreal-engine"></a>
 
-## Higgsfield (33)
+## Unreal Engine (38)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">宇宙的十种尺度 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-178.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用沙粒呈现振动 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-185.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水边角色动画 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-194.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街区视角的城市 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">桥梁光照与反射 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-238.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网球触网瞬间 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-244.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">线框到渲染成片 · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码编排动作戏 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-326.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码制作运镜 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/en.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MV剪辑·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [详情](../../usecases/zh-CN/h6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·纽约</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/rk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/s2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·车漆</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/s4.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模拟·天气</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/sg.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·材质</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/su.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·伊斯坦布尔变迁</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [详情](../../usecases/zh-CN/astra-63-1221.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·房屋导览</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [详情](../../usecases/zh-CN/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·有声漫画</a> · <a href="https://x.com/mqasem">@mqasem</a> · [详情](../../usecases/zh-CN/astra-63-1390.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画页转动画</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [详情](../../usecases/zh-CN/astra-63-1437.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从分格到首尾帧</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [详情](../../usecases/zh-CN/astra-63-1438.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">打斗漫画原稿</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [详情](../../usecases/zh-CN/astra-63-1442.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色漫画的动画对照</a> · <a href="https://x.com/monokern">@monokern</a> · [详情](../../usecases/zh-CN/astra-63-1443.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">分镜原稿与动画</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1462.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色短片节奏重剪</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [详情](../../usecases/zh-CN/astra-63-1514.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画原画与动画预览</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1546.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跳跃动作分格</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [详情](../../usecases/zh-CN/astra-63-1570.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">镜中舞者漫画</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [详情](../../usecases/zh-CN/astra-63-1583.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blender 连续镜头短片</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/astra-63-1618.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">调整动作镜头的插帧</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [详情](../../usecases/zh-CN/astra-63-1633.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奇幻短片调色</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">为低对比度素材调色</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码渲染的科幻短片</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">直播制作赛车游戏 · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [详情](../../usecases/zh-CN/astra-63-168.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·多人合作</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [详情](../../usecases/zh-CN/er.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [详情](../../usecases/zh-CN/gz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [详情](../../usecases/zh-CN/i2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·游戏实录</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [详情](../../usecases/zh-CN/astra-63-1214.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·第三人称策略</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [详情](../../usecases/zh-CN/astra-63-1219.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·赛博朋克</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [详情](../../usecases/zh-CN/astra-63-1249.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·虚幻引擎与Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1268.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·虚幻引擎制作</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·通宵开发</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [详情](../../usecases/zh-CN/astra-63-1299.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色动作提取</a> · <a href="https://x.com/fal">@fal</a> · [详情](../../usecases/zh-CN/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎制作拆解</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山谷环境渲染</a> · <a href="https://x.com/rewind02">@rewind02</a> · [详情](../../usecases/zh-CN/astra-63-1485.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">末日街道场景</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [详情](../../usecases/zh-CN/astra-63-1496.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎短片预览</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [详情](../../usecases/zh-CN/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">机械角色时雨</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [详情](../../usecases/zh-CN/astra-63-1521.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏场景技术演示</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市环境迁移到浏览器</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [详情](../../usecases/zh-CN/astra-63-1569.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">活体小镇</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [详情](../../usecases/zh-CN/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">大型机械环境的布光</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1609.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">极端天气生存演示</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [详情](../../usecases/zh-CN/astra-63-1614.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用镜头反推公寓布局</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [详情](../../usecases/zh-CN/astra-63-1617.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">机械犬与蒸汽朋克街道</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [详情](../../usecases/zh-CN/astra-63-1627.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">古代战场游戏制作过程</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [详情](../../usecases/zh-CN/astra-63-1716.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市街区驾驶演示</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">异星前哨探索</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [详情](../../usecases/zh-CN/astra-63-1761.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森林横版冒险</a> · <a href="https://x.com/agrande">@agrande</a> · [详情](../../usecases/zh-CN/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠世界探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [详情](../../usecases/zh-CN/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山谷中的古城</a> · <a href="https://x.com/rewind02">@rewind02</a> · [详情](../../usecases/zh-CN/astra-63-1777.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">可步行的蒸汽朋克城市</a> · <a href="https://x.com/rewind02">@rewind02</a> · [详情](../../usecases/zh-CN/astra-63-1796.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索原型</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [详情](../../usecases/zh-CN/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">废村步行路线</a> · <a href="https://x.com/keisuko_ue">@keisuko_ue</a> · [详情](../../usecases/zh-CN/astra-63-1897.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">乡村公路驾驶</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [详情](../../usecases/zh-CN/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跨引擎移植游戏</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [详情](../../usecases/zh-CN/astra-63-2004.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山谷策略游戏原型</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [详情](../../usecases/zh-CN/astra-63-2005.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字人的表情变化</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-2018.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同一场景的双引擎渲染</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [详情](../../usecases/zh-CN/astra-63-2024.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-python"></a>
 
-## Python (33)
+## Python (35)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [详情](../../usecases/zh-CN/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">音乐·Moth Relay</a> · <a href="https://x.com/jessi_cata">@jessi_cata</a> · [详情](../../usecases/zh-CN/d0.md)
@@ -503,51 +564,55 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">三维脑部结构动画</a> · <a href="https://x.com/DamianoNotes">@DamianoNotes</a> · [详情](../../usecases/zh-CN/astra-63-1807.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索原型</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [详情](../../usecases/zh-CN/astra-63-1826.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">班夫湖景重建</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [详情](../../usecases/zh-CN/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠上空的飞船</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [详情](../../usecases/zh-CN/astra-63-1930.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网站内容聚类图</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [详情](../../usecases/zh-CN/astra-63-2019.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-unreal-engine"></a>
+<a id="tool-higgsfield"></a>
 
-## Unreal Engine (32)
+## Higgsfield (34)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">直播制作赛车游戏 · Unreal Engine 5.9</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [详情](../../usecases/zh-CN/astra-63-168.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·多人合作</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [详情](../../usecases/zh-CN/er.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Log Horizon</a> · <a href="https://x.com/Arm4x">@Arm4x</a> · [详情](../../usecases/zh-CN/gz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Total War</a> · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · [详情](../../usecases/zh-CN/i2.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·游戏实录</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [详情](../../usecases/zh-CN/astra-63-1214.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·第三人称策略</a> · <a href="https://x.com/MaximFoulquier">@MaximFoulquier</a> · [详情](../../usecases/zh-CN/astra-63-1219.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·赛博朋克</a> · <a href="https://x.com/everestchris6">@everestchris6</a> · [详情](../../usecases/zh-CN/astra-63-1249.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·虚幻引擎与Blender</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1268.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·虚幻引擎制作</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1285.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·通宵开发</a> · <a href="https://x.com/anstapnever">@anstapnever</a> · [详情](../../usecases/zh-CN/astra-63-1299.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色动作提取</a> · <a href="https://x.com/fal">@fal</a> · [详情](../../usecases/zh-CN/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎制作拆解</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山谷环境渲染</a> · <a href="https://x.com/rewind02">@rewind02</a> · [详情](../../usecases/zh-CN/astra-63-1485.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">末日街道场景</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [详情](../../usecases/zh-CN/astra-63-1496.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎短片预览</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [详情](../../usecases/zh-CN/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">机械角色时雨</a> · <a href="https://x.com/akakuma0219">@akakuma0219</a> · [详情](../../usecases/zh-CN/astra-63-1521.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏场景技术演示</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市环境迁移到浏览器</a> · <a href="https://x.com/real_n3o">@real_n3o</a> · [详情](../../usecases/zh-CN/astra-63-1569.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">活体小镇</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [详情](../../usecases/zh-CN/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">大型机械环境的布光</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1609.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">极端天气生存演示</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [详情](../../usecases/zh-CN/astra-63-1614.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用镜头反推公寓布局</a> · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · [详情](../../usecases/zh-CN/astra-63-1617.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">机械犬与蒸汽朋克街道</a> · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · [详情](../../usecases/zh-CN/astra-63-1627.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">古代战场游戏制作过程</a> · <a href="https://x.com/xingbugengming">@xingbugengming</a> · [详情](../../usecases/zh-CN/astra-63-1716.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市街区驾驶演示</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-1729.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">异星前哨探索</a> · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · [详情](../../usecases/zh-CN/astra-63-1761.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森林横版冒险</a> · <a href="https://x.com/agrande">@agrande</a> · [详情](../../usecases/zh-CN/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠世界探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [详情](../../usecases/zh-CN/astra-63-1772.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山谷中的古城</a> · <a href="https://x.com/rewind02">@rewind02</a> · [详情](../../usecases/zh-CN/astra-63-1777.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">可步行的蒸汽朋克城市</a> · <a href="https://x.com/rewind02">@rewind02</a> · [详情](../../usecases/zh-CN/astra-63-1796.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">深海探索原型</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [详情](../../usecases/zh-CN/astra-63-1826.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">宇宙的十种尺度 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-178.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用沙粒呈现振动 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-185.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水边角色动画 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-194.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街区视角的城市 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-204.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">桥梁光照与反射 · Higgsfield</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-238.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网球触网瞬间 · Higgsfield</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-244.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">线框到渲染成片 · Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/astra-63-285.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码编排动作戏 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-326.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码制作运镜 · Higgsfield</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Three.js</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/en.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">MV剪辑·Python</a> · <a href="https://x.com/Opi">@Opi</a> · [详情](../../usecases/zh-CN/h6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·纽约</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/rk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Blender</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/s2.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·车漆</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/s4.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模拟·天气</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/sg.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·材质</a> · <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · [详情](../../usecases/zh-CN/su.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·伊斯坦布尔变迁</a> · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · [详情](../../usecases/zh-CN/astra-63-1221.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·房屋导览</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [详情](../../usecases/zh-CN/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·有声漫画</a> · <a href="https://x.com/mqasem">@mqasem</a> · [详情](../../usecases/zh-CN/astra-63-1390.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画页转动画</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [详情](../../usecases/zh-CN/astra-63-1437.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从分格到首尾帧</a> · <a href="https://x.com/sulfursz">@sulfursz</a> · [详情](../../usecases/zh-CN/astra-63-1438.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">打斗漫画原稿</a> · <a href="https://x.com/thewahkeen">@thewahkeen</a> · [详情](../../usecases/zh-CN/astra-63-1442.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色漫画的动画对照</a> · <a href="https://x.com/monokern">@monokern</a> · [详情](../../usecases/zh-CN/astra-63-1443.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">分镜原稿与动画</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1462.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色短片节奏重剪</a> · <a href="https://x.com/RockzAiLab">@RockzAiLab</a> · [详情](../../usecases/zh-CN/astra-63-1514.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画原画与动画预览</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1546.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跳跃动作分格</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [详情](../../usecases/zh-CN/astra-63-1570.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">镜中舞者漫画</a> · <a href="https://x.com/madmadhere">@madmadhere</a> · [详情](../../usecases/zh-CN/astra-63-1583.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Blender 连续镜头短片</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/astra-63-1618.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">调整动作镜头的插帧</a> · <a href="https://x.com/suji_pop">@suji_pop</a> · [详情](../../usecases/zh-CN/astra-63-1633.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奇幻短片调色</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">为低对比度素材调色</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用代码渲染的科幻短片</a> · <a href="https://x.com/chetaslua">@chetaslua</a> · [详情](../../usecases/zh-CN/astra-63-1838.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片剪辑与统一调色</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1941.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-suno"></a>
 
-## Suno (26)
+## Suno (29)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跟随歌曲风格剪辑 · Suno</a> · <a href="https://x.com/turingou">@turingou</a> · [详情](../../usecases/zh-CN/astra-63-175.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">三种音乐实验 · Suno</a> · <a href="https://x.com/minchoi">@minchoi</a> · [详情](../../usecases/zh-CN/astra-63-316.md)
@@ -575,37 +640,15 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色歌曲的策划与剪辑</a> · <a href="https://x.com/H_u_l_o_p">@H_u_l_o_p</a> · [详情](../../usecases/zh-CN/astra-63-1662.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市街道探索原型</a> · <a href="https://x.com/guruten2012">@guruten2012</a> · [详情](../../usecases/zh-CN/astra-63-1714.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">钢琴故事短片</a> · <a href="https://x.com/Tohru2222">@Tohru2222</a> · [详情](../../usecases/zh-CN/astra-63-1846.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-html"></a>
-
-## HTML (18)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·一夜完成的游戏</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [详情](../../usecases/zh-CN/astra-63-1248.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·短时创作</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [详情](../../usecases/zh-CN/astra-63-1287.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·多智能体协同</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [详情](../../usecases/zh-CN/astra-63-1322.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模拟·攻城场景</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [详情](../../usecases/zh-CN/astra-63-1342.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·开放世界</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-1358.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·自由漫游</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [详情](../../usecases/zh-CN/astra-63-1359.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·单文件三维游戏</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [详情](../../usecases/zh-CN/astra-63-1364.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">单文件随机地牢</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [详情](../../usecases/zh-CN/astra-63-1499.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">电脑主机交互拆解</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [详情](../../usecases/zh-CN/astra-63-1519.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">科幻生存游戏原型</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-1536.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">章鱼跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">代码驱动的音乐视频</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [详情](../../usecases/zh-CN/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">单文件自行车游戏</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [详情](../../usecases/zh-CN/astra-63-1616.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">小恐龙跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1643.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">折叠地图改变街道</a> · <a href="https://x.com/superalesha">@superalesha</a> · [详情](../../usecases/zh-CN/astra-63-1709.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">在垂直水道上开快艇</a> · <a href="https://x.com/superalesha">@superalesha</a> · [详情](../../usecases/zh-CN/astra-63-1731.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">骑龙飞越中世纪城市</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-1747.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">单文件奇幻世界</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [详情](../../usecases/zh-CN/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">物理建模乐队</a> · <a href="https://x.com/fuoeba">@fuoeba</a> · [详情](../../usecases/zh-CN/astra-63-1908.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跟随配乐的镜头切换</a> · <a href="https://x.com/super_bonochin">@super_bonochin</a> · [详情](../../usecases/zh-CN/astra-63-1922.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跟随音乐跳动的歌词</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [详情](../../usecases/zh-CN/astra-63-2037.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-kling"></a>
 
-## Kling (18)
+## Kling (26)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·风格实验</a> · <a href="https://x.com/akuai33">@akuai33</a> · [详情](../../usecases/zh-CN/astra-63-1386.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫画页转动画</a> · <a href="https://x.com/NiphermeDave">@NiphermeDave</a> · [详情](../../usecases/zh-CN/astra-63-1437.md)
@@ -625,12 +668,20 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">放大后的逐帧修整</a> · <a href="https://x.com/aimikoda">@aimikoda</a> · [详情](../../usecases/zh-CN/astra-63-1803.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用自家猫替换短片主角</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [详情](../../usecases/zh-CN/astra-63-1824.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">修补动画画面</a> · <a href="https://x.com/PocketScreenAI">@PocketScreenAI</a> · [详情](../../usecases/zh-CN/astra-63-1825.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作分镜与镜头节奏</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [详情](../../usecases/zh-CN/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">社交账号的动画片头</a> · <a href="https://x.com/XMihura">@XMihura</a> · [详情](../../usecases/zh-CN/astra-63-1880.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作戏分镜</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [详情](../../usecases/zh-CN/astra-63-1894.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奇幻动画的角色设定</a> · <a href="https://x.com/DantaroDanstar">@DantaroDanstar</a> · [详情](../../usecases/zh-CN/astra-63-1912.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时法术特效</a> · <a href="https://x.com/BlendiByl">@BlendiByl</a> · [详情](../../usecases/zh-CN/astra-63-1969.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从分镜到动作镜头</a> · <a href="https://x.com/benyuls">@benyuls</a> · [详情](../../usecases/zh-CN/astra-63-1986.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动画片段的局部调整</a> · <a href="https://x.com/InizioAnime">@InizioAnime</a> · [详情](../../usecases/zh-CN/astra-63-1998.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">九十帧动画修整</a> · <a href="https://x.com/yachimat_manga">@yachimat_manga</a> · [详情](../../usecases/zh-CN/astra-63-2036.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-webgpu"></a>
 
-## WebGPU (17)
+## WebGPU (22)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">高楼人群模拟 · WebGPU</a> · <a href="https://x.com/dreamwieber">@dreamwieber</a> · [详情](../../usecases/zh-CN/astra-63-142.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·Cat · Three.js</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [详情](../../usecases/zh-CN/aq.md)
@@ -649,12 +700,44 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">五种渲染方案下的山体雕塑</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [详情](../../usecases/zh-CN/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">雪中温泉小镇漫游</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-1653.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">倒置霓虹城市</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-1840.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">商场的不同光照</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [详情](../../usecases/zh-CN/astra-63-1925.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">浏览器游戏的渲染迁移</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [详情](../../usecases/zh-CN/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">风暴海面的实时模拟</a> · <a href="https://x.com/chetanankola">@chetanankola</a> · [详情](../../usecases/zh-CN/astra-63-2016.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同一场景的双引擎渲染</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [详情](../../usecases/zh-CN/astra-63-2024.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水光映照的室内空间</a> · <a href="https://x.com/Dimillian">@Dimillian</a> · [详情](../../usecases/zh-CN/astra-63-2030.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-html"></a>
+
+## HTML (20)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·一夜完成的游戏</a> · <a href="https://x.com/boneGPT">@boneGPT</a> · [详情](../../usecases/zh-CN/astra-63-1248.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·短时创作</a> · <a href="https://x.com/AwesomeNintend0">@AwesomeNintend0</a> · [详情](../../usecases/zh-CN/astra-63-1287.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·多智能体协同</a> · <a href="https://x.com/RezAIT00">@RezAIT00</a> · [详情](../../usecases/zh-CN/astra-63-1322.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模拟·攻城场景</a> · <a href="https://x.com/RyanSael">@RyanSael</a> · [详情](../../usecases/zh-CN/astra-63-1342.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·开放世界</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-1358.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·自由漫游</a> · <a href="https://x.com/ish_creative">@ish_creative</a> · [详情](../../usecases/zh-CN/astra-63-1359.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·单文件三维游戏</a> · <a href="https://x.com/masahirochaen">@masahirochaen</a> · [详情](../../usecases/zh-CN/astra-63-1364.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">单文件随机地牢</a> · <a href="https://x.com/rafaelrabl">@rafaelrabl</a> · [详情](../../usecases/zh-CN/astra-63-1499.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">电脑主机交互拆解</a> · <a href="https://x.com/Mmdrezafl">@Mmdrezafl</a> · [详情](../../usecases/zh-CN/astra-63-1519.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">科幻生存游戏原型</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-1536.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">章鱼跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">代码驱动的音乐视频</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [详情](../../usecases/zh-CN/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">单文件自行车游戏</a> · <a href="https://x.com/melmetalmcat">@melmetalmcat</a> · [详情](../../usecases/zh-CN/astra-63-1616.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">小恐龙跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1643.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">折叠地图改变街道</a> · <a href="https://x.com/superalesha">@superalesha</a> · [详情](../../usecases/zh-CN/astra-63-1709.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">在垂直水道上开快艇</a> · <a href="https://x.com/superalesha">@superalesha</a> · [详情](../../usecases/zh-CN/astra-63-1731.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">骑龙飞越中世纪城市</a> · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · [详情](../../usecases/zh-CN/astra-63-1747.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">单文件奇幻世界</a> · <a href="https://x.com/satyaXBT">@satyaXBT</a> · [详情](../../usecases/zh-CN/astra-63-1833.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">路灯下堆雪人</a> · <a href="https://x.com/evanpunk2077">@evanpunk2077</a> · [详情](../../usecases/zh-CN/astra-63-2046.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-tripo"></a>
 
-## Tripo (14)
+## Tripo (19)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [详情](../../usecases/zh-CN/c0.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·3D avatar</a> · <a href="https://x.com/studio_yebisu">@studio_yebisu</a> · [详情](../../usecases/zh-CN/c1.md)
@@ -670,12 +753,17 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页游戏画面对比</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [详情](../../usecases/zh-CN/astra-63-1805.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">机甲模型展示</a> · <a href="https://x.com/Needless_coM">@Needless_coM</a> · [详情](../../usecases/zh-CN/astra-63-1812.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">对照同一角色的两种精修</a> · <a href="https://x.com/huang18825">@huang18825</a> · [详情](../../usecases/zh-CN/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色表情检查工具</a> · <a href="https://x.com/LidaMidorin">@LidaMidorin</a> · [详情](../../usecases/zh-CN/astra-63-1892.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">世界树下的城镇</a> · <a href="https://x.com/miyayu_jp">@miyayu_jp</a> · [详情](../../usecases/zh-CN/astra-63-1906.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">旅行车的活动部件</a> · <a href="https://x.com/ziwenxu_">@ziwenxu_</a> · [详情](../../usecases/zh-CN/astra-63-1918.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">翼装飞行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [详情](../../usecases/zh-CN/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">海底古蜀探索</a> · <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a> · [详情](../../usecases/zh-CN/astra-63-2022.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-mcp"></a>
 
-## MCP (13)
+## MCP (17)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·游戏实录</a> · <a href="https://x.com/_MaxBlade">@_MaxBlade</a> · [详情](../../usecases/zh-CN/astra-63-1214.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·Premiere剪辑流程</a> · <a href="https://x.com/himanshucuts">@himanshucuts</a> · [详情](../../usecases/zh-CN/astra-63-1316.md)
@@ -690,30 +778,38 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">三维虚拟歌手</a> · <a href="https://x.com/SushiNFTart">@SushiNFTart</a> · [详情](../../usecases/zh-CN/astra-63-1801.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用 MCP 操作剪辑时间线</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [详情](../../usecases/zh-CN/astra-63-1822.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">对照同一角色的两种精修</a> · <a href="https://x.com/huang18825">@huang18825</a> · [详情](../../usecases/zh-CN/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作分镜与镜头节奏</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [详情](../../usecases/zh-CN/astra-63-1864.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从单帧到叙事短片</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [详情](../../usecases/zh-CN/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">命令行工具演示片</a> · <a href="https://x.com/brackin">@brackin</a> · [详情](../../usecases/zh-CN/astra-63-1966.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从分镜到动作镜头</a> · <a href="https://x.com/benyuls">@benyuls</a> · [详情](../../usecases/zh-CN/astra-63-1986.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-elevenlabs"></a>
+<a id="tool-fal"></a>
 
-## ElevenLabs (11)
+## fal (15)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">鲸鱼为何频繁出镜 · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [详情](../../usecases/zh-CN/astra-63-344.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [详情](../../usecases/zh-CN/c0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [详情](../../usecases/zh-CN/h8.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [详情](../../usecases/zh-CN/lf.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [详情](../../usecases/zh-CN/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·尼奥的房间</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [详情](../../usecases/zh-CN/astra-63-1182.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·旁白配音</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [详情](../../usecases/zh-CN/astra-63-1336.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">重金属风格赛车</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1455.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">农场经营与收割模拟</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [详情](../../usecases/zh-CN/astra-63-1738.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页对战竞技场</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1427.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎制作拆解</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1463.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎短片预览</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [详情](../../usecases/zh-CN/astra-63-1510.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏场景技术演示</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1537.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">活体小镇</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [详情](../../usecases/zh-CN/astra-63-1572.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">太空场景的建模与合成</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [详情](../../usecases/zh-CN/astra-63-1677.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手机上运行的碰撞赛车</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [详情](../../usecases/zh-CN/astra-63-1687.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市街区驾驶演示</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-1729.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森林横版冒险</a> · <a href="https://x.com/agrande">@agrande</a> · [详情](../../usecases/zh-CN/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠世界探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [详情](../../usecases/zh-CN/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时冰刺特效</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">换机位保留动作节奏</a> · <a href="https://x.com/ailker">@ailker</a> · [详情](../../usecases/zh-CN/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">乡村公路驾驶</a> · <a href="https://x.com/AllanLomie">@AllanLomie</a> · [详情](../../usecases/zh-CN/astra-63-1920.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">街机投篮</a> · <a href="https://x.com/cemnahit">@cemnahit</a> · [详情](../../usecases/zh-CN/astra-63-1967.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字人的表情变化</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-2018.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-metal"></a>
 
-## Metal (11)
+## Metal (14)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·C++ × Metal</a> · <a href="https://x.com/onofumi_AI">@onofumi_AI</a> · [详情](../../usecases/zh-CN/cu.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·单目重建</a> · <a href="https://x.com/DerekNee">@DerekNee</a> · [详情](../../usecases/zh-CN/jp.md)
@@ -726,23 +822,100 @@
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">圆明园数字复原短片</a> · <a href="https://x.com/lanshu">@lanshu</a> · [详情](../../usecases/zh-CN/astra-63-1481.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">五种渲染方案下的山体雕塑</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [详情](../../usecases/zh-CN/astra-63-1644.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">班夫湖景重建</a> · <a href="https://x.com/SammmAing">@SammmAing</a> · [详情](../../usecases/zh-CN/astra-63-1844.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">高架运河港口</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-1889.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从照片重建恶魔岛</a> · <a href="https://x.com/0xmts">@0xmts</a> · [详情](../../usecases/zh-CN/astra-63-1973.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">港口上方的山城</a> · <a href="https://x.com/teddyaisi">@teddyaisi</a> · [详情](../../usecases/zh-CN/astra-63-2014.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-fal"></a>
+<a id="tool-elevenlabs"></a>
 
-## fal (10)
+## ElevenLabs (13)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页对战竞技场</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1427.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎制作拆解</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1463.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">虚幻引擎短片预览</a> · <a href="https://x.com/LeoTechMaker">@LeoTechMaker</a> · [详情](../../usecases/zh-CN/astra-63-1510.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏场景技术演示</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1537.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">活体小镇</a> · <a href="https://x.com/basakzsy">@basakzsy</a> · [详情](../../usecases/zh-CN/astra-63-1572.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">太空场景的建模与合成</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [详情](../../usecases/zh-CN/astra-63-1677.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手机上运行的碰撞赛车</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [详情](../../usecases/zh-CN/astra-63-1687.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市街区驾驶演示</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-1729.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">鲸鱼为何频繁出镜 · ElevenLabs</a> · <a href="https://x.com/nayuengin">@nayuengin</a> · [详情](../../usecases/zh-CN/astra-63-344.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·MMORPG</a> · <a href="https://x.com/luccacerf">@luccacerf</a> · [详情](../../usecases/zh-CN/c0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Haliç</a> · <a href="https://x.com/ceyhuntokgezer">@ceyhuntokgezer</a> · [详情](../../usecases/zh-CN/h8.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Ultra</a> · <a href="https://x.com/Vtuber7144">@Vtuber7144</a> · [详情](../../usecases/zh-CN/lf.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [详情](../../usecases/zh-CN/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·尼奥的房间</a> · <a href="https://x.com/maxt3chno">@maxt3chno</a> · [详情](../../usecases/zh-CN/astra-63-1182.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·旁白配音</a> · <a href="https://x.com/JpPedrosa1">@JpPedrosa1</a> · [详情](../../usecases/zh-CN/astra-63-1336.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">重金属风格赛车</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1455.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">农场经营与收割模拟</a> · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · [详情](../../usecases/zh-CN/astra-63-1738.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森林横版冒险</a> · <a href="https://x.com/agrande">@agrande</a> · [详情](../../usecases/zh-CN/astra-63-1769.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠世界探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [详情](../../usecases/zh-CN/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">翼装飞行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [详情](../../usecases/zh-CN/astra-63-1955.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城墙攻防场景</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [详情](../../usecases/zh-CN/astra-63-1997.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-gemini"></a>
+
+## Gemini (13)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [详情](../../usecases/zh-CN/astra-63-1274.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·地形材质</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [详情](../../usecases/zh-CN/astra-63-1315.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·漫画分镜</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [详情](../../usecases/zh-CN/astra-63-1408.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 环境搭建</a> · <a href="https://x.com/woodlats">@woodlats</a> · [详情](../../usecases/zh-CN/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">本地推理引擎对照</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [详情](../../usecases/zh-CN/astra-63-1478.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">章鱼跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1541.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同一照片的三种立体肖像</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [详情](../../usecases/zh-CN/astra-63-1634.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">对照同一角色的两种精修</a> · <a href="https://x.com/huang18825">@huang18825</a> · [详情](../../usecases/zh-CN/astra-63-1847.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">飞机过站事件计时</a> · <a href="https://x.com/erik_kokalj">@erik_kokalj</a> · [详情](../../usecases/zh-CN/astra-63-1884.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">两版风车浮岛</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [详情](../../usecases/zh-CN/astra-63-1975.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">玻璃泳池的两种渲染</a> · <a href="https://x.com/MrTacticalX">@MrTacticalX</a> · [详情](../../usecases/zh-CN/astra-63-1976.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">两个模型的立体场景</a> · <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · [详情](../../usecases/zh-CN/astra-63-1982.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-godot"></a>
+
+## Godot (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Godot 水族馆</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [详情](../../usecases/zh-CN/b0.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [详情](../../usecases/zh-CN/fy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·地铁</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [详情](../../usecases/zh-CN/uy.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">国风小镇重制</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [详情](../../usecases/zh-CN/astra-63-1461.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水獭水疗店</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [详情](../../usecases/zh-CN/astra-63-1475.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 环境搭建</a> · <a href="https://x.com/woodlats">@woodlats</a> · [详情](../../usecases/zh-CN/astra-63-1477.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">法师的两种法术特效</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [详情](../../usecases/zh-CN/astra-63-1624.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">村外水园</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [详情](../../usecases/zh-CN/astra-63-1915.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">四季小镇扩建</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [详情](../../usecases/zh-CN/astra-63-1945.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跨引擎移植游戏</a> · <a href="https://x.com/Spectromachina">@Spectromachina</a> · [详情](../../usecases/zh-CN/astra-63-2004.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-unity"></a>
+
+## Unity (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">伙伴跟随动画 · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [详情](../../usecases/zh-CN/astra-63-157.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [详情](../../usecases/zh-CN/j9.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [详情](../../usecases/zh-CN/wi.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·Unity实验</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [详情](../../usecases/zh-CN/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实验·植被笔刷</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [详情](../../usecases/zh-CN/astra-63-1346.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Unity原型</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1394.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">程序化动作拆解</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">林间旅馆的互动庭院</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [详情](../../usecases/zh-CN/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">俯视角战斗闪避</a> · <a href="https://x.com/WagsCap">@WagsCap</a> · [详情](../../usecases/zh-CN/astra-63-1909.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">霓虹街区的程序化建模</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1927.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-webgl"></a>
+
+## WebGL (10)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模拟·云层</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [详情](../../usecases/zh-CN/fz.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [详情](../../usecases/zh-CN/go.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·时间旅行</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [详情](../../usecases/zh-CN/gv.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·银河</a> · <a href="https://x.com/softpoo">@softpoo</a> · [详情](../../usecases/zh-CN/vk.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [详情](../../usecases/zh-CN/w6.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">住宅瓷砖试铺</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [详情](../../usecases/zh-CN/astra-63-1454.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页游戏画面对比</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [详情](../../usecases/zh-CN/astra-63-1805.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">浏览器游戏的渲染迁移</a> · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · [详情](../../usecases/zh-CN/astra-63-1954.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城墙攻防场景</a> · <a href="https://x.com/diegocabezas01">@diegocabezas01</a> · [详情](../../usecases/zh-CN/astra-63-1997.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -762,6 +935,22 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
+<a id="tool-happywan"></a>
+
+## HappyWan (9)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·房屋导览</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [详情](../../usecases/zh-CN/astra-63-1264.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·群像跟拍</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [详情](../../usecases/zh-CN/astra-63-1279.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·片头字幕</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [详情](../../usecases/zh-CN/astra-63-1418.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色动作提取</a> · <a href="https://x.com/fal">@fal</a> · [详情](../../usecases/zh-CN/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">科幻情景剧第三集</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [详情](../../usecases/zh-CN/astra-63-1470.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奇幻短片调色</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1755.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">为低对比度素材调色</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-1757.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用自家猫替换短片主角</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [详情](../../usecases/zh-CN/astra-63-1824.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">人群长镜头调度</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [详情](../../usecases/zh-CN/astra-63-1913.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
 <a id="tool-seedance"></a>
 
 ## Seedance (9)
@@ -778,48 +967,18 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-gemini"></a>
+<a id="tool-nano-banana-3"></a>
 
-## Gemini (8)
+## Nano Banana 3 (8)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Protagoras</a> · <a href="https://x.com/danshipper">@danshipper</a> · [详情](../../usecases/zh-CN/astra-63-1274.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·地形材质</a> · <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · [详情](../../usecases/zh-CN/astra-63-1315.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·漫画分镜</a> · <a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · [详情](../../usecases/zh-CN/astra-63-1408.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 环境搭建</a> · <a href="https://x.com/woodlats">@woodlats</a> · [详情](../../usecases/zh-CN/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">本地推理引擎对照</a> · <a href="https://x.com/bebuu_ai">@bebuu_ai</a> · [详情](../../usecases/zh-CN/astra-63-1478.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">章鱼跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1541.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同一照片的三种立体肖像</a> · <a href="https://x.com/Nonsolay">@Nonsolay</a> · [详情](../../usecases/zh-CN/astra-63-1634.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">对照同一角色的两种精修</a> · <a href="https://x.com/huang18825">@huang18825</a> · [详情](../../usecases/zh-CN/astra-63-1847.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-happywan"></a>
-
-## HappyWan (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·房屋导览</a> · <a href="https://x.com/badxstudio">@badxstudio</a> · [详情](../../usecases/zh-CN/astra-63-1264.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·群像跟拍</a> · <a href="https://x.com/TanLuAI">@TanLuAI</a> · [详情](../../usecases/zh-CN/astra-63-1279.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·片头字幕</a> · <a href="https://x.com/ni_naai">@ni_naai</a> · [详情](../../usecases/zh-CN/astra-63-1418.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色动作提取</a> · <a href="https://x.com/fal">@fal</a> · [详情](../../usecases/zh-CN/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">科幻情景剧第三集</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [详情](../../usecases/zh-CN/astra-63-1470.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奇幻短片调色</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1755.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">为低对比度素材调色</a> · <a href="https://x.com/axultan">@axultan</a> · [详情](../../usecases/zh-CN/astra-63-1757.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用自家猫替换短片主角</a> · <a href="https://x.com/hulipanpan1">@hulipanpan1</a> · [详情](../../usecases/zh-CN/astra-63-1824.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-unity"></a>
-
-## Unity (8)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">伙伴跟随动画 · Unity · Pokémon Black</a> · <a href="https://x.com/JasonTurco">@JasonTurco</a> · [详情](../../usecases/zh-CN/astra-63-157.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·VR</a> · <a href="https://x.com/haribote0073">@haribote0073</a> · [详情](../../usecases/zh-CN/j9.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Unity</a> · <a href="https://x.com/AmirMushich">@AmirMushich</a> · [详情](../../usecases/zh-CN/wi.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·Unity实验</a> · <a href="https://x.com/iwaken71">@iwaken71</a> · [详情](../../usecases/zh-CN/astra-63-1284.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·帧间连续性</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [详情](../../usecases/zh-CN/astra-63-1204.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实验·植被笔刷</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [详情](../../usecases/zh-CN/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Unity原型</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1394.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">程序化动作拆解</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">林间旅馆的互动庭院</a> · <a href="https://x.com/pichikyo">@pichikyo</a> · [详情](../../usecases/zh-CN/astra-63-1806.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·角色多视图</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [详情](../../usecases/zh-CN/astra-63-1370.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·单图还原场景</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [详情](../../usecases/zh-CN/astra-63-1374.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">代码驱动的音乐视频</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [详情](../../usecases/zh-CN/astra-63-1582.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森林横版冒险</a> · <a href="https://x.com/agrande">@agrande</a> · [详情](../../usecases/zh-CN/astra-63-1769.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时冰刺特效</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市宣传片制作</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [详情](../../usecases/zh-CN/astra-63-1895.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -837,79 +996,69 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-godot"></a>
-
-## Godot (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Godot 水族馆</a> · <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · [详情](../../usecases/zh-CN/b0.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·Godot</a> · <a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · [详情](../../usecases/zh-CN/fy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·地铁</a> · <a href="https://x.com/bijanbowen">@bijanbowen</a> · [详情](../../usecases/zh-CN/uy.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">国风小镇重制</a> · <a href="https://x.com/soloplayer_lee">@soloplayer_lee</a> · [详情](../../usecases/zh-CN/astra-63-1461.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">水獭水疗店</a> · <a href="https://x.com/schlimmson">@schlimmson</a> · [详情](../../usecases/zh-CN/astra-63-1475.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Godot 环境搭建</a> · <a href="https://x.com/woodlats">@woodlats</a> · [详情](../../usecases/zh-CN/astra-63-1477.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">法师的两种法术特效</a> · <a href="https://x.com/NymkinGame">@NymkinGame</a> · [详情](../../usecases/zh-CN/astra-63-1624.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-webgl"></a>
-
-## WebGL (7)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">模拟·云层</a> · <a href="https://x.com/OdinLovis">@OdinLovis</a> · [详情](../../usecases/zh-CN/fz.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Voxel × 8</a> · <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · [详情](../../usecases/zh-CN/go.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·时间旅行</a> · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · [详情](../../usecases/zh-CN/gv.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·银河</a> · <a href="https://x.com/softpoo">@softpoo</a> · [详情](../../usecases/zh-CN/vk.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·The Hunt</a> · <a href="https://x.com/Yan_xbt">@Yan_xbt</a> · [详情](../../usecases/zh-CN/w6.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">住宅瓷砖试铺</a> · <a href="https://x.com/EhrlichMartin">@EhrlichMartin</a> · [详情](../../usecases/zh-CN/astra-63-1454.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页游戏画面对比</a> · <a href="https://x.com/pr0mptcat">@pr0mptcat</a> · [详情](../../usecases/zh-CN/astra-63-1805.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-nano-banana-3"></a>
-
-## Nano Banana 3 (6)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·帧间连续性</a> · <a href="https://x.com/AIWarper">@AIWarper</a> · [详情](../../usecases/zh-CN/astra-63-1204.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实验·植被笔刷</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [详情](../../usecases/zh-CN/astra-63-1346.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">建模·角色多视图</a> · <a href="https://x.com/fe_yukichi">@fe_yukichi</a> · [详情](../../usecases/zh-CN/astra-63-1370.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·单图还原场景</a> · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · [详情](../../usecases/zh-CN/astra-63-1374.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">代码驱动的音乐视频</a> · <a href="https://x.com/piyoroppi">@piyoroppi</a> · [详情](../../usecases/zh-CN/astra-63-1582.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">森林横版冒险</a> · <a href="https://x.com/agrande">@agrande</a> · [详情](../../usecases/zh-CN/astra-63-1769.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-devin"></a>
-
-## Devin (5)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·地牢角色扮演</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [详情](../../usecases/zh-CN/ap.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [详情](../../usecases/zh-CN/gb.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [详情](../../usecases/zh-CN/l1.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·智能体对比</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [详情](../../usecases/zh-CN/astra-63-1222.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠世界探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [详情](../../usecases/zh-CN/astra-63-1772.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
 <a id="tool-javascript"></a>
 
-## JavaScript (5)
+## JavaScript (7)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片·Theo</a> · <a href="https://x.com/dummerspast39">@dummerspast39</a> · [详情](../../usecases/zh-CN/astra-63-1197.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·画布描摹</a> · <a href="https://x.com/yzr_koba">@yzr_koba</a> · [详情](../../usecases/zh-CN/astra-63-1385.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">海上驾驶交互</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [详情](../../usecases/zh-CN/astra-63-1429.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用 JavaScript 重建现场音乐</a> · <a href="https://x.com/pedroh96">@pedroh96</a> · [详情](../../usecases/zh-CN/astra-63-1602.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">反重力竞速</a> · <a href="https://x.com/vib3coded">@vib3coded</a> · [详情](../../usecases/zh-CN/astra-63-1999.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-muse-video-2"></a>
+
+## Muse Video 2 (7)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时冰刺特效</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1860.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时魔法光环</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1877.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">换机位保留动作节奏</a> · <a href="https://x.com/ailker">@ailker</a> · [详情](../../usecases/zh-CN/astra-63-1902.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">两种玩偶动画</a> · <a href="https://x.com/mKLAPPEREN_">@mKLAPPEREN_</a> · [详情](../../usecases/zh-CN/astra-63-1910.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从单帧到叙事短片</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [详情](../../usecases/zh-CN/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">短片剪辑与统一调色</a> · <a href="https://x.com/adilinthewild">@adilinthewild</a> · [详情](../../usecases/zh-CN/astra-63-1941.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">跟随音乐跳动的歌词</a> · <a href="https://x.com/o8ee_L">@o8ee_L</a> · [详情](../../usecases/zh-CN/astra-63-2037.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-devin"></a>
+
+## Devin (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·地牢角色扮演</a> · <a href="https://x.com/jaredpalmer">@jaredpalmer</a> · [详情](../../usecases/zh-CN/ap.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Three.js</a> · <a href="https://x.com/max7dev">@max7dev</a> · [详情](../../usecases/zh-CN/gb.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">场景·Kingdom Castle</a> · <a href="https://x.com/notjazii">@notjazii</a> · [详情](../../usecases/zh-CN/l1.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">游戏·智能体对比</a> · <a href="https://x.com/xujennyc">@xujennyc</a> · [详情](../../usecases/zh-CN/astra-63-1222.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠世界探索</a> · <a href="https://x.com/dabit3">@dabit3</a> · [详情](../../usecases/zh-CN/astra-63-1772.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">日光城漫游</a> · <a href="https://x.com/notjazii">@notjazii</a> · [详情](../../usecases/zh-CN/astra-63-1900.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-live2d"></a>
+
+## Live2D (6)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [详情](../../usecases/zh-CN/ax.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [详情](../../usecases/zh-CN/sa.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Live2D 虚拟搭档</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [详情](../../usecases/zh-CN/astra-63-1431.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从单幅插画到动态角色</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [详情](../../usecases/zh-CN/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动态角色网页</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [详情](../../usecases/zh-CN/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">互动试衣界面</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [详情](../../usecases/zh-CN/astra-63-2013.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
 <a id="tool-davinci"></a>
 
-## DaVinci (4)
+## DaVinci (5)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">接入剪辑时间线 · DaVinci Resolve · MCP</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [详情](../../usecases/zh-CN/astra-63-348.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·实拍特效</a> · <a href="https://x.com/BenJ_2051">@BenJ_2051</a> · [详情](../../usecases/zh-CN/astra-63-1291.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">在时间线上剪长视频</a> · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · [详情](../../usecases/zh-CN/astra-63-1741.md)
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用 MCP 操作剪辑时间线</a> · <a href="https://x.com/ForwardEditor">@ForwardEditor</a> · [详情](../../usecases/zh-CN/astra-63-1822.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字群像场面</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1990.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -924,14 +1073,14 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-live2d"></a>
+<a id="tool-grok"></a>
 
-## Live2D (4)
+## Grok (4)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·Live2D</a> · <a href="https://x.com/misakagogogo">@misakagogogo</a> · [详情](../../usecases/zh-CN/ax.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作·Live2D</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [详情](../../usecases/zh-CN/sa.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Live2D 虚拟搭档</a> · <a href="https://x.com/linaqruf_">@linaqruf_</a> · [详情](../../usecases/zh-CN/astra-63-1431.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从单幅插画到动态角色</a> · <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a> · [详情](../../usecases/zh-CN/astra-63-1722.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·周一舞曲</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [详情](../../usecases/zh-CN/astra-63-1193.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">贝多芬故居复原</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [详情](../../usecases/zh-CN/astra-63-1434.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奥斯汀天际线变迁</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [详情](../../usecases/zh-CN/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">命令行工具演示片</a> · <a href="https://x.com/brackin">@brackin</a> · [详情](../../usecases/zh-CN/astra-63-1966.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -945,13 +1094,53 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-grok"></a>
+<a id="tool-c-sharp"></a>
 
-## Grok (3)
+## C# (3)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">剪辑·周一舞曲</a> · <a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · [详情](../../usecases/zh-CN/astra-63-1193.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">贝多芬故居复原</a> · <a href="https://x.com/second_bassoon">@second_bassoon</a> · [详情](../../usecases/zh-CN/astra-63-1434.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">奥斯汀天际线变迁</a> · <a href="https://x.com/jaymehoffman">@jaymehoffman</a> · [详情](../../usecases/zh-CN/astra-63-1584.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">程序化动作拆解</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1476.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">驾龙飞行的 Windows 原型</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [详情](../../usecases/zh-CN/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">霓虹街区的程序化建模</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1927.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-fable-5-2"></a>
+
+## Fable 5.2 (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同人动作游戏细节调整</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [详情](../../usecases/zh-CN/astra-63-1936.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字群像场面</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">将棋对局回放</a> · <a href="https://x.com/HayattiQ">@HayattiQ</a> · [详情](../../usecases/zh-CN/astra-63-2039.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-metahuman"></a>
+
+## MetaHuman (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色动作提取</a> · <a href="https://x.com/fal">@fal</a> · [详情](../../usecases/zh-CN/astra-63-1423.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字人的表情变化</a> · <a href="https://x.com/xikhar">@xikhar</a> · [详情](../../usecases/zh-CN/astra-63-2018.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-midjourney"></a>
+
+## Midjourney (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从单帧到叙事短片</a> · <a href="https://x.com/ozansihay">@ozansihay</a> · [详情](../../usecases/zh-CN/astra-63-1911.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">肖像的面部动画</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [详情](../../usecases/zh-CN/astra-63-1951.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从肖像到面部动画</a> · <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · [详情](../../usecases/zh-CN/astra-63-2031.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-sumus"></a>
+
+## Sumus (3)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">互动角色网站</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [详情](../../usecases/zh-CN/astra-63-1793.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动态角色网页</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [详情](../../usecases/zh-CN/astra-63-1989.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">互动试衣界面</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [详情](../../usecases/zh-CN/astra-63-2013.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -964,21 +1153,48 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-c-sharp"></a>
+<a id="tool-atlas"></a>
 
-## C# (2)
+## Atlas (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">程序化动作拆解</a> · <a href="https://x.com/_kzr">@_kzr</a> · [详情](../../usecases/zh-CN/astra-63-1476.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">驾龙飞行的 Windows 原型</a> · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · [详情](../../usecases/zh-CN/astra-63-1665.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Atlas 产品渲染</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [详情](../../usecases/zh-CN/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">沙漠上空的飞船</a> · <a href="https://x.com/martin_casado">@martin_casado</a> · [详情](../../usecases/zh-CN/astra-63-1930.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-metahuman"></a>
+<a id="tool-dots"></a>
 
-## MetaHuman (2)
+## dots (2)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">角色动作提取</a> · <a href="https://x.com/fal">@fal</a> · [详情](../../usecases/zh-CN/astra-63-1423.md)
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网页足球训练</a> · <a href="https://x.com/javpixel_art">@javpixel_art</a> · [详情](../../usecases/zh-CN/astra-63-1594.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同时生成一组插画</a> · <a href="https://x.com/tetumemo">@tetumemo</a> · [详情](../../usecases/zh-CN/astra-63-1937.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手表应用的发布动画</a> · <a href="https://x.com/victornunez">@victornunez</a> · [详情](../../usecases/zh-CN/astra-63-1978.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-google-flow"></a>
+
+## Google Flow (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">海边的塑料椅</a> · <a href="https://x.com/nicekate8888">@nicekate8888</a> · [详情](../../usecases/zh-CN/astra-63-2040.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">自动绕开障碍的道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [详情](../../usecases/zh-CN/astra-63-2048.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-houdini"></a>
+
+## Houdini (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字群像场面</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1990.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">自动绕开障碍的道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [详情](../../usecases/zh-CN/astra-63-2048.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-popost"></a>
+
+## popost (2)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">视频节奏与结构重剪</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [详情](../../usecases/zh-CN/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">抛瓶和接瓶动作预演</a> · <a href="https://x.com/lanshu">@lanshu</a> · [详情](../../usecases/zh-CN/astra-63-1956.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -1009,6 +1225,14 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
+<a id="tool-3d-ai-studio"></a>
+
+## 3D AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手绘风格的游戏世界</a> · <a href="https://x.com/CreatedByJannn">@CreatedByJannn</a> · [详情](../../usecases/zh-CN/astra-63-1983.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
 <a id="tool-ableton-live"></a>
 
 ## Ableton Live (1)
@@ -1017,11 +1241,75 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-atlas"></a>
+<a id="tool-acrylic"></a>
 
-## Atlas (1)
+## Acrylic (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Atlas 产品渲染</a> · <a href="https://x.com/BertBeauprez">@BertBeauprez</a> · [详情](../../usecases/zh-CN/astra-63-1445.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作分镜与镜头节奏</a> · <a href="https://x.com/SeanGrindal">@SeanGrindal</a> · [详情](../../usecases/zh-CN/astra-63-1864.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-bge"></a>
+
+## BGE (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网站内容聚类图</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [详情](../../usecases/zh-CN/astra-63-2019.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-blockbench"></a>
+
+## Blockbench (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">低多边形生物贴图</a> · <a href="https://x.com/Ghost773748999">@Ghost773748999</a> · [详情](../../usecases/zh-CN/astra-63-1886.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-cinetic-v3"></a>
+
+## Cinetic v3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动画演示状态切换</a> · <a href="https://x.com/LexnLin">@LexnLin</a> · [详情](../../usecases/zh-CN/astra-63-1959.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-comfyui"></a>
+
+## ComfyUI (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字群像场面</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1990.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-cozyclay"></a>
+
+## CozyClay (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">动作戏分镜</a> · <a href="https://x.com/Yun_HDY">@Yun_HDY</a> · [详情](../../usecases/zh-CN/astra-63-1894.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-crayon"></a>
+
+## Crayon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">同人动作游戏细节调整</a> · <a href="https://x.com/aniketjart">@aniketjart</a> · [详情](../../usecases/zh-CN/astra-63-1936.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-droid"></a>
+
+## Droid (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">静态背景与河谷前景</a> · <a href="https://x.com/kunal_twts">@kunal_twts</a> · [详情](../../usecases/zh-CN/astra-63-2021.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-esp32"></a>
+
+## ESP32 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">像素灯树</a> · <a href="https://x.com/wesbos">@wesbos</a> · [详情](../../usecases/zh-CN/astra-63-1887.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -1033,11 +1321,51 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
+<a id="tool-gameable"></a>
+
+## Gameable (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">移动浏览器中的水下探索</a> · <a href="https://x.com/isaacbratzel">@isaacbratzel</a> · [详情](../../usecases/zh-CN/astra-63-1950.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-gemini-neon"></a>
+
+## Gemini Neon (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">自动绕开障碍的道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [详情](../../usecases/zh-CN/astra-63-2048.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-glsl"></a>
+
+## GLSL (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">实时冰刺特效</a> · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · [详情](../../usecases/zh-CN/astra-63-1860.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-google-ai-studio"></a>
+
+## Google AI Studio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">拳赛战术标注</a> · <a href="https://x.com/4_Ben_Media">@4_Ben_Media</a> · [详情](../../usecases/zh-CN/astra-63-2041.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
 <a id="tool-home-assistant"></a>
 
 ## Home Assistant (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">界面·厨房智能家居面板</a> · <a href="https://x.com/jarradgrigg">@jarradgrigg</a> · [详情](../../usecases/zh-CN/astra-63-1380.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-humanoit"></a>
+
+## Humanoit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">足部解剖模型</a> · <a href="https://x.com/azakhary">@azakhary</a> · [详情](../../usecases/zh-CN/astra-63-1974.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -1049,11 +1377,75 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
+<a id="tool-kicad"></a>
+
+## KiCad (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">两份扩展坞电路板布局</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [详情](../../usecases/zh-CN/astra-63-2051.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-kirino-go"></a>
+
+## Kirino Go (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">六轮卡丁车</a> · <a href="https://x.com/Roman88XXX">@Roman88XXX</a> · [详情](../../usecases/zh-CN/astra-63-1905.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-magi-2"></a>
+
+## Magi-2 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市宣传片制作</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [详情](../../usecases/zh-CN/astra-63-1895.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-mapanything"></a>
+
+## MapAnything (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">换机位保留动作节奏</a> · <a href="https://x.com/ailker">@ailker</a> · [详情](../../usecases/zh-CN/astra-63-1902.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-mediapipe"></a>
+
+## MediaPipe (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">换机位保留动作节奏</a> · <a href="https://x.com/ailker">@ailker</a> · [详情](../../usecases/zh-CN/astra-63-1902.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-minilm"></a>
+
+## MiniLM (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">网站内容聚类图</a> · <a href="https://x.com/SearchForRyan">@SearchForRyan</a> · [详情](../../usecases/zh-CN/astra-63-2019.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-minimax-h3"></a>
+
+## MiniMax H3 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">从环绕视频到人像模型</a> · <a href="https://x.com/alexfredo87">@alexfredo87</a> · [详情](../../usecases/zh-CN/astra-63-1923.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
 <a id="tool-minimax-m4"></a>
 
 ## MiniMax M4 (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">Astra 北京分镜与 MiniMax M4 成片</a> · <a href="https://x.com/alin_zone">@alin_zone</a> · [详情](../../usecases/zh-CN/astra-63-1518.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-mondo-s-nico"></a>
+
+## Mondo Sónico (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">自动绕开障碍的道路</a> · <a href="https://x.com/Howaboua">@Howaboua</a> · [详情](../../usecases/zh-CN/astra-63-2048.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -1073,6 +1465,14 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
+<a id="tool-nano-banana"></a>
+
+## Nano Banana (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
 <a id="tool-novelai"></a>
 
 ## NovelAI (1)
@@ -1081,11 +1481,59 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
-<a id="tool-popost"></a>
+<a id="tool-omarchy"></a>
 
-## popost (1)
+## Omarchy (1)
 
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">视频节奏与结构重剪</a> · <a href="https://x.com/servasyy_ai">@servasyy_ai</a> · [详情](../../usecases/zh-CN/astra-63-1852.md)
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">挪威传说主题壁纸</a> · <a href="https://x.com/iamdothash">@iamdothash</a> · [详情](../../usecases/zh-CN/astra-63-1970.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-openstreetmap"></a>
+
+## OpenStreetMap (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">漫游康提湖畔</a> · <a href="https://x.com/keshan_07">@keshan_07</a> · [详情](../../usecases/zh-CN/astra-63-1991.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-poly-haven"></a>
+
+## Poly Haven (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">翼装飞行</a> · <a href="https://x.com/Haruk9an">@Haruk9an</a> · [详情](../../usecases/zh-CN/astra-63-1955.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-runway"></a>
+
+## Runway (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">雨滴里的伏笔</a> · <a href="https://x.com/LucBerkefeld">@LucBerkefeld</a> · [详情](../../usecases/zh-CN/astra-63-2015.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-safari"></a>
+
+## Safari (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">手机端座椅预览</a> · <a href="https://x.com/psantloki">@psantloki</a> · [详情](../../usecases/zh-CN/astra-63-1961.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-seed-audio"></a>
+
+## Seed Audio (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">城市宣传片制作</a> · <a href="https://x.com/KeWai386772">@KeWai386772</a> · [详情](../../usecases/zh-CN/astra-63-1895.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-spline"></a>
+
+## Spline (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">山林越野跑</a> · <a href="https://x.com/gaborpribek">@gaborpribek</a> · [详情](../../usecases/zh-CN/astra-63-1980.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -1094,14 +1542,6 @@
 ## Strudel (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">旧金山航拍与配乐 · Blender · Strudel</a> · <a href="https://x.com/jake11moran">@jake11moran</a> · [详情](../../usecases/zh-CN/astra-63-219.md)
-
-[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
-
-<a id="tool-sumus"></a>
-
-## Sumus (1)
-
-- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">互动角色网站</a> · <a href="https://x.com/Sumus_Os">@Sumus_Os</a> · [详情](../../usecases/zh-CN/astra-63-1793.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
@@ -1121,10 +1561,58 @@
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
 
+<a id="tool-synth1"></a>
+
+## Synth1 (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">用合成器听写乐曲</a> · <a href="https://x.com/senba_pH08">@senba_pH08</a> · [详情](../../usecases/zh-CN/astra-63-1940.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
 <a id="tool-topaz"></a>
 
 ## Topaz (1)
 
 - <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">修复动画单帧</a> · <a href="https://x.com/azed_ai">@azed_ai</a> · [详情](../../usecases/zh-CN/astra-63-1778.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-trellis"></a>
+
+## Trellis (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">数字群像场面</a> · <a href="https://x.com/hectorVFX">@hectorVFX</a> · [详情](../../usecases/zh-CN/astra-63-1990.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-tscircuit"></a>
+
+## tscircuit (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">两份扩展坞电路板布局</a> · <a href="https://x.com/Michaelskywal">@Michaelskywal</a> · [详情](../../usecases/zh-CN/astra-63-2051.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-upernet"></a>
+
+## UPerNet (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">换机位保留动作节奏</a> · <a href="https://x.com/ailker">@ailker</a> · [详情](../../usecases/zh-CN/astra-63-1902.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-vrchat"></a>
+
+## VRChat (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">霓虹街区的灯光</a> · <a href="https://x.com/Mori_vrc">@Mori_vrc</a> · [详情](../../usecases/zh-CN/astra-63-1962.md)
+
+[← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)
+
+<a id="tool-web-audio-api"></a>
+
+## Web Audio API (1)
+
+- <a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=tool_title">障碍跑酷</a> · <a href="https://x.com/oguzsai">@oguzsai</a> · [详情](../../usecases/zh-CN/astra-63-1933.md)
 
 [← 返回画廊](../../README_zh-CN.md#menu) · [🛠 按工具找案例](../../README_zh-CN.md#astra-63-tools)

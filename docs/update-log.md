@@ -1,5 +1,53 @@
 # Case updates
 
+## 2026-12-19
+
+Added 94 GPT-6.3 Astra examples from 89 creators, with 94 videos and 18 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
+
+The December 19 ranking uses the last available like count for 12 examples. Items without a recorded count follow ranked items. Stable case IDs break ties.
+
+<details>
+<summary>Examples with an earlier count</summary>
+
+- [One spoken phrase with four emotions](../usecases/astra-63-231.md) · @craigsdennis
+- [Technical experiment · FFmpeg](../usecases/ar.md) · @0xfflock
+- [Music notation · Guitar notation](../usecases/b1.md) · @fujiiguitar
+- [Game demo · MMORPG](../usecases/c0.md) · @luccacerf
+- [Game demo · Chrome Dino](../usecases/cn.md) · @anatoli_o
+- [Music video · KAMINAKAZA](../usecases/jh.md) · @starlight_ueno
+- [Short film · YouMind](../usecases/l5.md) · @lifesinger
+- [Video editing · After Effects](../usecases/nw.md) · @qinghuanchi
+- [Replay analysis · Kohli](../usecases/o8.md) · @taherdhanera
+- [Visual study · Bead patterns](../usecases/astra-63-1335.md) · @weiyux2021
+- [From a clip to a playable level](../usecases/astra-63-1433.md) · @AlexReibman
+- [A monster encounter in a forest](../usecases/astra-63-1725.md) · @andy_429z
+
+</details>
+
+## 2026-12-18
+
+Added 99 GPT-6.3 Astra examples from 95 creators, with 94 videos and 13 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
+
+The December 18 ranking uses the last available like count for 12 examples. Items without a recorded count follow ranked items. Stable case IDs break ties.
+
+<details>
+<summary>Examples with an earlier count</summary>
+
+- [One spoken phrase with four emotions](../usecases/astra-63-231.md) · @craigsdennis
+- [Technical experiment · FFmpeg](../usecases/ar.md) · @0xfflock
+- [Music notation · Guitar notation](../usecases/b1.md) · @fujiiguitar
+- [Game demo · MMORPG](../usecases/c0.md) · @luccacerf
+- [Game demo · Chrome Dino](../usecases/cn.md) · @anatoli_o
+- [Music video · KAMINAKAZA](../usecases/jh.md) · @starlight_ueno
+- [Short film · YouMind](../usecases/l5.md) · @lifesinger
+- [Video editing · After Effects](../usecases/nw.md) · @qinghuanchi
+- [Replay analysis · Kohli](../usecases/o8.md) · @taherdhanera
+- [Visual study · Bead patterns](../usecases/astra-63-1335.md) · @weiyux2021
+- [From a clip to a playable level](../usecases/astra-63-1433.md) · @AlexReibman
+- [A monster encounter in a forest](../usecases/astra-63-1725.md) · @andy_429z
+
+</details>
+
 ## 2026-12-17
 
 GPT-6.3 previews and titles now open the [prompt collection](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=updates_prompts). [Use the API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=updates_api) opens the model page. The [tool directory](../gallery/en/tools.md) lists projects by name and creator. Existing case links still work.

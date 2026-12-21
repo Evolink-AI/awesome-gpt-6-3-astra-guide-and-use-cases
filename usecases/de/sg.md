@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### [Simulationsversuch·Weather](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[Zur Galerie](../../README_de.md#case-1024) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/higgsfield_ai/status/2131666142129537058) · **[API nutzen](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

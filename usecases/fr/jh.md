@@ -1,7 +1,7 @@
 <a id="case-701"></a>
 ### [Clip·KAMINAKAZA](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@starlight_ueno](https://x.com/starlight_ueno))
 
-[Retour à la galerie](../../README_fr.md#case-701) · GPT-6.3 Astra
+[Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-701) · GPT-6.3 Astra
 
 [Publication originale](https://x.com/starlight_ueno/status/2131775890766127299) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

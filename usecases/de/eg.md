@@ -1,7 +1,7 @@
 <a id="case-520"></a>
 ### [Videoschnitt·Jensen](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (von [@venturetwins](https://x.com/venturetwins))
 
-[Zur Galerie](../../README_de.md#case-520) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/venturetwins/status/2131858940925448696) · **[API nutzen](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

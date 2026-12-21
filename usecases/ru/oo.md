@@ -1,7 +1,7 @@
 <a id="case-888"></a>
 ### [Тест PCB](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@meishengsimon](https://x.com/meishengsimon))
 
-[К галерее](../../README_ru.md#case-888) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-build.md#case-888) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/meishengsimon/status/2131713179856130080) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

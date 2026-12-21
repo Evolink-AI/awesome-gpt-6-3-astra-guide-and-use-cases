@@ -1,7 +1,7 @@
 <a id="case-594"></a>
 ### [Escena·İnönü](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@Emre1130](https://x.com/Emre1130))
 
-[Volver a la galería](../../README_es.md#case-594) · GPT-6.3 Astra
+[Volver a la galería](../../gallery/es/astra-63-world.md#case-594) · GPT-6.3 Astra
 
 [Publicación original](https://x.com/Emre1130/status/2131816970924507604) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

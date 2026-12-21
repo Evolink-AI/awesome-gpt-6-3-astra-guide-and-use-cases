@@ -1,7 +1,7 @@
 <a id="case-1024"></a>
 ### [模擬·天氣](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
-[返回畫廊](../../README_zh-TW.md#case-1024) · GPT-6.3 Astra
+[返回畫廊](../../gallery/zh-TW/astra-63-build.md#case-1024) · GPT-6.3 Astra
 
 [查看原文](https://x.com/higgsfield_ai/status/2131666142129537058) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

@@ -1,7 +1,7 @@
 <a id="case-414"></a>
 ### [Klang und Musik·Chord analysis](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (von [@kenjisuzuki_](https://x.com/kenjisuzuki_))
 
-[Zur Galerie](../../README_de.md#case-414) · GPT-6.3 Astra
+[Zur Galerie](../../gallery/de/astra-63-audio.md#case-414) · GPT-6.3 Astra
 
 [Originalbeitrag](https://x.com/kenjisuzuki_/status/2131936197815746962) · **[API nutzen](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

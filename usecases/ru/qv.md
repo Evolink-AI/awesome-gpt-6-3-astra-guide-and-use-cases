@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### [Мир Konark](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@deedydas](https://x.com/deedydas))
 
-[К галерее](../../README_ru.md#case-967) · GPT-6.3 Astra
+[К галерее](../../gallery/ru/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [Исходная публикация](https://x.com/deedydas/status/2131683559375081789) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

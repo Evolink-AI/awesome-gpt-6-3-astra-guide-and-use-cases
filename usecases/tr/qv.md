@@ -1,7 +1,7 @@
 <a id="case-967"></a>
 ### [3B ortam·Konark](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@deedydas](https://x.com/deedydas))
 
-[Galeriye dön](../../README_tr.md#case-967) · GPT-6.3 Astra
+[Galeriye dön](../../gallery/tr/astra-63-world.md#case-967) · GPT-6.3 Astra
 
 [Orijinal gönderi](https://x.com/deedydas/status/2131683559375081789) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 

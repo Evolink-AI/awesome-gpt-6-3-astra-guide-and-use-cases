@@ -1,7 +1,7 @@
 <a id="case-1063"></a>
 ### [插画·笔刷](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@yygqdkqk](https://x.com/yygqdkqk))
 
-[返回画廊](../../README_zh-CN.md#case-1063) · GPT-6.3 Astra
+[返回画廊](../../gallery/zh-CN/astra-63-art.md#case-1063) · GPT-6.3 Astra
 
 [查看原帖](https://x.com/yygqdkqk/status/2131624025097203743) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
