@@ -1,9 +1,9 @@
 <a id="case-1141"></a>
-### Örnek 1141: [Hareket canlandırma·菲比](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@forgivingbaby](https://x.com/forgivingbaby))
+### [Hareket canlandırma·菲比](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@forgivingbaby](https://x.com/forgivingbaby))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/forgivingbaby/status/2131600749062963609)
+[Orijinal gönderi](https://x.com/forgivingbaby/status/2131600749062963609) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-0-5dc93353cb3d7879c9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-0-poster-dbbd6492ebacfffc3d.jpg" alt="Hareket canlandırma·菲比"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-0-poster-dbbd6492ebacfffc3d.jpg" alt="Hareket canlandırma·菲比"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-1-0c86a1ed760e589811.jpg" alt="Hareket canlandırma·菲比"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-1-0c86a1ed760e589811.jpg" alt="Hareket canlandırma·菲比"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-2-55d7ced5f2513e375e.jpg" alt="Hareket canlandırma·菲比"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-2-55d7ced5f2513e375e.jpg" alt="Hareket canlandırma·菲比"></a>

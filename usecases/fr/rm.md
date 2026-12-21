@@ -1,9 +1,9 @@
 <a id="case-994"></a>
-### Cas 994: [Décor·PLATEAU](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@29meat_ai](https://x.com/29meat_ai))
+### [Décor·PLATEAU](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@29meat_ai](https://x.com/29meat_ai))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-994) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/29meat_ai/status/2131674071087841455)
+[Publication originale](https://x.com/29meat_ai/status/2131674071087841455) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Choisissez un repère et estimez sa taille grâce aux objets voisins.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674071087841455-0-9d879dc63bf4b57b7d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674071087841455-0-poster-dbe6613c5b55750a22.jpg" alt="Décor·PLATEAU"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131674071087841455-0-poster-dbe6613c5b55750a22.jpg" alt="Décor·PLATEAU"></a>

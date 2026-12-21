@@ -1,9 +1,9 @@
 <a id="case-999"></a>
-### Caso 999: [Corto·Fireball](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@masato_51](https://x.com/masato_51))
+### [Corto·Fireball](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@masato_51](https://x.com/masato_51))
 
 [Volver a la galería](../../gallery/es/astra-63-film.md#case-999) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/masato_51/status/2131671571995750495)
+[Publicación original](https://x.com/masato_51/status/2131671571995750495) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Sigue un borde del primer plano sobre el fondo para evaluar la cámara.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131671571995750495-0-bd109733bcd72f6e9f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131671571995750495-0-poster-996dcd1df206a6793b.jpg" alt="Corto·Fireball"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131671571995750495-0-poster-996dcd1df206a6793b.jpg" alt="Corto·Fireball"></a>

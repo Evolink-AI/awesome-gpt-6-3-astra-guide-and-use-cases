@@ -1,9 +1,9 @@
 <a id="case-818"></a>
-### 案例 818: [剪辑·xQc](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@soontiago](https://x.com/soontiago))
+### [剪辑·xQc](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@soontiago](https://x.com/soontiago))
 
 [返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-818) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/soontiago/status/2131733614270480783)
+[查看原帖](https://x.com/soontiago/status/2131733614270480783) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-19dcd09a9adf49b63f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-poster-bb98b8c62123505b9d.jpg" alt="剪辑·xQc"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131733614270480783-0-poster-bb98b8c62123505b9d.jpg" alt="剪辑·xQc"></a>

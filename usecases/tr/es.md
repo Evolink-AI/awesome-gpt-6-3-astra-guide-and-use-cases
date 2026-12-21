@@ -1,9 +1,9 @@
 <a id="case-532"></a>
-### Örnek 532: [Ses ve müzik·Vocaloid](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@thataintmicroo](https://x.com/thataintmicroo))
+### [Ses ve müzik·Vocaloid](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@thataintmicroo](https://x.com/thataintmicroo))
 
 [Galeriye dön](../../README_tr.md#case-532) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/thataintmicroo/status/2131851489144623509)
+[Orijinal gönderi](https://x.com/thataintmicroo/status/2131851489144623509) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-a1f087f770f3f18a01.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-poster-6479f414cd04b5aa32.jpg" alt="Ses ve müzik·Vocaloid"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131851489144623509-0-poster-6479f414cd04b5aa32.jpg" alt="Ses ve müzik·Vocaloid"></a>

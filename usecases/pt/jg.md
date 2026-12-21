@@ -1,9 +1,9 @@
 <a id="case-700"></a>
-### Caso 700: [Interface·Dark mode](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@matteodotsui](https://x.com/matteodotsui))
+### [Interface·Dark mode](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@matteodotsui](https://x.com/matteodotsui))
 
 [Voltar à galeria](../../README_pt.md#case-700) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/matteodotsui/status/2131776178218561556)
+[Publicação original](https://x.com/matteodotsui/status/2131776178218561556) · **[Usar a API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Identifique a primeira ação sugerida e os elementos que distraem.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776178218561556-0-8f8602ff23692571bc.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776178218561556-0-poster-c2fd3b22f0ca1e5a2b.jpg" alt="Interface·Dark mode"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131776178218561556-0-poster-c2fd3b22f0ca1e5a2b.jpg" alt="Interface·Dark mode"></a>

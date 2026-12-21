@@ -1,9 +1,9 @@
 <a id="case-1141"></a>
-### Пример 1141: [Жест 菲比](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@forgivingbaby](https://x.com/forgivingbaby))
+### [Жест 菲比](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@forgivingbaby](https://x.com/forgivingbaby))
 
 [К галерее](../../gallery/ru/astra-63-world.md#case-1141) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/forgivingbaby/status/2131600749062963609)
+[Исходная публикация](https://x.com/forgivingbaby/status/2131600749062963609) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Остановитесь на смене направления и сравните соседние позы.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-0-5dc93353cb3d7879c9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-0-poster-dbbd6492ebacfffc3d.jpg" alt="Жест 菲比"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-0-poster-dbbd6492ebacfffc3d.jpg" alt="Жест 菲比"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-1-0c86a1ed760e589811.jpg" alt="Жест 菲比"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-1-0c86a1ed760e589811.jpg" alt="Жест 菲比"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-2-55d7ced5f2513e375e.jpg" alt="Жест 菲比"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131600749062963609-2-55d7ced5f2513e375e.jpg" alt="Жест 菲比"></a>

@@ -1,9 +1,9 @@
 <a id="case-1114"></a>
-### Cas 1114: [Jeu·Subway](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@bijanbowen](https://x.com/bijanbowen))
+### [Jeu·Subway](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@bijanbowen](https://x.com/bijanbowen))
 
 [Retour à la galerie](../../README_fr.md#case-1114) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/bijanbowen/status/2131609575136890897)
+[Publication originale](https://x.com/bijanbowen/status/2131609575136890897) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Suivez une action et repérez comment la scène en indique le résultat.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609575136890897-0-30199e80d92f2451a1.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609575136890897-0-poster-0336e666fb2a6ac8be.jpg" alt="Jeu·Subway"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609575136890897-0-poster-0336e666fb2a6ac8be.jpg" alt="Jeu·Subway"></a>

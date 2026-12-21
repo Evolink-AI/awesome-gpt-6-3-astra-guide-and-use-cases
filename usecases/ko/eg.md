@@ -1,9 +1,9 @@
 <a id="case-520"></a>
-### 사례 520: [편집·Jensen](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@venturetwins](https://x.com/venturetwins))
+### [편집·Jensen](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (제작자 [@venturetwins](https://x.com/venturetwins))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-cut.md#case-520) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/venturetwins/status/2131858940925448696)
+[원본 게시물](https://x.com/venturetwins/status/2131858940925448696) · **[API 사용](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **전환을 다시 보고 다음 장면으로 이어지는 단서를 찾으세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-cc83285e23dda6ff8c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-poster-cbf395143439490db5.jpg" alt="편집·Jensen"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131858940925448696-0-poster-cbf395143439490db5.jpg" alt="편집·Jensen"></a>

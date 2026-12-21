@@ -1,9 +1,9 @@
 <a id="case-1036"></a>
-### Cas 1036: [Audiovisuel·Audio](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@op7418](https://x.com/op7418))
+### [Audiovisuel·Audio](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@op7418](https://x.com/op7418))
 
 [Retour à la galerie](../../gallery/fr/astra-63-audio.md#case-1036) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/op7418/status/2131659779194180060)
+[Publication originale](https://x.com/op7418/status/2131659779194180060) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Distinguez le résultat visuel des contraintes techniques indiquées.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659779194180060-0-4cc260daa7abe37a5d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659779194180060-0-poster-589fde62b2e8b49441.jpg" alt="Audiovisuel·Audio"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131659779194180060-0-poster-589fde62b2e8b49441.jpg" alt="Audiovisuel·Audio"></a>

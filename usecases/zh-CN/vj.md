@@ -1,9 +1,9 @@
 <a id="case-1135"></a>
-### 案例 1135: [场景·Coco](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@Jessie19_0509](https://x.com/Jessie19_0509))
+### [场景·Coco](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@Jessie19_0509](https://x.com/Jessie19_0509))
 
 [返回画廊](../../gallery/zh-CN/astra-63-world.md#case-1135) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/Jessie19_0509/status/2131603250017354033)
+[查看原帖](https://x.com/Jessie19_0509/status/2131603250017354033) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **选一个地标，用周围物体判断它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-c6c9857a33927c0f3b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-poster-6d29b0dbbf0946b147.jpg" alt="场景·Coco"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603250017354033-0-poster-6d29b0dbbf0946b147.jpg" alt="场景·Coco"></a>

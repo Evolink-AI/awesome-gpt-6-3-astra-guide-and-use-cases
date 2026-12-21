@@ -1,9 +1,9 @@
 <a id="case-748"></a>
-### Cas 748: [Modèle·iPhone](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@ukihiro41](https://x.com/ukihiro41))
+### [Modèle·iPhone](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@ukihiro41](https://x.com/ukihiro41))
 
 [Retour à la galerie](../../gallery/fr/astra-63-world.md#case-748) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/ukihiro41/status/2131752040527540347)
+[Publication originale](https://x.com/ukihiro41/status/2131752040527540347) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Examinez la silhouette puis les raccords entre les surfaces.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-16d77f3014692a7070.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-poster-b1d732481448368c9c.jpg" alt="Modèle·iPhone"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131752040527540347-0-poster-b1d732481448368c9c.jpg" alt="Modèle·iPhone"></a>

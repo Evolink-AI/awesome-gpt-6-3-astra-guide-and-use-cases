@@ -1,9 +1,9 @@
 <a id="case-890"></a>
-### Örnek 890: [Simülasyon·Ocean](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@painn_x](https://x.com/painn_x))
+### [Simülasyon·Ocean](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@painn_x](https://x.com/painn_x))
 
 [Galeriye dön](../../gallery/tr/astra-63-build.md#case-890) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/painn_x/status/2131712900297289810)
+[Orijinal gönderi](https://x.com/painn_x/status/2131712900297289810) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Görsel sonucu belirtilen teknik kısıtlardan ayrı değerlendirin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-d6913c9b6342671c69.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-poster-e3361e6abb1170ca5a.jpg" alt="Simülasyon·Ocean"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131712900297289810-0-poster-e3361e6abb1170ca5a.jpg" alt="Simülasyon·Ocean"></a>

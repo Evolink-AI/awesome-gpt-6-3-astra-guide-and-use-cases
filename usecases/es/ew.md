@@ -1,9 +1,9 @@
 <a id="case-536"></a>
-### Caso 536: [Juego·Dota × Counter-Strike](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@petergostev](https://x.com/petergostev))
+### [Juego·Dota × Counter-Strike](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@petergostev](https://x.com/petergostev))
 
 [Volver a la galería](../../gallery/es/astra-63-play.md#case-536) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/petergostev/status/2131849657462456730)
+[Publicación original](https://x.com/petergostev/status/2131849657462456730) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Sigue una acción y observa cómo la escena comunica el resultado.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-c0b4a4e40011ca63d7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Juego·Dota × Counter-Strike"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131849657462456730-0-poster-7e5b8c2bb06bcd154e.jpg" alt="Juego·Dota × Counter-Strike"></a>

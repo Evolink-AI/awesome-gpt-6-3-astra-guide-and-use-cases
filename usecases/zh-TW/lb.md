@@ -1,9 +1,9 @@
 <a id="case-767"></a>
-### 案例 767: [界面·滑雪](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@ianneo_ai](https://x.com/ianneo_ai))
+### [界面·滑雪](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@ianneo_ai](https://x.com/ianneo_ai))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-visual.md#case-767) · GPT-6.3 Astra
 
-[查看原文](https://x.com/ianneo_ai/status/2131746500971827541)
+[查看原文](https://x.com/ianneo_ai/status/2131746500971827541) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **找出界面引導的第一個操作，觀察還有哪些元素在爭奪注意力。**
 
@@ -19,4 +19,4 @@ The design brief pairs a ski companion app with a Christmas snow scene.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="界面·滑雪"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/ajkvu7Z65cT.jpg" alt="界面·滑雪"></a>

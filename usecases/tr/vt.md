@@ -1,9 +1,9 @@
 <a id="case-1145"></a>
-### Örnek 1145: [Müzik klibi·Lyrics](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@nayuengin](https://x.com/nayuengin))
+### [Müzik klibi·Lyrics](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@nayuengin](https://x.com/nayuengin))
 
 [Galeriye dön](../../gallery/tr/astra-63-cut.md#case-1145) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/nayuengin/status/2131599928623341618)
+[Orijinal gönderi](https://x.com/nayuengin/status/2131599928623341618) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Geçişi tekrar izleyip iki planı bağlayan öğeyi bulun.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131599928623341618-0-e607b89f9b8754057d.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131599928623341618-0-poster-4d70db4daf75455343.jpg" alt="Müzik klibi·Lyrics"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131599928623341618-0-poster-4d70db4daf75455343.jpg" alt="Müzik klibi·Lyrics"></a>

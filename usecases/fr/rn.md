@@ -1,9 +1,9 @@
 <a id="case-995"></a>
-### Cas 995: [Montage·Grok](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@zaramentic](https://x.com/zaramentic))
+### [Montage·Grok](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@zaramentic](https://x.com/zaramentic))
 
 [Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-995) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/zaramentic/status/2131673268151300293)
+[Publication originale](https://x.com/zaramentic/status/2131673268151300293) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 
@@ -21,6 +21,6 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-c634163559cacc3255.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-poster-720add2012300eae42.jpg" alt="Montage·Grok"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-0-poster-720add2012300eae42.jpg" alt="Montage·Grok"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-1-23f558b2a16f475b5f.jpg" alt="Montage·Grok"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131673268151300293-1-23f558b2a16f475b5f.jpg" alt="Montage·Grok"></a>

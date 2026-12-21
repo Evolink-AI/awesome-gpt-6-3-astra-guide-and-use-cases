@@ -1,9 +1,9 @@
 <a id="case-885"></a>
-### Örnek 885: [Görsel çalışma·Sam Altman](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@CodeByPoonam](https://x.com/CodeByPoonam))
+### [Görsel çalışma·Sam Altman](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@CodeByPoonam](https://x.com/CodeByPoonam))
 
 [Galeriye dön](../../gallery/tr/astra-63-art.md#case-885) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/CodeByPoonam/status/2131713738000699435)
+[Orijinal gönderi](https://x.com/CodeByPoonam/status/2131713738000699435) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Kompozisyon ve dokuyu ayırmak için iki ölçekte inceleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-7c60e80f6fc8f8d419.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-poster-7efb0b9105e20968e1.jpg" alt="Görsel çalışma·Sam Altman"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131713738000699435-0-poster-7efb0b9105e20968e1.jpg" alt="Görsel çalışma·Sam Altman"></a>

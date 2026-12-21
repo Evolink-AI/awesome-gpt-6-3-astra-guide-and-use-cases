@@ -1,9 +1,9 @@
 <a id="case-556"></a>
-### Örnek 556: [Nota yazımı·Mendelssohn](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@aug5thmusic](https://x.com/aug5thmusic))
+### [Nota yazımı·Mendelssohn](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@aug5thmusic](https://x.com/aug5thmusic))
 
 [Galeriye dön](../../gallery/tr/astra-63-audio.md#case-556) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/aug5thmusic/status/2131838663755801084)
+[Orijinal gönderi](https://x.com/aug5thmusic/status/2131838663755801084) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Bir müzik cümlesindeki ritim ve vurgu değişimlerini işaretleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-3497b891a5c2bfadac.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-poster-98a7fd064b35f8ad20.jpg" alt="Nota yazımı·Mendelssohn"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131838663755801084-0-poster-98a7fd064b35f8ad20.jpg" alt="Nota yazımı·Mendelssohn"></a>

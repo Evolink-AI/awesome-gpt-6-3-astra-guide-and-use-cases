@@ -1,9 +1,9 @@
 <a id="case-384"></a>
-### Caso 384: [Partitura·Guitar video](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@iCLJU7znpJ](https://x.com/iCLJU7znpJ))
+### [Partitura·Guitar video](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@iCLJU7znpJ](https://x.com/iCLJU7znpJ))
 
 [Voltar à galeria](../../README_pt.md#case-384) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/iCLJU7znpJ/status/2131973274020274645)
+[Publicação original](https://x.com/iCLJU7znpJ/status/2131973274020274645) · **[Usar a API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131973274020274645-0-adddb71109a923b3a2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131973274020274645-0-poster-533227a725e67c0941.jpg" alt="Partitura·Guitar video"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131973274020274645-0-poster-533227a725e67c0941.jpg" alt="Partitura·Guitar video"></a>

@@ -1,9 +1,9 @@
 <a id="case-716"></a>
-### 사례 716: [단편·Anatomy of Awe](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@JasonSilva](https://x.com/JasonSilva))
+### [단편·Anatomy of Awe](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (제작자 [@JasonSilva](https://x.com/JasonSilva))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-716) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/JasonSilva/status/2131766558091579813)
+[원본 게시물](https://x.com/JasonSilva/status/2131766558091579813) · **[API 사용](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766558091579813-0-a626bb2ccc311aee0c.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766558091579813-0-poster-f65515a1f5d5571272.jpg" alt="단편·Anatomy of Awe"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131766558091579813-0-poster-f65515a1f5d5571272.jpg" alt="단편·Anatomy of Awe"></a>

@@ -1,9 +1,9 @@
 <a id="case-1032"></a>
-### Örnek 1032: [3B model·Photo](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@oran_ge](https://x.com/oran_ge))
+### [3B model·Photo](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@oran_ge](https://x.com/oran_ge))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-1032) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/oran_ge/status/2131661361600155665)
+[Orijinal gönderi](https://x.com/oran_ge/status/2131661361600155665) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Önce silueti, ardından yüzeylerin birleştiği yerleri inceleyin.**
 
@@ -19,4 +19,4 @@ A single photograph supplied the reference for this modeling exercise.
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="3B model·Photo"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/atZ1OWiVe2Z.jpg" alt="3B model·Photo"></a>

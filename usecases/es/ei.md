@@ -1,9 +1,9 @@
 <a id="case-522"></a>
-### Caso 522: [Modelo·Three.js](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@alexgilev](https://x.com/alexgilev))
+### [Modelo·Three.js](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@alexgilev](https://x.com/alexgilev))
 
 [Volver a la galería](../../gallery/es/astra-63-world.md#case-522) · GPT-6.3 Astra
 
-[Publicación original](https://x.com/alexgilev/status/2131854452650914257)
+[Publicación original](https://x.com/alexgilev/status/2131854452650914257) · **[Usar la API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Revisa la silueta y después las uniones entre superficies.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-6110248119a4a54d35.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-poster-18e4ca54c25fb2db39.jpg" alt="Modelo·Three.js"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131854452650914257-0-poster-18e4ca54c25fb2db39.jpg" alt="Modelo·Three.js"></a>

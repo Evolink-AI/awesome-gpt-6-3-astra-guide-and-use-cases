@@ -1,9 +1,9 @@
 <a id="case-1115"></a>
-### 사례 1115: [동작·Catchlight](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@rickye55](https://x.com/rickye55))
+### [동작·Catchlight](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (제작자 [@rickye55](https://x.com/rickye55))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-world.md#case-1115) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/rickye55/status/2131609515237744753)
+[원본 게시물](https://x.com/rickye55/status/2131609515237744753) · **[API 사용](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **방향이 바뀔 때 멈추고 앞뒤 자세를 비교하세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-25f888a91b6c4443db.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-poster-2bf2f5148c2f737eb1.jpg" alt="동작·Catchlight"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609515237744753-0-poster-2bf2f5148c2f737eb1.jpg" alt="동작·Catchlight"></a>

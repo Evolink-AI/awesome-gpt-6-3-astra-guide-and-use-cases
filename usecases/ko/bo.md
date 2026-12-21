@@ -1,9 +1,9 @@
 <a id="case-420"></a>
-### 사례 420: [단편·Café](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+### [단편·Café](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (제작자 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-420) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/Kashiko_AIart/status/2131925207028019537)
+[원본 게시물](https://x.com/Kashiko_AIart/status/2131925207028019537) · **[API 사용](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925207028019537-0-e6dfa50a835e7351d7.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925207028019537-0-poster-8a0b2d5d3da40d2334.jpg" alt="단편·Café"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925207028019537-0-poster-8a0b2d5d3da40d2334.jpg" alt="단편·Café"></a>

@@ -1,9 +1,9 @@
 <a id="case-467"></a>
-### Пример 467: [Игра RTS](https://evolink.ai/gpt-6-3-astra#astra-cases) (автор [@condzxyz](https://x.com/condzxyz))
+### [Игра RTS](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (автор [@condzxyz](https://x.com/condzxyz))
 
 [К галерее](../../gallery/ru/astra-63-play.md#case-467) · GPT-6.3 Astra
 
-[Исходная публикация](https://x.com/condzxyz/status/2131890806285836466)
+[Исходная публикация](https://x.com/condzxyz/status/2131890806285836466) · **[Использовать API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Проследите одно действие игрока и отклик сцены.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Смотреть полное видео 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-06b52db456139d562a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-poster-0ec04f1a59a83dc00f.jpg" alt="Игра RTS"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131890806285836466-0-poster-0ec04f1a59a83dc00f.jpg" alt="Игра RTS"></a>

@@ -1,9 +1,9 @@
 <a id="case-393"></a>
-### Örnek 393: [Hareket canlandırma·Live2D](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@misakagogogo](https://x.com/misakagogogo))
+### [Hareket canlandırma·Live2D](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@misakagogogo](https://x.com/misakagogogo))
 
 [Galeriye dön](../../gallery/tr/astra-63-world.md#case-393) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/misakagogogo/status/2131961229275197692)
+[Orijinal gönderi](https://x.com/misakagogogo/status/2131961229275197692) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Yön değişiminde durdurup önceki ve sonraki duruşu karşılaştırın.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-13
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-fa3a77bdc8f3df1e8b.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-poster-e55f2fbe7f10b62500.jpg" alt="Hareket canlandırma·Live2D"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131961229275197692-0-poster-e55f2fbe7f10b62500.jpg" alt="Hareket canlandırma·Live2D"></a>

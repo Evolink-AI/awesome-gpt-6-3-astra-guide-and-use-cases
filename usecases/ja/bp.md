@@ -1,9 +1,9 @@
 <a id="case-421"></a>
-### 事例 421: [検証·PoE](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@bherbruckx](https://x.com/bherbruckx))
+### [検証·PoE](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@bherbruckx](https://x.com/bherbruckx))
 
 [一覧に戻る](../../gallery/ja/astra-63-build.md#case-421) · GPT-6.3 Astra
 
-[元の投稿](https://x.com/bherbruckx/status/2131925035610931322)
+[元の投稿](https://x.com/bherbruckx/status/2131925035610931322) · **[API を使う](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **画面の結果と作者が示した実装条件を分けて記録しましょう。**
 
@@ -19,6 +19,6 @@ The design combines power over Ethernet with a vision processor in a tscircuit b
 
 Type: Demo | Date: 2026-12-13
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="検証·PoE"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/aHDQvl38B3M.jpg" alt="検証·PoE"></a>
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="検証·PoE"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131925035610931322-1-c0e553da6852319cf4.jpg" alt="検証·PoE"></a>

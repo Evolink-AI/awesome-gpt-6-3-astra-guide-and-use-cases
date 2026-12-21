@@ -1,9 +1,9 @@
 <a id="case-1025"></a>
-### Cas 1025: [Film·Ray tracing](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@karyabangjumawa](https://x.com/karyabangjumawa))
+### [Film·Ray tracing](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@karyabangjumawa](https://x.com/karyabangjumawa))
 
 [Retour à la galerie](../../gallery/fr/astra-63-film.md#case-1025) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/karyabangjumawa/status/2131666078208274535)
+[Publication originale](https://x.com/karyabangjumawa/status/2131666078208274535) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Suivez un bord du premier plan sur le fond pour évaluer le mouvement de caméra.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131666078208274535-0-5d566bc7b238fcabf9.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131666078208274535-0-poster-9231271c6589a999bf.jpg" alt="Film·Ray tracing"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131666078208274535-0-poster-9231271c6589a999bf.jpg" alt="Film·Ray tracing"></a>

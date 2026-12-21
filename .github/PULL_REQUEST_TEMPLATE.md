@@ -9,8 +9,8 @@ Describe the added or corrected demonstrations.
 - [ ] No invented prompt, ranking or result is added.
 - [ ] English README and all ten translations are synchronized.
 - [ ] Curated JSON and Markdown indexes match the case order.
-- [ ] Stable anchors, source links, type/date and R2 media are checked.
-- [ ] Previews and bold titles open the Astra gallery on EvoLink. Details opens the matching localized page with its original source.
+- [ ] Stable anchors, source links, type/date and R2 media are checked. Navigation and tool lists show names without case numbers.
+- [ ] GPT-6.3 previews, titles and covers open the prompt collection. Use the API opens the model page. Details opens the matching localized page with its original source.
 - [ ] Desktop and narrow rendering is reviewed.
 - [ ] Rights, attribution and correction requests are respected.
 

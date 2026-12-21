@@ -1,9 +1,9 @@
 <a id="case-528"></a>
-### Örnek 528: [Kısa film·Ashen](https://evolink.ai/gpt-6-3-astra#astra-cases) (yazan [@mansfieldrv6](https://x.com/mansfieldrv6))
+### [Kısa film·Ashen](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (yazan [@mansfieldrv6](https://x.com/mansfieldrv6))
 
 [Galeriye dön](../../gallery/tr/astra-63-film.md#case-528) · GPT-6.3 Astra
 
-[Orijinal gönderi](https://x.com/mansfieldrv6/status/2131852652082291160)
+[Orijinal gönderi](https://x.com/mansfieldrv6/status/2131852652082291160) · **[API’yi kullan](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Kamera hareketi için ön plandaki bir kenarı arka plana göre izleyin.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Videonun tamamını izle 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852652082291160-0-5ee1b6fc0e77d749e2.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852652082291160-0-poster-41bc458c0afd4ead44.jpg" alt="Kısa film·Ashen"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131852652082291160-0-poster-41bc458c0afd4ead44.jpg" alt="Kısa film·Ashen"></a>

@@ -1,9 +1,9 @@
 <a id="case-874"></a>
-### Cas 874: [Analyse·Tennis × 7](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@coolish](https://x.com/coolish))
+### [Analyse·Tennis × 7](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@coolish](https://x.com/coolish))
 
 [Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-874) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/coolish/status/2131717019678712177)
+[Publication originale](https://x.com/coolish/status/2131717019678712177) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Arrêtez sur l’action clé et confrontez le commentaire à l’image.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-491098bc8873c9d456.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-poster-7d2105668859b2adcc.jpg" alt="Analyse·Tennis × 7"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-0-poster-7d2105668859b2adcc.jpg" alt="Analyse·Tennis × 7"></a>
 
 [Voir la vidéo complète 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-3b83bcac2f5dd55cd8.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-poster-702453b57d5d227e06.jpg" alt="Analyse·Tennis × 7"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131717019678712177-1-poster-702453b57d5d227e06.jpg" alt="Analyse·Tennis × 7"></a>

@@ -1,9 +1,9 @@
 <a id="case-1169"></a>
-### 案例 1169: [插畫·Manga storyboard](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
+### [插畫·Manga storyboard](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@yuuri_aimanga](https://x.com/yuuri_aimanga))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-art.md#case-1169) · GPT-6.3 Astra
 
-[查看原文](https://x.com/yuuri_aimanga/status/2131666058763497692)
+[查看原文](https://x.com/yuuri_aimanga/status/2131666058763497692) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **用兩種縮放比例查看圖像，分別觀察構圖和表面細節。**
 
@@ -19,4 +19,4 @@ The creator gave Astra a manga storyboard. Only the fourth image in the source i
 
 Type: Demo | Date: 2026-12-12
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="插畫·Manga storyboard"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/a1Wc9MRZoZ8.jpg" alt="插畫·Manga storyboard"></a>

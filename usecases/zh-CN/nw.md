@@ -1,9 +1,9 @@
 <a id="case-860"></a>
-### 案例 860: [剪辑·After Effects](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@qinghuanchi](https://x.com/qinghuanchi))
+### [剪辑·After Effects](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@qinghuanchi](https://x.com/qinghuanchi))
 
 [返回画廊](../../gallery/zh-CN/astra-63-cut.md#case-860) · GPT-6.3 Astra
 
-[查看原帖](https://x.com/qinghuanchi/status/2131722764444934160)
+[查看原帖](https://x.com/qinghuanchi/status/2131722764444934160) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **回放一次转场，观察观众如何被带入下一镜头。**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-57bc6b0330bcdb0aa4.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="剪辑·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-0-poster-e12624c394474b5d69.jpg" alt="剪辑·After Effects"></a>
 
 [观看完整视频 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-816e9afc4cb7ece6be.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="剪辑·After Effects"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131722764444934160-1-poster-bdbb67cc31e89ddbce.jpg" alt="剪辑·After Effects"></a>

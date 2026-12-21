@@ -1,9 +1,9 @@
 <a id="case-1095"></a>
-### Caso 1095: [Movimento·Blender](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@creatine_cycle](https://x.com/creatine_cycle))
+### [Movimento·Blender](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@creatine_cycle](https://x.com/creatine_cycle))
 
 [Voltar à galeria](../../gallery/pt/astra-63-world.md#case-1095) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/creatine_cycle/status/2131614872106610947)
+[Publicação original](https://x.com/creatine_cycle/status/2131614872106610947) · **[Usar a API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Pause na mudança de direção e compare as poses vizinhas.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614872106610947-0-ed6a54c45777abbf88.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614872106610947-0-poster-b3edf7ec0cb4d7cc11.jpg" alt="Movimento·Blender"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131614872106610947-0-poster-b3edf7ec0cb4d7cc11.jpg" alt="Movimento·Blender"></a>

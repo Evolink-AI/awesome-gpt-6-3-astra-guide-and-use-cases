@@ -1,9 +1,9 @@
 <a id="case-1172"></a>
-### 사례 1172: [단편·Ballpoint pen and ice cellar](https://evolink.ai/gpt-6-3-astra#astra-cases) (제작자 [@xiaoyuboi](https://x.com/xiaoyuboi))
+### [단편·Ballpoint pen and ice cellar](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (제작자 [@xiaoyuboi](https://x.com/xiaoyuboi))
 
 [갤러리로 돌아가기](../../gallery/ko/astra-63-film.md#case-1172) · GPT-6.3 Astra
 
-[원본 게시물](https://x.com/xiaoyuboi/status/2131655290156417501)
+[원본 게시물](https://x.com/xiaoyuboi/status/2131655290156417501) · **[API 사용](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **전경의 가장자리가 배경에 비해 어떻게 움직이는지 보세요.**
 
@@ -21,8 +21,8 @@ Type: Demo | Date: 2026-12-12
 
 [전체 영상 보기 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-6675dbd063543af0b3.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-poster-c2c309ef3e544206d4.jpg" alt="단편·Ballpoint pen and ice cellar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-0-poster-c2c309ef3e544206d4.jpg" alt="단편·Ballpoint pen and ice cellar"></a>
 
 [전체 영상 보기 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-bf3a27ac4f9fd661ef.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-poster-849a17099f030cf46b.jpg" alt="단편·Ballpoint pen and ice cellar"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131655290156417501-1-poster-849a17099f030cf46b.jpg" alt="단편·Ballpoint pen and ice cellar"></a>

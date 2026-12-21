@@ -1,9 +1,9 @@
 <a id="case-879"></a>
-### Cas 879: [Clip·Workshop](https://evolink.ai/gpt-6-3-astra#astra-cases) (par [@koch0](https://x.com/koch0))
+### [Clip·Workshop](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (par [@koch0](https://x.com/koch0))
 
 [Retour à la galerie](../../gallery/fr/astra-63-cut.md#case-879) · GPT-6.3 Astra
 
-[Publication originale](https://x.com/koch0/status/2131715147886633115)
+[Publication originale](https://x.com/koch0/status/2131715147886633115) · **[Utiliser l’API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Revoyez une transition et cherchez ce qui relie les deux plans.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Voir la vidéo complète 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715147886633115-0-b599fe03bd5d3eba99.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715147886633115-0-poster-931302c2a5c7f941d3.jpg" alt="Clip·Workshop"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131715147886633115-0-poster-931302c2a5c7f941d3.jpg" alt="Clip·Workshop"></a>

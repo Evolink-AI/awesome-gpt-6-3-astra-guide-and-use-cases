@@ -1,9 +1,9 @@
 <a id="case-1112"></a>
-### 案例 1112: [場景·Hogwarts](https://evolink.ai/gpt-6-3-astra#astra-cases) (作者 [@dummerspast39](https://x.com/dummerspast39))
+### [場景·Hogwarts](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (作者 [@dummerspast39](https://x.com/dummerspast39))
 
 [返回畫廊](../../gallery/zh-TW/astra-63-world.md#case-1112) · GPT-6.3 Astra
 
-[查看原文](https://x.com/dummerspast39/status/2131609756762563053)
+[查看原文](https://x.com/dummerspast39/status/2131609756762563053) · **[使用 API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **選一個地標，用周圍物體判斷它的尺度。**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [觀看完整視頻 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-4c2d3dc5347e5d44ac.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-poster-cf05fd5ffe51500e79.jpg" alt="場景·Hogwarts"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131609756762563053-0-poster-cf05fd5ffe51500e79.jpg" alt="場景·Hogwarts"></a>

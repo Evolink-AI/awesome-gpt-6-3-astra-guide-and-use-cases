@@ -1,9 +1,9 @@
 <a id="case-395"></a>
-### Case 395: [Technical experiment · Cloudflare](https://evolink.ai/gpt-6-3-astra#astra-cases) (by [@kunchenguid](https://x.com/kunchenguid))
+### [Technical experiment · Cloudflare](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (by [@kunchenguid](https://x.com/kunchenguid))
 
 [Back to gallery](../README.md#case-395) · GPT-6.3 Astra
 
-[Original post](https://x.com/kunchenguid/status/2131960149325783486)
+[Original post](https://x.com/kunchenguid/status/2131960149325783486) · **[Use the API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Separate the visual result from the implementation constraints reported by the creator.**
 
@@ -15,4 +15,4 @@ Type: Demo | Date: 2026-12-13
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131960149325783486-0-ebbcf81ae29e538c7a.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131960149325783486-0-poster-7a06450b9385a3a36e.jpg" alt="Technical experiment · Cloudflare"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131960149325783486-0-poster-7a06450b9385a3a36e.jpg" alt="Technical experiment · Cloudflare"></a>

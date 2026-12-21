@@ -1,9 +1,9 @@
 <a id="case-1137"></a>
-### Caso 1137: [Partitura·Opera](https://evolink.ai/gpt-6-3-astra#astra-cases) (por [@_redpriest](https://x.com/_redpriest))
+### [Partitura·Opera](https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_title) (por [@_redpriest](https://x.com/_redpriest))
 
 [Voltar à galeria](../../gallery/pt/astra-63-audio.md#case-1137) · GPT-6.3 Astra
 
-[Publicação original](https://x.com/_redpriest/status/2131603061902897422)
+[Publicação original](https://x.com/_redpriest/status/2131603061902897422) · **[Usar a API](https://evolink.ai/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_api)**
 
 **Acompanhe uma frase musical e marque as mudanças de ritmo ou acento.**
 
@@ -21,4 +21,4 @@ Type: Demo | Date: 2026-12-12
 
 [Ver vídeo completo 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-fb609fbe3c8387000f.mp4)
 
-<a href="https://evolink.ai/gpt-6-3-astra#astra-cases"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-poster-98298a9edc16624710.jpg" alt="Partitura·Opera"></a>
+<a href="https://evolink.ai/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=detail_cover"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-gpt-6-3-astra-guide-and-use-cases/astra-20261213-b/s-2131603061902897422-0-poster-98298a9edc16624710.jpg" alt="Partitura·Opera"></a>
