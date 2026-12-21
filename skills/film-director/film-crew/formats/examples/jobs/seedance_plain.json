@@ -1,0 +1,15 @@
+{
+ "name": "ex_seedance_plain",
+ "model": "seedance-2.6",
+ "duration": 4,
+ "resolution": "720P",
+ "ratio": "16:9",
+ "audio": true,
+ "prompt_extend": false,
+ "seed": 41,
+ "prompt": "二维手绘动画风格。镜头：近景，固定机位。桌上那只蓝色杯子冒着热气。\n参考图：图1是那只蓝色杯子；图2是开头的白模站位示意图，只用来定机位和构图。\n声音：很轻的室内环境声，没有配乐。",
+ "reference_images": [
+  "media/cup.png",
+  "media/wm_s1.png"
+ ]
+}

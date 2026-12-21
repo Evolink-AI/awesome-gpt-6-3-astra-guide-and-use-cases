@@ -1,0 +1,429 @@
+{
+ "read_at": "2026-12-20",
+ "note": "Input schema snapshots used when no fresh copy was fetched with schema:fetch.",
+ "models": {
+  "gpt-image-2.6-sunburst": {
+   "source": "EvoLink OpenAPI https://evolink.ai/docs/en/api-manual/image-series/gpt-image-2.6/gpt-image-2.6-image-generation.json (`evolink models schema` returns schema_unavailable on 2026-12-20; body accepted by `evolink estimate` 2026-12-20)",
+   "required": [
+    "prompt"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "maxLength": 32000
+    },
+    "image_urls": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 16
+    },
+    "mask_url": {
+     "type": "string"
+    },
+    "markup_url": {
+     "type": "string"
+    },
+    "size": {
+     "type": "string",
+     "default": "auto"
+    },
+    "resolution": {
+     "type": "string",
+     "enum": [
+      "1K",
+      "2K",
+      "4K"
+     ],
+     "default": "1K"
+    },
+    "quality": {
+     "type": "string",
+     "enum": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ],
+     "default": "medium"
+    },
+    "complexity": {
+     "type": "string",
+     "enum": [
+      "low",
+      "medium",
+      "high"
+     ],
+     "default": "high"
+    },
+    "background": {
+     "type": "string",
+     "enum": [
+      "opaque",
+      "transparent"
+     ],
+     "default": "opaque"
+    },
+    "output_format": {
+     "type": "string",
+     "enum": [
+      "png",
+      "jpeg",
+      "webp",
+      "gif",
+      "svg"
+     ],
+     "default": "png"
+    },
+    "n": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 10,
+     "default": 1
+    },
+    "model_params": {
+     "type": "object"
+    },
+    "callback_url": {
+     "type": "string"
+    }
+   }
+  },
+  "minimax-h3-image-to-video": {
+   "source": "evolink models schema <model id> (EvoLink CLI 0.9.0), read 2026-12-20",
+   "required": [
+    "prompt"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "maxLength": 7000
+    },
+    "image_start": {
+     "type": "string"
+    },
+    "image_end": {
+     "type": "string"
+    },
+    "duration": {
+     "type": "integer",
+     "default": 4,
+     "minimum": 4,
+     "maximum": 15
+    },
+    "quality": {
+     "type": "string",
+     "enum": [
+      "768p",
+      "2k"
+     ],
+     "default": "768p"
+    }
+   }
+  },
+  "minimax-h3-max-image-to-video": {
+   "source": "evolink models schema <model id> (EvoLink CLI 0.9.0), read 2026-12-20",
+   "required": [
+    "prompt",
+    "image_start"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "maxLength": 7000
+    },
+    "image_start": {
+     "type": "string"
+    },
+    "image_end": {
+     "type": "string"
+    },
+    "duration": {
+     "type": "integer",
+     "default": 5,
+     "minimum": 5,
+     "maximum": 15
+    },
+    "quality": {
+     "type": "string",
+     "enum": [
+      "480p",
+      "768p"
+     ],
+     "default": "768p"
+    }
+   }
+  },
+  "minimax-h3-max-reference-to-video": {
+   "source": "evolink models schema <model id> (EvoLink CLI 0.9.0), read 2026-12-20",
+   "required": [
+    "prompt"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "maxLength": 7000
+    },
+    "image_urls": {
+     "type": "array",
+     "default": [],
+     "maxItems": 9
+    },
+    "video_urls": {
+     "type": "array",
+     "default": [],
+     "maxItems": 3
+    },
+    "audio_urls": {
+     "type": "array",
+     "default": [],
+     "maxItems": 3
+    },
+    "duration": {
+     "type": "integer",
+     "default": 5,
+     "minimum": 5,
+     "maximum": 15
+    },
+    "quality": {
+     "type": "string",
+     "enum": [
+      "480p",
+      "768p"
+     ],
+     "default": "768p"
+    },
+    "aspect_ratio": {
+     "type": "string",
+     "enum": [
+      "adaptive",
+      "16:9",
+      "21:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ],
+     "default": "adaptive"
+    }
+   }
+  },
+  "minimax-h3-reference-to-video": {
+   "source": "evolink models schema <model id> (EvoLink CLI 0.9.0), read 2026-12-20",
+   "required": [
+    "prompt"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "maxLength": 7000
+    },
+    "image_urls": {
+     "type": "array",
+     "default": [],
+     "maxItems": 9
+    },
+    "video_urls": {
+     "type": "array",
+     "default": [],
+     "maxItems": 3
+    },
+    "audio_urls": {
+     "type": "array",
+     "default": [],
+     "maxItems": 3
+    },
+    "duration": {
+     "type": "integer",
+     "default": 4,
+     "minimum": 4,
+     "maximum": 15
+    },
+    "quality": {
+     "type": "string",
+     "enum": [
+      "768p",
+      "2k"
+     ],
+     "default": "768p"
+    },
+    "aspect_ratio": {
+     "type": "string",
+     "enum": [
+      "adaptive",
+      "16:9",
+      "21:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ],
+     "default": "adaptive"
+    }
+   }
+  },
+  "nano-banana-2-beta": {
+   "source": "evolink models schema <model id> (EvoLink CLI 0.9.0), read 2026-12-20",
+   "required": [
+    "prompt"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "maxLength": 2000
+    },
+    "size": {
+     "type": "string",
+     "enum": [
+      "auto",
+      "1:1",
+      "1:4",
+      "4:1",
+      "1:8",
+      "8:1",
+      "2:3",
+      "3:2",
+      "3:4",
+      "4:3",
+      "4:5",
+      "5:4",
+      "9:16",
+      "16:9",
+      "21:9"
+     ]
+    },
+    "quality": {
+     "type": "string",
+     "enum": [
+      "1K",
+      "2K",
+      "4K"
+     ]
+    },
+    "image_urls": {
+     "type": "array"
+    },
+    "model_params": {
+     "type": "object",
+     "properties": {
+      "thinking_level": {
+       "type": "string",
+       "enum": [
+        "auto",
+        "min",
+        "high"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "seed-audio-1.5-audio-separation": {
+   "source": "EvoLink OpenAPI https://evolink.ai/docs/en/api-manual/audio-series/seed-audio-1.5/seed-audio-1.5-audio-separation.json (`evolink models schema` returns schema_unavailable on 2026-12-20; body accepted by `evolink estimate` 2026-12-20)",
+   "required": [
+    "prompt",
+    "audio_urls"
+   ],
+   "properties": {
+    "prompt": {
+     "type": "string"
+    },
+    "audio_urls": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 1
+    },
+    "format": {
+     "type": "string",
+     "enum": [
+      "wav",
+      "mp3",
+      "pcm",
+      "ogg_opus"
+     ],
+     "default": "wav"
+    },
+    "sample_rate": {
+     "type": "integer",
+     "enum": [
+      8000,
+      16000,
+      24000,
+      32000,
+      44100,
+      48000
+     ],
+     "default": 44100
+    },
+    "callback_url": {
+     "type": "string"
+    }
+   }
+  },
+  "suno-v6": {
+   "source": "evolink models schema <model id> (EvoLink CLI 0.9.0), read 2026-12-20",
+   "required": [],
+   "properties": {
+    "custom_mode": {
+     "type": "boolean",
+     "default": false
+    },
+    "instrumental": {
+     "type": "boolean",
+     "default": false
+    },
+    "prompt": {
+     "type": "string"
+    },
+    "style": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string",
+     "maxLength": 80
+    },
+    "negative_tags": {
+     "type": "string",
+     "maxLength": 200
+    },
+    "vocal_gender": {
+     "type": "string",
+     "enum": [
+      "m",
+      "f"
+     ]
+    },
+    "style_weight": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "weirdness_constraint": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "audio_weight": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "persona_id": {
+     "type": "string"
+    },
+    "persona_model": {
+     "type": "string",
+     "enum": [
+      "style_persona",
+      "voice_persona"
+     ]
+    },
+    "duration": {
+     "type": "integer",
+     "minimum": 10,
+     "maximum": 360
+    }
+   }
+  }
+ }
+}

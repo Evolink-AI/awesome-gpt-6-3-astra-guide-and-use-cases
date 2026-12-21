@@ -41,12 +41,58 @@ Dann einfach fragen: `Mach eine City Arc Montage von München.`
 
 Benötigt Python 3.9+ mit numpy, ffmpeg und Node.js 22+. Bilder, Video und Musik entstehen über [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); ein ganzer Film kostet zu öffentlichen Preisen etwa $5, und der Agent zeigt das Angebot, bevor Kosten entstehen. [Skill-Dateien](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Skill: Film Director
+
+Gib deinem Agenten ein Drehbuch. Er plant die Einstellungen, erstellt Figurenblätter und Keyframes, erzeugt und prüft jeden Clip, verbindet die Clips ohne sichtbare Übergänge und schneidet den Film. Auf Wunsch stellt er eine Szene zuerst in Blender auf und wählt echte Soundeffekte von Freesound.
+
+**Für Claude Code installieren**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Für Codex installieren**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Dann einfach fragen: `Dreh script.md als 60-Sekunden-Kurzfilm.`
+
+Benötigt Python 3.10+ mit numpy und opencv-python, ffmpeg und Node.js 22+; Blender 5.3 nur für das Szenen-Blocking. Video und Bilder entstehen über [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) mit Seedance 2.6, MiniMax H3, Wan 3.0, HappyHorse 1.1 und GPT Image 2.6; ein 5-Sekunden-Clip kostet je nach Modell laut Angebot $0.38–1.56, und der Agent zeigt das Angebot, bevor Kosten entstehen. Angepasst von [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0). Geändert wurden nur die Modellaufrufe, die jetzt über EvoLink laufen. [Skill-Dateien](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Skill: Motion Graphics Music Video
+
+Gib deinem Agenten einen Song und eine kreative Zeile. Er recherchiert den Song, schreibt einen Figuren- und Szenenplan zur Freigabe, erzeugt Figuren und animierte Einstellungen, ergänzt Motion Graphics und Effekte und rendert das ganze Musikvideo.
+
+**Für Claude Code installieren**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Für Codex installieren**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Dann einfach fragen: `Mach ein Musikvideo zu song.mp3: eine Verfolgungsjagd durch eine Neonstadt.`
+
+Benötigt Ruby 3.2+, Node.js 22+, ffmpeg, ImageMagick, Python 3 und Chrome. Bilder, Video und Stems entstehen über [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) mit GPT Image 2.6, MiniMax H3 Max und Seed Audio 1.5, optional mit einem KI-Musikmodell; ein 3-Minuten-Video kostet laut Angebot etwa $28, und der Agent zeigt das Angebot, bevor Kosten entstehen. Angepasst von [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT). Geändert wurden nur die Modellaufrufe, die statt über Fal jetzt über EvoLink laufen. [Skill-Dateien](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Inhaltsverzeichnis</summary>
 
 - [🎞️ Skill: City Arc Montage](#city-arc-montage-skill)
+- [🎥 Skill: Film Director](#film-director-skill)
+- [🎵 Skill: Motion Graphics Music Video](#music-video-skill)
 - [🎬 GPT-6.3 Astra – Galerie](#astra-63-gallery) (1910)
   - [🎵 Musikproduktion und audiovisuelles Verständnis](#astra-63-audio) (127)
   - [🎬 Kurzfilme und Animationen mit Code](#astra-63-film) (351)

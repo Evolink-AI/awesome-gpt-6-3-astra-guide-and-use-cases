@@ -41,12 +41,58 @@ npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill cit
 
 Нужны Python 3.9+ с numpy, ffmpeg и Node.js 22+. Изображения, видео и музыка генерируются через [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=city_arc_montage_skill); один ролик по публичным ценам стоит около $5, и агент показывает расчёт до любых трат. [Файлы скилла](skills/city-arc-montage/SKILL.md)
 
+<a id="film-director-skill"></a>
+
+## 🎥 Скилл: Film Director
+
+Дайте агенту сценарий. Он разобьёт его на кадры, сделает листы персонажей и ключевые кадры, сгенерирует и проверит каждый клип, склеит их без заметных стыков и смонтирует фильм. При необходимости сначала расставит сцену в Blender и подберёт настоящие звуковые эффекты с Freesound.
+
+**Установка для Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Установка для Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill film-director --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Затем попросите: `Сними script.md как 60-секундный короткометражный фильм.`
+
+Нужны Python 3.10+ с numpy и opencv-python, ffmpeg и Node.js 22+; Blender 5.3 — только для расстановки сцены. Видео и изображения генерируются через [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=film_director_skill) с Seedance 2.6, MiniMax H3, Wan 3.0, HappyHorse 1.1 и GPT Image 2.6; 5-секундный клип в зависимости от модели стоит по расчёту $0.38–1.56, и агент показывает расчёт до любых трат. Адаптация [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0). Изменены только вызовы моделей: теперь они идут через EvoLink. [Файлы скилла](skills/film-director/SKILL.md)
+
+<a id="music-video-skill"></a>
+
+## 🎵 Скилл: Motion Graphics Music Video
+
+Дайте агенту песню и одну строку с идеей. Он изучит песню, напишет план персонажей и сцен на согласование, сгенерирует персонажей и анимированные кадры, добавит моушн-графику и эффекты и отрендерит клип целиком.
+
+**Установка для Claude Code**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent claude-code --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+**Установка для Codex**
+
+```bash
+npx skills add cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases --skill motion-graphics-music-video --agent codex --global && npm install -g @evolinkai/cli && evolink auth login
+```
+
+Затем попросите: `Сделай клип на song.mp3: погоня по неоновому городу.`
+
+Нужны Ruby 3.2+, Node.js 22+, ffmpeg, ImageMagick, Python 3 и Chrome. Изображения, видео и стемы генерируются через [EvoLink](https://evolink.ai/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-usecases&utm_content=music_video_skill) с GPT Image 2.6, MiniMax H3 Max и Seed Audio 1.5, по желанию — с ИИ-моделью для музыки; 3-минутный клип стоит по расчёту около $28, и агент показывает расчёт до любых трат. Адаптация [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT). Изменены только вызовы моделей: вместо Fal они идут через EvoLink. [Файлы скилла](skills/motion-graphics-music-video/SKILL.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Оглавление</summary>
 
 - [🎞️ Скилл: City Arc Montage](#city-arc-montage-skill)
+- [🎥 Скилл: Film Director](#film-director-skill)
+- [🎵 Скилл: Motion Graphics Music Video](#music-video-skill)
 - [🎬 Галерея GPT-6.3 Astra](#astra-63-gallery) (1910)
   - [🎵 Создание музыки и анализ звука и видео](#astra-63-audio) (127)
   - [🎬 Фильмы и анимация с помощью кода](#astra-63-film) (351)

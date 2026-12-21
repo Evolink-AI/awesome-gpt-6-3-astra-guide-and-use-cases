@@ -1,5 +1,9 @@
 # Case updates
 
+## 2026-12-20
+
+Added two skills at the top of every README, each installed with one command in Claude Code or Codex. [Film Director](../skills/film-director/SKILL.md) turns a script into a cut short film: shot plan, character sheets and keyframes, checked clips, seamless joins and the edit. It is adapted from [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) (Apache-2.0). [Motion Graphics Music Video](../skills/motion-graphics-music-video/SKILL.md) turns a song and one creative line into an animated music video. It is adapted from [makevoid/motion-graphics-music-video-skill](https://github.com/makevoid/motion-graphics-music-video-skill) (MIT). In both, only the model calls changed: they now go through EvoLink, and the agent shows a quote before it spends anything. Each skill folder keeps the original license and lists every change in NOTICE.md.
+
 ## 2026-12-19
 
 Added 94 GPT-6.3 Astra examples from 89 creators, with 94 videos and 18 images. Each source had more than 100 likes at collection. Each of the eight collections shows up to 50 examples on the home page. The remaining examples are available on the category pages.
